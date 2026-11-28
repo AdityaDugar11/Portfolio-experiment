@@ -41,6 +41,12 @@
       <label id="passage" hidden>Passage position <input type="range" min="0" max="100" step="1" value="0"></label>
       <p id="hint">Drag to orbit · Scroll or pinch to zoom · Right-drag or two-finger drag to pan</p>
     </section>
-    <script type="module" src="./preview.ts"></script>
+    <script type="module">
+      if (location.protocol === 'file:') {
+        location.replace('http://127.0.0.1:4071/');
+      } else {
+        import('./preview.ts');
+      }
+    </script>
   </body>
 </html>
