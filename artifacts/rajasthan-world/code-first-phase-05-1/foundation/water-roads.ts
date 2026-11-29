@@ -37,10 +37,10 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
   const shallow = new T.Color(swatch('shallowWater'));
   const deep = new T.Color(swatch('deepWater'));
   const material = new T.MeshPhysicalMaterial({
-    roughness: 0.18,
-    metalness: 0.08,
-    clearcoat: 0.55,
-    clearcoatRoughness: 0.16,
+    roughness: 0.26,
+    metalness: 0.05,
+    clearcoat: 0.35,
+    clearcoatRoughness: 0.24,
     polygonOffset: true,
     polygonOffsetFactor: -1,
     polygonOffsetUnits: -1,
@@ -53,16 +53,19 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
       attribute float depth;
       varying float vWaterDepth;
       varying vec2 vWaterXZ;
+      varying vec3 vWaterUp;
     ` + shader.vertexShader.replace('#include <begin_vertex>', /* glsl */ `
       #include <begin_vertex>
       vWaterDepth = depth;
       vWaterXZ = position.xz;
+      vWaterUp = normalize(normalMatrix * vec3(0.0, 1.0, 0.0));
     `);
 
     shader.fragmentShader = /* glsl */ `
       uniform vec3 shallowWater, deepWater;
       varying float vWaterDepth;
       varying vec2 vWaterXZ;
+      varying vec3 vWaterUp;
 
       float waterWave(vec2 p) {
         return sin(p.x * 1.9 + sin(p.y * 1.4)) * cos(p.y * 2.3 + sin(p.x * 1.1));
@@ -86,7 +89,7 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
           waterWave(vWaterXZ * 1.7 + vec2(0.06, 0.0)) - waterWave(vWaterXZ * 1.7 - vec2(0.06, 0.0)),
           waterWave(vWaterXZ * 1.7 + vec2(0.0, 0.06)) - waterWave(vWaterXZ * 1.7 - vec2(0.0, 0.06))
         );
-        normal = normalize(normal + vec3(grad.x, 0.0, grad.y) * (0.28 * wFade));
+        normal = normalize(vWaterUp + vec3(grad.x, 0.0, grad.y) * (0.18 * wFade));
       `);
   };
   resources.add(material);

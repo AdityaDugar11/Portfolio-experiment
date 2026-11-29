@@ -1,9 +1,9 @@
 {
-  "source_sha256": "cb0eb18a5c1fb2f1f8131791bcf278603e0f250a7f563f151cce29efc85477a0",
-  "lakes": 10,
-  "river_segments": 13,
-  "water_vertices": 6036,
-  "water_triangles": 7641,
+  "source_sha256": "9fe717bc604f2d259466b472ab7a5cec39f9a456a14199a62dc3721fd7b5526c",
+  "lakes": 7,
+  "river_segments": 5,
+  "water_vertices": 3657,
+  "water_triangles": 5070,
   "mask_size": [
     896,
     804

@@ -84,12 +84,12 @@ def extract_lakes(guides, spectral_path, safe_land):
             (X0 + (x + 1) * (X1 - X0) / WIDTH, N1 - y * (N1 - N0) / HEIGHT),
             (X0 + x * (X1 - X0) / WIDTH, N1 - y * (N1 - N0) / HEIGHT),
         ]) for y, x in zip(ys, xs)]
-        merged = shapely.union_all(pts).buffer(0.45).buffer(-0.25).simplify(0.22)
+        merged = shapely.union_all(pts).buffer(0.95, join_style='round').buffer(-0.72, join_style='round').simplify(0.20)
         for part in shapely.get_parts(merged.intersection(safe_land)):
             if part.geom_type == 'Polygon' and part.area >= 6.0:
                 lakes.append(part)
 
-    merged_all = shapely.union_all(lakes).buffer(0.25).buffer(-0.25)
+    merged_all = shapely.union_all(lakes).buffer(0.35, join_style='round').buffer(-0.35, join_style='round')
     result = [p for p in shapely.get_parts(merged_all) if p.geom_type == 'Polygon' and p.area >= 6.0]
     return sorted(result, key=lambda p: p.area, reverse=True)[:12]
 
@@ -234,7 +234,7 @@ def generate(out, measured, atomic_write, force=False):
     bmagic, bv, bi, nr, bt = struct.unpack_from('<4s4I', base)
     assert bmagic == b'RJ51' and bt == nt
     rim = np.frombuffer(base, '<u4', nr, 20 + bt * 4 + bv * 12 + bi * 4)
-    state_poly = Polygon(points[rim][:, [0, 2]])
+    state_poly = Polygon(np.column_stack([points[rim, 0], -points[rim, 2]]))
     safe_land = state_poly.buffer(-3.0)
 
     sample_height = build_height_sampler(points, faces)

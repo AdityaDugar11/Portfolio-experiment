@@ -1,3 +1,34 @@
+# Phase 05.1E progress
+
+- Local `main` matched `fea7565` at Phase 05.1E start. Preserved the approved Rajasthan boundary, western dunes, Aravalli terrain, 3,010 vegetation placements, overview camera, ten chapter anchors, `resource-guard.py`, and Page 01.
+- Added `prepare_water_roads.py` and `--water` in `prepare-foundation.py` to cache real geographic lakes (from `guides.json` and `surface-masks.png` inside the Rajasthan boundary) and rivers (`Chambal`, `Banas`, `Parbati`, `Mahi` from `guides.json`) into `foundation/data/water.bin` (`RJW1`, 7 lakes, 5 river segments, 3,657 vertices, 5,070 triangles), plus `foundation/data/water-roads-mask.webp` (896 × 804) for wet shoreline darkening and slope/water-masked pale-earth roads from `terrain-atlas.webp`.
+- Added `foundation/water-roads.ts` (`createWaterMesh`, single `MeshPhysicalMaterial` draw call with `shallowWater` `#417E80` to `deepWater` `#34747C` depth gradient and filtered micro-ripples), integrated wet-bank darkening and subtle pale-earth road tracks into `foundation/desert-material.ts`, and added `lake` (`9`), `roads` (`0`), and `foothills` (`-`) inspection presets in `foundation/preview.ts`.
+- Visual inspection of the initial capture caught an inverted-Z state boundary check (`points[rim][:, [0, 2]]` instead of `-points[rim, 2]`), boxy pixel-grid lake edges, and faceted specular glare; fixed the boundary orientation, rounded lake polygons with `join_style='round'`, and added upward normal smoothing in `foundation/water-roads.ts`.
+
+## Phase 05.1E review handoff
+
+All four 1280 × 720, DPR 1 views were captured sequentially in one Chrome WebGL 2 session on the NVIDIA GeForce RTX 5060 Laptop GPU.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures |
+| --- | --- | ---: | ---: | ---: |
+| [Complete Rajasthan](foundation/review/05-1e/01-overview.png) | `overview` (`1`) | 32 | 481,017 | 11 |
+| [Lake and shoreline](foundation/review/05-1e/02-lake-shoreline.png) | `lake` (`9`) | 32 | 452,264 | 11 |
+| [Roads across transition](foundation/review/05-1e/03-roads-transition.png) | `roads` (`0`) | 25 | 371,240 | 11 |
+| [Foothills road & water](foundation/review/05-1e/04-foothills-integration.png) | `foothills` (`-`) | 21 | 238,494 | 11 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Water & roads cache (`prepare --water`) | 7,491 / 6,869 / 7,179 | 2,058 / 2,094 / 1,990 | 344.4 MiB |
+| Vite build (`build`) | 7,465 / 7,300 / 7,527 | 1,988 / 2,023 / 2,023 | 233.0 MiB |
+| Chrome verification (`verify`) | 7,499 / 6,819 / 7,465 | 2,055 / 2,366 / 2,061 | 613.7 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`), guarded Vite build (`667 ms`, `531.25 kB` minified / `136.47 kB` gzipped `preview` chunk), and guarded sequential Chrome verification (sparse trial, emulated mobile, WebGL/asset/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, and 4 captures) all passed.
+- **Visual assessment & limitations:** Overview, transitional roads (`03-roads-transition.png`), and foothills river/reservoir integration (`04-foothills-integration.png`) show grounded turquoise/teal water inside the Rajasthan boundary, darkened wet banks, and restrained pale-earth tracks that avoid steep slopes and water. In `02-lake-shoreline.png` (Rana Pratap Sagar close-up), `MeshPhysicalMaterial`'s `clearcoatNormal` still uses the geometry vertex normal on the sloped western shoreline, producing visible triangular specular bands at grazing sun angles.
+
+**Phase 05.1E — Rajasthan lakes, rivers and organic roads** awaits owner visual approval before Phase 05.1F.
+
+---
+
 # Phase 05.1D progress
 
 - Local and remote `main` match `3b04e45`. Verified the approved Phase 05.1C state and one running guarded preview. Preflight found 7.4 GiB available host RAM and 2,169 / 8,151 MiB total NVIDIA VRAM in use.
