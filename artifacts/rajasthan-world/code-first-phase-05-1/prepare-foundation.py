@@ -169,9 +169,14 @@ def main(force):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--force', action='store_true')
-    parser.add_argument('--desert', action='store_true', help='Refine only the approved western desert cache')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--desert', action='store_true', help='Refine only the approved western desert cache')
+    modes.add_argument('--aravalli', action='store_true', help='Refine the measured Aravalli corridor')
     args = parser.parse_args()
-    if args.desert:
+    if args.aravalli:
+        from prepare_aravalli import generate
+        generate(OUT, PHASE_01 / '.cache', atomic_write, args.force)
+    elif args.desert:
         from prepare_desert import generate
         generate(OUT, atomic_write, args.force)
     else:

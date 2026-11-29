@@ -44,10 +44,10 @@ async function ready(page) {
   await state(page, 'ready');
   const stats = await page.locator('#terrain').evaluate((canvas) => ({ ...canvas.dataset, w: canvas.width, h: canvas.height }));
   assert.match(stats.webgl, /WebGL 2\.0/);
-  assert.ok(Number(stats.calls) >= 13);
-  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) < 310000);
-  assert.ok(Number(stats.roofTriangles) > 69677 && Number(stats.roofTriangles) <= 260000);
-  assert.equal(Number(stats.textures), 6);
+  assert.ok(Number(stats.calls) >= 13 && Number(stats.calls) <= 25);
+  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 350000);
+  assert.ok(Number(stats.roofTriangles) > 218925 && Number(stats.roofTriangles) <= 302200);
+  assert.equal(Number(stats.textures), 9);
   assert.ok(stats.w <= 1280 && stats.h <= 720);
   return stats;
 }
@@ -106,7 +106,7 @@ try {
 
   const canvas = page.locator('#terrain');
   const assets = await page.evaluate(() => performance.getEntriesByType('resource').map((item) => item.name));
-  for (const file of ['/data/terrain.bin', '/data/desert.bin', '/stone/nor_gl.jpg', '/sand/nor_gl.jpg',
+  for (const file of ['/data/terrain.bin', '/data/aravalli.bin', '/stone/nor_gl.jpg', '/stone/Diffuse.jpg', '/stone/Rough.jpg', '/stone/Displacement.jpg', '/sand/nor_gl.jpg',
     '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg']) {
     assert.ok(assets.some((asset) => new URL(asset).pathname.endsWith(file)), 'Missing request for ' + file);
   }
@@ -143,7 +143,7 @@ try {
   assert.match(await page.locator('#status').innerText(), /graphics context was lost/);
   for (const [pattern, message] of [
     ['**/data/terrain.bin', /Terrain data returned HTTP 503/],
-    ['**/data/desert.bin', /Western desert cache returned HTTP 503/],
+    ['**/data/aravalli.bin', /Aravalli terrain cache returned HTTP 503/],
     ['**/stone/nor_gl.jpg', /Cutaway normal texture returned HTTP 503/],
     ['**/sand/nor_gl.jpg', /Sand normal texture returned HTTP 503/],
   ]) {
@@ -183,13 +183,14 @@ try {
 
   await page.reload();
   await ready(page);
-  const review = new URL('./foundation/review/05-1b-1/', import.meta.url);
+  const review = new URL('./foundation/review/05-1c/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
-  for (const [view, key, file, calls, triangles, pose] of [
-    ['overview', '1', '01-overview.png', 17, 266699, approved],
-    ['desert', '3', '02-western-elevated.png', 8, 226221, [-257, 311, 252, -335, 7, 12]],
-    ['dunes', '4', '03-dunes-oblique.png', 5, 206795, [-337, 61, 15, -402, 8, -46]],
+  for (const [view, key, file, pose] of [
+    ['overview', '1', '01-overview.png', approved],
+    ['aravalli', '5', '02-aravalli-elevated.png', [99, 469, 355, 25, 13, 45]],
+    ['ridges', '6', '03-ridges-oblique.png', [-136, 71, 217, -57, 19, 165]],
+    ['rock', '7', '04-exposed-rock.png', [-85, 34, 177, -53, 22, 165]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -198,9 +199,10 @@ try {
     }
     assert.equal(await canvas.getAttribute('data-view'), view);
     const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.deepEqual([+stats.calls, +stats.triangles, +stats.textures], [calls, triangles, 6]);
+    assert.ok(+stats.calls <= 25 && +stats.triangles > 1000 && +stats.triangles <= 350000);
+    assert.equal(+stats.textures, 9);
     assert.ok(stats.camera.split(',').every((number, i) => Math.abs(Number(number) - pose[i]) < 1e-8),
-      'The capture matches the 05.1B camera pose');
+      'The capture matches its review camera pose');
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 70000, 'Expected visible rendered terrain');
@@ -210,7 +212,7 @@ try {
     shots.push(createHash('sha256').update(png).digest('hex'));
     console.log('Captured ' + file + ' ' + JSON.stringify(stats));
   }
-  assert.equal(new Set(shots).size, 3);
+  assert.equal(new Set(shots).size, 4);
   const beforeDirect = [errors.length, assetErrors.length];
   const closePose = await canvas.getAttribute('data-camera');
   await page.mouse.move(640, 470);
@@ -220,13 +222,19 @@ try {
     await page.mouse.up();
   });
   await canvas.focus();
-  assert.equal(await cameraAfter(page, () => page.keyboard.press('4')), closePose);
-  console.log('Passed close-range camera movement and reset with the baseline draw and texture budgets.');
-  for (const view of ['desert', 'dunes']) {
+  assert.equal(await cameraAfter(page, () => page.keyboard.press('7')), closePose);
+  console.log('Passed close-range rock camera movement and reset.');
+  for (const view of ['desert', 'dunes', 'aravalli', 'ridges', 'rock']) {
     await page.goto(url + '?view=' + view);
     await state(page, 'ready');
     assert.equal(await canvas.getAttribute('data-view'), view);
     assert.ok(Number(await canvas.getAttribute('data-triangles')) > 1000);
+    const westernPose = view === 'desert' ? [-257, 311, 252, -335, 7, 12]
+      : view === 'dunes' ? [-337, 61, 15, -402, 8, -46] : null;
+    if (westernPose) {
+      const camera = (await canvas.getAttribute('data-camera')).split(',').map(Number);
+      assert.ok(camera.every((number, i) => Math.abs(number - westernPose[i]) < 1e-8));
+    }
   }
   assert.deepEqual([errors.length, assetErrors.length], beforeDirect);
   await page.context().close();

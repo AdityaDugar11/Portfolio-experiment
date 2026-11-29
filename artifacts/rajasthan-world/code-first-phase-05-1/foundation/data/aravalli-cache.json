@@ -1,0 +1,18 @@
+{
+  "source_sha256": "c39553904e21785de2d945e19e3d060bd06c0820bab88a0ed584ef3e017580cc",
+  "vertices": 143558,
+  "roof_triangles": 282337,
+  "added_triangles": 63412,
+  "rim_vertices": 4777,
+  "refined_tiles": [
+    1,
+    2,
+    5,
+    6,
+    10,
+    11
+  ],
+  "modified_elevation_vertices": 33928,
+  "max_increment_atlas_units": 2.871,
+  "max_incision_atlas_units": -6.2
+}

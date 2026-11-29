@@ -1,3 +1,55 @@
+# Phase 05.1C progress
+
+- Local and remote `main` match `d68cf81`, the approved desert surface checkpoint. Preflight found 7.4 GiB available RAM, 1.3 GiB active system swap and 2,152 / 8,151 MiB NVIDIA VRAM in use. One guarded Vite preview is running.
+- Compared the supplied reference and the approved terrain. Inspected the existing 1.25 km projected Copernicus elevation cache and the nested Mewar patches. The measured Aravalli chain and its northern branches will drive localized refinement.
+- Next action is to generate a separate mountain cache from the approved desert mesh under the existing guard, then add a localized exposed-rock blend reusing the cutaway normal map.
+
+## Geometry and material checkpoint
+
+- Generated `aravalli.bin` and its metadata using the guarded measured-elevation prep. 63,412 triangles were added in selected areas of six tiles, bringing the roof to 282,337 triangles. Original rim positions, the only open edges, western dune positions and western face topology passed exact checks. All ten anchor landing heights passed the numerical comparison.
+- The guard recorded 7,540 / 7,374 / 7,467 MiB available RAM before / minimum / after, 2,059 / 2,059 / 2,059 MiB NVIDIA VRAM before / peak / after, and a 114.5 MiB scope peak.
+- Added regional slope-based soil and exposed rock shading with two 1K scans and the shared existing normal. Added three inspection cameras while preserving the overview and both western poses. Next action is guarded build and browser review of the four cameras.
+
+## First visual inspection
+
+- The first sequential WebGL review stayed below all renderer and guard limits. The close views exposed pointed summits and too much continuous linework in the bedding. Reduced subregional peak amplitude, limited steep single-edge jumps only in exposed mountain areas, and replaced repeating lines with irregular bedding and clefts.
+- Next action is a guarded cache update for the geometry correction and the final matched four-view review.
+
+- The corrected geometry cache passed topology, western preservation and anchor checks. Guarded generation peaked at 119.4 MiB process-scope RAM, with 7,516 MiB minimum host-available RAM and 2,043 MiB peak total NVIDIA VRAM.
+- The long-running preview received a stop signal between reviews. The first post-correction browser launch hit connection refusal before rendering. The guard logged a requested stop, with the preview scope peak at 100.6 MiB and host and GPU readings within guard thresholds. Restarting one guarded preview and checking HTTP readiness before the final browser capture.
+
+- The corrected ridge silhouettes were broader and the fracture grid was gone. Close-up stone still read too smoothly, so the existing Worn Rock 1K height scan now adds bump relief and breaks up the scanned albedo. This is a material-only adjustment within nine textures. The corrected terrain cache is being reused for the final capture.
+
+## Phase 05.1C review handoff
+
+Four 1280 × 720, DPR 1 images were captured sequentially in the same Chrome WebGL 2 scene on the RTX 5060. The approved overview and western poses matched their prior numeric values. [Live overview](http://127.0.0.1:4073/) · [Elevated Aravalli live view](http://127.0.0.1:4073/?view=aravalli) · [Ridge live view](http://127.0.0.1:4073/?view=ridges) · [Exposed rock live view](http://127.0.0.1:4073/?view=rock)
+
+| Browser capture | Camera key | Draw calls | Submitted triangles | Resident textures |
+| --- | --- | ---: | ---: | ---: |
+| [Complete Rajasthan](foundation/review/05-1c/01-overview.png) | 1 | 17 | 330,111 | 9 |
+| [Elevated Aravalli](foundation/review/05-1c/02-aravalli-elevated.png) | 5 | 17 | 330,111 | 9 |
+| [Oblique ridges and gullies](foundation/review/05-1c/03-ridges-oblique.png) | 6 | 13 | 167,072 | 9 |
+| [Exposed stone](foundation/review/05-1c/04-exposed-rock.png) | 7 | 11 | 154,551 | 9 |
+
+| Final guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Corrected terrain generation | 7,646 / 7,516 / 7,586 | 2,043 / 2,043 / 2,053 | 119.4 MiB |
+| Vite build | 7,562 / 7,288 / 7,479 | 2,031 / 2,031 / 2,031 | 229.9 MiB |
+| Chrome verification | 7,456 / 6,936 / 7,398 | 2,041 / 2,418 / 2,117 | 587.6 MiB |
+
+The renderer remained within the provisional 350,000-triangle, 25-draw, and ten-texture targets. The user-scope memory limits were preserved. A later stop signal also closed the preview after the captures. The guarded server was relaunched independently of the terminal and checked over HTTP.
+
+- Measured Copernicus regional, Mewar and native elevation samples drove selective subdivision and mountain shaping. Broad flanks and incised terrain follow the mapped ridge corridor. Tapering near the outer rim and chapter points left their positions intact. A 44,660-pixel western dune crop from the new overview matches the 05.1B.1 capture exactly. Both topology verification and visual inspection showed a joined surface.
+- The material blends soil and exposed stone by regional relief and slope. Warped bedding, range-limited fracture patterns and 1K Worn Rock Natural albedo, roughness and height supply the surface detail. The cutaway normal is shared. Compared with the reference, the mountains now show a more readable connected ridge and warm grey-brown rock against ochre foothills. Northern ridges are still subtle at the overview scale, and close summit shoulders and fracture depth remain softer than the reference. [Poly Haven Worn Rock Natural 01 by Dimitrios Savva and Rob Tuytel](https://polyhaven.com/a/worn_rock_natural_01)
+- TypeScript, guarded cache generation, cache reuse, Vite build, and the final sequential browser verification passed. Browser coverage included direct camera links, close orbit and reset, refresh, desktop and emulated mobile camera controls, and WebGL and asset recovery. Vite retained its size warning at 512 kB minified and 131 kB gzipped.
+- Added `prepare_aravalli.py`, `foundation/data/aravalli.bin`, `aravalli-cache.json`, `foundation/rock-material.ts`, and the four captures. Updated the preparation entry point, viewer HTML, Three.js preview, terrain loader, terrain material and verification script. Page 01, previous experiments and captures, both earlier terrain caches, desert material behavior, palette and resource guard were preserved.
+
+From the repository root, use `python3 artifacts/rajasthan-world/code-first-phase-05-1/resource-guard.py preview` to relaunch. Use the same command with `stop` to close it, or `prepare --aravalli` to update the cache after input changes.
+
+**Phase 05.1D — Vegetation and natural ground coverage** awaits visual approval.
+
+---
+
 # Phase 05.1B.1 progress
 
 - Local and remote `main` match the supplied baseline `e1d8f4f`. Initial headroom was 7.9 GiB available RAM, 1.4 GiB system swap in use and 1,987 / 8,151 MiB NVIDIA VRAM. One guarded Vite preview is running.

@@ -11,13 +11,20 @@ const settings = {
   overview: { direction: [.30, .87, 1], width: .91, height: .91 },
   elevated: { direction: [.52, 1.83, .83], width: .88, height: .90 },
 } as const;
-const westernViews = {
+const regionalViews = {
   desert: { target: [-335, 7, 12], offset: [78, 304, 240] },
   dunes: { target: [-402, 8, -46], offset: [65, 53, 61] },
+  aravalli: { target: [25, 13, 45], offset: [74, 456, 310] },
+  ridges: { target: [-57, 19, 165], offset: [-79, 52, 52] },
+  rock: { target: [-53, 22, 165], offset: [-32, 12, 12] },
 } as const;
-const keys = { '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes' } as const;
+const keys = {
+  '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes',
+  '5': 'aravalli', '6': 'ridges', '7': 'rock',
+} as const;
 type MapView = keyof typeof settings;
-type View = MapView | keyof typeof westernViews;
+type View = MapView | keyof typeof regionalViews;
+const isMapView = (view: View): view is MapView => view === 'overview' || view === 'elevated';
 
 function showError(text: string) {
   document.body.dataset.state = 'error';
@@ -139,7 +146,7 @@ async function start() {
       resources.add(material);
       return mesh;
     };
-    const top = await createTerrainMaterial(signal, resources);
+    const top = await createTerrainMaterial(normal, signal, resources);
     const wall = new T.MeshStandardMaterial({
       vertexColors: true, roughness: .88, normalMap: normal, normalScale: new T.Vector2(.46, .46),
     });
@@ -169,13 +176,12 @@ async function start() {
     const camera = new T.PerspectiveCamera(34, 1, 1, 10000);
     const controls = new OrbitControls(camera, canvas);
     orbit = controls;
-    controls.minDistance = 95;
     controls.maxDistance = 4800;
     controls.maxPolarAngle = Math.PI * .479;
     controls.listenToKeyEvents(canvas);
     const requested = new URL(location.href).searchParams.get('view');
-    let view: View = requested === 'desert' || requested === 'dunes' || requested === 'elevated'
-      ? requested : 'overview';
+    let view: View = requested && (Object.hasOwn(settings, requested) || Object.hasOwn(regionalViews, requested))
+      ? requested as View : 'overview';
     let atPreset = true;
     let frames = 0;
 
@@ -200,13 +206,14 @@ async function start() {
       });
     };
     const resetView = () => {
-      if (view === 'desert' || view === 'dunes') {
-        const preset = westernViews[view];
+      controls.minDistance = view === 'rock' ? 23 : 95;
+      if (isMapView(view)) {
+        fitMap(camera, controls.target, data, view);
+      } else {
+        const preset = regionalViews[view];
         controls.target.fromArray(preset.target);
         camera.position.fromArray(preset.offset)
           .multiplyScalar(Math.max(1, 1.35 / camera.aspect)).add(controls.target);
-      } else {
-        fitMap(camera, controls.target, data, view);
       }
       controls.update();
       atPreset = true;
@@ -225,7 +232,7 @@ async function start() {
     cancelAnimationFrame(raf);
     raf = 0;
     draw();
-    const expectedTriangles = view === 'desert' || view === 'dunes' ? 1000 : data.roofTriangles;
+    const expectedTriangles = isMapView(view) ? data.roofTriangles : 1000;
     if (context.isContextLost() || context.getError() !== context.NO_ERROR
         || gpu.info.render.triangles <= expectedTriangles) {
       throw new Error('WebGL did not produce the first terrain frame. Reload the preview.');

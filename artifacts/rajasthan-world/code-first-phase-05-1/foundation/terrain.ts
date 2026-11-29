@@ -1,7 +1,7 @@
 import * as T from 'three';
 import palette from '../palette.json';
 import terrainUrl from './data/terrain.bin?url';
-import desertUrl from './data/desert.bin?url';
+import aravalliUrl from './data/aravalli.bin?url';
 import normalUrl from '../../code-first-phase-04-1/stone/nor_gl.jpg?url';
 
 export const baseHeight = -18;
@@ -31,27 +31,30 @@ export async function loadTerrain(signal: AbortSignal) {
       faces.some((index) => index >= vertices) || rim.some((index) => index >= vertices) ||
       basePositions.array.some((value) => !Number.isFinite(value))) throw invalid();
 
-  const duneBuffer = await (await fetchAsset(desertUrl, 'Western desert cache', signal)).arrayBuffer();
-  const duneHeader = new DataView(duneBuffer);
-  const invalidDesert = () => new Error('The western desert cache is invalid. Run the guarded prepare --desert command.');
-  if (duneBuffer.byteLength < 20 || duneHeader.getUint32(0) !== 0x524a4431) throw invalidDesert();
-  const [baseCount, refinedCount, refinedIndices, refinedTiles] = new Uint32Array(duneBuffer, 4, 4);
+  const meshBuffer = await (await fetchAsset(aravalliUrl, 'Aravalli terrain cache', signal)).arrayBuffer();
+  const meshHeader = new DataView(meshBuffer);
+  const invalidAravalli = () => new Error('The Aravalli cache is invalid. Run the guarded prepare --aravalli command.');
+  if (meshBuffer.byteLength < 20 || meshHeader.getUint32(0) !== 0x524a4131) throw invalidAravalli();
+  const [baseCount, refinedCount, refinedIndices, refinedTiles] = new Uint32Array(meshBuffer, 4, 4);
   if (baseCount !== vertices || refinedCount < baseCount || refinedCount > 180000 ||
-      refinedIndices < indices || refinedIndices % 3 || refinedIndices > 260000 * 3 || refinedTiles !== tileCount ||
-      duneBuffer.byteLength !== 4 * (5 + tileCount + 4 * refinedCount + refinedIndices)) throw invalidDesert();
-  const tileCounts = new Uint32Array(duneBuffer, 20, tileCount);
-  const xyz = new Float32Array(duneBuffer, offset, 3 * refinedCount);
-  const dune = new Float32Array(duneBuffer, offset + xyz.byteLength, refinedCount);
-  const refinedFaces = new Uint32Array(duneBuffer, offset + xyz.byteLength + dune.byteLength, refinedIndices);
+      refinedIndices < indices || refinedIndices % 3 || refinedIndices > 302200 * 3 || refinedTiles !== tileCount ||
+      meshBuffer.byteLength !== 4 * (5 + tileCount + 5 * refinedCount + refinedIndices)) throw invalidAravalli();
+  const tileCounts = new Uint32Array(meshBuffer, 20, tileCount);
+  const xyz = new Float32Array(meshBuffer, offset, 3 * refinedCount);
+  const dune = new Float32Array(meshBuffer, offset + xyz.byteLength, refinedCount);
+  const rock = new Float32Array(meshBuffer, offset + xyz.byteLength + dune.byteLength, refinedCount);
+  const refinedFaces = new Uint32Array(meshBuffer, offset + xyz.byteLength + dune.byteLength + rock.byteLength,
+    refinedIndices);
   if (tileCounts.some((count) => count % 3 !== 0) || tileCounts.reduce((sum, count) => sum + count, 0) !== refinedIndices ||
       refinedFaces.some((index) => index >= refinedCount) || xyz.some((value) => !Number.isFinite(value)) ||
-      dune.some((value) => !Number.isFinite(value) || value < 0)) throw invalidDesert();
+      dune.some((value) => !Number.isFinite(value) || value < 0) ||
+      rock.some((value) => !Number.isFinite(value) || value < 0 || value > 1)) throw invalidAravalli();
   const positions = new T.BufferAttribute(xyz, 3);
   const edge = new Uint8Array(refinedCount);
   for (const index of rim) {
-    if (dune[index] || positions.getX(index) !== basePositions.getX(index) ||
+    if (dune[index] || rock[index] || positions.getX(index) !== basePositions.getX(index) ||
         positions.getY(index) !== basePositions.getY(index) || positions.getZ(index) !== basePositions.getZ(index)) {
-      throw invalidDesert();
+      throw invalidAravalli();
     }
     edge[index] = 1;
   }
@@ -64,6 +67,7 @@ export async function loadTerrain(signal: AbortSignal) {
   const colors = roofColors(positions, normals, edge);
   const duneAmount = new T.BufferAttribute(dune, 1);
   const rimAmount = new T.BufferAttribute(edge, 1);
+  const rockAmount = new T.BufferAttribute(rock, 1);
 
   // Base tiles share positions and normals across their seams. A future detail tile
   // can own a denser interior while matching the existing base perimeter samples.
@@ -78,6 +82,7 @@ export async function loadTerrain(signal: AbortSignal) {
     tile.setAttribute('color', colors);
     tile.setAttribute('duneAmount', duneAmount);
     tile.setAttribute('rimAmount', rimAmount);
+    tile.setAttribute('rockAmount', rockAmount);
     const tileIndices = refinedFaces.subarray(first, first + count);
     tile.setIndex(new T.BufferAttribute(tileIndices, 1));
     first += count;

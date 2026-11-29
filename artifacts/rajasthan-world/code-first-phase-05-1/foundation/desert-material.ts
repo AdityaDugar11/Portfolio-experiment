@@ -4,8 +4,10 @@ import sandRoughnessUrl from '../../code-first-phase-04-1/sand/Rough.jpg?url';
 import gravelAlbedoUrl from '../../code-first-phase-04-1/landscape/gravel-Diffuse.jpg?url';
 import gravelNormalUrl from '../../code-first-phase-04-1/landscape/gravel-nor_gl.jpg?url';
 import { loadTerrainTexture, swatch } from './terrain';
+import { loadRockUniforms, rockDetail } from './rock-material';
 
-export async function createTerrainMaterial(signal: AbortSignal, resources: Set<{ dispose(): void }>) {
+export async function createTerrainMaterial(stoneNormal: T.Texture, signal: AbortSignal,
+  resources: Set<{ dispose(): void }>) {
   const textures = [
     ['sandNormal', sandNormalUrl, 'Sand normal texture', false],
     ['sandRoughness', sandRoughnessUrl, 'Sand roughness texture', false],
@@ -23,11 +25,13 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
     uniforms[name] = { value: new T.Color(swatch(name)) };
   }
 
+  Object.assign(uniforms, await loadRockUniforms(stoneNormal, signal, resources));
   const material = new T.MeshStandardMaterial({ vertexColors: true, roughness: .97 });
   material.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, uniforms);
     shader.vertexShader = /* glsl */ `
-      attribute float duneAmount, rimAmount;
+      attribute float duneAmount, rimAmount, rockAmount;
+      varying float vRangeRock, vAltitude;
       varying float vDuneRelief, vRim;
       varying vec2 vEastSouth;
       varying vec2 vSlope;
@@ -35,11 +39,14 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
       #include <begin_vertex>
       vEastSouth = position.xz;
       vDuneRelief = duneAmount;
+      vRangeRock = rockAmount;
+      vAltitude = position.y;
       vRim = rimAmount;
       vSlope = normal.xz;
     `);
 
     shader.fragmentShader = /* glsl */ `
+      ${rockDetail.declarations}
       uniform sampler2D sandNormal, sandRoughness, gravelAlbedo, gravelNormal;
       uniform vec3 sandyPlain, duneCrest, duneLee, edgeCrown, rockFace, cutStratum;
       varying float vDuneRelief, vRim;
@@ -117,11 +124,13 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
       vec3 dunes = mix(sunnySand, slipSand, lee * .73);
       dunes *= .97 + .19 * (windSheet - .5) + .11 * (deposits - .5) - flecks * .052 + textureVariation * .71;
       diffuseColor.rgb = mix(diffuseColor.rgb, mix(flats, dunes, duneBody), cover);
+      ${rockDetail.color}
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;
       float dryRoughness = clamp(mix(.94 + compact * .035, .89 + .12 * sandRough, loose), .92, 1.0);
       roughnessFactor = mix(roughnessFactor, dryRoughness, cover);
+      ${rockDetail.roughness}
     `).replace('#include <normal_fragment_maps>', /* glsl */ `
       #include <normal_fragment_maps>
       vec3 grains = texture2D(sandNormal, sandUv).xyz * 2.0 - 1.0;
@@ -142,6 +151,7 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
       float rippleStrength = .146 * rippleBeds * loose * mix(.36, 1.0, windward) * (1.0 - lee * .92);
       normal = normalize(groundTangent(-vViewPosition, normal, sandUv)
         * vec3((micro + ripple * rippleStrength) * cover, 1.0));
+      ${rockDetail.normal}
     `);
   };
   return material;
