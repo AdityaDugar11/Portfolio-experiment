@@ -238,6 +238,7 @@ try {
     await page.mouse.move(675, 456, { steps: 12 });
     await page.mouse.up();
   });
+  await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
   await canvas.focus();
   assert.equal(await cameraAfter(page, () => page.keyboard.press('8')), closePose);
   console.log('Passed close-range woodland camera movement and reset.');

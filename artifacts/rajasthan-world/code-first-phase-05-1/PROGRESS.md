@@ -12,6 +12,40 @@
 - Added three original volumetric plant types in 15 or fewer instanced batches and bounded near detail. Added terrain ground coverage and contact shading from one shared map. Kept the terrain mesh and used a secondary stone projection only for the localized material integration.
 - TypeScript passed. Next action is cache reuse, guarded build, and one sequential hardware browser run that measures a sparse trial population before loading the full scene and capturing the four views.
 
+## Phase 05.1D recovery and review handoff
+
+- **What Codex had already completed (commit `288aee2` on `main`, matching `origin/main`):**
+  - `prepare_vegetation.py`, `foundation/data/vegetation.bin` (3,010 seeded placements: 235 west, 610 central, 955 Aravalli, 1,210 east/south; 520 thorn, 583 scrub, 1,907 woodland), `foundation/data/vegetation-ground.webp` (896 × 804), and `foundation/data/vegetation-cache.json`.
+  - `foundation/vegetation.ts` with three custom 3D plant types (`plantGeometry`), instanced rendering across 15 regional/species batches, low-detail overview geometry (4-sided single-ring lobes), high-detail close-up geometry (9-sided 3-level lobes with shoulder branching), and `setDetail(camera)` per-visible-tree frustum + 100-unit distance selection into 3 `near` `InstancedMesh` batches (`nearLimit = 238`, 250k vegetation triangle budget).
+  - `foundation/desert-material.ts`, `foundation/rock-material.ts`, `foundation/preview.ts` (including the `grove` camera preset on key `8`), `foundation/index.html`, `verify-foundation.mjs`, and initial `05-1d` captures.
+- **What was recovered and verified:**
+  - Confirmed local `main` and `origin/main` matched `288aee2` with a clean working tree prior to recovery; no reset, discard, or cache regeneration was needed.
+  - Audited `foundation/vegetation.ts` against `setDetail(camera)`: confirmed per-visible-tree detail selection, rounder 9-sided/3-level close-up crowns, and shoulder branching are already implemented, with `vegetationDetail = 0` in overview, bounded `nearLimit = 238` buffers, `farCount` restoration when leaving close range, and no instance duplication or disappearance.
+- **Fixes made:**
+  - Fixed a test race condition in `verify-foundation.mjs` (line 241): added a two-`requestAnimationFrame` settle after the 12-step close-range mouse orbit so the final `mousemove` frame renders before asserting `Home`/`8` keyboard reset.
+- **Validation results (after final edit):**
+  - TypeScript (`npx tsc -p artifacts/rajasthan-world/code-first-phase-05-1/foundation/tsconfig.json --noEmit`): passed with 0 errors.
+  - Guarded Vite build (`python3 artifacts/rajasthan-world/code-first-phase-05-1/resource-guard.py build`): passed in 776 ms (524.03 kB minified / 134.83 kB gzipped `preview` chunk).
+  - Guarded sequential Chrome WebGL 2 verification (`python3 artifacts/rajasthan-world/code-first-phase-05-1/resource-guard.py verify`): passed on NVIDIA GeForce RTX 5060 Laptop GPU (1280 × 720, DPR 1), including sparse trial (`502` instances), emulated mobile (`332 × 720`, touch orbit, `reduced-motion`), WebGL unavailable/context-loss/HTTP-503/corrupt-texture/timeout recovery, draw-on-demand, orbit/pan/zoom/reset, direct `?view=` links, and all 4 captures.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures | Detailed trees (`vegetationDetail`) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Complete Rajasthan](foundation/review/05-1d/01-overview.png) | `overview` (`1`) | 31 | 475,947 | 10 | 0 |
+| [Aravalli woodland](foundation/review/05-1d/02-aravalli-woodland.png) | `aravalli` (`5`) | 31 | 475,947 | 10 | 0 |
+| [Western scrub](foundation/review/05-1d/03-western-scrub.png) | `desert` (`3`) | 19 | 365,027 | 10 | 0 |
+| [Woodland oblique close-up](foundation/review/05-1d/04-woodland-oblique.png) | `grove` (`8`) | 27 | 404,842 | 10 | 277 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build | 8,055 / 7,833 / 7,971 | 1,567 / 1,567 / 1,567 | 232.4 MiB |
+| Chrome verification | 8,182 / 7,123 / 7,776 | 1,571 / 1,933 / 1,657 | 562.9 MiB |
+
+- **Outstanding visual limitations:**
+  - In `04-woodland-oblique.png`, foreground and ridge trees within 100 units use the 9-sided 3-level crowns (`vegetationDetail = 277`), but trees beyond 100 units in the upper midground still show noticeably angular 4-sided diamond silhouettes, and because `batches` are iterated in permuted order rather than sorted by distance, hitting the 250k triangle budget or `nearLimit = 238` can leave some closer trees in low detail while upgrading slightly farther ones.
+  - Close-up crowns still read as slightly faceted/low-poly geometric clusters compared to natural organic foliage, and `near` instanced meshes do not dynamically re-bake shadows (`gpu.shadowMap.autoUpdate = false`).
+
+**Phase 05.1D — Vegetation and natural ground coverage** awaits owner review before any Phase 05.1E work.
+
 ---
 
 # Phase 05.1C progress
