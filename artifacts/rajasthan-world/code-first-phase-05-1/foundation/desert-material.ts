@@ -59,6 +59,15 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
                    mix(grainHash(i + vec2(0, 1)), grainHash(i + vec2(1, 1)), f.x), f.y);
       }
 
+      float filteredGrain(vec2 p) {
+        float span = max(length(dFdx(p)), length(dFdy(p)));
+        return mix(groundNoise(p), .5, smoothstep(.38, 1.22, span));
+      }
+
+      float filteredRipple(float phase) {
+        return cos(phase) * (1.0 - smoothstep(.64, 2.45, fwidth(phase)));
+      }
+
       mat3 groundTangent(vec3 eye, vec3 n, vec2 uv) {
         vec3 r = cross(dFdy(eye), n);
         vec3 s = cross(n, dFdx(eye));
@@ -73,51 +82,66 @@ export async function createTerrainMaterial(signal: AbortSignal, resources: Set<
       vec2 p = vEastSouth;
       const vec2 wind = vec2(.8660254, -.5);
       vec2 windSpace = vec2(dot(p, wind), dot(p, vec2(.5, .8660254)));
-      float broad = groundNoise(p * .053);
-      float patches = groundNoise(p * .19 + vec2(38.1, 20.7));
-      float erosion = groundNoise(p * .63 + vec2(-1.5, 8.2));
-      float dust = smoothstep(.18, .78, broad * .57 + patches * .32 + erosion * .11);
-      float duneBody = smoothstep(.12, 2.35, vDuneRelief);
-      float western = (1.0 - smoothstep(-390.0, -227.0, p.x + p.y * .12 + (broad - .5) * 45.0));
+      vec2 drift = vec2(groundNoise(p * .035), groundNoise(p * .042 + vec2(29.0, 17.0))) - .5;
+      vec2 flow = windSpace + drift * vec2(17.0, 9.5);
+      float broad = groundNoise((p + drift * 21.0) * .078);
+      float windSheet = groundNoise(flow * vec2(.105, .35) + vec2(19.8, 22.1));
+      float deposits = filteredGrain(flow * vec2(.42, .79) + vec2(6.3, 49.5));
+      float compact = smoothstep(.29, .75, broad * .43 + windSheet * .38 + deposits * .19);
+      float duneBody = smoothstep(.12, 2.4, vDuneRelief);
+      float boundary = p.x + p.y * .22 + drift.x * 28.0;
+      float inlandSlope = smoothstep(.14, .39, length(vSlope)) * smoothstep(-326.0, -145.0, boundary);
+      float western = (1.0 - smoothstep(-311.0, -115.0, boundary))
+        * (1.0 - inlandSlope) * (1.0 - smoothstep(142.0, 252.0, p.y));
       float cover = max(western, duneBody * .98) * (1.0 - vRim);
-      float loose = mix(.23 + dust * .46, .98, duneBody);
-      float lee = smoothstep(.09, .58, dot(vSlope, wind)) * duneBody;
-      float crown = smoothstep(2.4, 6.5, vDuneRelief) * (1.0 - lee);
+      float loose = mix(.72 - compact * .54, .97 - compact * .11, duneBody);
+      float facing = dot(vSlope, wind);
+      float lee = smoothstep(.065, .54, facing) * duneBody;
+      float crown = smoothstep(2.2, 6.6, vDuneRelief) * (1.0 - lee);
 
-      vec2 drift = vec2(broad, groundNoise(p * .10 + vec2(-66.2, 73.6)));
-      vec2 sandUv = windSpace * .56 + drift * .53;
-      vec2 gravelUv = windSpace * .69 + drift * .39;
-      vec3 gravel = texture2D(gravelAlbedo, gravelUv).rgb;
-      float pebbles = dot(gravel, vec3(.2126, .7152, .0722));
-      vec3 flats = mix(mix(sandyPlain, rockFace, .57), mix(sandyPlain, edgeCrown, .35), dust);
-      flats *= .80 + .69 * pebbles + erosion * .19;
+      vec2 sandUv = flow * .143 + drift * .35;
+      vec2 gravelUv = mat2(.89, -.46, .46, .89) * flow * .064 + vec2(.71, .23);
+      const vec3 luminance = vec3(.2126, .7152, .0722);
+      float groundScan = dot(texture2D(gravelAlbedo, gravelUv).rgb, luminance);
+      float sandScan = dot(texture2D(gravelAlbedo, sandUv * 1.62 + vec2(.31, .67)).rgb, luminance);
+      float textureVariation = clamp((mix(groundScan, sandScan, loose * .72) - .198) * 1.48, -.15, .17);
+      float flecks = smoothstep(.62, .84, filteredGrain(p * 1.85 + drift * 3.0));
+      vec3 drySand = mix(sandyPlain, edgeCrown, .38);
+      vec3 packedSand = mix(duneLee, rockFace, .45);
+      vec3 flats = mix(drySand, packedSand, compact * .82);
+      flats *= .94 + .20 * (deposits - .5) - flecks * .14 + textureVariation;
 
       vec3 sunnySand = mix(sandyPlain, duneCrest, .33);
-      sunnySand = mix(sunnySand, edgeCrown, .22 + crown * .41);
-      vec3 slipSand = mix(duneLee, cutStratum, .23);
-      vec3 dunes = mix(sunnySand, slipSand, lee * .68);
-      dunes *= .90 + dust * .14 + erosion * .055;
+      sunnySand = mix(sunnySand, edgeCrown, .22 + crown * .37);
+      vec3 slipSand = mix(duneLee, cutStratum, .20 + compact * .18);
+      vec3 dunes = mix(sunnySand, slipSand, lee * .73);
+      dunes *= .97 + .19 * (windSheet - .5) + .11 * (deposits - .5) - flecks * .052 + textureVariation * .71;
       diffuseColor.rgb = mix(diffuseColor.rgb, mix(flats, dunes, duneBody), cover);
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;
-      roughnessFactor = mix(roughnessFactor, mix(.96, .77 + .21 * sandRough, loose), cover);
+      float dryRoughness = clamp(mix(.94 + compact * .035, .89 + .12 * sandRough, loose), .92, 1.0);
+      roughnessFactor = mix(roughnessFactor, dryRoughness, cover);
     `).replace('#include <normal_fragment_maps>', /* glsl */ `
       #include <normal_fragment_maps>
       vec3 grains = texture2D(sandNormal, sandUv).xyz * 2.0 - 1.0;
-      vec3 gravelN = texture2D(gravelNormal, gravelUv).xyz * 2.0 - 1.0;
-      float phase = windSpace.x * 11.4 + 3.4 * sin(windSpace.y * .38 + broad * 3.1)
-        + 1.7 * sin(windSpace.x * .32 - windSpace.y * .63);
-      // Filter the small ripples before they cross the pixel scale in the overview.
-      float secondary = phase * 1.43 + sin(windSpace.y * 1.1) * 2.3;
-      float ripple = cos(phase) * (1.0 - smoothstep(.7, 2.7, fwidth(phase)))
-        + .32 * cos(secondary) * (1.0 - smoothstep(.7, 2.7, fwidth(secondary)));
-      float ripplePatch = groundNoise(p * .29 + drift * 1.25);
-      float driftStrength = (.018 + smoothstep(.34, .73, ripplePatch * .62 + patches * .38) * .15)
-        * loose * (1.0 - .74 * lee);
-      vec2 micro = mix(gravelN.xy * .26, grains.xy * .29, loose);
-      micro.x += ripple * driftStrength;
-      normal = normalize(groundTangent(-vViewPosition, normal, sandUv) * vec3(micro * cover, 1.0));
+      vec3 gravelN = texture2D(gravelNormal, gravelUv * 1.47).xyz * 2.0 - 1.0;
+      vec2 micro = mix(mat2(.89, .46, -.46, .89) * gravelN.xy * .31, grains.xy * .34, loose);
+      float microSpan = max(length(dFdx(sandUv)), length(dFdy(sandUv)));
+      micro *= 1.0 - smoothstep(.07, .23, microSpan);
+
+      // Warp two prevailing directions, then fade them before they become subpixel.
+      const vec2 crosswind = vec2(.932, -.362);
+      float bend = groundNoise(flow * vec2(.19, .105) + vec2(28.2, -11.8));
+      float phase = flow.x * 9.1 + 3.7 * windSheet + 9.4 * bend;
+      float phaseCross = dot(flow, crosswind) * 12.8 - 5.5 * broad + 5.0 * bend;
+      float crossMix = smoothstep(.39, .65, broad);
+      vec2 ripple = mix(vec2(filteredRipple(phase), 0.0), crosswind * filteredRipple(phaseCross), crossMix);
+      float rippleBeds = smoothstep(.31, .74, windSheet * .56 + bend * .30 + deposits * .14);
+      float windward = 1.0 - smoothstep(-.16, .19, facing);
+      float rippleStrength = .146 * rippleBeds * loose * mix(.36, 1.0, windward) * (1.0 - lee * .92);
+      normal = normalize(groundTangent(-vViewPosition, normal, sandUv)
+        * vec3((micro + ripple * rippleStrength) * cover, 1.0));
     `);
   };
   return material;

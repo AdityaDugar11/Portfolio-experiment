@@ -183,13 +183,13 @@ try {
 
   await page.reload();
   await ready(page);
-  const review = new URL('./foundation/review/05-1b/', import.meta.url);
+  const review = new URL('./foundation/review/05-1b-1/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
-  for (const [view, key, file] of [
-    ['overview', '1', '01-overview.png'],
-    ['desert', '3', '02-western-elevated.png'],
-    ['dunes', '4', '03-dunes-oblique.png'],
+  for (const [view, key, file, calls, triangles, pose] of [
+    ['overview', '1', '01-overview.png', 17, 266699, approved],
+    ['desert', '3', '02-western-elevated.png', 8, 226221, [-257, 311, 252, -335, 7, 12]],
+    ['dunes', '4', '03-dunes-oblique.png', 5, 206795, [-337, 61, 15, -402, 8, -46]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -197,6 +197,10 @@ try {
       await canvas.evaluate((element) => element.blur());
     }
     assert.equal(await canvas.getAttribute('data-view'), view);
+    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
+    assert.deepEqual([+stats.calls, +stats.triangles, +stats.textures], [calls, triangles, 6]);
+    assert.ok(stats.camera.split(',').every((number, i) => Math.abs(Number(number) - pose[i]) < 1e-8),
+      'The capture matches the 05.1B camera pose');
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 70000, 'Expected visible rendered terrain');
@@ -204,12 +208,20 @@ try {
     await writeFile(path + '.tmp', png);
     await rename(path + '.tmp', path);
     shots.push(createHash('sha256').update(png).digest('hex'));
-    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.ok(Number(stats.triangles) > 1000 && Number(stats.calls) >= 3);
     console.log('Captured ' + file + ' ' + JSON.stringify(stats));
   }
   assert.equal(new Set(shots).size, 3);
   const beforeDirect = [errors.length, assetErrors.length];
+  const closePose = await canvas.getAttribute('data-camera');
+  await page.mouse.move(640, 470);
+  await cameraAfter(page, async () => {
+    await page.mouse.down();
+    await page.mouse.move(675, 456, { steps: 12 });
+    await page.mouse.up();
+  });
+  await canvas.focus();
+  assert.equal(await cameraAfter(page, () => page.keyboard.press('4')), closePose);
+  console.log('Passed close-range camera movement and reset with the baseline draw and texture budgets.');
   for (const view of ['desert', 'dunes']) {
     await page.goto(url + '?view=' + view);
     await state(page, 'ready');

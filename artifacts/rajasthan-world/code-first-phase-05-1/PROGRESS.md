@@ -1,3 +1,41 @@
+# Phase 05.1B.1 progress
+
+- Local and remote `main` match the supplied baseline `e1d8f4f`. Initial headroom was 7.9 GiB available RAM, 1.4 GiB system swap in use and 1,987 / 8,151 MiB NVIDIA VRAM. One guarded Vite preview is running.
+- Reviewed all three 05.1B captures beside the western crop of the supplied reference and inspected the local 1K Sand 03 and Sandy Gravel 02 maps. The strong broad shading on the dunes can stay. The close-up ripple bands are too uniform and inland surfaces need finer variation and a longer transition.
+- Scope is shared western material and review capture only. Camera, light, geometry caches, anchors and resource guard are the approved baseline.
+
+## Material checkpoint
+
+- Extended the western material mask through the flats with a slope-sensitive inland fade, layered warm dry/compacted sand tones, two-scale scanned albedo and subdued sand/gravel normals. Warped two ripple directions and filtered surface detail by pixel footprint.
+- The capture verifier targets `foundation/review/05-1b-1/` and asserts all three original 05.1B camera poses and renderer counts. It also exercises a series of small camera movements over the close-up sand.
+- Next action is TypeScript, the guarded build and browser run, then comparison of matching screenshot pairs.
+
+## Phase 05.1B.1 review handoff
+
+The guarded HTTP preview is running. All three 1280 × 720 captures came from one Wayland Chrome session using WebGL 2 on the RTX 5060. Their camera positions, targets and renderer counts matched 05.1B. [Live overview](http://127.0.0.1:4073/) · [Overview](foundation/review/05-1b-1/01-overview.png) · [Elevated west](foundation/review/05-1b-1/02-western-elevated.png) · [Close oblique](foundation/review/05-1b-1/03-dunes-oblique.png)
+
+| View | Draw calls | Submitted triangles | Resident textures |
+| --- | ---: | ---: | ---: |
+| Overview | 17 | 266,699 | 6 |
+| Elevated west | 8 | 226,221 | 6 |
+| Close oblique | 5 | 206,795 | 6 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build | 8,059 / 7,801 / 8,079 | 2,050 / 2,060 / 2,060 | 218.8 MiB |
+| Chrome verification | 8,065 / 7,467 / 7,922 | 2,060 / 2,306 / 2,001 | 541.6 MiB |
+
+Compared with 05.1B, the host had 115 MiB less available RAM at the sampled minimum and 85 MiB less total NVIDIA VRAM in use at the sampled peak. The readings include background applications. The final idle check measured 7,950 MiB available RAM and 2,011 MiB NVIDIA VRAM, with only the guarded Vite scope active.
+
+- Updated `foundation/desert-material.ts` and `verify-foundation.mjs`, added the three review PNGs, and updated this report. The same 1K textures keep mipmaps and 4× anisotropic filtering. Procedural grain and ripples fade as their screen footprint shrinks.
+- TypeScript, guarded Vite build, one guarded browser verification, and `git diff --check` passed. The build retained the Vite chunk-size warning at 507 kB minified and 129 kB gzipped. Browser checks covered close-range orbit and reset, desktop and emulated mobile controls, direct camera links, and WebGL and asset recovery. The movement check exercised the filtered material through camera updates. Visual assessment used the three stills and did not measure temporal aliasing frame by frame.
+- Compared the new screenshots with the three originals at matching camera positions and with the supplied western reference. Dry, matte grain and intermittent ripples now read on the dune faces. The more varied western plains transition into the neighboring terrain without a visible hard seam. The reference still shows sharper local variation and less softness in its medium-scale wind patterns.
+- Preserved the 70 dune forms, caches, anchors, state outline, cameras, lights, backdrop, sampled palette, guard, original captures, Page 01, and earlier experiments. No geometry preparation was run.
+
+Phase **05.1C — Aravalli mountains and exposed rock** awaits visual approval.
+
+---
+
 # Phase 05.1B progress
 
 - Phase 05.1A was visually approved. Local and remote `main` match `c5ccd02`. The foundation viewer stays on the existing guarded port 4073.
