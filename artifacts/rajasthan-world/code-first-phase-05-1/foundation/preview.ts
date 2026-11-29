@@ -32,6 +32,61 @@ type MapView = keyof typeof settings;
 type View = MapView | keyof typeof regionalViews;
 const isMapView = (view: View): view is MapView => view === 'overview' || view === 'elevated';
 
+interface LightingPreset {
+  readonly label: string;
+  readonly toneMapping: T.ToneMapping;
+  readonly exposure: number;
+  readonly sunColor: string;
+  readonly sunIntensity: number;
+  readonly sunPosition: readonly [number, number, number];
+  readonly hemiSky: string;
+  readonly hemiGround: string;
+  readonly hemiIntensity: number;
+  readonly contactOpacity: number;
+}
+
+const LIGHTING_PRESETS = {
+  daylight: {
+    label: 'A: Natural warm daylight',
+    toneMapping: T.NeutralToneMapping,
+    exposure: 1.04,
+    sunColor: '#fff3de',
+    sunIntensity: 2.85,
+    sunPosition: [-670, 560, -140],
+    hemiSky: '#e7f0f8',
+    hemiGround: '#6d5646',
+    hemiIntensity: 0.85,
+    contactOpacity: 0.68,
+  },
+  afternoon: {
+    label: 'B: Restrained late-afternoon sunlight',
+    toneMapping: T.NeutralToneMapping,
+    exposure: 1.06,
+    sunColor: '#ffebd1',
+    sunIntensity: 3.05,
+    sunPosition: [-720, 445, -110],
+    hemiSky: '#dce7f3',
+    hemiGround: '#6a5141',
+    hemiIntensity: 0.78,
+    contactOpacity: 0.72,
+  },
+  studio: {
+    label: 'C: Balanced cinematic studio lighting',
+    toneMapping: T.ACESFilmicToneMapping,
+    exposure: 0.98,
+    sunColor: '#fff1da',
+    sunIntensity: 2.95,
+    sunPosition: [-660, 510, -90],
+    hemiSky: '#e4edf7',
+    hemiGround: '#695243',
+    hemiIntensity: 0.82,
+    contactOpacity: 0.70,
+  },
+} as const satisfies Record<string, LightingPreset>;
+
+type LightingPresetKey = keyof typeof LIGHTING_PRESETS;
+const ACTIVE_LIGHTING_PRESET: LightingPresetKey = 'studio';
+
 function showError(text: string) {
   document.body.dataset.state = 'error';
   status.textContent = text;
@@ -125,7 +180,16 @@ async function start() {
     gpu.debug.onShaderError = (gl, program) => {
       throw new Error('Terrain shader failed. Reload the preview. ' + (gl.getProgramInfoLog(program) || ''));
     };
+    const params = new URL(location.href).searchParams;
+    const requestedLight = params.get('light');
+    const lightKey: LightingPresetKey = requestedLight && Object.hasOwn(LIGHTING_PRESETS, requestedLight)
+      ? requestedLight as LightingPresetKey : ACTIVE_LIGHTING_PRESET;
+    const lighting = LIGHTING_PRESETS[lightKey];
+
     gpu.setPixelRatio(1);
+    gpu.outputColorSpace = T.SRGBColorSpace;
+    gpu.toneMapping = lighting.toneMapping;
+    gpu.toneMappingExposure = lighting.exposure;
     gpu.shadowMap.enabled = true;
     gpu.shadowMap.type = T.PCFSoftShadowMap;
     gpu.shadowMap.autoUpdate = false;
@@ -142,7 +206,7 @@ async function start() {
       return;
     }
 
-    scene.background = new T.Color(swatch('backdrop'));
+    scene.background = new T.Color(swatch('backdropShade'));
     const add = (geometry: T.BufferGeometry, material: T.Material, castShadow: boolean) => {
       const mesh = new T.Mesh(geometry, material);
       mesh.castShadow = castShadow;
@@ -152,7 +216,6 @@ async function start() {
       resources.add(material);
       return mesh;
     };
-    const params = new URL(location.href).searchParams;
     const sampleVegetation = params.get('vegetation') === 'sample';
     const top = await createTerrainMaterial(normal, signal, resources, sampleVegetation);
     const wall = new T.MeshStandardMaterial({
@@ -215,15 +278,39 @@ async function start() {
     const vegetation = await createVegetation(signal, resources, sampleVegetation);
     scene.add(vegetation.root);
     const ground = new T.PlaneGeometry(20000, 20000);
-    const floor = add(ground, new T.MeshBasicMaterial({ color: swatch('backdrop') }), false);
+    const floorMat = new T.MeshBasicMaterial({ color: swatch('backdrop') });
+    floorMat.onBeforeCompile = (shader) => {
+      shader.uniforms.uBackdropLight = { value: new T.Color(swatch('backdropLight')) };
+      shader.uniforms.uBackdrop = { value: new T.Color(swatch('backdrop')) };
+      shader.uniforms.uBackdropShade = { value: new T.Color(swatch('backdropShade')) };
+      shader.vertexShader = /* glsl */ `
+        varying vec2 vFloorXZ;
+      ` + shader.vertexShader.replace('#include <begin_vertex>', /* glsl */ `
+        #include <begin_vertex>
+        vec4 wp = modelMatrix * vec4(position, 1.0);
+        vFloorXZ = wp.xz;
+      `);
+      shader.fragmentShader = /* glsl */ `
+        uniform vec3 uBackdropLight, uBackdrop, uBackdropShade;
+        varying vec2 vFloorXZ;
+      ` + shader.fragmentShader.replace('#include <color_fragment>', /* glsl */ `
+        #include <color_fragment>
+        float r = length(vFloorXZ);
+        float centerLift = smoothstep(950.0, 220.0, r);
+        float outerShade = smoothstep(850.0, 2200.0, r);
+        vec3 studioTone = mix(uBackdrop, uBackdropLight, centerLift * 0.85);
+        diffuseColor.rgb = mix(studioTone, uBackdropShade, outerShade);
+      `);
+    };
+    const floor = add(ground, floorMat, false);
     floor.rotation.x = -Math.PI / 2;
     floor.position.y = baseHeight - .08;
-    const contact = add(ground, new T.ShadowMaterial({ color: swatch('contactShade'), opacity: .6 }), false);
+    const contact = add(ground, new T.ShadowMaterial({ color: swatch('contactShade'), opacity: lighting.contactOpacity }), false);
     contact.rotation.x = floor.rotation.x;
     contact.position.y = floor.position.y + .03;
 
-    const sun = new T.DirectionalLight('#ffe6be', 2.55);
-    sun.position.set(-625, 565, -260);
+    const sun = new T.DirectionalLight(lighting.sunColor, lighting.sunIntensity);
+    sun.position.set(lighting.sunPosition[0], lighting.sunPosition[1], lighting.sunPosition[2]);
     sun.castShadow = true;
     sun.shadow.mapSize.set(1024, 1024);
     sun.shadow.camera.left = sun.shadow.camera.bottom = -565;
@@ -232,7 +319,7 @@ async function start() {
     sun.shadow.camera.far = 1700;
     sun.shadow.normalBias = .31;
     sun.shadow.bias = -.00018;
-    scene.add(sun, new T.HemisphereLight('#fff4dd', '#87644c', 1.05));
+    scene.add(sun, new T.HemisphereLight(lighting.hemiSky, lighting.hemiGround, lighting.hemiIntensity));
     resources.add(sun.shadow);
 
     const camera = new T.PerspectiveCamera(34, 1, 1, 10000);

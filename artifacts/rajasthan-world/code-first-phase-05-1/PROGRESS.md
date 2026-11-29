@@ -1,3 +1,44 @@
+# Phase 05.1F.3 progress
+
+## Changes
+
+- **Task 1 — Cinematic natural sunlight (`foundation/preview.ts`):** Added a small, reversible `LIGHTING_PRESETS` configuration (`daylight`, `afternoon`, `studio`) with `ACTIVE_LIGHTING_PRESET = 'studio'` (and `?light=` URL override for comparison). Adjusted the existing `DirectionalLight` (`#fff1da`, intensity `2.95`, position `[-660, 510, -90]`) and `HemisphereLight` (`#e4edf7` sky fill / `#695243` ground bounce, intensity `0.82`) without adding extra lights. This improves dune crest/slip-face definition, Aravalli slope separation, vegetation crown lighting, cutaway strata readability, and keeps water highlights restrained.
+- **Task 2 — Color and tonal balance (`foundation/preview.ts`):** Enabled `T.ACESFilmicToneMapping` (`toneMappingExposure: 0.98`) with `T.SRGBColorSpace` (avoiding double gamma correction). Replacing the previous `NoToneMapping` + warm-peach sun/fill combination removes the dominant orange-brown cast while preserving golden desert sand, sandstone/ochre soil, muted olive-green vegetation, turquoise-teal water, and warm geological strata without recoloring terrain materials.
+- **Task 3 — Shadows and environmental depth (`foundation/preview.ts`):** Reused the existing `1024 × 1024` `PCFSoftShadowMap` system and increased contact shadow opacity under the Rajasthan cutaway from `0.60` to `0.70` (`swatch('contactShade')`).
+- **Task 4 — Background refinement (`foundation/preview.ts`):** Kept the warm brown backdrop identity (`swatch('backdropShade')`) and added a subtle radial studio tonal gradient on the existing floor plane (`onBeforeCompile` blending `backdropLight` -> `backdrop` -> `backdropShade` from `palette.json`), with zero extra draw calls, textures, or decorative objects.
+- **Task 5 — Bounded lighting comparison:** Compared variants `A` (`daylight`), `B` (`afternoon`), and `C` (`studio`) sequentially in one guarded Chrome WebGL 2 session at the overview camera. Selected `C` (`studio`) for the strongest balance of natural sand/ochre/olive/teal hues, mountain relief, dune crest highlights, and cutaway readability at identical renderer cost (32 draw calls, 489,742 triangles, 11 textures).
+- **Task 6 — Historical screenshot protection (`verify-foundation.mjs`):** Restored the five original Phase 05.1F.1 captures from commit `683b7b2d83146f3debbd3513d30913ef586a9a7b`. Replaced historical re-capture blocks in `verify-foundation.mjs` with actual SHA-256 hash verification across all 14 historical captures (`4 × 05-1e-1`, `5 × 05-1f-1`, `5 × 05-1f-2`) so future runs never overwrite approved baselines. Fixed the `aravalli`, `grove`, and `ridges` expected pose coordinates in `verify-foundation.mjs` to match `target + offset` in `foundation/preview.ts`.
+- **Preserved:** Page 01, Rajasthan boundary, western dune geometry, Aravalli geometry, 3,010 vegetation placements and geometry, water geometry, roads, ten chapter anchors, approved overview camera, and `resource-guard.py` thresholds.
+
+## Phase 05.1F.3 review handoff
+
+All six 1280 × 720, DPR 1 views captured sequentially in one Chrome WebGL 2 session on NVIDIA GeForce RTX 5060 Laptop GPU under `foundation/review/05-1f-3/`.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures | Detailed trees |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Complete Rajasthan overview](foundation/review/05-1f-3/01-overview.png) | `overview` (`1`) | 32 | 489,742 | 11 | 0 |
+| [Western desert](foundation/review/05-1f-3/02-western-desert.png) | `dunes` (`4`) | 8 | 218,907 | 11 | 2 |
+| [Aravalli woodland](foundation/review/05-1f-3/03-aravalli-woodland.png) | `aravalli` (`5`) | 32 | 489,742 | 11 | 0 |
+| [Close oblique woodland](foundation/review/05-1f-3/04-grove-oblique.png) | `grove` (`8`) | 28 | 419,277 | 11 | 231 |
+| [Lake and shoreline](foundation/review/05-1f-3/05-lake-shoreline.png) | `lake` (`9`) | 32 | 461,893 | 11 | 12 |
+| [Geological cutaway & ridge](foundation/review/05-1f-3/06-cutaway-wall.png) | `ridges` (`6`) | 29 | 385,065 | 11 | 153 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build (`build`) | 7,637 / 7,430 / 7,545 | 2,072 / 2,072 / 2,072 | 221.8 MiB |
+| Chrome verification (`verify`) | 7,143 / 6,573 / 7,219 | 2,036 / 2,443 / 2,159 | 587.4 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`): 0 errors. Guarded Vite build: 813 ms, 538.65 kB minified / 139.30 kB gzipped `preview` chunk. Guarded sequential Chrome verification: exit code 0. Verified 14 historical captures by SHA-256 hash, sparse trial (502 instances, 369,358 triangles), emulated mobile (332 × 720, touch orbit, reduced-motion), WebGL/asset/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, 6 × `05-1f-3` captures, and close-range foothills movement and reset.
+- **Budget compliance:** Overview triangles **489,742** (≤ 500,000 desktop cap), draw calls **32** (≤ 35), resident textures **11**, vegetation placements **3,010**, Chrome scope peak **587.4 MiB**, minimum host RAM **6,573 MiB** (≥ 4,096 MiB), peak VRAM **2,443 MiB** (< 4,096 MiB).
+- **Known visual limitations:**
+  - `shadowMap.autoUpdate` remains `false` (single static bake at startup); close-range vegetation LOD upgrades do not dynamically recast shadows.
+  - At `overview`, `06-cutaway-wall.png` (`ridges`, key `6`) frames the Aravalli ridge with the cutaway visible in the upper-right, matching the existing preset; full cutaway face detail is best seen in `01-overview.png` and `05-lake-shoreline.png`.
+  - No post-processing SSAO/bloom passes are used, so crevice occlusion relies on directional/hemisphere shading and baked contact darkening.
+
+**Phase 05.1F.3 — Cinematic lighting and final environmental polish** awaits owner visual approval.
+
+---
+
 # Phase 05.1F.2 progress
 
 ## Changes

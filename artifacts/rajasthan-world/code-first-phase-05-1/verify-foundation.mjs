@@ -205,16 +205,64 @@ try {
 
   await page.reload();
   await ready(page);
-  // --- 05-1e-1 captures: preserved from prior baseline (commit 6b295edd).
-  // Write only if the file does not already exist so historical captures are never overwritten.
-  const review = new URL('./foundation/review/05-1e-1/', import.meta.url);
-  await mkdir(review, { recursive: true });
-  const shots = [];
+  // --- Historical screenshot integrity check (actual SHA-256 hashes, never overwritten) ---
+  const historical = [
+    ['05-1e-1/01-overview.png', 'a334d38987240d3b9c597377326e0d27e5bff33dc1a460123770cb0cd97ba184'],
+    ['05-1e-1/02-lake-shoreline.png', '9651eaef955784c33d6a1cab01391dbb94e5c602615e3a9d4eab506d103ca090'],
+    ['05-1e-1/03-roads-transition.png', 'db1b7bb9e58edee7928a9eb90099210d0f0b29d9095cb6d61fcc4bb21ba009a4'],
+    ['05-1e-1/04-foothills-integration.png', '9a3f753bc79a03b857de29cdeb7766305d3771bff3a08548b2420e82ab607c50'],
+    ['05-1f-1/01-overview.png', 'ed21b08a3eba06f38340beefba011bf091ad68fe4694fa791a52c9e14d51a125'],
+    ['05-1f-1/02-western-desert.png', 'ece1780b9bdf61fbe5e99e38cabaa543526bffd4e7ae654e0bb9330a2ca18a3f'],
+    ['05-1f-1/03-central-road.png', '29324f84946beab32f9687c75b72d155f3e3368cb1755c01fa73a8c8df6d8a67'],
+    ['05-1f-1/04-aravalli-rock.png', '9c725e9a5dd489ce3df0eda8663e0000d1ea2de11fd60b808c5a7dbe1ae21acf'],
+    ['05-1f-1/05-cutaway-wall.png', 'e41ee8dbcec00557725397b4eba4455a36376f38b13a52b249c7cd4fb144a518'],
+    ['05-1f-2/01-overview.png', '5e0dd2eb8ffdcee300d055d9d405526abeef286bc75278ca28c4eb0e5a16255e'],
+    ['05-1f-2/02-western-scrub.png', '0c4f4e00bb5c60396f3c2a471ccf5905db27e5cc2e6a04118867270fc1e7b137'],
+    ['05-1f-2/03-aravalli-woodland.png', 'd5dc9e796fa6deacf5d3e204ec9ae18bd4e380f7a34a0a20cdaa59ec194f39fa'],
+    ['05-1f-2/04-grove-oblique.png', '4c02daca22be43186e2f14f1bdb0803543a53e211bc2571c2fe5e4f02c9efa5e'],
+    ['05-1f-2/05-midground-transition.png', '8af7dfc5f2f008c86c720b19f3bc59b804e3145f6171c08bd5b4c1bd985580e8'],
+  ];
+  for (const [relPath, expectedHash] of historical) {
+    const absPath = fileURLToPath(new URL('./foundation/review/' + relPath, import.meta.url));
+    const actualHash = createHash('sha256').update(await readFile(absPath)).digest('hex');
+    assert.equal(actualHash, expectedHash, `Historical capture ${relPath} hash mismatch`);
+  }
+  console.log(`Verified ${historical.length} historical review captures by SHA-256 hash.`);
+
+  const review3 = new URL('./foundation/review/05-1f-3/', import.meta.url);
+  await mkdir(review3, { recursive: true });
+
+  if (process.env.LIGHT_COMPARE === '1') {
+    for (const [preset, file] of [
+      ['daylight', 'compare-A-daylight.png'],
+      ['afternoon', 'compare-B-afternoon.png'],
+      ['studio', 'compare-C-studio.png'],
+    ]) {
+      await page.goto(url + '?light=' + preset);
+      await ready(page);
+      const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
+      assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
+      assert.equal(+stats.textures, 11);
+      const png = await page.screenshot({ scale: 'css' });
+      assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
+      const out = fileURLToPath(new URL(file, review3));
+      await writeFile(out + '.tmp', png);
+      await rename(out + '.tmp', out);
+      console.log(`Captured lighting comparison ${file} ` + JSON.stringify(stats));
+    }
+    await page.goto(url);
+    await ready(page);
+  }
+
+  // --- 05-1f-3 captures: six cinematic lighting & environmental polish views ---
+  const shots3 = [];
   for (const [view, key, file, pose] of [
-    ['overview', '1', '01-overview.png', approved],
-    ['lake', '9', '02-lake-shoreline.png', [192, 34, 226, 156, 8, 188]],
-    ['roads', '0', '03-roads-transition.png', [105, 124, 105, 20, 9, -15]],
-    ['foothills', '-', '04-foothills-integration.png', [93, 43, 112, 141, 9, 64]],
+    ['overview', '1', '01-overview.png',         approved],
+    ['dunes',    '4', '02-western-desert.png',   [-337, 61, 15, -402, 8, -46]],
+    ['aravalli', '5', '03-aravalli-woodland.png',[99, 469, 355, 25, 13, 45]],
+    ['grove',    '8', '04-grove-oblique.png',    [-104, 39, 201, -62, 13, 162]],
+    ['lake',     '9', '05-lake-shoreline.png',   [192, 34, 226, 156, 8, 188]],
+    ['ridges',   '6', '06-cutaway-wall.png',     [-136, 71, 217, -57, 19, 165]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -226,91 +274,7 @@ try {
     assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
     assert.equal(+stats.textures, 11);
     assert.ok(stats.camera.split(',').every((number, i) => Math.abs(Number(number) - pose[i]) < 1e-8),
-      'The capture matches its review camera pose');
-    const path = fileURLToPath(new URL(file, review));
-    // Guard: only capture if the file does not exist (preserve the approved baseline).
-    let exists = false;
-    try { await readFile(path); exists = true; } catch { /* not present */ }
-    if (exists) {
-      console.log('Preserved existing 05-1e-1/' + file + ' ' + JSON.stringify(stats));
-      shots.push('preserved-' + file); // placeholder so distinctness check still works
-    } else {
-      const png = await page.screenshot({ scale: 'css' });
-      assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
-      assert.ok(png.length > 70000, 'Expected visible rendered terrain');
-      await writeFile(path + '.tmp', png);
-      await rename(path + '.tmp', path);
-      shots.push(createHash('sha256').update(png).digest('hex'));
-      console.log('Captured 05-1e-1/' + file + ' ' + JSON.stringify(stats));
-    }
-  }
-  assert.equal(shots.length, 4);
-
-  // --- 05-1f-1 captures: five material review views ---
-  // Reset to overview first
-  await canvas.focus();
-  await cameraAfter(page, () => page.keyboard.press('1'));
-  await canvas.evaluate((element) => element.blur());
-  const review2 = new URL('./foundation/review/05-1f-1/', import.meta.url);
-  await mkdir(review2, { recursive: true });
-  const shots2 = [];
-  for (const [view, key, file, pose] of [
-    ['overview', '1',    '01-overview.png',           approved],
-    ['dunes',    '4',    '02-western-desert.png',      [-337, 61, 15, -402, 8, -46]],
-    ['roads',    '0',    '03-central-road.png',        [105, 124, 105, 20, 9, -15]],
-    ['rock',     '7',    '04-aravalli-rock.png',       [-21, 34, 177, -53, 22, 165]],
-    ['ridges',   '6',    '05-cutaway-wall.png',        [-27, 71, 217, -57, 19, 165]],
-  ]) {
-    if (view !== 'overview') {
-      await canvas.focus();
-      await cameraAfter(page, () => page.keyboard.press(key));
-      await canvas.evaluate((element) => element.blur());
-    }
-    assert.equal(await canvas.getAttribute('data-view'), view);
-    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
-    assert.equal(+stats.textures, 11);
-    const png = await page.screenshot({ scale: 'css' });
-    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
-    assert.ok(png.length > 70000, 'Expected visible rendered terrain');
-    const path2 = fileURLToPath(new URL(file, review2));
-    await writeFile(path2 + '.tmp', png);
-    await rename(path2 + '.tmp', path2);
-    shots2.push(createHash('sha256').update(png).digest('hex'));
-    console.log('Captured 05-1f-1/' + file + ' ' + JSON.stringify(stats));
-  }
-  assert.ok(new Set(shots2).size >= 4, 'Expected at least 4 distinct captures');
-  console.log('All five 05-1f-1 material review captures saved.');
-
-  // --- 05-1f-2 captures: five vegetation + environment review views ---
-  // Reset to overview first
-  await canvas.focus();
-  await cameraAfter(page, () => page.keyboard.press('1'));
-  await canvas.evaluate((element) => element.blur());
-  const review3 = new URL('./foundation/review/05-1f-2/', import.meta.url);
-  await mkdir(review3, { recursive: true });
-  const shots3 = [];
-  for (const [view, key, file, pose] of [
-    // 1. Complete Rajasthan overview
-    ['overview', '1',  '01-overview.png',          approved],
-    // 2. Western desert scrub — desert scrub vegetation + dune material
-    ['desert',   '3',  '02-western-scrub.png',      [-257, 311, 252, -335, 7, 12]],
-    // 3. Elevated Aravalli woodland — woodland trees on ridge terrain
-    ['aravalli', '5',  '03-aravalli-woodland.png',  [74, 469, 335, 25, 13, 45]],
-    // 4. Close oblique woodland — high-detail trees with ground integration
-    ['grove',    '8',  '04-grove-oblique.png',      [-22, 39, 201, -62, 13, 162]],
-    // 5. Midground vegetation and dry-earth transition
-    ['roads',    '0',  '05-midground-transition.png', [105, 124, 105, 20, 9, -15]],
-  ]) {
-    if (view !== 'overview') {
-      await canvas.focus();
-      await cameraAfter(page, () => page.keyboard.press(key));
-      await canvas.evaluate((element) => element.blur());
-    }
-    assert.equal(await canvas.getAttribute('data-view'), view);
-    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
-    assert.equal(+stats.textures, 11);
+      `Capture ${file} matches its review camera pose`);
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 70000, 'Expected visible rendered terrain');
@@ -318,10 +282,10 @@ try {
     await writeFile(path3 + '.tmp', png);
     await rename(path3 + '.tmp', path3);
     shots3.push(createHash('sha256').update(png).digest('hex'));
-    console.log('Captured 05-1f-2/' + file + ' ' + JSON.stringify(stats));
+    console.log('Captured 05-1f-3/' + file + ' ' + JSON.stringify(stats));
   }
-  assert.equal(new Set(shots3).size, 5, 'Expected five distinct 05-1f-2 captures');
-  console.log('All five 05-1f-2 vegetation review captures saved.');
+  assert.equal(new Set(shots3).size, 6, 'Expected six distinct 05-1f-3 captures');
+  console.log('All six 05-1f-3 lighting & environmental polish captures saved.');
 
   const beforeDirect = [errors.length, assetErrors.length];
   // Reset to foothills for the close-range movement test (this is the key '-' target view)
