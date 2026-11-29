@@ -175,8 +175,12 @@ function cutaway(roof: T.BufferAttribute, rim: Uint32Array) {
       const layerPhase = j * 1.37;
       const waviness = Math.sin(along * .12 + point.z * .085 + layerPhase) * 1.3
         + coarse * (.17 + t * .13) + fold * (.11 + t * .08);
-      // Topsoil stays close to the surface ridge; deeper layers float more freely
-      const amplitude = t < .10 ? waviness * 0.35 : waviness;
+      // Fade displacement to zero at the terrain rim (t=0) and the base (t=1) so
+      // the wall sits flush against both surfaces.  Intermediate strata retain
+      // full geological irregularity.  The fade ramp covers the outermost 8 % of
+      // the wall height, leaving visible undulation in the main strata bands.
+      const rimFade   = t < .08 ? t / .08 : t > .92 ? (1 - t) / .08 : 1;
+      const amplitude = rimFade * (t < .10 ? waviness * 0.35 : waviness);
       const y = T.MathUtils.lerp(point.y, baseHeight, t) + amplitude;
       positions[v * 3] = point.x;
       positions[v * 3 + 1] = y;

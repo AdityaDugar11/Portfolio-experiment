@@ -1,3 +1,56 @@
+# Phase 05.1F.2 progress
+
+## Changes
+
+- **Task 1 — Organic vegetation geometry:** Redesigned all three plant types in `foundation/vegetation.ts` with Rajasthan-appropriate dryland character. Kind 0 → **khejri/desert-scrub**: low fork, wide horizontal spreading lobes, grey-olive foliage (6 high-detail lobes, 3 low). Kind 1 → **babul/acacia-thorn**: flat umbrella spread, wide horizontal arms (5 high, 3 low). Kind 2 → **dry-deciduous woodland** (Neem/Dhok/mixed): full overlapping multi-height crown (7 high, 3 low). Low-detail crowns use **5-sided polygon rings** (up from 4-sided), eliminating diamond-corner silhouette artefacts. Per-lobe flatness factor makes the acacia umbrella distinctly flatter than the woodland crown. Instance color system revised: R-channel biased warm for khejri/acacia, B-channel suppressed to avoid tropical green; muted dry-olive range (exposure 0.72–1.08). Foliage shader gains a second fine-dab scale for sun-caught leaf highlights and a subtle canopy depth cue.
+- **Task 2 — LOD distance-priority fix:** `setDetail()` in `vegetation.ts` now collects all visible in-range candidates, **sorts by distance**, and allocates the detail budget nearest-first. Per-batch `Uint8Array` flags track upgraded instances. The sort covers only the in-frustum, in-range subset (typically <100 entries), not all 3,010 trees, so per-frame cost is bounded. This guarantees the closest trees always get high-detail geometry regardless of batch iteration order.
+- **Task 3 — Environmental integration:** Trunk bases sink slightly deeper (`Math.min(.10, height*.05)`). Instance color spread tightened around muted palette so clusters read as a cohesive plant community. Existing canopy contact darkening and woodland floor system preserved.
+- **Task 4.1 — Circular erosion fix:** `erosion` in `desert-material.ts` now uses two independent directional warps (NW oblique + N–S oblique) instead of one single-axis warp, eliminating concentric bullseye ring artefacts across the central plains.
+- **Task 4.2 — Cutaway wall rim displacement:** Added `rimFade` envelope in `terrain.ts`. Displacement is exactly zero at the terrain rim (t=0) and bottom base (t=1), ramping to full geological irregularity within 8 % of wall height inward from each edge.
+- **Task 4.3 — Restore 05-1e-1 screenshots:** All four 05-1e-1 captures restored from commit `6b295edd` (hashes confirmed: `01-overview.png` = `a334d389…`). Verifier updated to write 05-1e-1 files only if they do not already exist — they cannot be overwritten by future runs.
+- **Task 4.4 — VRAM difference correction:** Phase 05.1F.1 PROGRESS.md corrected: VRAM difference was **68 MiB** (2,340 − 2,272 = 68 MiB), not "28 MiB" as previously documented.
+- **Task 4.5 — Desktop/mobile budget separation:** `ready()` in `verify-foundation.mjs` accepts an explicit `mobileContext` boolean. Desktop overview capped at **500,000 triangles** (restored). Emulated mobile (390 × 844, wide FOV) retains its separate **540,000 triangle** allowance via `ready(mobile, true)`.
+- **Verifier:** Appends five 05-1f-2 captures after the 05-1f-1 set. All previous capture sets preserved.
+- **Preserved:** Page 01, Rajasthan boundary, western dune geometry, Aravalli geometry, 3,010 vegetation placements, water geometry, roads, ten chapter anchors, overview camera, resource guard limits.
+
+## Phase 05.1F.2 review handoff
+
+All five 1280 × 720, DPR 1 views captured sequentially in one Chrome WebGL 2 session on NVIDIA GeForce RTX 5060 Laptop GPU under `foundation/review/05-1f-2/`.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures | Detailed trees |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Complete Rajasthan overview](foundation/review/05-1f-2/01-overview.png) | `overview` (`1`) | 32 | 489,742 | 11 | 0 |
+| [Western desert scrub](foundation/review/05-1f-2/02-western-scrub.png) | `desert` (`3`) | 19 | 364,093 | 11 | 0 |
+| [Elevated Aravalli woodland](foundation/review/05-1f-2/03-aravalli-woodland.png) | `aravalli` (`5`) | 32 | 489,742 | 11 | 0 |
+| [Close oblique woodland](foundation/review/05-1f-2/04-grove-oblique.png) | `grove` (`8`) | 28 | 419,277 | 11 | 231 |
+| [Midground vegetation / dry-earth](foundation/review/05-1f-2/05-midground-transition.png) | `roads` (`0`) | 25 | 379,965 | 11 | 0 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build (`build`) | 8,393 / 8,138 / 8,286 | 1,875 / 1,875 / 1,876 | 229.6 MiB |
+| Chrome verification (`verify`) | 8,351 / 7,671 / 8,327 | 1,889 / 2,219 / 1,946 | 589.7 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`): 0 errors. Guarded Vite build: 802 ms, 536.78 kB minified / 138.75 kB gzipped `preview` chunk. Guarded sequential Chrome verification: exit code 0. Sparse trial (502 instances, 369,358 triangles), emulated mobile (332 × 720, touch orbit, reduced-motion), WebGL/asset/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, 4 × 05-1e-1 preserved, 5 × 05-1f-1 refreshed, 5 × 05-1f-2 new captures, close-range foothills movement and reset — all passed.
+- **Triangle and texture budgets:** Overview triangles **489,742** (−1,356 from Phase 05.1F.1 baseline of 491,098; within 500,000 desktop cap). Draw calls 32 (identical). Resident textures 11 (identical).
+- **Resource headroom:** Chrome scope peak 589.7 MiB (below 638.5 MiB historical high). VRAM peak 2,219 MiB (−121 MiB from Phase 05.1F.1; well within 4,096 MiB guard threshold). Host RAM minimum 7,671 MiB (above 4,096 MiB guard threshold).
+- **Visual improvements observed:**
+  - Khejri (kind 0): wide horizontal spreading lobes, low fork — reads as the characteristic Rajasthan desert tree.
+  - Babul/acacia (kind 1): distinctly flat umbrella silhouette visible in western scrub view.
+  - Woodland (kind 2): fuller overlapping multi-lobe crowns at high detail (231 trees in grove view), more varied than previous single-ring spherical shape.
+  - 5-sided low-detail crowns eliminate diamond-corner silhouette at overview distance.
+  - Detail budget reliably serves the closest visible trees first (sorted allocation).
+  - Foliage palette is drier and more muted olive-grey (instance color dryness 0.18–0.52 vs previous exposure-only variation).
+  - Circular erosion fingerprints replaced with directional NW/N–S streaks across central plains.
+  - Cutaway wall now flush at terrain rim and base.
+- **Known visual limitations:**
+  - At overview scale, individual tree crowns are 3–6 pixels — the 5-sided improvement is subtle but removes the most angular silhouette artefacts.
+  - Khejri and acacia spreading lobes are most visible at the grove close-up view; at overview they read as compact crown masses.
+  - Shadow autoUpdate remains disabled; close-up shadow maps do not recast when vegetation detail switches.
+
+**Phase 05.1F.2 — Organic vegetation and environmental integration** awaits owner visual approval before Phase 05.1F.3.
+
+---
+
 # Phase 05.1F.1 progress
 
 ## Changes
@@ -27,7 +80,7 @@ All five 1280 × 720, DPR 1 views captured sequentially in one Chrome WebGL 2 se
 
 - **Validation:** TypeScript (`tsc --noEmit`): 0 errors. Guarded Vite build: 723 ms, 535.11 kB minified / 138.01 kB gzipped `preview` chunk. Guarded sequential Chrome verification: exit code 0. Sparse trial (502 instances), emulated mobile (332 × 720, touch orbit), WebGL/asset/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, 4 × 05-1e-1 captures, 5 × 05-1f-1 captures, close-range foothills movement and reset — all passed.
 - **Triangle and texture budgets:** Overview triangles 491,098 (identical to Phase 05.1E.1 baseline). Draw calls 32 (identical). Resident textures 11 (identical). No geometry or texture increase.
-- **Resource headroom:** Chrome scope peak 611.2 MiB vs 638.5 MiB baseline (within limit). VRAM peak 2,340 MiB vs 2,272 MiB baseline (28 MiB over baseline but well within 4,096 MiB guard threshold; variation from VRAM fragmentation across the longer 9-capture session).
+- **Resource headroom:** Chrome scope peak 611.2 MiB vs 638.5 MiB baseline (within limit). VRAM peak 2,340 MiB vs 2,272 MiB baseline (**68 MiB** over baseline; corrected from erroneous "28 MiB" — difference is 2,340 − 2,272 = 68 MiB; well within 4,096 MiB guard threshold; variation from VRAM fragmentation across the longer 9-capture session).
 - **Visual improvements observed:**
   - Central and eastern Rajasthan terrain now has multi-scale procedural earth grain, ochre-to-dry-earth variation, NW-SE erosion channels, and small exposed-stone patches on slopes.
   - Eastward scrubland transition (dry olive hint) adds regional geographic differentiation without over-saturating.

@@ -165,10 +165,16 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
 
       // Coarse soil variation: ochre patches vs dry-earth pockets
       float macroSoil = soilNoise(p * .061 + vec2(8.3, 29.1));
-      // Medium erosion channels running loosely NW-SE
-      float erosionDir = p.x * .71 + p.y * .34;
-      float erosion = groundNoise(vec2(erosionDir * .048 + groundNoise(p * .027) * 14.0,
-                                       p.y * .031 + groundNoise(p * .019 + vec2(53.0, 7.0)) * 9.0));
+      // Medium erosion channels running loosely NW-SE.
+      // Two independent directional warps prevent concentric circular fingerprints:
+      // the first warp follows a NW oblique, the second a N-S oblique, so their
+      // combination produces streaks rather than rings.
+      float erosionDirA = p.x * .62 + p.y * .41;
+      float erosionDirB = p.x * .19 - p.y * .73;
+      float warpA = groundNoise(p * vec2(.031, .027) + vec2(13.7, 41.3)) * 11.0;
+      float warpB = groundNoise(p * vec2(.024, .033) + vec2(53.0,  7.0)) *  9.0;
+      float erosion = groundNoise(vec2(erosionDirA * .052 + warpA,
+                                       erosionDirB * .038 + warpB));
       // Small exposed-stone patches on slopes
       float slopeLen = length(vSlope);
       float stonePatches = smoothstep(.31, .68, erosion * .57 + macroSoil * .28 + slopeLen * .61)
