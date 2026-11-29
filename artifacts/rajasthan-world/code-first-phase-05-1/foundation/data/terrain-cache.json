@@ -1,0 +1,17 @@
+{
+  "source_sha256": "585215bd14028361b728f2dd146ca3aa6d59b984c186cb9d822d99ff3c5b450f",
+  "lattice_samples": [
+    257,
+    257
+  ],
+  "tiles": [
+    4,
+    4
+  ],
+  "nonempty_tiles": 14,
+  "vertices": 37228,
+  "triangles": 69677,
+  "seam_vertices": 4777,
+  "projected_area_km2": 342518.669,
+  "peak_exaggerated_km": 36.339
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#583428">
+  <title>Rajasthan terrain foundation</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body { margin: 0; background: #583428; color: #f4ecd9; font: 15px/1.5 system-ui, sans-serif; }
+    main { position: fixed; inset: 0; display: grid; place-items: center; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    canvas:focus-visible { outline: 2px solid #fde09a; outline-offset: -4px; }
+    #message { max-width: min(33rem, calc(100vw - 4rem)); padding: 1rem 1.25rem; background: #3f251b; }
+    #message p { margin: .35rem 0; }
+    #message code { overflow-wrap: anywhere; }
+    a { color: #fde09a; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body data-state="loading">
+  <main>
+    <canvas id="terrain" tabindex="0" hidden
+      aria-label="3D terrain of Rajasthan. Drag to orbit, right-drag or use arrow keys to pan, and scroll or pinch to zoom. Press 1 for overview or 2 for the elevated view."></canvas>
+    <section id="message" role="status">
+      <p id="status">Loading Rajasthan terrain…</p>
+      <p id="recovery" hidden>From the repository root, run <code>python3 artifacts/rajasthan-world/code-first-phase-05-1/resource-guard.py preview</code> and open the <a href="http://127.0.0.1:4073/">HTTP preview</a>.</p>
+      <noscript><p>Enable JavaScript to view the interactive terrain.</p></noscript>
+    </section>
+  </main>
+  <script>
+    const startupMessage = (state, message) => {
+      if (document.body.dataset.state !== 'loading') return;
+      document.body.dataset.state = state;
+      document.querySelector('#status').textContent = message;
+      document.querySelector('#recovery').hidden = false;
+    };
+    if (location.protocol === 'file:') {
+      startupMessage('file', 'This interactive 3D preview runs over HTTP.');
+    } else {
+      const startupTimer = setTimeout(() => {
+        startupMessage('error', 'The preview did not start. Check the local server and reload.');
+        window.dispatchEvent(new Event('foundation-timeout'));
+      }, 20000);
+      window.addEventListener('foundation-settled', () => clearTimeout(startupTimer), { once: true });
+    }
+  </script>
+  <script type="module">
+    if (location.protocol !== 'file:') {
+      import('./preview.ts').catch((error) => {
+        startupMessage('error', 'The preview module did not load. Restart the local server and reload. ' + error.message);
+        window.dispatchEvent(new Event('foundation-settled'));
+      });
+    }
+  </script>
+</body>
+</html>

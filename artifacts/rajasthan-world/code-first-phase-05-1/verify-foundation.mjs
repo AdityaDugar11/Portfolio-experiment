@@ -1,0 +1,198 @@
+import assert from 'node:assert/strict';
+import { rename, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import { homedir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const require = createRequire(import.meta.url);
+const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
+const url = 'http://127.0.0.1:4073/';
+const viewport = { width: 1280, height: 720 };
+const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
+const wayland = Boolean(process.env.WAYLAND_DISPLAY);
+const browser = await chromium.launch({
+  executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome',
+  headless: software || !wayland,
+  args: software
+    ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']
+    : wayland ? ['--ozone-platform=wayland'] : [],
+  timeout: 12000,
+});
+const errors = [];
+const assetErrors = [];
+function watch(page) {
+  page.setDefaultTimeout(8000);
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (event) => {
+    if (event.type() === 'error') errors.push(event.text());
+  });
+  page.on('response', (response) => {
+    if (response.status() >= 400) assetErrors.push(response.status() + ' ' + response.url());
+    if (/\/review\/|\/reference\//.test(response.url())) assetErrors.push('Unexpected reference image ' + response.url());
+  });
+}
+
+async function state(page, expected) {
+  await page.waitForFunction(() => document.body.dataset.state !== 'loading', null, { timeout: 23000 });
+  assert.equal(await page.locator('body').getAttribute('data-state'), expected, await page.locator('#status').textContent());
+}
+
+async function ready(page) {
+  await state(page, 'ready');
+  const stats = await page.locator('#terrain').evaluate((canvas) => ({ ...canvas.dataset, w: canvas.width, h: canvas.height }));
+  assert.match(stats.webgl, /WebGL 2\.0/);
+  assert.ok(Number(stats.calls) >= 13);
+  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) < 150000);
+  assert.ok(Number(stats.textures) >= 1 && Number(stats.textures) <= 3);
+  assert.ok(stats.w <= 1280 && stats.h <= 720);
+  return stats;
+}
+
+async function cameraAfter(page, change) {
+  const canvas = page.locator('#terrain');
+  const previous = await canvas.getAttribute('data-camera');
+  await change();
+  await page.waitForFunction((before) => document.querySelector('canvas').dataset.camera !== before, previous);
+  return canvas.getAttribute('data-camera');
+}
+
+try {
+  const mobile = await browser.newPage({
+    viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce', deviceScaleFactor: 2,
+  });
+  watch(mobile);
+  await mobile.goto(url);
+  const mobileStats = await ready(mobile);
+  assert.deepEqual([mobileStats.w, mobileStats.h], [332, 720]);
+  assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth), 390);
+  const cdp = await mobile.context().newCDPSession(mobile);
+  await cameraAfter(mobile, async () => {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 192, y: 423 }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 237, y: 400 }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  });
+  await mobile.context().close();
+  console.log('Passed emulated mobile fit, DPR cap, reduced-motion setting, and touch orbit.');
+
+  const disabled = await browser.newPage({ viewport });
+  await disabled.addInitScript(() => {
+    const getContext = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (type, ...args) {
+      return type === 'webgl2' ? null : getContext.call(this, type, ...args);
+    };
+  });
+  await disabled.goto(url);
+  await state(disabled, 'error');
+  assert.match(await disabled.locator('#status').innerText(), /Enable hardware acceleration/);
+  await disabled.context().close();
+
+  const page = await browser.newPage({ viewport, deviceScaleFactor: 1 });
+  watch(page);
+  await page.goto(new URL('./foundation/index.html', import.meta.url).href);
+  await state(page, 'file');
+  assert.match(await page.locator('#recovery').innerText(), /resource-guard\.py preview/);
+  await page.getByRole('link', { name: 'HTTP preview' }).click();
+  const first = await ready(page);
+  console.log('First WebGL frame ' + JSON.stringify(first));
+  assert.deepEqual([first.w, first.h], [1280, 720]);
+
+  const canvas = page.locator('#terrain');
+  const assets = await page.evaluate(() => performance.getEntriesByType('resource').map((item) => item.name));
+  for (const file of ['/data/terrain.bin', '/stone/nor_gl.jpg']) {
+    assert.ok(assets.some((asset) => new URL(asset).pathname.endsWith(file)), 'Missing request for ' + file);
+  }
+  await page.reload();
+  const initial = await ready(page);
+  assert.equal(initial.camera, first.camera);
+  await page.waitForTimeout(300);
+  assert.equal(await canvas.getAttribute('data-frames'), initial.frames, 'Static preview kept rendering');
+  await page.mouse.move(640, 360);
+  for (let i = 0; i < 3; i++) await cameraAfter(page, () => page.mouse.wheel(0, -33));
+  await cameraAfter(page, () => page.mouse.wheel(0, -525));
+  await cameraAfter(page, () => page.mouse.wheel(0, 555));
+  for (const button of ['left', 'right']) {
+    await cameraAfter(page, async () => {
+      await page.mouse.down({ button });
+      await page.mouse.move(button === 'left' ? 735 : 625, 406, { steps: 5 });
+      await page.mouse.up({ button });
+    });
+  }
+  await canvas.focus();
+  await cameraAfter(page, () => page.keyboard.press('ArrowLeft'));
+  assert.equal(await cameraAfter(page, () => page.keyboard.press('Home')), initial.camera);
+  await canvas.evaluate((element) => element.blur());
+  assert.deepEqual(errors, []);
+  assert.deepEqual(assetErrors, []);
+  console.log('Passed HTTP/file recovery, refresh, draw-on-demand, slow/fast/reverse zoom, orbit, and pan.');
+
+  await page.evaluate(() => {
+    const extension = document.querySelector('canvas').getContext('webgl2').getExtension('WEBGL_lose_context');
+    if (!extension) throw new Error('Cannot simulate context loss');
+    extension.loseContext();
+  });
+  await page.locator('body[data-state="error"]').waitFor({ state: 'attached' });
+  assert.match(await page.locator('#status').innerText(), /graphics context was lost/);
+  for (const [pattern, message] of [
+    ['**/data/terrain.bin', /Terrain data returned HTTP 503/],
+    ['**/stone/nor_gl.jpg', /Cutaway normal texture returned HTTP 503/],
+  ]) {
+    await page.route(pattern, (route) => route.fulfill({ status: 503, body: 'Verification failure' }));
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await state(page, 'error');
+    assert.match(await page.locator('#status').innerText(), message);
+    assert.ok(await page.locator('#recovery').isVisible());
+    await page.unroute(pattern);
+  }
+  await page.route('**/stone/nor_gl.jpg', (route) => route.fulfill({ status: 200, contentType: 'image/jpeg', body: 'broken' }));
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await state(page, 'error');
+  assert.match(await page.locator('#status').innerText(), /normal texture could not be decoded/);
+  await page.unroute('**/stone/nor_gl.jpg');
+  await page.clock.install();
+  let unblock;
+  const wait = new Promise((resolve) => { unblock = resolve; });
+  await page.route('**/data/terrain.bin', async (route) => {
+    await wait;
+    await route.abort().catch(() => {});
+  });
+  try {
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    assert.equal(await page.locator('body').getAttribute('data-state'), 'loading');
+    assert.ok(await page.locator('#status').isVisible());
+    await page.clock.fastForward(21000);
+    await state(page, 'error');
+    assert.match(await page.locator('#status').innerText(), /preview did not start/);
+  } finally {
+    unblock();
+    await page.unroute('**/data/terrain.bin');
+  }
+  assert.deepEqual(errors.filter((error) => !error.includes('Failed to load resource')), []);
+  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503']);
+  console.log('Passed WebGL unavailable, context loss, missing terrain, missing/corrupt texture, and startup timeout.');
+
+  await page.reload();
+  await ready(page);
+  const shots = [];
+  for (const [view, file] of [['overview', '01-overview.png'], ['elevated', '02-elevated.png']]) {
+    if (view === 'elevated') {
+      await canvas.focus();
+      await cameraAfter(page, () => page.keyboard.press('2'));
+      await canvas.evaluate((element) => element.blur());
+    }
+    assert.equal(await canvas.getAttribute('data-view'), view);
+    const png = await page.screenshot({ scale: 'css' });
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
+    assert.ok(png.length > 70000, 'Expected visible rendered terrain');
+    const path = fileURLToPath(new URL('./foundation/review/' + file, import.meta.url));
+    await writeFile(path + '.tmp', png);
+    await rename(path + '.tmp', path);
+    shots.push(png);
+    console.log('Captured ' + file);
+  }
+  assert.notDeepEqual(...shots);
+  await page.context().close();
+} finally {
+  await browser.close();
+}

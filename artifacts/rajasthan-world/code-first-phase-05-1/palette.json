@@ -1,0 +1,21 @@
+{
+  "duneCrest": {"hex": "#FC8F19", "pixel": [230, 221]},
+  "duneLee": {"hex": "#D18225", "pixel": [206, 488]},
+  "sandyPlain": {"hex": "#F99D4B", "pixel": [277, 578]},
+  "dryTransition": {"hex": "#8C7C19", "pixel": [651, 338]},
+  "rockFace": {"hex": "#AA7A52", "pixel": [563, 519]},
+  "rockShade": {"hex": "#805945", "pixel": [523, 488]},
+  "leafHighlight": {"hex": "#868715", "pixel": [1134, 630]},
+  "leafMidtone": {"hex": "#65710F", "pixel": [1134, 619]},
+  "leafShade": {"hex": "#26330B", "pixel": [1118, 640]},
+  "deepWater": {"hex": "#34747C", "pixel": [1080, 935]},
+  "shallowWater": {"hex": "#417E80", "pixel": [1088, 941]},
+  "road": {"hex": "#F4ECD9", "pixel": [789, 560]},
+  "edgeCrown": {"hex": "#FDE09A", "pixel": [602, 806]},
+  "cutFace": {"hex": "#D39928", "pixel": [638, 854]},
+  "cutStratum": {"hex": "#7C4610", "pixel": [637, 858]},
+  "backdrop": {"hex": "#583428", "pixel": [1480, 885]},
+  "backdropShade": {"hex": "#543126", "pixel": [1490, 70]},
+  "backdropLight": {"hex": "#5D372A", "pixel": [685, 1000]},
+  "contactShade": {"hex": "#3F251B", "pixel": [657, 905]}
+}

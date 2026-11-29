@@ -1,0 +1,248 @@
+import * as T from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { baseHeight, loadCutawayNormal, loadTerrain, swatch } from './terrain';
+
+const canvas = document.querySelector<HTMLCanvasElement>('#terrain')!;
+const message = document.querySelector<HTMLElement>('#message')!;
+const status = document.querySelector<HTMLElement>('#status')!;
+const recovery = document.querySelector<HTMLElement>('#recovery')!;
+const settings = {
+  overview: { direction: [.30, .87, 1], width: .91, height: .91 },
+  elevated: { direction: [.52, 1.83, .83], width: .88, height: .90 },
+} as const;
+type View = keyof typeof settings;
+
+function showError(text: string) {
+  document.body.dataset.state = 'error';
+  status.textContent = text;
+  recovery.hidden = false;
+  message.hidden = false;
+  canvas.hidden = true;
+}
+
+function fitMap(camera: T.PerspectiveCamera, target: T.Vector3,
+  data: Awaited<ReturnType<typeof loadTerrain>>, view: View) {
+  const { direction, width, height } = settings[view];
+  const axis = new T.Vector3(...direction).normalize();
+  const right = new T.Vector3(0, 1, 0).cross(axis).normalize();
+  const up = new T.Vector3().crossVectors(axis, right);
+  const n = data.rim.length;
+  const count = n * 2 + Math.ceil(data.positions.count / 24);
+  const samples = new Float32Array(count * 3);
+  const point = new T.Vector3();
+  for (let i = 0; i < count; i++) {
+    const index = i < n * 2 ? data.rim[i % n] : (i - n * 2) * 24;
+    point.fromBufferAttribute(data.positions, index);
+    if (i >= n && i < n * 2) point.y = baseHeight;
+    samples[i * 3] = point.dot(right);
+    samples[i * 3 + 1] = point.dot(up);
+    samples[i * 3 + 2] = point.dot(axis);
+  }
+  const spread = Math.tan(T.MathUtils.degToRad(camera.fov / 2));
+  const sx = spread * camera.aspect * width;
+  const sy = spread * height;
+  const boundsAt = (distance: number) => {
+    let minX = -Infinity, maxX = Infinity, minY = -Infinity, maxY = Infinity;
+    for (let i = 0; i < samples.length; i += 3) {
+      const depth = distance - samples[i + 2];
+      minX = Math.max(minX, samples[i] - depth * sx);
+      maxX = Math.min(maxX, samples[i] + depth * sx);
+      minY = Math.max(minY, samples[i + 1] - depth * sy);
+      maxY = Math.min(maxY, samples[i + 1] + depth * sy);
+    }
+    return { minX, maxX, minY, maxY };
+  };
+  let close = 440, far = 4800;
+  for (let i = 0; i < 21; i++) {
+    const middle = (close + far) / 2;
+    const { minX, maxX, minY, maxY } = boundsAt(middle);
+    if (minX <= maxX && minY <= maxY) far = middle;
+    else close = middle;
+  }
+  const { minX, maxX, minY, maxY } = boundsAt(far);
+  target.copy(right).multiplyScalar((minX + maxX) / 2).addScaledVector(up, (minY + maxY) / 2);
+  camera.position.copy(target).addScaledVector(axis, far);
+}
+
+async function start() {
+  if (document.body.dataset.state !== 'loading') return;
+  const abort = new AbortController();
+  const { signal } = abort;
+  const scene = new T.Scene();
+  const resources = new Set<{ dispose(): void }>();
+  let renderer: T.WebGLRenderer | undefined;
+  let orbit: OrbitControls | undefined;
+  let raf = 0;
+
+  const release = () => {
+    if (signal.aborted) return;
+    abort.abort();
+    cancelAnimationFrame(raf);
+    orbit?.dispose();
+    resources.forEach((asset) => asset.dispose());
+    resources.clear();
+    renderer?.dispose();
+    if (renderer && !renderer.getContext().isContextLost()) renderer.forceContextLoss();
+  };
+  const fail = (text: string) => {
+    showError(text);
+    window.dispatchEvent(new Event('foundation-settled'));
+    release();
+  };
+  window.addEventListener('foundation-timeout', release, { signal });
+  window.addEventListener('pagehide', (event) => {
+    if (!event.persisted) release();
+  }, { signal });
+  try {
+    const context = canvas.getContext('webgl2', { antialias: true });
+    if (!context) throw new Error('WebGL 2 is unavailable. Enable hardware acceleration in your browser and reload.');
+    const gpu = new T.WebGLRenderer({ canvas, context });
+    renderer = gpu;
+    canvas.addEventListener('webglcontextlost', (event) => {
+      event.preventDefault();
+      fail('The WebGL graphics context was lost. Close GPU-heavy tabs and reload the preview.');
+    }, { signal });
+    gpu.debug.onShaderError = (gl, program) => {
+      throw new Error('Terrain shader failed. Reload the preview. ' + (gl.getProgramInfoLog(program) || ''));
+    };
+    gpu.setPixelRatio(1);
+    gpu.shadowMap.enabled = true;
+    gpu.shadowMap.type = T.PCFSoftShadowMap;
+    gpu.shadowMap.autoUpdate = false;
+    gpu.shadowMap.needsUpdate = true;
+
+    const normal = await loadCutawayNormal(signal);
+    resources.add(normal);
+    const data = await loadTerrain(signal);
+    data.tiles.forEach((tile) => resources.add(tile));
+    resources.add(data.wall);
+    if (signal.aborted) {
+      resources.forEach((asset) => asset.dispose());
+      resources.clear();
+      return;
+    }
+
+    scene.background = new T.Color(swatch('backdrop'));
+    const add = (geometry: T.BufferGeometry, material: T.Material, castShadow: boolean) => {
+      const mesh = new T.Mesh(geometry, material);
+      mesh.castShadow = castShadow;
+      mesh.receiveShadow = true;
+      scene.add(mesh);
+      resources.add(geometry);
+      resources.add(material);
+      return mesh;
+    };
+    const top = new T.MeshStandardMaterial({ vertexColors: true, roughness: .97 });
+    const wall = new T.MeshStandardMaterial({
+      vertexColors: true, roughness: .88, normalMap: normal, normalScale: new T.Vector2(.46, .46),
+    });
+    data.tiles.forEach((tile) => add(tile, top, true));
+    add(data.wall, wall, true);
+    const ground = new T.PlaneGeometry(20000, 20000);
+    const floor = add(ground, new T.MeshBasicMaterial({ color: swatch('backdrop') }), false);
+    floor.rotation.x = -Math.PI / 2;
+    floor.position.y = baseHeight - .08;
+    const contact = add(ground, new T.ShadowMaterial({ color: swatch('contactShade'), opacity: .6 }), false);
+    contact.rotation.x = floor.rotation.x;
+    contact.position.y = floor.position.y + .03;
+
+    const sun = new T.DirectionalLight('#ffe6be', 2.55);
+    sun.position.set(-625, 565, -260);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(1024, 1024);
+    sun.shadow.camera.left = sun.shadow.camera.bottom = -565;
+    sun.shadow.camera.right = sun.shadow.camera.top = 565;
+    sun.shadow.camera.near = 100;
+    sun.shadow.camera.far = 1700;
+    sun.shadow.normalBias = .31;
+    sun.shadow.bias = -.00018;
+    scene.add(sun, new T.HemisphereLight('#fff4dd', '#87644c', 1.05));
+    resources.add(sun.shadow);
+
+    const camera = new T.PerspectiveCamera(34, 1, 1, 10000);
+    const controls = new OrbitControls(camera, canvas);
+    orbit = controls;
+    controls.minDistance = 95;
+    controls.maxDistance = 4800;
+    controls.maxPolarAngle = Math.PI * .479;
+    controls.listenToKeyEvents(canvas);
+    let view: View = new URL(location.href).searchParams.get('view') === 'elevated' ? 'elevated' : 'overview';
+    let atPreset = true;
+    let frames = 0;
+
+    const draw = () => {
+      gpu.render(scene, camera);
+      const { render, memory } = gpu.info;
+      Object.assign(canvas.dataset, {
+        calls: render.calls, triangles: render.triangles, textures: memory.textures, geometries: memory.geometries,
+        frames: ++frames, camera: [...camera.position.toArray(), ...controls.target.toArray()].join(','),
+        roofTriangles: data.roofTriangles,
+      });
+    };
+    const schedule = () => {
+      if (raf || document.hidden || signal.aborted) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        try {
+          draw();
+        } catch (error) {
+          fail('Rendering stopped. Reload the preview. ' + String(error));
+        }
+      });
+    };
+    const resetView = () => {
+      fitMap(camera, controls.target, data, view);
+      controls.update();
+      atPreset = true;
+      canvas.dataset.view = view;
+    };
+    const resize = () => {
+      const w = Math.max(1, window.innerWidth), h = Math.max(1, window.innerHeight);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      const scale = Math.min(1, 1280 / w, 720 / h);
+      gpu.setSize(Math.floor(w * scale), Math.floor(h * scale), false);
+      if (atPreset) resetView();
+      schedule();
+    };
+    resize();
+    cancelAnimationFrame(raf);
+    raf = 0;
+    draw();
+    if (context.isContextLost() || context.getError() !== context.NO_ERROR
+        || gpu.info.render.triangles <= data.roofTriangles) {
+      throw new Error('WebGL did not produce the first terrain frame. Reload the preview.');
+    }
+    canvas.dataset.webgl = String(context.getParameter(context.VERSION));
+    const debugRenderer = context.getExtension('WEBGL_debug_renderer_info');
+    canvas.dataset.renderer = debugRenderer ? String(context.getParameter(debugRenderer.UNMASKED_RENDERER_WEBGL))
+      : String(context.getParameter(context.RENDERER));
+    controls.addEventListener('change', () => {
+      atPreset = false;
+      schedule();
+    });
+    canvas.addEventListener('keydown', (event) => {
+      if (event.key !== '1' && event.key !== '2' && event.key !== 'Home') return;
+      event.preventDefault();
+      view = event.key === '2' ? 'elevated' : 'overview';
+      resetView();
+      schedule();
+    }, { signal });
+    window.addEventListener('resize', resize, { signal });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) schedule();
+      else {
+        cancelAnimationFrame(raf);
+        raf = 0;
+      }
+    }, { signal });
+    canvas.hidden = false;
+    message.hidden = true;
+    document.body.dataset.state = 'ready';
+    window.dispatchEvent(new Event('foundation-settled'));
+  } catch (error) {
+    if (!signal.aborted) fail(error instanceof Error ? error.message : String(error));
+  }
+}
+
+void start();
