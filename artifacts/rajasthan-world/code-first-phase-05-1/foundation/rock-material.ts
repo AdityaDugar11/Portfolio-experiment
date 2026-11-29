@@ -44,7 +44,8 @@ export const rockDetail = {
     vec2 bedding = vec2(dot(p, strike), vAltitude + dot(p, dip) * (.46 + faultWarp.x * .26));
     bedding += faultWarp * vec2(9.0, 4.0);
     vec2 stoneUv = bedding * vec2(.076, .103) + faultWarp * .24;
-    vec2 wornUv = mat2(.88, -.47, .47, .88) * stoneUv * 2.61 + vec2(.32, .73);
+    vec2 crossSlopeUv = vec2(dot(p, strike), dot(p, dip) + vAltitude * .19);
+    vec2 wornUv = mat2(.88, -.47, .47, .88) * crossSlopeUv * .21 + faultWarp * .30 + vec2(.32, .73);
     vec2 stoneDx = dFdx(stoneUv), stoneDy = dFdy(stoneUv);
     vec2 wornDx = dFdx(wornUv), wornDy = dFdy(wornUv);
     float beds = filteredGrain(bedding * vec2(.24, .78) + vec2(19.0, ravine * 2.0));
@@ -58,9 +59,9 @@ export const rockDetail = {
       float s1 = dot(textureGrad(stoneScan, stoneUv, stoneDx, stoneDy).rgb, luminance);
       float s2 = dot(textureGrad(stoneScan, wornUv, wornDx, wornDy).rgb, luminance);
       reliefSample = textureGrad(stoneHeight, stoneUv, stoneDx, stoneDy).r;
-      float stoneTone = clamp((s1 * .74 + s2 * .26) * 1.79, 0.0, 1.0);
+      float stoneTone = clamp(mix(s1, s2, .30 + .23 * outrun) * 1.79, 0.0, 1.0);
       vec3 weatheredFace = mix(rockShade, rockFace, .24 + beds * .56);
-      vec3 neutralFace = mix(weatheredFace, vec3(dot(weatheredFace, luminance) * .92), .61);
+      vec3 neutralFace = mix(weatheredFace, vec3(dot(weatheredFace, luminance) * .88), .71);
       vec3 strata = mix(neutralFace, weatheredFace * 1.13, smoothstep(.24, .76, stoneTone + (beds - .5) * .31));
       strata *= (.61 + stoneTone * .74 + beds * .18 - joints * .15)
         * mix(.68, 1.16, smoothstep(.34, .83, reliefSample));

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdir, rename, writeFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
@@ -44,10 +45,10 @@ async function ready(page) {
   await state(page, 'ready');
   const stats = await page.locator('#terrain').evaluate((canvas) => ({ ...canvas.dataset, w: canvas.width, h: canvas.height }));
   assert.match(stats.webgl, /WebGL 2\.0/);
-  assert.ok(Number(stats.calls) >= 13 && Number(stats.calls) <= 25);
-  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 350000);
+  assert.ok(Number(stats.calls) >= 13 && Number(stats.calls) <= 35);
+  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 500000);
   assert.ok(Number(stats.roofTriangles) > 218925 && Number(stats.roofTriangles) <= 302200);
-  assert.equal(Number(stats.textures), 9);
+  assert.equal(Number(stats.textures), 10);
   assert.ok(stats.w <= 1280 && stats.h <= 720);
   return stats;
 }
@@ -61,6 +62,18 @@ async function cameraAfter(page, change) {
 }
 
 try {
+  const trial = await browser.newPage({ viewport, deviceScaleFactor: 1 });
+  await trial.goto(url + '?vegetation=sample');
+  const sparse = await ready(trial);
+  assert.ok(+sparse.vegetation >= 450 && +sparse.vegetation <= 550);
+  const memory = await readFile('/proc/meminfo', 'utf8');
+  const freeMiB = Math.floor(Number(memory.match(/^MemAvailable:\s+(\d+)/m)?.[1]) / 1024);
+  const vram = Math.max(...execFileSync('nvidia-smi', ['--query-gpu=memory.used',
+    '--format=csv,noheader,nounits'], { encoding: 'utf8', timeout: 2000 }).trim().split('\n').map(Number));
+  console.log('Sparse vegetation stage ' + JSON.stringify({ ...sparse, freeMiB, vram }));
+  assert.ok(freeMiB >= 4096 && vram < 4096, 'Insufficient headroom for full vegetation review');
+  await trial.context().close();
+
   const mobile = await browser.newPage({
     viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce', deviceScaleFactor: 2,
   });
@@ -99,6 +112,8 @@ try {
   const first = await ready(page);
   console.log('First WebGL frame ' + JSON.stringify(first));
   assert.deepEqual([first.w, first.h], [1280, 720]);
+  assert.equal(+first.vegetation, 3010);
+  assert.equal(+first.vegetationDetail, 0);
   const approved = [247.38506713626293, 521.1309079176451, 709.966782288477,
     46.36180778528986, -61.836544200176704, 39.88925111856676];
   assert.ok(first.camera.split(',').every((number, i) => Math.abs(Number(number) - approved[i]) < 1e-8),
@@ -107,7 +122,7 @@ try {
   const canvas = page.locator('#terrain');
   const assets = await page.evaluate(() => performance.getEntriesByType('resource').map((item) => item.name));
   for (const file of ['/data/terrain.bin', '/data/aravalli.bin', '/stone/nor_gl.jpg', '/stone/Diffuse.jpg', '/stone/Rough.jpg', '/stone/Displacement.jpg', '/sand/nor_gl.jpg',
-    '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg']) {
+    '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg', '/data/vegetation.bin', '/data/vegetation-ground.webp']) {
     assert.ok(assets.some((asset) => new URL(asset).pathname.endsWith(file)), 'Missing request for ' + file);
   }
   await page.reload();
@@ -144,6 +159,7 @@ try {
   for (const [pattern, message] of [
     ['**/data/terrain.bin', /Terrain data returned HTTP 503/],
     ['**/data/aravalli.bin', /Aravalli terrain cache returned HTTP 503/],
+    ['**/data/vegetation.bin', /Vegetation cache returned HTTP 503/],
     ['**/stone/nor_gl.jpg', /Cutaway normal texture returned HTTP 503/],
     ['**/sand/nor_gl.jpg', /Sand normal texture returned HTTP 503/],
   ]) {
@@ -178,19 +194,19 @@ try {
     await page.unroute('**/data/terrain.bin');
   }
   assert.deepEqual(errors.filter((error) => !error.includes('Failed to load resource')), []);
-  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503', '503', '503']);
+  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503', '503', '503', '503']);
   console.log('Passed WebGL unavailable, context loss, missing terrain, missing/corrupt texture, and startup timeout.');
 
   await page.reload();
   await ready(page);
-  const review = new URL('./foundation/review/05-1c/', import.meta.url);
+  const review = new URL('./foundation/review/05-1d/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
   for (const [view, key, file, pose] of [
     ['overview', '1', '01-overview.png', approved],
-    ['aravalli', '5', '02-aravalli-elevated.png', [99, 469, 355, 25, 13, 45]],
-    ['ridges', '6', '03-ridges-oblique.png', [-136, 71, 217, -57, 19, 165]],
-    ['rock', '7', '04-exposed-rock.png', [-85, 34, 177, -53, 22, 165]],
+    ['aravalli', '5', '02-aravalli-woodland.png', [99, 469, 355, 25, 13, 45]],
+    ['desert', '3', '03-western-scrub.png', [-257, 311, 252, -335, 7, 12]],
+    ['grove', '8', '04-woodland-oblique.png', [-104, 39, 201, -62, 13, 162]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -199,8 +215,9 @@ try {
     }
     assert.equal(await canvas.getAttribute('data-view'), view);
     const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.ok(+stats.calls <= 25 && +stats.triangles > 1000 && +stats.triangles <= 350000);
-    assert.equal(+stats.textures, 9);
+    assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
+    assert.equal(+stats.textures, 10);
+    if (view === 'grove') assert.ok(+stats.vegetationDetail > 0);
     assert.ok(stats.camera.split(',').every((number, i) => Math.abs(Number(number) - pose[i]) < 1e-8),
       'The capture matches its review camera pose');
     const png = await page.screenshot({ scale: 'css' });
@@ -222,9 +239,9 @@ try {
     await page.mouse.up();
   });
   await canvas.focus();
-  assert.equal(await cameraAfter(page, () => page.keyboard.press('7')), closePose);
-  console.log('Passed close-range rock camera movement and reset.');
-  for (const view of ['desert', 'dunes', 'aravalli', 'ridges', 'rock']) {
+  assert.equal(await cameraAfter(page, () => page.keyboard.press('8')), closePose);
+  console.log('Passed close-range woodland camera movement and reset.');
+  for (const view of ['desert', 'dunes', 'aravalli', 'grove']) {
     await page.goto(url + '?view=' + view);
     await state(page, 'ready');
     assert.equal(await canvas.getAttribute('data-view'), view);

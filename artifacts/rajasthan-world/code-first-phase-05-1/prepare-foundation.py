@@ -172,8 +172,12 @@ if __name__ == '__main__':
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument('--desert', action='store_true', help='Refine only the approved western desert cache')
     modes.add_argument('--aravalli', action='store_true', help='Refine the measured Aravalli corridor')
+    modes.add_argument('--vegetation', action='store_true', help='Prepare seeded vegetation on the approved mesh')
     args = parser.parse_args()
-    if args.aravalli:
+    if args.vegetation:
+        from prepare_vegetation import generate
+        generate(OUT, PHASE_01 / '.cache', atomic_write, args.force)
+    elif args.aravalli:
         from prepare_aravalli import generate
         generate(OUT, PHASE_01 / '.cache', atomic_write, args.force)
     elif args.desert:

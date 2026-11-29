@@ -1,3 +1,19 @@
+# Phase 05.1D progress
+
+- Local and remote `main` match `3b04e45`. Verified the approved Phase 05.1C state and one running guarded preview. Preflight found 7.4 GiB available host RAM and 2,169 / 8,151 MiB total NVIDIA VRAM in use.
+- Reviewed the reference by region. The western dunes have open sand with occasional thorn trees. The Aravalli flanks have clusters and dark gullies among open rock. Eastern and southern grounds have broader woodland.
+- The earlier vegetation viewer uses crossed cards. This checkpoint will use original instanced crowns, trunks and branches with placements sampled on the approved triangle surface. Greenness comes from the existing Phase 01 ESA WorldCover input.
+- Next action is the guarded placement and ground-coverage cache, followed by a measured sparse browser population and the full four-view review.
+
+## Placement and rendering checkpoint
+
+- Guarded preparation produced 3,010 seeded placements and a 896 × 804 ground mask. It assigned 235 plants to the west, 610 to the central plains, 955 to the Aravalli region, and 1,210 to the east and south. Roots use barycentric sample heights and keep clear of the approved rim and anchor positions.
+- Cache preparation recorded 6,766 / 6,689 / 6,992 MiB available RAM and 2,224 / 2,231 / 2,231 MiB NVIDIA VRAM before / minimum or peak / after. Scope peak was 252.6 MiB.
+- Added three original volumetric plant types in 15 or fewer instanced batches and bounded near detail. Added terrain ground coverage and contact shading from one shared map. Kept the terrain mesh and used a secondary stone projection only for the localized material integration.
+- TypeScript passed. Next action is cache reuse, guarded build, and one sequential hardware browser run that measures a sparse trial population before loading the full scene and capturing the four views.
+
+---
+
 # Phase 05.1C progress
 
 - Local and remote `main` match `d68cf81`, the approved desert surface checkpoint. Preflight found 7.4 GiB available RAM, 1.3 GiB active system swap and 2,152 / 8,151 MiB NVIDIA VRAM in use. One guarded Vite preview is running.

@@ -2,6 +2,7 @@ import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { createTerrainMaterial } from './desert-material';
 import { baseHeight, loadCutawayNormal, loadTerrain, swatch } from './terrain';
+import { createVegetation } from './vegetation';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#terrain')!;
 const message = document.querySelector<HTMLElement>('#message')!;
@@ -17,10 +18,11 @@ const regionalViews = {
   aravalli: { target: [25, 13, 45], offset: [74, 456, 310] },
   ridges: { target: [-57, 19, 165], offset: [-79, 52, 52] },
   rock: { target: [-53, 22, 165], offset: [-32, 12, 12] },
+  grove: { target: [-62, 13, 162], offset: [-42, 26, 39] },
 } as const;
 const keys = {
   '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes',
-  '5': 'aravalli', '6': 'ridges', '7': 'rock',
+  '5': 'aravalli', '6': 'ridges', '7': 'rock', '8': 'grove',
 } as const;
 type MapView = keyof typeof settings;
 type View = MapView | keyof typeof regionalViews;
@@ -146,12 +148,16 @@ async function start() {
       resources.add(material);
       return mesh;
     };
-    const top = await createTerrainMaterial(normal, signal, resources);
+    const params = new URL(location.href).searchParams;
+    const sampleVegetation = params.get('vegetation') === 'sample';
+    const top = await createTerrainMaterial(normal, signal, resources, sampleVegetation);
     const wall = new T.MeshStandardMaterial({
       vertexColors: true, roughness: .88, normalMap: normal, normalScale: new T.Vector2(.46, .46),
     });
     data.tiles.forEach((tile) => add(tile, top, true));
     add(data.wall, wall, true);
+    const vegetation = await createVegetation(signal, resources, sampleVegetation);
+    scene.add(vegetation.root);
     const ground = new T.PlaneGeometry(20000, 20000);
     const floor = add(ground, new T.MeshBasicMaterial({ color: swatch('backdrop') }), false);
     floor.rotation.x = -Math.PI / 2;
@@ -179,19 +185,21 @@ async function start() {
     controls.maxDistance = 4800;
     controls.maxPolarAngle = Math.PI * .479;
     controls.listenToKeyEvents(canvas);
-    const requested = new URL(location.href).searchParams.get('view');
+    const requested = params.get('view');
     let view: View = requested && (Object.hasOwn(settings, requested) || Object.hasOwn(regionalViews, requested))
       ? requested as View : 'overview';
     let atPreset = true;
     let frames = 0;
 
     const draw = () => {
+      const vegetationDetail = vegetation.setDetail(camera);
       gpu.render(scene, camera);
       const { render, memory } = gpu.info;
       Object.assign(canvas.dataset, {
         calls: render.calls, triangles: render.triangles, textures: memory.textures, geometries: memory.geometries,
         frames: ++frames, camera: [...camera.position.toArray(), ...controls.target.toArray()].join(','),
         roofTriangles: data.roofTriangles,
+        vegetation: vegetation.instances, vegetationDetail,
       });
     };
     const schedule = () => {
@@ -206,7 +214,7 @@ async function start() {
       });
     };
     const resetView = () => {
-      controls.minDistance = view === 'rock' ? 23 : 95;
+      controls.minDistance = view === 'rock' || view === 'grove' ? 23 : 95;
       if (isMapView(view)) {
         fitMap(camera, controls.target, data, view);
       } else {

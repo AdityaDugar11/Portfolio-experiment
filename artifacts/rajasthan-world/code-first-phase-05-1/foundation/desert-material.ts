@@ -3,11 +3,12 @@ import sandNormalUrl from '../../code-first-phase-04-1/sand/nor_gl.jpg?url';
 import sandRoughnessUrl from '../../code-first-phase-04-1/sand/Rough.jpg?url';
 import gravelAlbedoUrl from '../../code-first-phase-04-1/landscape/gravel-Diffuse.jpg?url';
 import gravelNormalUrl from '../../code-first-phase-04-1/landscape/gravel-nor_gl.jpg?url';
+import vegetationGroundUrl from './data/vegetation-ground.webp?url';
 import { loadTerrainTexture, swatch } from './terrain';
 import { loadRockUniforms, rockDetail } from './rock-material';
 
 export async function createTerrainMaterial(stoneNormal: T.Texture, signal: AbortSignal,
-  resources: Set<{ dispose(): void }>) {
+  resources: Set<{ dispose(): void }>, sampleVegetation: boolean) {
   const textures = [
     ['sandNormal', sandNormalUrl, 'Sand normal texture', false],
     ['sandRoughness', sandRoughnessUrl, 'Sand roughness texture', false],
@@ -26,6 +27,14 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
   }
 
   Object.assign(uniforms, await loadRockUniforms(stoneNormal, signal, resources));
+  const ground = await loadTerrainTexture(vegetationGroundUrl, 'Vegetation ground mask', signal);
+  ground.wrapS = ground.wrapT = T.ClampToEdgeWrapping;
+  resources.add(ground);
+  uniforms.vegetationGround = { value: ground };
+  uniforms.contactStrength = { value: sampleVegetation ? 0 : .37 };
+  for (const name of ['leafShade', 'leafMidtone', 'leafHighlight', 'dryTransition'] as const) {
+    uniforms[name] = { value: new T.Color(swatch(name)) };
+  }
   const material = new T.MeshStandardMaterial({ vertexColors: true, roughness: .97 });
   material.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, uniforms);
@@ -48,6 +57,9 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
     shader.fragmentShader = /* glsl */ `
       ${rockDetail.declarations}
       uniform sampler2D sandNormal, sandRoughness, gravelAlbedo, gravelNormal;
+      uniform sampler2D vegetationGround;
+      uniform float contactStrength;
+      uniform vec3 leafShade, leafMidtone, leafHighlight, dryTransition;
       uniform vec3 sandyPlain, duneCrest, duneLee, edgeCrown, rockFace, cutStratum;
       varying float vDuneRelief, vRim;
       varying vec2 vEastSouth;
@@ -125,6 +137,21 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
       dunes *= .97 + .19 * (windSheet - .5) + .11 * (deposits - .5) - flecks * .052 + textureVariation * .71;
       diffuseColor.rgb = mix(diffuseColor.rgb, mix(flats, dunes, duneBody), cover);
       ${rockDetail.color}
+
+      vec2 groundUv = vec2((p.x + 500.0) / 1005.0, (410.0 - p.y) / 902.5);
+      vec3 coverMask = texture2D(vegetationGround, groundUv).rgb;
+      float livingGround = smoothstep(.071, .57, coverMask.r)
+        * (1.0 - smoothstep(.18, .65, length(vSlope)))
+        * (1.0 - smoothstep(.06, .74, vDuneRelief)) * (1.0 - vRim);
+      float groundVar = filteredGrain(p * 1.18 + drift * 4.0);
+      float canopyBed = smoothstep(.19, .59, coverMask.r * .76 + coverMask.b * .24);
+      vec3 dryFloor = mix(dryTransition, rockFace, .26);
+      vec3 woodlandFloor = mix(leafShade, leafMidtone, .31 + groundVar * .59);
+      woodlandFloor = mix(woodlandFloor, leafHighlight, .22 * coverMask.b * groundVar);
+      diffuseColor.rgb = mix(diffuseColor.rgb, mix(dryFloor, woodlandFloor, canopyBed),
+        livingGround * .84 * (1.0 - rockGrainCover * .91));
+      diffuseColor.rgb *= 1.0 - contactStrength * coverMask.g
+        * (1.0 - smoothstep(.15, .80, vDuneRelief)) * (1.0 - vRim);
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;

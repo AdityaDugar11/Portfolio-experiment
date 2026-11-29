@@ -1,0 +1,19 @@
+{
+  "source_sha256": "6f4c6f8c5672623714f5db3d25d64ef1db083135886adf0d2ee772d8156d533c",
+  "instances": 3010,
+  "atlas": [
+    896,
+    804
+  ],
+  "west_central_aravalli_east_south": [
+    235,
+    610,
+    955,
+    1210
+  ],
+  "thorn_scrub_woodland": [
+    520,
+    583,
+    1907
+  ]
+}
