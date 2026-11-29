@@ -173,8 +173,12 @@ if __name__ == '__main__':
     modes.add_argument('--desert', action='store_true', help='Refine only the approved western desert cache')
     modes.add_argument('--aravalli', action='store_true', help='Refine the measured Aravalli corridor')
     modes.add_argument('--vegetation', action='store_true', help='Prepare seeded vegetation on the approved mesh')
+    modes.add_argument('--water', action='store_true', help='Prepare lakes, rivers, wet banks, and roads')
     args = parser.parse_args()
-    if args.vegetation:
+    if args.water:
+        from prepare_water_roads import generate
+        generate(OUT, PHASE_01 / '.cache', atomic_write, args.force)
+    elif args.vegetation:
         from prepare_vegetation import generate
         generate(OUT, PHASE_01 / '.cache', atomic_write, args.force)
     elif args.aravalli:

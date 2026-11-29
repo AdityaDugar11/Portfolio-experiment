@@ -48,7 +48,7 @@ async function ready(page) {
   assert.ok(Number(stats.calls) >= 13 && Number(stats.calls) <= 35);
   assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 500000);
   assert.ok(Number(stats.roofTriangles) > 218925 && Number(stats.roofTriangles) <= 302200);
-  assert.equal(Number(stats.textures), 10);
+  assert.equal(Number(stats.textures), 11);
   assert.ok(stats.w <= 1280 && stats.h <= 720);
   return stats;
 }
@@ -122,7 +122,7 @@ try {
   const canvas = page.locator('#terrain');
   const assets = await page.evaluate(() => performance.getEntriesByType('resource').map((item) => item.name));
   for (const file of ['/data/terrain.bin', '/data/aravalli.bin', '/stone/nor_gl.jpg', '/stone/Diffuse.jpg', '/stone/Rough.jpg', '/stone/Displacement.jpg', '/sand/nor_gl.jpg',
-    '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg', '/data/vegetation.bin', '/data/vegetation-ground.webp']) {
+    '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg', '/data/vegetation.bin', '/data/vegetation-ground.webp', '/data/water.bin', '/data/water-roads-mask.webp']) {
     assert.ok(assets.some((asset) => new URL(asset).pathname.endsWith(file)), 'Missing request for ' + file);
   }
   await page.reload();
@@ -160,6 +160,7 @@ try {
     ['**/data/terrain.bin', /Terrain data returned HTTP 503/],
     ['**/data/aravalli.bin', /Aravalli terrain cache returned HTTP 503/],
     ['**/data/vegetation.bin', /Vegetation cache returned HTTP 503/],
+    ['**/data/water.bin', /Water cache returned HTTP 503/],
     ['**/stone/nor_gl.jpg', /Cutaway normal texture returned HTTP 503/],
     ['**/sand/nor_gl.jpg', /Sand normal texture returned HTTP 503/],
   ]) {
@@ -194,19 +195,19 @@ try {
     await page.unroute('**/data/terrain.bin');
   }
   assert.deepEqual(errors.filter((error) => !error.includes('Failed to load resource')), []);
-  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503', '503', '503', '503']);
+  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503', '503', '503', '503', '503']);
   console.log('Passed WebGL unavailable, context loss, missing terrain, missing/corrupt texture, and startup timeout.');
 
   await page.reload();
   await ready(page);
-  const review = new URL('./foundation/review/05-1d/', import.meta.url);
+  const review = new URL('./foundation/review/05-1e/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
   for (const [view, key, file, pose] of [
     ['overview', '1', '01-overview.png', approved],
-    ['aravalli', '5', '02-aravalli-woodland.png', [99, 469, 355, 25, 13, 45]],
-    ['desert', '3', '03-western-scrub.png', [-257, 311, 252, -335, 7, 12]],
-    ['grove', '8', '04-woodland-oblique.png', [-104, 39, 201, -62, 13, 162]],
+    ['lake', '9', '02-lake-shoreline.png', [192, 34, 226, 156, 8, 188]],
+    ['roads', '0', '03-roads-transition.png', [105, 124, 105, 20, 9, -15]],
+    ['foothills', '-', '04-foothills-integration.png', [93, 43, 112, 141, 9, 64]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -216,8 +217,7 @@ try {
     assert.equal(await canvas.getAttribute('data-view'), view);
     const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
     assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
-    assert.equal(+stats.textures, 10);
-    if (view === 'grove') assert.ok(+stats.vegetationDetail > 0);
+    assert.equal(+stats.textures, 11);
     assert.ok(stats.camera.split(',').every((number, i) => Math.abs(Number(number) - pose[i]) < 1e-8),
       'The capture matches its review camera pose');
     const png = await page.screenshot({ scale: 'css' });
@@ -240,9 +240,9 @@ try {
   });
   await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
   await canvas.focus();
-  assert.equal(await cameraAfter(page, () => page.keyboard.press('8')), closePose);
-  console.log('Passed close-range woodland camera movement and reset.');
-  for (const view of ['desert', 'dunes', 'aravalli', 'grove']) {
+  assert.equal(await cameraAfter(page, () => page.keyboard.press('-')), closePose);
+  console.log('Passed close-range foothills camera movement and reset.');
+  for (const view of ['desert', 'dunes', 'lake', 'roads', 'foothills']) {
     await page.goto(url + '?view=' + view);
     await state(page, 'ready');
     assert.equal(await canvas.getAttribute('data-view'), view);

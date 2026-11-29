@@ -3,6 +3,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { createTerrainMaterial } from './desert-material';
 import { baseHeight, loadCutawayNormal, loadTerrain, swatch } from './terrain';
 import { createVegetation } from './vegetation';
+import { createWaterMesh } from './water-roads';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#terrain')!;
 const message = document.querySelector<HTMLElement>('#message')!;
@@ -19,10 +20,13 @@ const regionalViews = {
   ridges: { target: [-57, 19, 165], offset: [-79, 52, 52] },
   rock: { target: [-53, 22, 165], offset: [-32, 12, 12] },
   grove: { target: [-62, 13, 162], offset: [-42, 26, 39] },
+  lake: { target: [156, 8, 188], offset: [36, 26, 38] },
+  roads: { target: [20, 9, -15], offset: [85, 115, 120] },
+  foothills: { target: [141, 9, 64], offset: [-48, 34, 48] },
 } as const;
 const keys = {
   '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes',
-  '5': 'aravalli', '6': 'ridges', '7': 'rock', '8': 'grove',
+  '5': 'aravalli', '6': 'ridges', '7': 'rock', '8': 'grove', '9': 'lake', '0': 'roads', '-': 'foothills',
 } as const;
 type MapView = keyof typeof settings;
 type View = MapView | keyof typeof regionalViews;
@@ -156,6 +160,8 @@ async function start() {
     });
     data.tiles.forEach((tile) => add(tile, top, true));
     add(data.wall, wall, true);
+    const water = await createWaterMesh(signal, resources);
+    scene.add(water);
     const vegetation = await createVegetation(signal, resources, sampleVegetation);
     scene.add(vegetation.root);
     const ground = new T.PlaneGeometry(20000, 20000);
@@ -214,7 +220,7 @@ async function start() {
       });
     };
     const resetView = () => {
-      controls.minDistance = view === 'rock' || view === 'grove' ? 23 : 95;
+      controls.minDistance = view === 'rock' || view === 'grove' || view === 'lake' || view === 'foothills' ? 23 : 95;
       if (isMapView(view)) {
         fitMap(camera, controls.target, data, view);
       } else {

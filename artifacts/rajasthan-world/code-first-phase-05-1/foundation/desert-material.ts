@@ -4,6 +4,7 @@ import sandRoughnessUrl from '../../code-first-phase-04-1/sand/Rough.jpg?url';
 import gravelAlbedoUrl from '../../code-first-phase-04-1/landscape/gravel-Diffuse.jpg?url';
 import gravelNormalUrl from '../../code-first-phase-04-1/landscape/gravel-nor_gl.jpg?url';
 import vegetationGroundUrl from './data/vegetation-ground.webp?url';
+import waterRoadsMaskUrl from './data/water-roads-mask.webp?url';
 import { loadTerrainTexture, swatch } from './terrain';
 import { loadRockUniforms, rockDetail } from './rock-material';
 
@@ -31,10 +32,16 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
   ground.wrapS = ground.wrapT = T.ClampToEdgeWrapping;
   resources.add(ground);
   uniforms.vegetationGround = { value: ground };
+  const waterRoads = await loadTerrainTexture(waterRoadsMaskUrl, 'Water and roads mask', signal);
+  waterRoads.wrapS = waterRoads.wrapT = T.ClampToEdgeWrapping;
+  waterRoads.anisotropy = 4;
+  resources.add(waterRoads);
+  uniforms.waterRoadsMask = { value: waterRoads };
   uniforms.contactStrength = { value: sampleVegetation ? 0 : .37 };
   for (const name of ['leafShade', 'leafMidtone', 'leafHighlight', 'dryTransition'] as const) {
     uniforms[name] = { value: new T.Color(swatch(name)) };
   }
+  uniforms.roadTint = { value: new T.Color(swatch('road')) };
   const material = new T.MeshStandardMaterial({ vertexColors: true, roughness: .97 });
   material.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, uniforms);
@@ -57,9 +64,9 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
     shader.fragmentShader = /* glsl */ `
       ${rockDetail.declarations}
       uniform sampler2D sandNormal, sandRoughness, gravelAlbedo, gravelNormal;
-      uniform sampler2D vegetationGround;
+      uniform sampler2D vegetationGround, waterRoadsMask;
       uniform float contactStrength;
-      uniform vec3 leafShade, leafMidtone, leafHighlight, dryTransition;
+      uniform vec3 leafShade, leafMidtone, leafHighlight, dryTransition, roadTint;
       uniform vec3 sandyPlain, duneCrest, duneLee, edgeCrown, rockFace, cutStratum;
       varying float vDuneRelief, vRim;
       varying vec2 vEastSouth;
@@ -152,11 +159,20 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
         livingGround * .84 * (1.0 - rockGrainCover * .91));
       diffuseColor.rgb *= 1.0 - contactStrength * coverMask.g
         * (1.0 - smoothstep(.15, .80, vDuneRelief)) * (1.0 - vRim);
+      vec3 wrMask = texture2D(waterRoadsMask, groundUv).rgb;
+      float wetBank = wrMask.r * (1.0 - vRim);
+      diffuseColor.rgb *= mix(1.0, 0.58, wetBank);
+      float roadTrack = wrMask.g * (1.0 - vRim)
+        * (1.0 - smoothstep(.18, .44, length(vSlope)))
+        * (1.0 - smoothstep(.40, 1.8, vDuneRelief));
+      vec3 earthTrack = mix(roadTint, mix(dryTransition, rockFace, .35), .34 + (1.0 - groundVar) * .18);
+      diffuseColor.rgb = mix(diffuseColor.rgb, earthTrack, roadTrack * (.26 + groundVar * .12));
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;
       float dryRoughness = clamp(mix(.94 + compact * .035, .89 + .12 * sandRough, loose), .92, 1.0);
       roughnessFactor = mix(roughnessFactor, dryRoughness, cover);
+      roughnessFactor = mix(roughnessFactor, 0.54, wrMask.r * (1.0 - vRim) * 0.65);
       ${rockDetail.roughness}
     `).replace('#include <normal_fragment_maps>', /* glsl */ `
       #include <normal_fragment_maps>
