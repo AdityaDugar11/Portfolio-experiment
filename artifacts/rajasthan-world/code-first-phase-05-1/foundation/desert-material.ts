@@ -162,11 +162,15 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
       vec3 wrMask = texture2D(waterRoadsMask, groundUv).rgb;
       float wetBank = wrMask.r * (1.0 - vRim);
       diffuseColor.rgb *= mix(1.0, 0.58, wetBank);
-      float roadTrack = wrMask.g * (1.0 - vRim)
+      float roadMask = wrMask.g * (1.0 - vRim)
         * (1.0 - smoothstep(.18, .44, length(vSlope)))
         * (1.0 - smoothstep(.40, 1.8, vDuneRelief));
-      vec3 earthTrack = mix(roadTint, mix(dryTransition, rockFace, .35), .34 + (1.0 - groundVar) * .18);
-      diffuseColor.rgb = mix(diffuseColor.rgb, earthTrack, roadTrack * (.26 + groundVar * .12));
+      float roadShoulder = smoothstep(.10, .28, roadMask);
+      float roadCore = smoothstep(.23, .57, roadMask + (groundVar - .5) * .12);
+      vec3 shoulderTone = mix(dryTransition, rockFace, .42);
+      vec3 earthTrack = mix(roadTint, shoulderTone, .28 + (1.0 - groundVar) * .20);
+      diffuseColor.rgb = mix(diffuseColor.rgb, shoulderTone, roadShoulder * (1.0 - roadCore) * .20);
+      diffuseColor.rgb = mix(diffuseColor.rgb, earthTrack, roadCore * (.34 + groundVar * .12));
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;

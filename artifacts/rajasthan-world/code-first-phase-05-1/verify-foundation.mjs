@@ -200,7 +200,7 @@ try {
 
   await page.reload();
   await ready(page);
-  const review = new URL('./foundation/review/05-1e/', import.meta.url);
+  const review = new URL('./foundation/review/05-1e-1/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
   for (const [view, key, file, pose] of [

@@ -55,6 +55,20 @@ def build_height_sampler(points, faces):
     return sample
 
 
+def chaikin_ring(coords, passes=2):
+    pts = np.asarray(coords[:-1], dtype='float64')
+    if len(pts) < 3:
+        return coords
+    for _ in range(passes):
+        nxt = np.roll(pts, -1, axis=0)
+        q = 0.75 * pts + 0.25 * nxt
+        r = 0.25 * pts + 0.75 * nxt
+        pts = np.empty((len(pts) * 2, 2), dtype='float64')
+        pts[0::2] = q
+        pts[1::2] = r
+    return np.vstack([pts, pts[:1]])
+
+
 def extract_lakes(guides, spectral_path, safe_land):
     lakes = []
     for item in guides:
@@ -84,10 +98,12 @@ def extract_lakes(guides, spectral_path, safe_land):
             (X0 + (x + 1) * (X1 - X0) / WIDTH, N1 - y * (N1 - N0) / HEIGHT),
             (X0 + x * (X1 - X0) / WIDTH, N1 - y * (N1 - N0) / HEIGHT),
         ]) for y, x in zip(ys, xs)]
-        merged = shapely.union_all(pts).buffer(0.95, join_style='round').buffer(-0.72, join_style='round').simplify(0.20)
+        merged = shapely.union_all(pts).buffer(0.95, join_style='round').buffer(-0.72, join_style='round')
         for part in shapely.get_parts(merged.intersection(safe_land)):
             if part.geom_type == 'Polygon' and part.area >= 6.0:
-                lakes.append(part)
+                smooth_poly = Polygon(chaikin_ring(part.exterior.coords, passes=1)).buffer(0)
+                if smooth_poly.is_valid and smooth_poly.area >= 6.0:
+                    lakes.append(smooth_poly)
 
     merged_all = shapely.union_all(lakes).buffer(0.35, join_style='round').buffer(-0.35, join_style='round')
     result = [p for p in shapely.get_parts(merged_all) if p.geom_type == 'Polygon' and p.area >= 6.0]
@@ -95,24 +111,22 @@ def extract_lakes(guides, spectral_path, safe_land):
 
 
 def triangulate_lake(lake, sample_height):
-    outer = lake.exterior.simplify(0.25)
-    ring_xy = np.asarray(shapely.segmentize(outer, 1.35).coords)[:-1]
+    outer = lake.exterior.simplify(0.14)
+    ring_xy = np.asarray(shapely.segmentize(outer, 1.30).coords)[:-1]
     if len(ring_xy) < 4:
         return None
 
     min_x, min_n, max_x, max_n = lake.bounds
-    ix = np.arange(min_x + 0.9, max_x, 1.8)
-    in_ = np.arange(min_n + 0.9, max_n, 1.8)
+    ix = np.arange(min_x + 0.8, max_x, 1.65)
+    in_ = np.arange(min_n + 0.8, max_n, 1.65)
     if len(ix) and len(in_):
         gx, gn = np.meshgrid(ix, in_)
         cand = np.column_stack([gx.ravel(), gn.ravel()])
-        inner_mask = shapely.contains_xy(lake.buffer(-0.65), cand[:, 0], cand[:, 1])
+        inner_mask = shapely.contains_xy(lake.buffer(-0.45), cand[:, 0], cand[:, 1])
         interior_xy = cand[inner_mask]
     else:
         interior_xy = np.empty((0, 2), dtype='float64')
 
-    all_xy = np.vstack([ring_xy, interior_xy]) if len(interior_xy) else ring_xy
-    # Constrained Delaunay triangulation on the lake polygon with interior Steiner points.
     from shapely.geometry import MultiPoint
     geom_for_tri = lake.union(MultiPoint(interior_xy)) if len(interior_xy) else lake
     tris = shapely.get_parts(shapely.constrained_delaunay_triangles(geom_for_tri))
@@ -125,7 +139,6 @@ def triangulate_lake(lake, sample_height):
 
     verts_xy, inv = np.unique(coords.reshape(-1, 2).round(4), axis=0, return_inverse=True)
     faces = inv.reshape(-1, 3)
-    # Ensure upward (+Y) winding in (x, y, -n) coordinates.
     tri_xn = verts_xy[faces]
     signed = (tri_xn[:, 1, 0] - tri_xn[:, 0, 0]) * (tri_xn[:, 2, 1] - tri_xn[:, 0, 1]) - \
              (tri_xn[:, 1, 1] - tri_xn[:, 0, 1]) * (tri_xn[:, 2, 0] - tri_xn[:, 0, 0])
@@ -135,15 +148,15 @@ def triangulate_lake(lake, sample_height):
 
     shore_xy = np.asarray(outer.coords)
     shore_y = sample_height(shore_xy[:, 0], -shore_xy[:, 1])
-    lake_level = float(np.percentile(shore_y, 30)) + 0.07
+    lake_level = float(np.percentile(shore_y, 50)) + 0.05
 
     terrain_y = sample_height(verts_xy[:, 0], -verts_xy[:, 1])
     dist_shore = shapely.distance(shapely.points(verts_xy), outer)
-    t = np.clip(dist_shore / 1.35, 0.0, 1.0)
-    target_y = np.maximum(lake_level, terrain_y + 0.04)
-    bed_y = terrain_y - 0.05
-    water_y = bed_y + (target_y - bed_y) * t
-    depth = np.where(dist_shore < 0.08, 0.0, np.clip((water_y - terrain_y) / 0.40, 0.06, 1.0))
+    t = np.clip(dist_shore / 0.85, 0.0, 1.0)
+    target_y = np.maximum(lake_level, terrain_y + 0.03)
+    shore_tuck = np.minimum(lake_level, terrain_y - 0.025)
+    water_y = shore_tuck + (target_y - shore_tuck) * t
+    depth = np.where(dist_shore < 0.06, 0.0, np.clip((water_y - terrain_y) / 0.38, 0.08, 1.0))
 
     xyz = np.column_stack([verts_xy[:, 0], water_y, -verts_xy[:, 1]]).astype('float32')
     return xyz, depth.astype('float32'), faces.astype('uint32')

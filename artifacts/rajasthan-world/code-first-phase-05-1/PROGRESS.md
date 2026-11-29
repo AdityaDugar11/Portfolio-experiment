@@ -1,3 +1,33 @@
+# Phase 05.1E.1 progress
+
+- **Water reflections & levelness:** Replaced `MeshPhysicalMaterial` (`clearcoat`) with `MeshStandardMaterial` (`roughness: 0.34, metalness: 0.04`) in `foundation/water-roads.ts` so all lighting uses the upward `vWaterUp` normal + filtered micro-ripples, eliminating the triangular clearcoat glare in `02-lake-shoreline.png`. Updated `triangulate_lake` in `prepare_water_roads.py` to use median shoreline level (`percentile(shore_y, 50) + 0.05`) with a `0.85 km` shore tuck so lakes sit level without folding or floating.
+- **Shorelines:** Added 1-pass Chaikin corner-cutting (`chaikin_ring`) and `round` buffer joins in `prepare_water_roads.py` (`15,151` water triangles across 7 lakes and 5 river segments), smoothing the boxy edges in `04-foothills-integration.png` while preserving all `05-1e/` captures.
+- **Road definition:** Added shader-side contrast sharpening (`smoothstep(0.23, 0.57, ...)`), ground-noise edge breakup, and subtle earth-tone shoulder variation in `foundation/desert-material.ts` without increasing the `896 × 804` mask resolution.
+
+## Phase 05.1E.1 review handoff
+
+All four 1280 × 720, DPR 1 views were captured sequentially in one Chrome WebGL 2 session on the NVIDIA GeForce RTX 5060 Laptop GPU under `foundation/review/05-1e-1/`.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures |
+| --- | --- | ---: | ---: | ---: |
+| [Complete Rajasthan](foundation/review/05-1e-1/01-overview.png) | `overview` (`1`) | 32 | 491,098 | 11 |
+| [Lake and shoreline](foundation/review/05-1e-1/02-lake-shoreline.png) | `lake` (`9`) | 32 | 462,345 | 11 |
+| [Roads across transition](foundation/review/05-1e-1/03-roads-transition.png) | `roads` (`0`) | 25 | 381,321 | 11 |
+| [Foothills road & water](foundation/review/05-1e-1/04-foothills-integration.png) | `foothills` (`-`) | 21 | 248,575 | 11 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Water cache (`prepare --water`) | 7,329 / 6,897 / 7,351 | 1,964 / 1,964 / 1,927 | 345.8 MiB |
+| Vite build (`build`) | 7,290 / 7,092 / 7,332 | 1,972 / 1,972 / 1,934 | 316.0 MiB |
+| Chrome verification (`verify`) | 7,280 / 6,566 / 7,061 | 1,957 / 2,272 / 1,970 | 638.5 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`), guarded Vite build (`874 ms`, `528.41 kB` minified / `135.92 kB` gzipped `preview` chunk), and guarded sequential Chrome verification passed.
+- **Remaining visual limitations:** In `02-lake-shoreline.png`, faint hairline seams remain subtly visible across long lake triangles where `dFdx`/`dFdy` screen-space derivatives cross triangle boundaries, and the Banas river in `04-foothills-integration.png` still narrows briefly where it crosses the Bisalpur reservoir rim.
+
+**Phase 05.1E.1** awaits owner visual approval before Phase 05.1F.
+
+---
+
 # Phase 05.1E progress
 
 - Local `main` matched `fea7565` at Phase 05.1E start. Preserved the approved Rajasthan boundary, western dunes, Aravalli terrain, 3,010 vegetation placements, overview camera, ten chapter anchors, `resource-guard.py`, and Page 01.

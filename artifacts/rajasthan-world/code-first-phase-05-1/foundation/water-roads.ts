@@ -36,11 +36,9 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
 
   const shallow = new T.Color(swatch('shallowWater'));
   const deep = new T.Color(swatch('deepWater'));
-  const material = new T.MeshPhysicalMaterial({
-    roughness: 0.26,
-    metalness: 0.05,
-    clearcoat: 0.35,
-    clearcoatRoughness: 0.24,
+  const material = new T.MeshStandardMaterial({
+    roughness: 0.34,
+    metalness: 0.04,
     polygonOffset: true,
     polygonOffsetFactor: -1,
     polygonOffsetUnits: -1,
