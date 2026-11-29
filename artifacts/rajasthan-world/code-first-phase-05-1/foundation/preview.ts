@@ -156,8 +156,58 @@ async function start() {
     const sampleVegetation = params.get('vegetation') === 'sample';
     const top = await createTerrainMaterial(normal, signal, resources, sampleVegetation);
     const wall = new T.MeshStandardMaterial({
-      vertexColors: true, roughness: .88, normalMap: normal, normalScale: new T.Vector2(.46, .46),
+      vertexColors: true, roughness: .92, normalMap: normal, normalScale: new T.Vector2(.52, .52),
     });
+    wall.onBeforeCompile = (shader) => {
+      shader.vertexShader = /* glsl */ `
+        varying vec3 vWallPos;
+        varying vec2 vWallUV;
+      ` + shader.vertexShader.replace('#include <begin_vertex>', /* glsl */ `
+        #include <begin_vertex>
+        vWallPos = position;
+        vWallUV = uv;
+      `);
+      shader.fragmentShader = /* glsl */ `
+        varying vec3 vWallPos;
+        varying vec2 vWallUV;
+        // Simple value-noise for geological erosion detail on the wall face
+        float wHash(vec2 p) {
+          float h = sin(dot(p, vec2(127.1, 311.7))) * 43758.5453;
+          return fract(h);
+        }
+        float wNoise(vec2 p) {
+          vec2 i = floor(p), f = fract(p);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(mix(wHash(i), wHash(i + vec2(1,0)), f.x),
+                     mix(wHash(i + vec2(0,1)), wHash(i + vec2(1,1)), f.x), f.y);
+        }
+      ` + shader.fragmentShader.replace('#include <color_fragment>', /* glsl */ `
+        #include <color_fragment>
+        // Geological erosion detail on the cutaway face
+        float along = vWallPos.x * .44 + vWallPos.z * .61;
+        // Fine horizontal bedding lines — irregular spacing via noise warp
+        float bedWarp = wNoise(vec2(along * .038, vWallPos.y * .021)) * 6.0;
+        float bedding = wNoise(vec2(along * .11 + bedWarp, vWallPos.y * .19 + bedWarp * .4));
+        // Erosion channels run obliquely downward
+        float erosionU = along * .19 + wNoise(vec2(along * .027, vWallPos.y * .015)) * 7.0;
+        float erosion = wNoise(vec2(erosionU, vWallPos.y * .28));
+        // Fine surface grit
+        float grit = wNoise(vec2(along * 1.9 + vWallPos.y * .73, vWallPos.y * 2.4 + along * .51));
+        // Restrained vertical weathering streak (subtle, not bold)
+        float streak = wNoise(vec2(along * .54, vWallPos.y * .038)) * .18 - .09;
+        // Combine: subtle bedding brightness + erosion darkening + grit variation + streak
+        float detail = (.85 + bedding * .22 + (grit - .5) * .14 - erosion * .09 + streak)
+          * (1.0 - smoothstep(.0, .05, vWallUV.y) * .18);  // soften topsoil/terrain join
+        diffuseColor.rgb *= clamp(detail, 0.62, 1.22);
+      `).replace('#include <roughnessmap_fragment>', /* glsl */ `
+        #include <roughnessmap_fragment>
+        // Rougher at erosion-heavy bands, slightly smoother at bedding faces
+        float along2 = vWallPos.x * .44 + vWallPos.z * .61;
+        float roughWarp = wNoise(vec2(along2 * .038, vWallPos.y * .021)) * 6.0;
+        float roughBed = wNoise(vec2(along2 * .11 + roughWarp, vWallPos.y * .19 + roughWarp * .4));
+        roughnessFactor = clamp(roughnessFactor * (.88 + roughBed * .19), .78, 1.0);
+      `);
+    };
     data.tiles.forEach((tile) => add(tile, top, true));
     add(data.wall, wall, true);
     const water = await createWaterMesh(signal, resources);

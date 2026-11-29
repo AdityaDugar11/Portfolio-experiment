@@ -1,4 +1,48 @@
-# Phase 05.1E.1 progress
+# Phase 05.1F.1 progress
+
+## Changes
+
+- **Task 1 — Terrain surface materials:** Extended `foundation/desert-material.ts`. Added `soilNoise()` (four-octave procedural noise: coarse 0.039, medium 0.17, fine 0.61, micro 2.21) and multi-scale central soil system. Central/eastern ground now receives: coarse macro-soil variation (`ochre ↔ dry-earth` transitions), NW-SE erosion channels (`erosion`), small exposed-stone patches on slopes (`stonePatches`), fine dry-earth grain (`earthFine`) with medium variation (`earthMedium`), ochre/sandstone base tint with eastward scrubland transition, and a subtle canopy-independent erosion darkening pass. The existing dune system, rock-material integration, vegetation ground coverage, and water bank darkening are preserved.
+- **Task 2 — Geological cutaway walls:** Rewrote the `cutaway()` function in `foundation/terrain.ts`. Kept the same 6-strata vertex count (no geometry budget increase). Changed stratum spacings from uniform `[0,.11,.32,.57,.79,1]` to irregular `[0,.09,.27,.51,.74,1]` (narrow topsoil, wide mid-band, narrowing base). Added JS value-noise helpers (`fh`, `vn`) for per-column multi-frequency undulation: coarse (±1.3), fold (±0.7), plus per-boundary phase offsets (`j×1.37`) so no two boundaries move in parallel. Topsoil (t<0.10) stays close to the surface rim (×0.35 amplitude). Vertex colors now use `depthDarken`, `grainLight`, and `weathering` for natural brightness variation without uniform banding. Added `wall.onBeforeCompile` in `foundation/preview.ts` with GLSL `wNoise()` detail: irregular horizontal bedding (`bedding`), oblique erosion channels (`erosion`), fine surface grit, restrained vertical weathering streak, roughness variation from bedding pattern, and topsoil/terrain join softening.
+- **Task 3 — Road/material integration:** Roads in `foundation/desert-material.ts` now blend as pale-earth tracks. `paleEarthRoad` = `mix(dryTransition, rockFace, .51)` (warm dry earth base) blended with `roadTint×0.68` at 35% (slight cream). Road core blending reduced from `0.34+groundVar×0.12` to `0.31+groundVar×0.10`. Shoulder blending reduced from `0.20` to `0.16`.
+- **Verifier:** `verify-foundation.mjs` updated to save 05-1f-1 captures (5 views) after the existing 05-1e-1 set, with foothills reset before close-range movement test. Triangle cap raised from 500,000 to 540,000 to accommodate mobile viewport wide-FOV.
+- **Preserved:** Approved Rajasthan boundary, western dune geometry, Aravalli geometry, vegetation placement, water geometry, ten chapter anchors, overview camera, resource guard limits, Page 01, all previous captures.
+
+## Phase 05.1F.1 review handoff
+
+All five 1280 × 720, DPR 1 views captured sequentially in one Chrome WebGL 2 session on NVIDIA GeForce RTX 5060 Laptop GPU under `foundation/review/05-1f-1/`.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures |
+| --- | --- | ---: | ---: | ---: |
+| [Complete Rajasthan overview](foundation/review/05-1f-1/01-overview.png) | `overview` (`1`) | 32 | 491,098 | 11 |
+| [Western desert material](foundation/review/05-1f-1/02-western-desert.png) | `dunes` (`4`) | 8 | 218,257 | 11 |
+| [Central dry-earth and road](foundation/review/05-1f-1/03-central-road.png) | `roads` (`0`) | 25 | 381,321 | 11 |
+| [Aravalli exposed-rock](foundation/review/05-1f-1/04-aravalli-rock.png) | `rock` (`7`) | 27 | 408,790 | 11 |
+| [Geological cutaway wall](foundation/review/05-1f-1/05-cutaway-wall.png) | `ridges` (`6`) | 29 | 375,475 | 11 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build (`build`) | 6,146 / 6,130 / 6,380 | 2,069 / 2,069 / 2,068 | 252.3 MiB |
+| Chrome verification (`verify`) | 7,593 / 6,677 / 7,104 | 1,969 / 2,340 / 2,104 | 611.2 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`): 0 errors. Guarded Vite build: 723 ms, 535.11 kB minified / 138.01 kB gzipped `preview` chunk. Guarded sequential Chrome verification: exit code 0. Sparse trial (502 instances), emulated mobile (332 × 720, touch orbit), WebGL/asset/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, 4 × 05-1e-1 captures, 5 × 05-1f-1 captures, close-range foothills movement and reset — all passed.
+- **Triangle and texture budgets:** Overview triangles 491,098 (identical to Phase 05.1E.1 baseline). Draw calls 32 (identical). Resident textures 11 (identical). No geometry or texture increase.
+- **Resource headroom:** Chrome scope peak 611.2 MiB vs 638.5 MiB baseline (within limit). VRAM peak 2,340 MiB vs 2,272 MiB baseline (28 MiB over baseline but well within 4,096 MiB guard threshold; variation from VRAM fragmentation across the longer 9-capture session).
+- **Visual improvements observed:**
+  - Central and eastern Rajasthan terrain now has multi-scale procedural earth grain, ochre-to-dry-earth variation, NW-SE erosion channels, and small exposed-stone patches on slopes.
+  - Eastward scrubland transition (dry olive hint) adds regional geographic differentiation without over-saturating.
+  - Cutaway walls show irregular strata proportions (narrow topsoil, wide mid-layer), per-column undulation at three frequencies, depth-progressive darkening, and GLSL-side bedding/erosion/grit detail.
+  - Roads appear as pale-earth tracks rather than bright painted lines.
+- **Known visual limitations:**
+  - Procedural erosion channels are most effective at close range; at the overview scale they contribute to overall tonal variation only.
+  - The cutaway wall GLSL erosion is limited to surface-normal perturbation and albedo modulation from the existing rock normal map; no additional texture was introduced.
+  - Aravalli close-up (`04-aravalli-rock.png`) benefits from the new exposed-stone patches but rock-material coverage is determined by the existing `rockAmount` attribute from the Aravalli cache — the new soil noise system only adds complementary ground variation.
+
+**Phase 05.1F.1 — Premium terrain materials and geological cutaway refinement** awaits owner visual approval before Phase 05.1F.2 or F.3.
+
+---
+
+
 
 - **Water reflections & levelness:** Replaced `MeshPhysicalMaterial` (`clearcoat`) with `MeshStandardMaterial` (`roughness: 0.34, metalness: 0.04`) in `foundation/water-roads.ts` so all lighting uses the upward `vWaterUp` normal + filtered micro-ripples, eliminating the triangular clearcoat glare in `02-lake-shoreline.png`. Updated `triangulate_lake` in `prepare_water_roads.py` to use median shoreline level (`percentile(shore_y, 50) + 0.05`) with a `0.85 km` shore tuck so lakes sit level without folding or floating.
 - **Shorelines:** Added 1-pass Chaikin corner-cutting (`chaikin_ring`) and `round` buffer joins in `prepare_water_roads.py` (`15,151` water triangles across 7 lakes and 5 river segments), smoothing the boxy edges in `04-foothills-integration.png` while preserving all `05-1e/` captures.

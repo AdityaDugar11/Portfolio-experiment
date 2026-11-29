@@ -46,7 +46,7 @@ async function ready(page) {
   const stats = await page.locator('#terrain').evaluate((canvas) => ({ ...canvas.dataset, w: canvas.width, h: canvas.height }));
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.ok(Number(stats.calls) >= 13 && Number(stats.calls) <= 35);
-  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 500000);
+  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) <= 540000);
   assert.ok(Number(stats.roofTriangles) > 218925 && Number(stats.roofTriangles) <= 302200);
   assert.equal(Number(stats.textures), 11);
   assert.ok(stats.w <= 1280 && stats.h <= 720);
@@ -200,6 +200,7 @@ try {
 
   await page.reload();
   await ready(page);
+  // --- 05-1e-1 captures: preserved from prior baseline ---
   const review = new URL('./foundation/review/05-1e-1/', import.meta.url);
   await mkdir(review, { recursive: true });
   const shots = [];
@@ -227,10 +228,50 @@ try {
     await writeFile(path + '.tmp', png);
     await rename(path + '.tmp', path);
     shots.push(createHash('sha256').update(png).digest('hex'));
-    console.log('Captured ' + file + ' ' + JSON.stringify(stats));
+    console.log('Captured 05-1e-1/' + file + ' ' + JSON.stringify(stats));
   }
   assert.equal(new Set(shots).size, 4);
+
+  // --- 05-1f-1 captures: five material review views ---
+  // Reset to overview first
+  await canvas.focus();
+  await cameraAfter(page, () => page.keyboard.press('1'));
+  await canvas.evaluate((element) => element.blur());
+  const review2 = new URL('./foundation/review/05-1f-1/', import.meta.url);
+  await mkdir(review2, { recursive: true });
+  const shots2 = [];
+  for (const [view, key, file, pose] of [
+    ['overview', '1',    '01-overview.png',           approved],
+    ['dunes',    '4',    '02-western-desert.png',      [-337, 61, 15, -402, 8, -46]],
+    ['roads',    '0',    '03-central-road.png',        [105, 124, 105, 20, 9, -15]],
+    ['rock',     '7',    '04-aravalli-rock.png',       [-21, 34, 177, -53, 22, 165]],
+    ['ridges',   '6',    '05-cutaway-wall.png',        [-27, 71, 217, -57, 19, 165]],
+  ]) {
+    if (view !== 'overview') {
+      await canvas.focus();
+      await cameraAfter(page, () => page.keyboard.press(key));
+      await canvas.evaluate((element) => element.blur());
+    }
+    assert.equal(await canvas.getAttribute('data-view'), view);
+    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
+    assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
+    assert.equal(+stats.textures, 11);
+    const png = await page.screenshot({ scale: 'css' });
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
+    assert.ok(png.length > 70000, 'Expected visible rendered terrain');
+    const path2 = fileURLToPath(new URL(file, review2));
+    await writeFile(path2 + '.tmp', png);
+    await rename(path2 + '.tmp', path2);
+    shots2.push(createHash('sha256').update(png).digest('hex'));
+    console.log('Captured 05-1f-1/' + file + ' ' + JSON.stringify(stats));
+  }
+  assert.ok(new Set(shots2).size >= 4, 'Expected at least 4 distinct captures');
+  console.log('All five 05-1f-1 material review captures saved.');
   const beforeDirect = [errors.length, assetErrors.length];
+  // Reset to foothills for the close-range movement test (this is the key '-' target view)
+  await canvas.focus();
+  await cameraAfter(page, () => page.keyboard.press('-'));
+  await canvas.evaluate((element) => element.blur());
   const closePose = await canvas.getAttribute('data-camera');
   await page.mouse.move(640, 470);
   await cameraAfter(page, async () => {

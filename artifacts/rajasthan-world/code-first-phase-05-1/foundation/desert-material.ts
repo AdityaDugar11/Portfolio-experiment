@@ -85,6 +85,15 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
                    mix(grainHash(i + vec2(0, 1)), grainHash(i + vec2(1, 1)), f.x), f.y);
       }
 
+      // Multi-scale procedural soil noise: coarse structure + medium variation + fine grain
+      float soilNoise(vec2 p) {
+        float coarse  = groundNoise(p * .039);
+        float medium  = groundNoise(p * .17  + vec2(43.1, 17.9)) * .52;
+        float fine    = groundNoise(p * .61  + vec2(11.3, 83.7)) * .24;
+        float micro   = groundNoise(p * 2.21 + vec2(57.0, 29.3)) * .11;
+        return clamp(coarse + (medium + fine + micro - .435), 0.0, 1.0);
+      }
+
       float filteredGrain(vec2 p) {
         float span = max(length(dFdx(p)), length(dFdy(p)));
         return mix(groundNoise(p), .5, smoothstep(.38, 1.22, span));
@@ -147,6 +156,52 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
 
       vec2 groundUv = vec2((p.x + 500.0) / 1005.0, (410.0 - p.y) / 902.5);
       vec3 coverMask = texture2D(vegetationGround, groundUv).rgb;
+
+      // --- Task 1: richer central/eastern terrain surface materials ---
+      // Multi-scale procedural earth grain across non-dune, non-rock central ground
+      float nonDune = 1.0 - cover;
+      float nonRock = 1.0 - clamp(rockGrainCover, 0.0, 1.0);
+      float centralSoil = nonDune * nonRock * (1.0 - vRim);
+
+      // Coarse soil variation: ochre patches vs dry-earth pockets
+      float macroSoil = soilNoise(p * .061 + vec2(8.3, 29.1));
+      // Medium erosion channels running loosely NW-SE
+      float erosionDir = p.x * .71 + p.y * .34;
+      float erosion = groundNoise(vec2(erosionDir * .048 + groundNoise(p * .027) * 14.0,
+                                       p.y * .031 + groundNoise(p * .019 + vec2(53.0, 7.0)) * 9.0));
+      // Small exposed-stone patches on slopes
+      float slopeLen = length(vSlope);
+      float stonePatches = smoothstep(.31, .68, erosion * .57 + macroSoil * .28 + slopeLen * .61)
+        * (1.0 - smoothstep(.0, .28, vDuneRelief)) * (1.0 - vRim);
+      // Fine dry-earth grain
+      float earthFine = filteredGrain(p * 2.47 + drift * 1.9);
+      float earthMedium = groundNoise(p * .34 + vec2(37.0, 54.0));
+
+      // Sandstone/ochre base tint for central plains
+      vec3 ochre = mix(dryTransition, rockFace, .32 + macroSoil * .28);
+      ochre = mix(ochre, sandyPlain * .82, smoothstep(.3, .7, earthMedium) * .38);
+      // Muted olive scrubland transition (eastern/south-east)
+      float eastward = smoothstep(-80.0, 220.0, p.x);
+      vec3 scrubTint = mix(ochre, mix(dryTransition, rockFace * .78, .44), eastward * .52);
+      // Fine grain and erosion brightness modulation
+      vec3 soilBase = scrubTint * (.88 + earthFine * .24 + (macroSoil - .5) * .19
+                                   + (erosion - .5) * .11 - stonePatches * .07);
+      // Exposed stone patches: subdued rockFace tone
+      vec3 patchStone = mix(rockFace * .74, dryTransition * .81, macroSoil * .62);
+      patchStone *= .79 + earthFine * .28 + (erosion - .5) * .14;
+      soilBase = mix(soilBase, patchStone, stonePatches * .54);
+      // Dry grass/scrubland ground variation — subtle olive over dry earth
+      float scrubVar = smoothstep(.41, .79, groundNoise(p * .098 + vec2(17.0, 83.0)));
+      vec3 dryScrub = mix(soilBase, mix(dryTransition * .72, leafShade * .58, .31), scrubVar * .34 * eastward);
+
+      // Apply only outside dune/rock regions, with distance-aware fade
+      float soilSpan = max(length(dFdx(p * .061)), length(dFdy(p * .061)));
+      float soilFade = 1.0 - smoothstep(.31, 1.4, soilSpan);
+      diffuseColor.rgb = mix(diffuseColor.rgb, dryScrub, centralSoil * soilFade * .72);
+      // Subtle erosion darkening that doesn't depend on closeness (coarser, always visible)
+      float erosionDark = smoothstep(.55, .82, erosion) * centralSoil * .13;
+      diffuseColor.rgb *= 1.0 - erosionDark;
+
       float livingGround = smoothstep(.071, .57, coverMask.r)
         * (1.0 - smoothstep(.18, .65, length(vSlope)))
         * (1.0 - smoothstep(.06, .74, vDuneRelief)) * (1.0 - vRim);
@@ -162,15 +217,20 @@ export async function createTerrainMaterial(stoneNormal: T.Texture, signal: Abor
       vec3 wrMask = texture2D(waterRoadsMask, groundUv).rgb;
       float wetBank = wrMask.r * (1.0 - vRim);
       diffuseColor.rgb *= mix(1.0, 0.58, wetBank);
+
+      // --- Task 3: roads as pale-earth tracks, not bright painted lines ---
       float roadMask = wrMask.g * (1.0 - vRim)
         * (1.0 - smoothstep(.18, .44, length(vSlope)))
         * (1.0 - smoothstep(.40, 1.8, vDuneRelief));
       float roadShoulder = smoothstep(.10, .28, roadMask);
       float roadCore = smoothstep(.23, .57, roadMask + (groundVar - .5) * .12);
+      // Subdued pale-earth track: mix road tint with the underlying dry soil tone
+      vec3 paleEarthRoad = mix(dryTransition, rockFace, .51);         // warm dry earth
+      paleEarthRoad = mix(paleEarthRoad, roadTint * .68, .35);        // slight cream bleed
+      paleEarthRoad *= .84 + groundVar * .18 + (earthFine - .5) * .11; // grain break-up
       vec3 shoulderTone = mix(dryTransition, rockFace, .42);
-      vec3 earthTrack = mix(roadTint, shoulderTone, .28 + (1.0 - groundVar) * .20);
-      diffuseColor.rgb = mix(diffuseColor.rgb, shoulderTone, roadShoulder * (1.0 - roadCore) * .20);
-      diffuseColor.rgb = mix(diffuseColor.rgb, earthTrack, roadCore * (.34 + groundVar * .12));
+      diffuseColor.rgb = mix(diffuseColor.rgb, shoulderTone, roadShoulder * (1.0 - roadCore) * .16);
+      diffuseColor.rgb = mix(diffuseColor.rgb, paleEarthRoad, roadCore * (.31 + groundVar * .10));
     `).replace('#include <roughnessmap_fragment>', /* glsl */ `
       #include <roughnessmap_fragment>
       float sandRough = texture2D(sandRoughness, sandUv).r;

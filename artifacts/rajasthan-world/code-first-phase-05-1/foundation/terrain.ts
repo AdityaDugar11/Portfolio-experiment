@@ -124,8 +124,11 @@ function roofColors(points: T.BufferAttribute, normals: T.BufferAttribute | T.In
 }
 
 function cutaway(roof: T.BufferAttribute, rim: Uint32Array) {
-  const strata = [0, .11, .32, .57, .79, 1];
-  const bands = ['edgeCrown', 'cutFace', 'rockFace', 'cutStratum', 'rockFace', 'cutStratum'] as const;
+  // Keep the same 6-strata geometry count as the approved baseline (no triangle budget increase).
+  // Geological character comes from improved irregular spacing, color variation, and wall shader.
+  // Irregular proportions: narrow topsoil, wide mid-layer, narrowing toward base.
+  const strata = [0, .09, .27, .51, .74, 1];
+  const bands = ['edgeCrown', 'cutFace', 'rockFace', 'cutStratum', 'cutFace', 'cutStratum'] as const;
   const colors = bands.map(color);
   const size = strata.length;
   const vertices = (rim.length + 1) * size;
@@ -138,33 +141,61 @@ function cutaway(roof: T.BufferAttribute, rim: Uint32Array) {
   const previous = new T.Vector3().fromBufferAttribute(roof, rim[0]);
   const point = new T.Vector3();
   const tint = new T.Color();
-  const shadow = color('cutStratum');
+
+  // Simple value-noise for geological irregularity (pure JS, no texture dependency)
+  const fh = (a: number, b: number) => {
+    const h = Math.sin(a * 127.1 + b * 311.7) * 43758.5453;
+    return h - Math.floor(h);
+  };
+  const vn = (x: number, z: number) => {
+    const ix = Math.floor(x), iz = Math.floor(z);
+    const fx = x - ix, fz = z - iz;
+    const ux = fx * fx * (3 - 2 * fx), uz = fz * fz * (3 - 2 * fz);
+    return fh(ix, iz) * (1 - ux) * (1 - uz) + fh(ix + 1, iz) * ux * (1 - uz)
+      + fh(ix, iz + 1) * (1 - ux) * uz + fh(ix + 1, iz + 1) * ux * uz;
+  };
 
   for (let i = 0; i <= rim.length; i++) {
     point.fromBufferAttribute(roof, rim[i % rim.length]);
     distance += Math.hypot(point.x - previous.x, point.z - previous.z);
     previous.copy(point);
-    const grain = Math.sin(point.x * .51 + point.z * .69) * .22 + Math.sin(point.z * .29) * .13;
+
+    const along = point.x * .48 + point.z * .64;
+    // Three-frequency undulation per column — each stratum boundary gets its own phase
+    const coarse = vn(along * .039, point.z * .027) * 2.6 - 1.3;
+    const fold   = vn(along * .11  + 7.3, point.z * .091 + 3.1) * 1.4 - 0.7;
+    // Vertical grain for brightness variation (restrained weathering, not bold cracks)
+    const grain  = Math.sin(along * .54 + point.z * .37) * .19
+      + Math.sin(along * .23 + point.z * .71) * .11;
+
     for (let j = 0; j < size; j++) {
       const v = i * size + j;
       const t = strata[j];
-      const waviness = Math.sin(point.x * .12 + point.z * .085 + j * .9) * 1.45 + grain * 4;
-      const y = T.MathUtils.lerp(point.y, baseHeight, t) + Math.sin(t * Math.PI) * waviness;
+      // Each boundary undulates with its own phase for natural irregular look
+      const layerPhase = j * 1.37;
+      const waviness = Math.sin(along * .12 + point.z * .085 + layerPhase) * 1.3
+        + coarse * (.17 + t * .13) + fold * (.11 + t * .08);
+      // Topsoil stays close to the surface ridge; deeper layers float more freely
+      const amplitude = t < .10 ? waviness * 0.35 : waviness;
+      const y = T.MathUtils.lerp(point.y, baseHeight, t) + amplitude;
       positions[v * 3] = point.x;
       positions[v * 3 + 1] = y;
       positions[v * 3 + 2] = point.z;
-      uv[v * 2] = distance * .19;
-      uv[v * 2 + 1] = (y - baseHeight) * .11;
-      tint.copy(colors[j]).lerp(shadow, Math.abs(grain) * .72).multiplyScalar(.90 + grain * .34);
+      uv[v * 2] = distance * .18;
+      uv[v * 2 + 1] = (y - baseHeight) * .10;
+
+      // Vertex color: layer base + noise-driven brightness variation (avoids uniform banding)
+      const depthDarken = t * .19;
+      const grainLight  = grain * .21;
+      const weathering  = Math.abs(grain) * .10;
+      tint.copy(colors[j])
+        .multiplyScalar(Math.max(0.62, .89 - depthDarken + grainLight - weathering));
       tint.toArray(tints, v * 3);
+
       if (i < rim.length && j < size - 1) {
         const next = v + size;
-        indices[at++] = v;
-        indices[at++] = v + 1;
-        indices[at++] = next;
-        indices[at++] = v + 1;
-        indices[at++] = next + 1;
-        indices[at++] = next;
+        indices[at++] = v; indices[at++] = v + 1; indices[at++] = next;
+        indices[at++] = v + 1; indices[at++] = next + 1; indices[at++] = next;
       }
     }
   }
