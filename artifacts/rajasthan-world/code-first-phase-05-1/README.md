@@ -1,4 +1,41 @@
-# Rajasthan World · Phase 05.1A
+# Rajasthan World · Phase 05.1B
+
+[Live overview](http://127.0.0.1:4073/) · [Western elevated](http://127.0.0.1:4073/?view=desert) · [Dunes close-up](http://127.0.0.1:4073/?view=dunes) · [Progress and measurements](PROGRESS.md)
+
+The western Thar uses 70 authored and seeded dune forms across three locally refined terrain tiles. Each crescent has a broad windward slope, a steeper slip face and varying horns. The added height tapers to the approved state rim and around each chapter anchor. The original 4 × 4 tile layout, overview pose, and foundation assets are retained. [Refinement cache metadata](foundation/data/desert-cache.json)
+
+A shared Three.js material blends the 19 sampled reference colors with 1K sand normals and roughness and sandy gravel color and normals. Wind ripples are a separate shader detail with pixel-scale filtering. The cutaway and directional lighting still use the approved setup. [Reference palette](palette.json) · [Sand 03 by Charlotte Baglioni](https://polyhaven.com/a/sand_03) · [Sandy Gravel 02 by Dario Barresi](https://polyhaven.com/a/sandy_gravel_02)
+
+| Browser capture | Camera key |
+| --- | --- |
+| [Complete Rajasthan](foundation/review/05-1b/01-overview.png) | **1** or **Home** |
+| [Elevated western desert](foundation/review/05-1b/02-western-elevated.png) | **3** |
+| [Close oblique dune view](foundation/review/05-1b/03-dunes-oblique.png) | **4** |
+
+Click the canvas to focus it for camera shortcuts. **2** retains the original elevated map camera. Drag to orbit, right-drag or use arrow keys to pan, and use the wheel or pinch to zoom.
+
+Run from the repository root. The existing Fedora resource guard applies the same limits to all commands. The preview stays running while the one browser verifier takes the three views in sequence.
+
+```bash
+phase=artifacts/rajasthan-world/code-first-phase-05-1
+python3 "$phase/resource-guard.py" preview
+```
+
+Run the following commands from a second terminal with the same `phase` variable. The browser uses hardware WebGL with the desktop's Wayland display. The cached dune data is included and preparation skips generation when its inputs match.
+
+```bash
+python3 "$phase/resource-guard.py" prepare --desert
+NODE_OPTIONS=--max-old-space-size=2048 node_modules/.bin/tsc -p "$phase/foundation/tsconfig.json"
+python3 "$phase/resource-guard.py" build
+WAYLAND_DISPLAY=wayland-0 python3 "$phase/resource-guard.py" verify
+python3 "$phase/resource-guard.py" stop
+```
+
+The crescent placement and height are authored for a stylized atlas. The reference has more fine-scale variation in dune spacing, wind patterns and exposed sand than the close view captures. Phase 05.1C awaits visual approval.
+
+---
+
+# Approved Phase 05.1A foundation
 
 [Open the guarded HTTP preview](http://127.0.0.1:4073/) · [Elevated angle](http://127.0.0.1:4073/?view=elevated) · [Progress and verification](PROGRESS.md)
 

@@ -1,6 +1,7 @@
 import * as T from 'three';
 import palette from '../palette.json';
 import terrainUrl from './data/terrain.bin?url';
+import desertUrl from './data/desert.bin?url';
 import normalUrl from '../../code-first-phase-04-1/stone/nor_gl.jpg?url';
 
 export const baseHeight = -18;
@@ -23,32 +24,61 @@ export async function loadTerrain(signal: AbortSignal) {
       buffer.byteLength !== 4 * (5 + tileCount + 3 * vertices + indices + rimCount)) throw invalid();
   const counts = new Uint32Array(buffer, 20, tileCount);
   const offset = 20 + counts.byteLength;
-  const positions = new T.BufferAttribute(new Float32Array(buffer, offset, 3 * vertices), 3);
-  const faces = new Uint32Array(buffer, offset + positions.array.byteLength, indices);
-  const rim = new Uint32Array(buffer, offset + positions.array.byteLength + faces.byteLength, rimCount);
+  const basePositions = new T.BufferAttribute(new Float32Array(buffer, offset, 3 * vertices), 3);
+  const faces = new Uint32Array(buffer, offset + basePositions.array.byteLength, indices);
+  const rim = new Uint32Array(buffer, offset + basePositions.array.byteLength + faces.byteLength, rimCount);
   if (counts.some((count) => count % 3 !== 0) || counts.reduce((sum, count) => sum + count, 0) !== indices ||
       faces.some((index) => index >= vertices) || rim.some((index) => index >= vertices) ||
-      positions.array.some((value) => !Number.isFinite(value))) throw invalid();
+      basePositions.array.some((value) => !Number.isFinite(value))) throw invalid();
+
+  const duneBuffer = await (await fetchAsset(desertUrl, 'Western desert cache', signal)).arrayBuffer();
+  const duneHeader = new DataView(duneBuffer);
+  const invalidDesert = () => new Error('The western desert cache is invalid. Run the guarded prepare --desert command.');
+  if (duneBuffer.byteLength < 20 || duneHeader.getUint32(0) !== 0x524a4431) throw invalidDesert();
+  const [baseCount, refinedCount, refinedIndices, refinedTiles] = new Uint32Array(duneBuffer, 4, 4);
+  if (baseCount !== vertices || refinedCount < baseCount || refinedCount > 180000 ||
+      refinedIndices < indices || refinedIndices % 3 || refinedIndices > 260000 * 3 || refinedTiles !== tileCount ||
+      duneBuffer.byteLength !== 4 * (5 + tileCount + 4 * refinedCount + refinedIndices)) throw invalidDesert();
+  const tileCounts = new Uint32Array(duneBuffer, 20, tileCount);
+  const xyz = new Float32Array(duneBuffer, offset, 3 * refinedCount);
+  const dune = new Float32Array(duneBuffer, offset + xyz.byteLength, refinedCount);
+  const refinedFaces = new Uint32Array(duneBuffer, offset + xyz.byteLength + dune.byteLength, refinedIndices);
+  if (tileCounts.some((count) => count % 3 !== 0) || tileCounts.reduce((sum, count) => sum + count, 0) !== refinedIndices ||
+      refinedFaces.some((index) => index >= refinedCount) || xyz.some((value) => !Number.isFinite(value)) ||
+      dune.some((value) => !Number.isFinite(value) || value < 0)) throw invalidDesert();
+  const positions = new T.BufferAttribute(xyz, 3);
+  const edge = new Uint8Array(refinedCount);
+  for (const index of rim) {
+    if (dune[index] || positions.getX(index) !== basePositions.getX(index) ||
+        positions.getY(index) !== basePositions.getY(index) || positions.getZ(index) !== basePositions.getZ(index)) {
+      throw invalidDesert();
+    }
+    edge[index] = 1;
+  }
 
   const roof = new T.BufferGeometry();
   roof.setAttribute('position', positions);
-  roof.setIndex(new T.BufferAttribute(faces, 1));
+  roof.setIndex(new T.BufferAttribute(refinedFaces, 1));
   roof.computeVertexNormals();
   const normals = roof.getAttribute('normal');
-  const colors = roofColors(positions, normals, rim);
+  const colors = roofColors(positions, normals, edge);
+  const duneAmount = new T.BufferAttribute(dune, 1);
+  const rimAmount = new T.BufferAttribute(edge, 1);
 
   // Base tiles share positions and normals across their seams. A future detail tile
   // can own a denser interior while matching the existing base perimeter samples.
   const point = new T.Vector3();
   let first = 0;
-  const tiles = Array.from(counts, (count, id) => {
+  const tiles = Array.from(tileCounts, (count, id) => {
     if (!count) return null;
     const tile = new T.BufferGeometry();
     tile.name = `Rajasthan base tile ${id % 4},${Math.floor(id / 4)}`;
     tile.setAttribute('position', positions);
     tile.setAttribute('normal', normals);
     tile.setAttribute('color', colors);
-    const tileIndices = faces.subarray(first, first + count);
+    tile.setAttribute('duneAmount', duneAmount);
+    tile.setAttribute('rimAmount', rimAmount);
+    const tileIndices = refinedFaces.subarray(first, first + count);
     tile.setIndex(new T.BufferAttribute(tileIndices, 1));
     first += count;
     const bounds = new T.Box3();
@@ -58,11 +88,11 @@ export async function loadTerrain(signal: AbortSignal) {
     return tile;
   }).filter((tile) => tile !== null);
   roof.dispose();
-  return { tiles, positions, rim, wall: cutaway(positions, rim), roofTriangles: indices / 3 };
+  return { tiles, positions: basePositions, rim, wall: cutaway(basePositions, rim), roofTriangles: refinedIndices / 3 };
 }
 
 function roofColors(points: T.BufferAttribute, normals: T.BufferAttribute | T.InterleavedBufferAttribute,
-  rim: Uint32Array) {
+  edge: Uint8Array) {
   const colors = new Float32Array(points.count * 3);
   const sand = color('sandyPlain');
   const gold = color('duneLee');
@@ -70,8 +100,6 @@ function roofColors(points: T.BufferAttribute, normals: T.BufferAttribute | T.In
   const olive = color('leafMidtone').lerp(clay, .21);
   const stone = color('rockFace').lerp(color('rockShade'), .26);
   const crown = color('edgeCrown');
-  const edge = new Uint8Array(points.count);
-  for (const index of rim) edge[index] = 1;
   const tint = new T.Color();
   const eastColor = new T.Color();
   for (let i = 0; i < points.count; i++) {
@@ -144,22 +172,25 @@ function cutaway(roof: T.BufferAttribute, rim: Uint32Array) {
   return wall;
 }
 
-export async function loadCutawayNormal(signal: AbortSignal) {
-  const blob = await (await fetchAsset(normalUrl, 'Cutaway normal texture', signal)).blob();
+export async function loadTerrainTexture(url: string, label: string, signal: AbortSignal, srgb = false) {
+  const blob = await (await fetchAsset(url, label, signal)).blob();
   let bitmap: ImageBitmap;
   try {
     bitmap = await createImageBitmap(blob, { imageOrientation: 'flipY', colorSpaceConversion: 'none' });
   } catch {
-    throw new Error('The cutaway normal texture could not be decoded. Restore the original 1K normal map and reload.');
+    throw new Error(`The ${label.toLowerCase()} could not be decoded. Restore the original 1K texture and reload.`);
   }
   if (signal.aborted) {
     bitmap.close();
     signal.throwIfAborted();
   }
   const texture = new T.Texture(bitmap);
+  if (srgb) texture.colorSpace = T.SRGBColorSpace;
   texture.wrapS = texture.wrapT = T.RepeatWrapping;
   texture.needsUpdate = true;
   texture.onUpdate = () => bitmap.close();
   texture.addEventListener('dispose', () => bitmap.close());
   return texture;
 }
+
+export const loadCutawayNormal = (signal: AbortSignal) => loadTerrainTexture(normalUrl, 'Cutaway normal texture', signal);

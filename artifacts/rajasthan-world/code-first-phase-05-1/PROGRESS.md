@@ -1,3 +1,51 @@
+# Phase 05.1B progress
+
+- Phase 05.1A was visually approved. Local and remote `main` match `c5ccd02`. The foundation viewer stays on the existing guarded port 4073.
+- Preflight found 8.2 GiB available RAM, 1.4 GiB active system swap, and 2,030 / 8,151 MiB NVIDIA VRAM in use. One guarded Vite preview is running. No project Playwright verifier was active.
+- Inspected the earlier procedural dunes, Sand 03 and Sandy Gravel 02 assets, and the supplied reference. The western edge will carry broken clusters of sweeping dune crests, with lower satellite forms and open plains between them.
+- Next action is to cache selective conforming western subdivisions and preserve the approved boundary and anchor surfaces. Browser material and review camera work follows.
+
+## Western geometry and material checkpoint
+
+- Guarded preparation generated `foundation/data/desert.bin` and `desert-cache.json` from the approved payload. The 57 deterministic dune forms refine three of the 14 occupied tiles. The roof has 202,169 triangles, with identical outer boundary vertices and edges and all ten anchor landing heights verified.
+- Preparation recorded 8,307 / 8,241 / 8,284 MiB available RAM before / minimum / after and 2,009 / 2,026 / 2,026 MiB NVIDIA VRAM before / peak / after. The project scope peaked at 77.1 MiB.
+- Added western material blending using the existing palette and four existing 1K sand and gravel maps, plus pixel-filtered wind ripples. The approved cameras, brown backdrop, shadow budget and rendering cap are retained. Added western elevated and dune close-up inspection cameras.
+- TypeScript and verifier syntax checks passed. The supplied image matches all 19 existing sRGB swatch samples. Next action is a guarded build and single-instance hardware WebGL review at the three camera positions.
+
+## Visual refinement checkpoint
+
+- The first hardware run passed the browser checks and showed the dune relief in the original overview. Inspection found that the close-up ripples read too evenly, and the elevated framing cropped part of the western belt. Added softer, finer ripples with varying strength, adjusted the two western cameras, and added lower crescents to connect the inner edge of the dune belt.
+- The refined cache contains 70 forms, three refined tiles, and 218,925 roof triangles. Boundary and anchor assertions passed again. This guard run recorded 8,232 / 8,090 / 8,212 MiB available RAM and 2,154 / 2,154 / 2,122 MiB NVIDIA VRAM. The scope peaked at 75.1 MiB. Next action is cache replay, build, and final browser capture and inspection.
+
+## Phase 05.1B review handoff
+
+The guarded HTTP viewer remains live on port 4073. The final three 1280 × 720, DPR 1 captures come from successive cameras in one WebGL 2 scene on the NVIDIA RTX 5060. The approved overview camera position and target matched numerically. All three PNGs were opened and inspected. [Live preview](http://127.0.0.1:4073/) · [Overview](foundation/review/05-1b/01-overview.png) · [Elevated west](foundation/review/05-1b/02-western-elevated.png) · [Close oblique](foundation/review/05-1b/03-dunes-oblique.png)
+
+| View | Draw calls | Submitted triangles | Resident textures |
+| --- | ---: | ---: | ---: |
+| Overview | 17 | 266,699 | 6 |
+| Elevated west | 8 | 226,221 | 6 |
+| Close oblique | 5 | 206,795 | 6 |
+
+| Final guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Desert cache generation | 8,232 / 8,090 / 8,212 | 2,154 / 2,154 / 2,122 | 75.1 MiB |
+| Build | 8,199 / 7,962 / 8,139 | 2,121 / 2,131 / 2,132 | 211.9 MiB |
+| Chrome verification | 8,137 / 7,582 / 8,172 | 2,132 / 2,391 / 2,064 | 524.3 MiB |
+
+The browser scope exited after validation. The final idle check with only the guarded Vite scope active measured 8,136 MiB available RAM and 1,993 MiB NVIDIA VRAM. The guard and its limits are unchanged.
+
+- `prepare --desert` generated the new cache. A repeat command confirmed the cache was current and skipped regeneration. The mesh check proved that every single-use roof edge is an original boundary edge, and all ten sampled anchor heights matched the approved mesh.
+- TypeScript, Vite production build and `git diff --check` passed. The Vite build emitted its size warning for the 505 kB minified Three.js preview chunk, which compresses to approximately 129 kB.
+- Guarded browser verification passed desktop orbit, pan, zoom and reset, refresh, mobile touch emulation, direct links for both western cameras, and loading and WebGL recovery. The healthy path reported zero unexpected runtime or network errors.
+- Changed `prepare-foundation.py` to add the desert preparation mode and added `prepare_desert.py`. The generated files are `foundation/data/desert.bin` and `desert-cache.json`. Connected the cache and new material through `foundation/terrain.ts`, `desert-material.ts`, `preview.ts`, `index.html`, and `vite.config.mts`. Updated `verify-foundation.mjs`, the two phase documents, and the three new captures.
+- Preserved the approved state boundary, backdrop, ten chapter anchors, tile layout and overview camera. The Phase 05.1A cache and captures, resource guard, Page 01 and earlier experiments retain their original files.
+- Compared with the reference, the preview now reads as gold crests and ochre slip faces across a western dune belt, with sand ripples visible close to the surface. Dune relief and placement are authored at atlas scale. The reference has more irregular crest spacing, denser interconnections and richer fine-scale sand variation. The inland transition is smoother in the preview.
+
+The next checkpoint is **05.1C — Aravalli mountains and exposed rock**, pending approval. [Launch, stop and verification commands](README.md)
+
+---
+
 # Phase 05.1A progress
 
 ## Resume point

@@ -169,4 +169,10 @@ def main(force):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--force', action='store_true')
-    main(parser.parse_args().force)
+    parser.add_argument('--desert', action='store_true', help='Refine only the approved western desert cache')
+    args = parser.parse_args()
+    if args.desert:
+        from prepare_desert import generate
+        generate(OUT, atomic_write, args.force)
+    else:
+        main(args.force)

@@ -1,5 +1,6 @@
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { createTerrainMaterial } from './desert-material';
 import { baseHeight, loadCutawayNormal, loadTerrain, swatch } from './terrain';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#terrain')!;
@@ -10,7 +11,13 @@ const settings = {
   overview: { direction: [.30, .87, 1], width: .91, height: .91 },
   elevated: { direction: [.52, 1.83, .83], width: .88, height: .90 },
 } as const;
-type View = keyof typeof settings;
+const westernViews = {
+  desert: { target: [-335, 7, 12], offset: [78, 304, 240] },
+  dunes: { target: [-402, 8, -46], offset: [65, 53, 61] },
+} as const;
+const keys = { '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes' } as const;
+type MapView = keyof typeof settings;
+type View = MapView | keyof typeof westernViews;
 
 function showError(text: string) {
   document.body.dataset.state = 'error';
@@ -21,7 +28,7 @@ function showError(text: string) {
 }
 
 function fitMap(camera: T.PerspectiveCamera, target: T.Vector3,
-  data: Awaited<ReturnType<typeof loadTerrain>>, view: View) {
+  data: Awaited<ReturnType<typeof loadTerrain>>, view: MapView) {
   const { direction, width, height } = settings[view];
   const axis = new T.Vector3(...direction).normalize();
   const right = new T.Vector3(0, 1, 0).cross(axis).normalize();
@@ -132,7 +139,7 @@ async function start() {
       resources.add(material);
       return mesh;
     };
-    const top = new T.MeshStandardMaterial({ vertexColors: true, roughness: .97 });
+    const top = await createTerrainMaterial(signal, resources);
     const wall = new T.MeshStandardMaterial({
       vertexColors: true, roughness: .88, normalMap: normal, normalScale: new T.Vector2(.46, .46),
     });
@@ -166,7 +173,9 @@ async function start() {
     controls.maxDistance = 4800;
     controls.maxPolarAngle = Math.PI * .479;
     controls.listenToKeyEvents(canvas);
-    let view: View = new URL(location.href).searchParams.get('view') === 'elevated' ? 'elevated' : 'overview';
+    const requested = new URL(location.href).searchParams.get('view');
+    let view: View = requested === 'desert' || requested === 'dunes' || requested === 'elevated'
+      ? requested : 'overview';
     let atPreset = true;
     let frames = 0;
 
@@ -191,7 +200,14 @@ async function start() {
       });
     };
     const resetView = () => {
-      fitMap(camera, controls.target, data, view);
+      if (view === 'desert' || view === 'dunes') {
+        const preset = westernViews[view];
+        controls.target.fromArray(preset.target);
+        camera.position.fromArray(preset.offset)
+          .multiplyScalar(Math.max(1, 1.35 / camera.aspect)).add(controls.target);
+      } else {
+        fitMap(camera, controls.target, data, view);
+      }
       controls.update();
       atPreset = true;
       canvas.dataset.view = view;
@@ -209,8 +225,9 @@ async function start() {
     cancelAnimationFrame(raf);
     raf = 0;
     draw();
+    const expectedTriangles = view === 'desert' || view === 'dunes' ? 1000 : data.roofTriangles;
     if (context.isContextLost() || context.getError() !== context.NO_ERROR
-        || gpu.info.render.triangles <= data.roofTriangles) {
+        || gpu.info.render.triangles <= expectedTriangles) {
       throw new Error('WebGL did not produce the first terrain frame. Reload the preview.');
     }
     canvas.dataset.webgl = String(context.getParameter(context.VERSION));
@@ -222,9 +239,9 @@ async function start() {
       schedule();
     });
     canvas.addEventListener('keydown', (event) => {
-      if (event.key !== '1' && event.key !== '2' && event.key !== 'Home') return;
+      if (!Object.hasOwn(keys, event.key)) return;
       event.preventDefault();
-      view = event.key === '2' ? 'elevated' : 'overview';
+      view = keys[event.key as keyof typeof keys];
       resetView();
       schedule();
     }, { signal });

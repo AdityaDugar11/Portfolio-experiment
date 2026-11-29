@@ -1,0 +1,17 @@
+{
+  "source_sha256": "9bdab8666a1f85e1bb0fa90723966965950b50680f259770197c62ccb83e7881",
+  "base_vertices": 37228,
+  "vertices": 111852,
+  "base_triangles": 69677,
+  "roof_triangles": 218925,
+  "rim_vertices": 4777,
+  "unrefined_tile_count": 13,
+  "refined_tiles": [
+    0,
+    4,
+    8
+  ],
+  "dune_forms": 70,
+  "displaced_vertices": 70214,
+  "peak_dune_relief_atlas_units": 8.689
+}

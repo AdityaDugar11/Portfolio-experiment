@@ -13,7 +13,8 @@ export default defineConfig({
     host: '127.0.0.1',
     port: 4073,
     strictPort: true,
-    fs: { allow: [local('../'), local('../../code-first-phase-04-1/stone/'), local('../../../../node_modules/')] },
+    fs: { allow: [local('../'), local('../../code-first-phase-04-1/stone/'),
+      local('../../code-first-phase-04-1/sand/'), local('../../code-first-phase-04-1/landscape/'), local('../../../../node_modules/')] },
     watch: { ignored: ['**/review/**'] },
   },
 });

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { rename, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, rename, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
@@ -44,8 +45,9 @@ async function ready(page) {
   const stats = await page.locator('#terrain').evaluate((canvas) => ({ ...canvas.dataset, w: canvas.width, h: canvas.height }));
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.ok(Number(stats.calls) >= 13);
-  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) < 150000);
-  assert.ok(Number(stats.textures) >= 1 && Number(stats.textures) <= 3);
+  assert.ok(Number(stats.triangles) > Number(stats.roofTriangles) && Number(stats.triangles) < 310000);
+  assert.ok(Number(stats.roofTriangles) > 69677 && Number(stats.roofTriangles) <= 260000);
+  assert.equal(Number(stats.textures), 6);
   assert.ok(stats.w <= 1280 && stats.h <= 720);
   return stats;
 }
@@ -97,10 +99,15 @@ try {
   const first = await ready(page);
   console.log('First WebGL frame ' + JSON.stringify(first));
   assert.deepEqual([first.w, first.h], [1280, 720]);
+  const approved = [247.38506713626293, 521.1309079176451, 709.966782288477,
+    46.36180778528986, -61.836544200176704, 39.88925111856676];
+  assert.ok(first.camera.split(',').every((number, i) => Math.abs(Number(number) - approved[i]) < 1e-8),
+    'The overview uses the approved 05.1A camera pose');
 
   const canvas = page.locator('#terrain');
   const assets = await page.evaluate(() => performance.getEntriesByType('resource').map((item) => item.name));
-  for (const file of ['/data/terrain.bin', '/stone/nor_gl.jpg']) {
+  for (const file of ['/data/terrain.bin', '/data/desert.bin', '/stone/nor_gl.jpg', '/sand/nor_gl.jpg',
+    '/sand/Rough.jpg', '/landscape/gravel-Diffuse.jpg', '/landscape/gravel-nor_gl.jpg']) {
     assert.ok(assets.some((asset) => new URL(asset).pathname.endsWith(file)), 'Missing request for ' + file);
   }
   await page.reload();
@@ -136,7 +143,9 @@ try {
   assert.match(await page.locator('#status').innerText(), /graphics context was lost/);
   for (const [pattern, message] of [
     ['**/data/terrain.bin', /Terrain data returned HTTP 503/],
+    ['**/data/desert.bin', /Western desert cache returned HTTP 503/],
     ['**/stone/nor_gl.jpg', /Cutaway normal texture returned HTTP 503/],
+    ['**/sand/nor_gl.jpg', /Sand normal texture returned HTTP 503/],
   ]) {
     await page.route(pattern, (route) => route.fulfill({ status: 503, body: 'Verification failure' }));
     await page.reload({ waitUntil: 'domcontentloaded' });
@@ -169,29 +178,45 @@ try {
     await page.unroute('**/data/terrain.bin');
   }
   assert.deepEqual(errors.filter((error) => !error.includes('Failed to load resource')), []);
-  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503']);
+  assert.deepEqual(assetErrors.map((error) => error.substring(0, 3)), ['503', '503', '503', '503']);
   console.log('Passed WebGL unavailable, context loss, missing terrain, missing/corrupt texture, and startup timeout.');
 
   await page.reload();
   await ready(page);
+  const review = new URL('./foundation/review/05-1b/', import.meta.url);
+  await mkdir(review, { recursive: true });
   const shots = [];
-  for (const [view, file] of [['overview', '01-overview.png'], ['elevated', '02-elevated.png']]) {
-    if (view === 'elevated') {
+  for (const [view, key, file] of [
+    ['overview', '1', '01-overview.png'],
+    ['desert', '3', '02-western-elevated.png'],
+    ['dunes', '4', '03-dunes-oblique.png'],
+  ]) {
+    if (view !== 'overview') {
       await canvas.focus();
-      await cameraAfter(page, () => page.keyboard.press('2'));
+      await cameraAfter(page, () => page.keyboard.press(key));
       await canvas.evaluate((element) => element.blur());
     }
     assert.equal(await canvas.getAttribute('data-view'), view);
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 70000, 'Expected visible rendered terrain');
-    const path = fileURLToPath(new URL('./foundation/review/' + file, import.meta.url));
+    const path = fileURLToPath(new URL(file, review));
     await writeFile(path + '.tmp', png);
     await rename(path + '.tmp', path);
-    shots.push(png);
-    console.log('Captured ' + file);
+    shots.push(createHash('sha256').update(png).digest('hex'));
+    const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
+    assert.ok(Number(stats.triangles) > 1000 && Number(stats.calls) >= 3);
+    console.log('Captured ' + file + ' ' + JSON.stringify(stats));
   }
-  assert.notDeepEqual(...shots);
+  assert.equal(new Set(shots).size, 3);
+  const beforeDirect = [errors.length, assetErrors.length];
+  for (const view of ['desert', 'dunes']) {
+    await page.goto(url + '?view=' + view);
+    await state(page, 'ready');
+    assert.equal(await canvas.getAttribute('data-view'), view);
+    assert.ok(Number(await canvas.getAttribute('data-triangles')) > 1000);
+  }
+  assert.deepEqual([errors.length, assetErrors.length], beforeDirect);
   await page.context().close();
 } finally {
   await browser.close();
