@@ -221,6 +221,12 @@ try {
     ['05-1f-2/03-aravalli-woodland.png', 'd5dc9e796fa6deacf5d3e204ec9ae18bd4e380f7a34a0a20cdaa59ec194f39fa'],
     ['05-1f-2/04-grove-oblique.png', '4c02daca22be43186e2f14f1bdb0803543a53e211bc2571c2fe5e4f02c9efa5e'],
     ['05-1f-2/05-midground-transition.png', '8af7dfc5f2f008c86c720b19f3bc59b804e3145f6171c08bd5b4c1bd985580e8'],
+    ['05-1f-3/01-overview.png', 'cd7ef9d5a83925e14fa7d8ac64f052474a762c2419e20483816b7ee0fc3d3529'],
+    ['05-1f-3/02-western-desert.png', 'b40625d80d5522f4949f5e05621db49e3688501341470281e9b235d302b05c95'],
+    ['05-1f-3/03-aravalli-woodland.png', 'f5d44dbd51957486b47b98170de21131fdc79c474268f34839a471830028d814'],
+    ['05-1f-3/04-grove-oblique.png', '7860d676f1b03e6d8452f48f394ed509034ff31860ff10f861ad927ac9dc87dd'],
+    ['05-1f-3/05-lake-shoreline.png', '360a33122bae277dfec33830e2a5b9161284658bf791939fc610b266f38b446e'],
+    ['05-1f-3/06-cutaway-wall.png', '5bc9bd91cebb38a7ef82d7343407cb6449a24e3d74300991ba469342c5f64b74'],
   ];
   for (const [relPath, expectedHash] of historical) {
     const absPath = fileURLToPath(new URL('./foundation/review/' + relPath, import.meta.url));
@@ -229,40 +235,16 @@ try {
   }
   console.log(`Verified ${historical.length} historical review captures by SHA-256 hash.`);
 
-  const review3 = new URL('./foundation/review/05-1f-3/', import.meta.url);
-  await mkdir(review3, { recursive: true });
+  const review4 = new URL('./foundation/review/05-1f-4/', import.meta.url);
+  await mkdir(review4, { recursive: true });
 
-  if (process.env.LIGHT_COMPARE === '1') {
-    for (const [preset, file] of [
-      ['daylight', 'compare-A-daylight.png'],
-      ['afternoon', 'compare-B-afternoon.png'],
-      ['studio', 'compare-C-studio.png'],
-    ]) {
-      await page.goto(url + '?light=' + preset);
-      await ready(page);
-      const stats = await canvas.evaluate((el) => ({ ...el.dataset }));
-      assert.ok(+stats.calls <= 35 && +stats.triangles > 1000 && +stats.triangles <= 500000);
-      assert.equal(+stats.textures, 11);
-      const png = await page.screenshot({ scale: 'css' });
-      assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
-      const out = fileURLToPath(new URL(file, review3));
-      await writeFile(out + '.tmp', png);
-      await rename(out + '.tmp', out);
-      console.log(`Captured lighting comparison ${file} ` + JSON.stringify(stats));
-    }
-    await page.goto(url);
-    await ready(page);
-  }
-
-  // --- 05-1f-3 captures: six cinematic lighting & environmental polish views ---
-  const shots3 = [];
+  // --- 05-1f-4 captures: four final environment correction & baseline freeze views ---
+  const shots4 = [];
   for (const [view, key, file, pose] of [
-    ['overview', '1', '01-overview.png',         approved],
-    ['dunes',    '4', '02-western-desert.png',   [-337, 61, 15, -402, 8, -46]],
-    ['aravalli', '5', '03-aravalli-woodland.png',[99, 469, 355, 25, 13, 45]],
-    ['grove',    '8', '04-grove-oblique.png',    [-104, 39, 201, -62, 13, 162]],
-    ['lake',     '9', '05-lake-shoreline.png',   [192, 34, 226, 156, 8, 188]],
-    ['ridges',   '6', '06-cutaway-wall.png',     [-136, 71, 217, -57, 19, 165]],
+    ['overview', '1', '01-overview.png',       approved],
+    ['lake',     '9', '02-lake-shoreline.png', [192, 34, 226, 156, 8, 188]],
+    ['cutaway',  'c', '03-cutaway-wall.png',   [204, 26, 277, 148, -2, 205]],
+    ['dunes',    '4', '04-western-desert.png', [-337, 61, 15, -402, 8, -46]],
   ]) {
     if (view !== 'overview') {
       await canvas.focus();
@@ -278,14 +260,14 @@ try {
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 70000, 'Expected visible rendered terrain');
-    const path3 = fileURLToPath(new URL(file, review3));
-    await writeFile(path3 + '.tmp', png);
-    await rename(path3 + '.tmp', path3);
-    shots3.push(createHash('sha256').update(png).digest('hex'));
-    console.log('Captured 05-1f-3/' + file + ' ' + JSON.stringify(stats));
+    const path4 = fileURLToPath(new URL(file, review4));
+    await writeFile(path4 + '.tmp', png);
+    await rename(path4 + '.tmp', path4);
+    shots4.push(createHash('sha256').update(png).digest('hex'));
+    console.log('Captured 05-1f-4/' + file + ' ' + JSON.stringify(stats));
   }
-  assert.equal(new Set(shots3).size, 6, 'Expected six distinct 05-1f-3 captures');
-  console.log('All six 05-1f-3 lighting & environmental polish captures saved.');
+  assert.equal(new Set(shots4).size, 4, 'Expected four distinct 05-1f-4 captures');
+  console.log('All four 05-1f-4 baseline freeze captures saved.');
 
   const beforeDirect = [errors.length, assetErrors.length];
   // Reset to foothills for the close-range movement test (this is the key '-' target view)

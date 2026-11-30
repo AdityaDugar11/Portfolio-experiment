@@ -1,3 +1,41 @@
+# Phase 05.1F.4 progress
+
+## Changes
+
+- **Task 1 — Water surface shader & normal continuity (`foundation/water-roads.ts`):** Replaced `dFdx(vWaterXZ)` / `dFdy(vWaterXZ)` screen-space derivative fading with continuous view-distance fading (`length(vViewPosition)`), and transformed ripple gradient perturbations consistently into view space via vertex-passed tangent basis vectors (`vWaterUp`, `vWaterTanX`, `vWaterTanZ`). Preserved all water geometry (`water.bin`), turquoise-teal colors, shoreline shapes, depth variation, and ripples without adding render passes, targets, or textures.
+- **Task 2 — Localized geological cutaway recovery (`foundation/preview.ts`):** Adjusted `wall` material detail contrast (`detail` base `0.85 -> 0.92`, bedding `0.22 -> 0.26`, clamp `0.72..1.26`) and added a localized warm earth indirect-diffuse bounce (`reflectedLight.indirectDiffuse += diffuseColor.rgb * vec3(0.14, 0.105, 0.08)`) in `#include <lights_fragment_end>`. Added a dedicated `cutaway` inspection camera preset (`key 'c'`, `target: [148, -2, 205]`, `offset: [56, 28, 72]`) without altering any approved cameras or global lighting.
+- **Task 3 — GLSL `smoothstep` undefined behavior fix (`foundation/preview.ts`):** Replaced `smoothstep(950.0, 220.0, r)` with `1.0 - smoothstep(220.0, 950.0, r)` in the floor gradient shader, preserving the exact intended studio backdrop gradient.
+- **Task 4 — Historical baseline protection (`verify-foundation.mjs`):** Extended SHA-256 hash verification to all 20 historical captures (`4 × 05-1e-1`, `5 × 05-1f-1`, `5 × 05-1f-2`, `6 × 05-1f-3`). Updated the verifier to capture exclusively the four Phase 05.1F.4 views under `foundation/review/05-1f-4/`.
+- **Preserved:** Page 01, Rajasthan geographic boundary, western dune geometry and materials, Aravalli geometry, all 3,010 vegetation placements and plant geometry, roads, ten chapter anchors, approved overview camera, studio lighting preset, and `resource-guard.py` thresholds.
+
+## Phase 05.1F.4 review handoff & proposed frozen environment baseline
+
+All four 1280 × 720, DPR 1 views captured sequentially in one Chrome WebGL 2 session on NVIDIA GeForce RTX 5060 Laptop GPU under `foundation/review/05-1f-4/`.
+
+| Browser capture | View (`key`) | Draw calls | Submitted triangles | Resident textures | Detailed trees |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [Complete Rajasthan overview](foundation/review/05-1f-4/01-overview.png) | `overview` (`1`) | 32 | 489,742 | 11 | 0 |
+| [Lake shoreline close-up](foundation/review/05-1f-4/02-lake-shoreline.png) | `lake` (`9`) | 32 | 461,893 | 11 | 12 |
+| [Geological cutaway close-up](foundation/review/05-1f-4/03-cutaway-wall.png) | `cutaway` (`c`) | 33 | 488,755 | 11 | 13 |
+| [Western desert regression](foundation/review/05-1f-4/04-western-desert.png) | `dunes` (`4`) | 8 | 218,907 | 11 | 2 |
+
+| Guarded operation | Available RAM before / minimum / after (MiB) | NVIDIA VRAM before / peak / after (MiB) | Scope peak RAM |
+| --- | --- | --- | ---: |
+| Vite build (`build`) | 9,115 / 8,893 / 9,094 | 1,205 / 1,205 / 1,204 | 225.3 MiB |
+| Chrome verification (`verify`) | 9,115 / 8,393 / 9,056 | 1,204 / 1,491 / 1,241 | 584.0 MiB |
+
+- **Validation:** TypeScript (`tsc --noEmit`): 0 errors. Guarded Vite build: 660 ms, 539.21 kB minified / 139.47 kB gzipped `preview` chunk. Guarded sequential Chrome verification: exit code 0. Verified 20 historical captures by SHA-256 hash, sparse trial (502 instances, 369,358 triangles), emulated mobile (390 × 844, canvas 332 × 720, touch orbit, reduced-motion), WebGL/HTTP-503/corrupt-texture/timeout recovery, orbit/pan/zoom/reset, direct `?view=` links, 4 × `05-1f-4` captures, and close-range foothills movement and reset.
+- **Proposed frozen environment baseline:**
+  - **Overview:** 32 draw calls (≤ 35), 489,742 triangles (≤ 500,000 desktop cap), 11 resident textures (≤ 11), 3,010 vegetation instances.
+  - **Lighting:** `ACTIVE_LIGHTING_PRESET = 'studio'` (`ACESFilmicToneMapping`, exposure `0.98`, `DirectionalLight` `#fff1da` @ `2.95` from `[-660, 510, -90]`, `HemisphereLight` `#e4edf7`/`#695243` @ `0.82`, contact `ShadowMaterial` opacity `0.70`, radial `backdropLight`/`backdrop`/`backdropShade` studio floor).
+- **Known visual limitations:**
+  - In `02-lake-shoreline.png`, faint 1px hairline seams remain subtly visible along long lake triangle edges even after removing `dFdx`/`dFdy` screen-space derivatives and unifying view-space normals; inspection of `water.bin` indicates this stems from the underlying constrained Delaunay lake triangulation (which includes `1,604` near-zero-area sliver triangles and unshared/boundary edges near the reservoir) interacting with WebGL2 MSAA rather than shader derivative discontinuities. Per task scope, `water.bin` geometry was preserved without cache regeneration.
+  - `shadowMap.autoUpdate` remains `false` (static startup bake).
+
+**Phase 05.1F.4 — Final Environment Corrections and Baseline Freeze** awaits owner visual approval before any Phase 05.2 work.
+
+---
+
 # Phase 05.1F.3 progress
 
 ## Changes

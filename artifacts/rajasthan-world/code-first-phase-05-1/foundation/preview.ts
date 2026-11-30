@@ -23,10 +23,12 @@ const regionalViews = {
   lake: { target: [156, 8, 188], offset: [36, 26, 38] },
   roads: { target: [20, 9, -15], offset: [85, 115, 120] },
   foothills: { target: [141, 9, 64], offset: [-48, 34, 48] },
+  cutaway: { target: [148, -2, 205], offset: [56, 28, 72] },
 } as const;
 const keys = {
   '1': 'overview', Home: 'overview', '2': 'elevated', '3': 'desert', '4': 'dunes',
   '5': 'aravalli', '6': 'ridges', '7': 'rock', '8': 'grove', '9': 'lake', '0': 'roads', '-': 'foothills',
+  c: 'cutaway',
 } as const;
 type MapView = keyof typeof settings;
 type View = MapView | keyof typeof regionalViews;
@@ -259,9 +261,9 @@ async function start() {
         // Restrained vertical weathering streak (subtle, not bold)
         float streak = wNoise(vec2(along * .54, vWallPos.y * .038)) * .18 - .09;
         // Combine: subtle bedding brightness + erosion darkening + grit variation + streak
-        float detail = (.85 + bedding * .22 + (grit - .5) * .14 - erosion * .09 + streak)
-          * (1.0 - smoothstep(.0, .05, vWallUV.y) * .18);  // soften topsoil/terrain join
-        diffuseColor.rgb *= clamp(detail, 0.62, 1.22);
+        float detail = (.92 + bedding * .26 + (grit - .5) * .15 - erosion * .09 + streak)
+          * (1.0 - smoothstep(.0, .05, vWallUV.y) * .14);  // soften topsoil/terrain join
+        diffuseColor.rgb *= clamp(detail, 0.72, 1.26);
       `).replace('#include <roughnessmap_fragment>', /* glsl */ `
         #include <roughnessmap_fragment>
         // Rougher at erosion-heavy bands, slightly smoother at bedding faces
@@ -269,6 +271,10 @@ async function start() {
         float roughWarp = wNoise(vec2(along2 * .038, vWallPos.y * .021)) * 6.0;
         float roughBed = wNoise(vec2(along2 * .11 + roughWarp, vWallPos.y * .19 + roughWarp * .4));
         roughnessFactor = clamp(roughnessFactor * (.88 + roughBed * .19), .78, 1.0);
+      `).replace('#include <lights_fragment_end>', /* glsl */ `
+        #include <lights_fragment_end>
+        // Localized warm studio bounce on shaded cutaway walls so strata remain readable
+        reflectedLight.indirectDiffuse += diffuseColor.rgb * vec3(0.14, 0.105, 0.08);
       `);
     };
     data.tiles.forEach((tile) => add(tile, top, true));
@@ -296,7 +302,7 @@ async function start() {
       ` + shader.fragmentShader.replace('#include <color_fragment>', /* glsl */ `
         #include <color_fragment>
         float r = length(vFloorXZ);
-        float centerLift = smoothstep(950.0, 220.0, r);
+        float centerLift = 1.0 - smoothstep(220.0, 950.0, r);
         float outerShade = smoothstep(850.0, 2200.0, r);
         vec3 studioTone = mix(uBackdrop, uBackdropLight, centerLift * 0.85);
         diffuseColor.rgb = mix(studioTone, uBackdropShade, outerShade);

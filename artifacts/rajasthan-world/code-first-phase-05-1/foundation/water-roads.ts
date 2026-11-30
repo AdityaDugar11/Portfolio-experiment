@@ -52,11 +52,15 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
       varying float vWaterDepth;
       varying vec2 vWaterXZ;
       varying vec3 vWaterUp;
+      varying vec3 vWaterTanX;
+      varying vec3 vWaterTanZ;
     ` + shader.vertexShader.replace('#include <begin_vertex>', /* glsl */ `
       #include <begin_vertex>
       vWaterDepth = depth;
       vWaterXZ = position.xz;
       vWaterUp = normalize(normalMatrix * vec3(0.0, 1.0, 0.0));
+      vWaterTanX = normalize(normalMatrix * vec3(1.0, 0.0, 0.0));
+      vWaterTanZ = normalize(normalMatrix * vec3(0.0, 0.0, 1.0));
     `);
 
     shader.fragmentShader = /* glsl */ `
@@ -64,6 +68,8 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
       varying float vWaterDepth;
       varying vec2 vWaterXZ;
       varying vec3 vWaterUp;
+      varying vec3 vWaterTanX;
+      varying vec3 vWaterTanZ;
 
       float waterWave(vec2 p) {
         return sin(p.x * 1.9 + sin(p.y * 1.4)) * cos(p.y * 2.3 + sin(p.x * 1.1));
@@ -75,19 +81,19 @@ export async function createWaterMesh(signal: AbortSignal, resources: Set<{ disp
         float ripple = waterWave(vWaterXZ * 0.85);
         vec3 baseWater = mix(shallowWater, deepWater, smoothstep(0.05, 0.76, d));
         baseWater *= mix(1.04, 0.84, smoothstep(0.45, 1.0, d));
-        float span = max(length(dFdx(vWaterXZ)), length(dFdy(vWaterXZ)));
-        float detailFade = 1.0 - smoothstep(0.18, 0.95, span);
+        float camDist = length(vViewPosition);
+        float detailFade = 1.0 - smoothstep(140.0, 520.0, camDist);
         diffuseColor.rgb = baseWater * (1.0 + ripple * 0.045 * detailFade);
       `)
       .replace('#include <normal_fragment_maps>', /* glsl */ `
         #include <normal_fragment_maps>
-        float wSpan = max(length(dFdx(vWaterXZ)), length(dFdy(vWaterXZ)));
-        float wFade = 1.0 - smoothstep(0.12, 0.72, wSpan);
+        float wDist = length(vViewPosition);
+        float wFade = 1.0 - smoothstep(110.0, 380.0, wDist);
         vec2 grad = vec2(
           waterWave(vWaterXZ * 1.7 + vec2(0.06, 0.0)) - waterWave(vWaterXZ * 1.7 - vec2(0.06, 0.0)),
           waterWave(vWaterXZ * 1.7 + vec2(0.0, 0.06)) - waterWave(vWaterXZ * 1.7 - vec2(0.0, 0.06))
         );
-        normal = normalize(vWaterUp + vec3(grad.x, 0.0, grad.y) * (0.18 * wFade));
+        normal = normalize(vWaterUp + (vWaterTanX * grad.x + vWaterTanZ * grad.y) * (0.18 * wFade));
       `);
   };
   resources.add(material);
