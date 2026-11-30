@@ -1,0 +1,201 @@
+{
+  "checkpoint": "Phase 05.2A",
+  "subject": "Junagarh Fort (Chintamani Durg), Bikaner",
+  "baseline_commit": "e8984e51a88edd03c3921667c736bff8d9fac6de",
+  "anchor": {
+    "chapter": 1,
+    "title": "THE BEGINNING",
+    "latitude": 28.02201,
+    "longitude": 73.31772,
+    "foundation_xyz_km": [-67.03571, 6.48472, -168.64825],
+    "terrain_reserve_radius_km": 1.2,
+    "axes": "X east, Y up, Z south"
+  },
+  "scale_policy": {
+    "real_footprint_m": {
+      "width_ew": 329.8,
+      "length_ns": 422.4,
+      "osm_perimeter_m": 1592.5,
+      "cited_core_perimeter_m": 986,
+      "wall_height_m": 12.2,
+      "max_palace_height_m": 26.0,
+      "notes": "width_ew, length_ns, osm_perimeter_m verified from OSM way/126998139; cited_core_perimeter_m and wall_height_m from historical references; max_palace_height_m visually inferred."
+    },
+    "map_presentation_units": {
+      "width_ew": 1.95,
+      "length_ns": 2.50,
+      "curtain_wall_height": 0.30,
+      "max_palace_height": 0.62,
+      "foundation_skirt_sink": -0.08,
+      "notes": "Inferred miniature atlas scale fitting cleanly inside 2.4-unit diameter terrain reserve."
+    }
+  },
+  "components": [
+    {
+      "id": "curtain_perimeter",
+      "name": "Outer Defensive Curtain Wall & East Step-In",
+      "lod_availability": ["LOD0", "LOD1", "LOD2_visible_east"],
+      "proportional_estimate": {
+        "aspect_ew_ns": "1 : 1.28",
+        "east_step_in_at_ns_pct": 0.65,
+        "batter_deg": 5.0
+      },
+      "material_family": "M1_dulmera_red_sandstone",
+      "confidence": "verified_plan_inferred_profile",
+      "dependencies": ["terrain_height_sample", "anchor_orientation"]
+    },
+    {
+      "id": "bastions_37",
+      "name": "Rounded Corner & Flank Bastions (Burjs)",
+      "lod_availability": ["LOD0_key_16_18", "LOD1_full_37_cadence", "LOD2_east_flanking"],
+      "proportional_estimate": {
+        "verified_count": 37,
+        "lod0_count": 16,
+        "corner_radius_ratio": 1.35
+      },
+      "material_family": "M1_dulmera_red_sandstone",
+      "confidence": "verified_count_inferred_radii",
+      "dependencies": ["curtain_perimeter"]
+    },
+    {
+      "id": "east_approach_portal",
+      "name": "East Entrance Portal, Flanking Bastions & Inclined Ramp",
+      "lod_availability": ["LOD0_block", "LOD1_ramp_portal", "LOD2_hero_gate"],
+      "proportional_estimate": {
+        "orientation": "east_facing (+X)",
+        "portal_frame_style": "rectangular_pale_masonry_pointed_arch",
+        "ramp_direction": "southward_ascent_behind_crenelated_wall"
+      },
+      "material_family": "M2_pale_buff_sandstone",
+      "confidence": "verified_orientation_unresolved_gate_name",
+      "unresolved_detail": "Exact gate name of street-facing outer portal in R01 (Karan Pol vs outer park gate preceding Karan/Daulat/Fateh/Suraj Pol sequence).",
+      "dependencies": ["curtain_perimeter", "bastions_37"]
+    },
+    {
+      "id": "door_leaves_assembly",
+      "name": "Studded Timber Door Leaves & Iron Spikes (LOD 2)",
+      "lod_availability": ["LOD2_only"],
+      "proportional_estimate": {
+        "leaf_count": 2,
+        "pivot": "inner_jamb_hinges"
+      },
+      "material_family": "M5_timber_and_iron",
+      "confidence": "verified_visual_motif_inferred_hinge_kinematics",
+      "dependencies": ["east_approach_portal"]
+    },
+    {
+      "id": "foreground_enclosure_wall",
+      "name": "Low Street-Side Red Boundary Wall with Pale Inset Panels",
+      "lod_availability": ["LOD1", "LOD2"],
+      "proportional_estimate": {
+        "height_ratio_to_curtain": 0.25
+      },
+      "material_family": "M1_dulmera_red_sandstone",
+      "confidence": "verified_in_R01",
+      "dependencies": ["east_approach_portal"]
+    },
+    {
+      "id": "palace_sw_quadrangle",
+      "name": "Southwest Courtyard Palace Range (Ganga Mahal / Southern Block)",
+      "lod_availability": ["LOD0", "LOD1"],
+      "proportional_estimate": {
+        "osm_footprint_m": [85.8, 56.4],
+        "height_ratio_to_curtain": 2.0,
+        "courtyard_void": true
+      },
+      "material_family": "M1_M2_M3_layered",
+      "confidence": "verified_footprint_inferred_heights",
+      "dependencies": ["curtain_perimeter"]
+    },
+    {
+      "id": "palace_east_citadel",
+      "name": "Eastern Citadel & Multi-Storey Palace Range (Anup/Karan/Badal Precinct)",
+      "lod_availability": ["LOD0", "LOD1", "LOD2_skyline"],
+      "proportional_estimate": {
+        "height_ratio_to_curtain": 2.1,
+        "rooftop_pale_pavilions": 2,
+        "courtyard_void": true
+      },
+      "material_family": "M1_M2_M4_layered",
+      "confidence": "verified_silhouette_inferred_bay_dimensions",
+      "dependencies": ["curtain_perimeter"]
+    },
+    {
+      "id": "palace_north_range",
+      "name": "Central-North Lower Courtyard Range (Prachina Precinct)",
+      "lod_availability": ["LOD0", "LOD1"],
+      "proportional_estimate": {
+        "height_ratio_to_curtain": 1.35,
+        "courtyard_void": true
+      },
+      "material_family": "M1_M2_layered",
+      "confidence": "verified_footprint_inferred_height",
+      "dependencies": ["curtain_perimeter"]
+    },
+    {
+      "id": "modular_rajput_details",
+      "name": "Instanced Rounded Merlons, Chhajja Eaves, Jharokhas & Chhatris",
+      "lod_availability": ["LOD1", "LOD2"],
+      "proportional_estimate": {
+        "instanced_modules": ["merlon_segment", "jharokha_unit", "chhatri_kiosk", "arch_bay_module"]
+      },
+      "material_family": "M1_M2_M4_shared",
+      "confidence": "verified_vocabulary_inferred_density",
+      "dependencies": ["palace_sw_quadrangle", "palace_east_citadel", "east_approach_portal"]
+    }
+  ],
+  "modeling_sequence": [
+    {
+      "phase": "05.2B",
+      "title": "Junagarh Fort Architectural Blockout (LOD 0 & LOD 1 Massing)",
+      "deliverables": [
+        "Code-first procedural/OSM-derived footprint & terrain-anchored plinth",
+        "LOD 0 silhouette (< 1,000 tris, 1-2 draw calls, 0 new textures)",
+        "LOD 1 courtyard voids, 37-bastion rhythm, stepped east ramp & palace ranges",
+        "Visual comparison against R01 (India Cine Hub exterior) and overview camera"
+      ],
+      "gate": "Requires explicit owner approval of Phase 05.2A before starting"
+    },
+    {
+      "phase": "05.2C",
+      "title": "Sandstone Materiality & Modular Rajput Articulation",
+      "deliverables": [
+        "Shared procedural Dulmera red / pale buff / lime-white sandstone shader",
+        "Instanced merlons, chhajja eaves, jharokhas, and chhatris",
+        "LOD 0 <-> LOD 1 hysteresis switching verified in Chrome"
+      ],
+      "gate": "Requires Phase 05.2B approval"
+    },
+    {
+      "phase": "05.2D",
+      "title": "LOD 2 East Approach Portal & Entrance Inspection",
+      "deliverables": [
+        "Lazy-loaded East Approach Portal, nested pointed arch, hinged timber doors, foreground enclosure wall",
+        "Resource disposal verification on camera exit",
+        "Preparation for Phase 05.3 camera choreography & Chapter 01 transition"
+      ],
+      "gate": "Requires Phase 05.2C approval"
+    }
+  ],
+  "budgets": {
+    "frozen_environment": {
+      "overview_triangles": 489742,
+      "desktop_triangle_cap": 500000,
+      "overview_draw_calls": 32,
+      "desktop_draw_call_cap": 35,
+      "resident_textures": 11,
+      "texture_cap": 11
+    },
+    "proposed_junagarh_targets": {
+      "lod0_triangles": 900,
+      "lod0_draw_calls": 2,
+      "lod0_extra_textures": 0,
+      "lod1_triangles": 8500,
+      "lod1_draw_calls": 5,
+      "lod1_extra_textures": 0,
+      "lod2_triangles": 24000,
+      "lod2_draw_calls": 6,
+      "lod2_extra_textures": 0
+    }
+  }
+}
