@@ -35,14 +35,14 @@ Currently at overview (`01-overview.png`): **489,742 tris**, **32 draw calls**, 
 Available overview headroom: **10,258 triangles**, **3 draw calls**, **0 textures**.
 
 How all ten forts coexist at overview **without raising the 500,000-tri / 35-draw / 11-texture caps**:
-1. **Merged LOD 0 Static Batch (`1 draw call`):**
-   - Merge all 10 forts' LOD 0 meshes into **1 shared vertex-colored `BufferGeometry`** (or split into at most **2 draw calls**: `forts_lod0_static` + `forts_lod0_accents` / `forts_lod0_instanced`), keeping `32 + 2 = 34 <= 35` draw calls!
-   - Budget per fort at LOD 0: **~850–950 triangles × 10 forts = 8,500–9,500 triangles** (`489,742 + 9,500 = 499,242 <= 500,000`).
-   - *Note:* When one fort upgrades to LOD 1 on close approach, its LOD 0 slice is hidden (or skipped via index-range / per-fort mesh toggle if 10 separate low-cost meshes are merged into an instanced/batched group when distant). Actually, even simpler:
-     - **Option 1 (Single Merged Overview Buffer + 1 Active Override):** Keep all 10 LOD 0 forts in 1 merged `BufferGeometry` (`1 draw call`) for overview, OR store 10 lightweight sub-meshes that are invisible at overview while the merged overview mesh renders, OR **1 vertex-colored `BufferGeometry` with `drawRange` / per-fort bounding spheres**; when `d < 85` to Fort *k*, the camera is zoomed in so **110,000–270,000 distant terrain triangles are already frustum-culled**, giving huge triangle headroom!
-     - Wait: draw-call count at overview MUST stay `<= 35` (`32` current + `<= 3` new = `<= 35`). Merging all 10 LOD 0 forts into **1 merged draw call** (or **2 draw calls**: masonry + pale accents) guarantees `33–34 <= 35` draw calls at overview! When zooming into Fort *k* (`d < 85`), distant Rajasthan tiles + water + vegetation batches leave the frustum (look at `PROGRESS.md`: `dunes` uses only `8` draw calls, `roads` `25`, `grove` `28`, `cutaway` `33`), freeing **6–24 draw calls** and **100,000–270,000 triangles** for Fort *k*'s LOD 1/LOD 2!
-2. **Zero Extra Resident Textures at Overview (`11 / 11`):**
-   - All fort LOD 0 and LOD 1 materials use **vertex colors + GLSL procedural sandstone/lime noise + shared `stoneNormal` (already resident!)** — zero new `WebGLTexture` allocations.
+1. **Optimization Target vs Silhouette Priority (Corrected 05.2B):**
+   - With **489,742** frozen overview triangles (`10,258` headroom), ten `950`-triangle forts (`9,500` tris) would leave only **758 triangles** under the `500,000` cap.
+   - Treat `~900` triangles per fort at LOD 0 as a **future optimization target**, never as a justification to compromise Junagarh's architectural silhouette. Phase 05.2B validates the authentic blockout in isolation first (`8,500–12,000` target, `<= 15,000` ceiling, `<= 10` draw calls, `0` image textures).
+   - **Merged LOD 0 Static Batch (`1–2 draw calls`):** Merging distant fort silhouettes into `1–2` vertex-colored draw calls keeps overview draw calls at `33–34 <= 35`.
+   - **Unverified Future Savings:** Any claim that terrain/vegetation frustum culling during close approach frees `110,000–270,000` triangles and `6–24` draw calls for LOD 1/LOD 2 remains **an unverified integration hypothesis** until measured in actual multi-fort Chrome integration tests.
+- **Unverified Integration Assumption:** Note that actual triangle/draw-call savings from terrain/vegetation frustum culling (`~100k–270k` tris observed in Phase 05.1 close-up views) are **unverified** with respect to multi-fort integration until tested in a real integrated scene.
+- **Zero Extra Resident Textures at Overview (`11 / 11`):**
+  - All fort LOD 0 and LOD 1 materials use **vertex colors + GLSL procedural sandstone/lime noise + shared `stoneNormal` (already resident!)** — zero new `WebGLTexture` allocations.
 3. **Camera-Dependent Detail Allocation (Symmetric to `vegetation.ts`):**
    - Every frame / camera change, `FortManager.update(camera)` computes squared distances to all 10 anchors:
      - Only **the single nearest in-frustum fort** within `d < 85` activates LOD 1 (with its LOD 0 proxy suppressed or vertex-hidden).

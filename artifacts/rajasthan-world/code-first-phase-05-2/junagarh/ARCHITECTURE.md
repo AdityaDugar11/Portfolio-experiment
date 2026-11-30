@@ -13,16 +13,28 @@ Every structural specification below is tagged:
 
 Never conflate physical monument dimensions with Rajasthan state-map display scale:
 
-| Dimension | Real Geographic Scale (1:1 m) | Rajasthan World Coordinate System (`foundation/`) | Map Presentation Scale (LOD 0/1 Target) |
+| Dimension | Real Geographic Scale (1:1 m) | Rajasthan World Coordinate System (`foundation/`) | Map Presentation Scale Policy (Corrected 05.2B) |
 | --- | --- | --- | --- |
-| **World Unit** | 1 meter | 1 unit = 1 km (LCC projection, X east, Y up, Z south) | Miniature landmark scaled inside anchor reserve |
-| **Terrain Vertical Exaggeration** | 1× | **28×** (`anchors.json`) | Architectural vertical exaggeration matched to local legibility (not 28×) |
-| **Footprint (E–W × N–S)** | **329.8 m × 422.4 m** [VERIFIED OSM] | `0.330 × 0.422` units (would be ~0.4 px at overview!) | **~1.95 × 2.50 world units** (~5.9× horizontal miniature exaggeration, fitting inside `terrain_reserve_radius_km = 1.2` / `2.4`-unit diameter pad) [INFERRED] |
-| **Outer Curtain Wall Height** | ~12.2 m (~40 ft) [VERIFIED cited] | `0.0122` units | **~0.28–0.34 units** at LOD 0/1 (aspect ratio tightened so fort reads as a grounded low-profile plains fortress, ~1/7 of width) [INFERRED] |
-| **Highest Palace Roofline** | ~24–28 m above ground [INFERRED] | `~0.026` units | **~0.58–0.68 units** above fort plinth (~2× curtain wall height) [INFERRED] |
-| **Ground Anchor (`anchors.json`)** | `28.02201° N, 73.31772° E`, DSM `227.59 m` | `[-67.03571, 6.48472, -168.64825]` [VERIFIED] | Sample exact terrain height at `(-67.03571, -168.64825)` at runtime; sink foundation skirt `-0.08` units below terrain rim so zero floating gap occurs on any sloped triangle |
+| **World Unit** | 1 meter | 1 unit = 1 km (LCC projection, X east, Y up, Z south) | Miniature landmark scaled for overview legibility |
+| **Terrain Vertical Exaggeration** | 1× | **28×** (`anchors.json`) | Architectural proportions preserved in local meters (`1 : 1.28` plan) |
+| **Footprint (E–W × N–S)** | **329.8 m × 422.4 m** [VERIFIED OSM] | `0.330 × 0.422` units (`0.37 × 0.48 px` at overview — invisible) | **Prior 05.2A error corrected:** `1.95 × 2.50` had diagonal `3.17 > 2.40` (`r = 1.2` reserve) and projected to only `2.20 × 2.82 px`. **Isolated 05.2B build** uses `32.98 × 42.24` units (`1 unit = 10 m`). For future map overview legibility relative to the Rajasthan diorama reference (`~60–90 px`), a **~28–42 × 36–54 unit** (`~31–47 × 41–61 px`) or larger footprint is required — creating an explicit reserve conflict documented in Section 2.1. |
+| **Outer Curtain Wall Height** | ~12.2 m (~40 ft) [VERIFIED cited] | `0.0122` units | `1.22` units at `1 unit = 10 m` (`~1.2–1.5` units at map presentation scale) |
+| **Highest Palace Roofline** | ~24–28 m above ground [INFERRED] | `~0.026` units | `~2.60` units at `1 unit = 10 m` (~`2.1×` curtain wall height) [INFERRED] |
+| **Ground Anchor (`anchors.json`)** | `28.02201° N, 73.31772° E`, DSM `227.59 m` | `[-67.03571, 6.48472, -168.64825]` [VERIFIED] | Do not modify anchor or `terrain.bin`; sink foundation skirt below sampled ground height at integration |
 
-*(Note: During future Phase 05.3/Chapter 01 camera approach into LOD 2, either camera near/FOV/distance scales down smoothly into the `2.5`-unit complex, or a local entrance staging transition maintains precision without disturbing distant terrain.)*
+### 2.1 Overview Screen-Space Projection & Reserve Conflict Analysis [VERIFIED Math]
+
+Using the frozen overview camera (`[247.385, 521.131, 709.967]` → `[46.362, -61.837, 39.889]`, `fov = 34°`, `1280 × 720`):
+- **Distance to Junagarh anchor:** `1,065.69 km` (`1,045.38 km` depth along view axis) → **`1.126 px / world unit`**.
+- **Projection comparison:**
+  - `0.330 × 0.422` (1:1 km): `0.37 × 0.48 px` (sub-pixel).
+  - `1.50 × 1.92` (inscribed inside `r = 1.2` / `2.40`-unit diameter, diagonal `2.44`): `1.69 × 2.16 px` (smaller than a single tree).
+  - `1.95 × 2.50` (05.2A draft, diagonal `3.17`): `2.20 × 2.82 px` (both overflows `2.40` reserve and remains illegible).
+  - `32.98 × 42.24` (`1 unit = 10 m` reference scale): `37.1 × 47.6 px` (approaches the `~60–90 px` readability of Junagarh in the owner's Rajasthan diorama reference).
+- **Documented Reserve Conflict:** `placements.json` specifies `terrain_reserve_radius_km = 1.2` (`2.40` diameter); `prepare_vegetation.py` clears trees to `r = 5.1` (`10.2` diameter); `prepare_desert.py` flattens dunes over `r = 7.0–14.0`. Any diorama-legible fort (`~28–42` units wide) exceeds all three radii. **Do not shrink Junagarh to `1.5 × 1.9` or alter frozen caches.** Future integration options awaiting owner choice:
+  1. **Runtime footprint masking + grounded plinth skirt** (suppress colliding `vegetation.bin` instances inside the fort polygon at startup without regenerating caches).
+  2. **Scale-adaptive reveal** (compact `~10–14` unit silhouette at overview that expands smoothly during scroll approach into Bikaner).
+  3. **Owner-approved future reserve cache revision** (only if authorized in a later phase).
 
 ---
 

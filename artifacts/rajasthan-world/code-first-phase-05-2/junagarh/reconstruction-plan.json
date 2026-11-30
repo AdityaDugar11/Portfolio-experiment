@@ -21,13 +21,24 @@
       "max_palace_height_m": 26.0,
       "notes": "width_ew, length_ns, osm_perimeter_m verified from OSM way/126998139; cited_core_perimeter_m and wall_height_m from historical references; max_palace_height_m visually inferred."
     },
-    "map_presentation_units": {
-      "width_ew": 1.95,
-      "length_ns": 2.50,
-      "curtain_wall_height": 0.30,
-      "max_palace_height": 0.62,
-      "foundation_skirt_sink": -0.08,
-      "notes": "Inferred miniature atlas scale fitting cleanly inside 2.4-unit diameter terrain reserve."
+    "isolated_blockout_units_10m": {
+      "unit_definition": "1 scene unit = 10 meters (isolated Phase 05.2B architectural blockout)",
+      "width_ew": 32.98,
+      "length_ns": 42.24,
+      "curtain_wall_height": 1.22,
+      "max_palace_height": 2.60,
+      "foundation_skirt_sink": -0.40,
+      "notes": "Normalized 1:1 architectural proportions (1 unit = 10 m) for Phase 05.2B isolated review."
+    },
+    "map_presentation_analysis": {
+      "overview_px_per_unit": 1.126,
+      "overview_distance_km": 1065.69,
+      "prior_draft_1_95x2_50_diagonal": 3.17,
+      "prior_draft_reserve_diameter": 2.40,
+      "prior_draft_projected_px": [2.20, 2.82],
+      "diorama_legible_target_units": [32.98, 42.24],
+      "diorama_legible_projected_px": [37.1, 47.6],
+      "reserve_conflict_status": "UNRESOLVED — exceeds 1.2 km placements.json reserve, 5.1 km vegetation clearance, and 7.0 km dune flat zone; requires owner decision on runtime masking vs scale-adaptive reveal vs cache revision."
     }
   },
   "components": [
@@ -147,14 +158,14 @@
   "modeling_sequence": [
     {
       "phase": "05.2B",
-      "title": "Junagarh Fort Architectural Blockout (LOD 0 & LOD 1 Massing)",
+      "title": "Junagarh Fort Authentic Isolated Architectural Blockout",
       "deliverables": [
-        "Code-first procedural/OSM-derived footprint & terrain-anchored plinth",
-        "LOD 0 silhouette (< 1,000 tris, 1-2 draw calls, 0 new textures)",
-        "LOD 1 courtyard voids, 37-bastion rhythm, stepped east ramp & palace ranges",
-        "Visual comparison against R01 (India Cine Hub exterior) and overview camera"
+        "Isolated code-first OSM-scaffolded outer curtain, 37 bastions, stepped east wall & grounded foundations",
+        "Multi-level palace skyline (SW quadrangle, eastern citadel, central-north ranges, 2 pale rooftop pavilions) & 3 open courtyard voids",
+        "Street-facing east approach (pale surround, pointed arch, flanking bastions, ascending ramp wall, foreground enclosure)",
+        "Standalone guarded Vite/Three.js review scene + 4 visual captures under review/05-2b/"
       ],
-      "gate": "Requires explicit owner approval of Phase 05.2A before starting"
+      "gate": "Requires explicit owner approval of Phase 05.2A before starting (approved 30 Nov 2026)"
     },
     {
       "phase": "05.2C",
@@ -186,8 +197,14 @@
       "resident_textures": 11,
       "texture_cap": 11
     },
-    "proposed_junagarh_targets": {
-      "lod0_triangles": 900,
+    "isolated_blockout_05_2b": {
+      "target_triangles": "8500-12000",
+      "hard_ceiling_triangles": 15000,
+      "max_draw_calls_fort": 10,
+      "extra_textures": 0
+    },
+    "proposed_future_lod_targets": {
+      "lod0_optimization_target_triangles": 900,
       "lod0_draw_calls": 2,
       "lod0_extra_textures": 0,
       "lod1_triangles": 8500,
@@ -195,7 +212,8 @@
       "lod1_extra_textures": 0,
       "lod2_triangles": 24000,
       "lod2_draw_calls": 6,
-      "lod2_extra_textures": 0
+      "lod2_extra_textures": 0,
+      "notes": "900-tri LOD 0 is an optimization target only; terrain culling savings during LOD 1/2 remain unverified until integration testing."
     }
   }
 }
