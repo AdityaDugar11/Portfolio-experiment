@@ -78,3 +78,102 @@
 
 - **Protected Scope Untouched:** Page 01 (`src/`), `artifacts/rajasthan-world/code-first-phase-05-1/`, `resource-guard.py`, terrain/dune/mountain/vegetation/water/road caches, chapter anchors, and all historical screenshots remain unmodified (F.4 SHA-256 hashes verified).
 - **Next Gate:** **Phase 05.2B stops here.** Awaiting explicit owner review of the four `05-2b` captures and scale/reserve integration feedback before starting **Phase 05.2C**.
+
+---
+
+# Phase 05.2B.1 — Junagarh Fort Architectural Realism Reconstruction
+
+**Technical Verdict:** `PASS` (all TypeScript, guarded Vite build, isolated WebGL 2 budget, and F.4 hash integrity checks passed).
+**Visual Verdict:** `AWAITING OWNER REVIEW` — do **not** proceed to Phase 05.2C without explicit owner approval.
+
+---
+
+## 1. Owner Rejection & Root-Cause Diagnosis of Phase 05.2B
+
+The owner rejected the Phase 05.2B architectural blockout (`review/05-2b/*.png`) because it looked like a toy castle. Inspecting the rejected source code (`junagarh-blockout.ts`) and four `05-2b` captures confirmed:
+- **Faceted 14-sided bastions:** `createBastionGeometry()` used `sides = 14` with flat quad normals and blocky rectangular merlon caps, creating low-poly toy turrets.
+- **Box-like palace masses:** `PALACE_VOLUMES` were rendered as single-piece tapered rectangular boxes (`pushTaperedBox`) without storey articulation, structural wall thickness, colonnades, or recessed openings.
+- **Fake floating window decals:** `pushRecessedBays()` placed dark quads `+0.015` *outside* palace walls instead of constructing genuine 3D recessed window/arcade openings.
+- **Blocked gateway passage:** `east_gatehouse_wing` (`x = [13.75, 15.10], z = [-4.90, 3.30]`) cut directly across the back of the East Portal (`xTunnel = 13.57`), visibly terminating the portal recess against a wall in `04-east-gateway.png`.
+- **Stepped merlons & over-uniformity:** Merlons were simple trapezoidal blocks, foreground panels were solid ivory rectangles, and 5 flat matte untextured materials lacked masonry joints, scale, and weathering.
+- **Skyline & lighting mismatch:** Overly prominent pale/ivory upper boxes dominated the southern skyline in `01-east-exterior.png` against a dark brown `#583428` background.
+
+---
+
+## 2. Geometry Reconstructed (`?variant=realism`)
+
+Preserved `junagarh-data.ts`, `junagarh-blockout.ts`, and `review/05-2b/*.png` unchanged. Built a separate architectural master model (`1 unit = 10 m`):
+
+- **Data & Layout ([junagarh-realism-data.ts](junagarh-realism-data.ts)):**
+  - Re-aligned East Portal opening (`z = [-5.82, -4.18]`, centered at `z = -5.00`) to OSM `way/803781218` and `R01`, flanked by the massive right bastion (`z = -6.92, R = 1.24`) and left flanking bastion (`z = -3.55, R = 0.90`).
+  - Split the eastern gatehouse range into `east_gatehouse_north` (`z = [-10.50, -5.95]`, tucked behind the `14.14` curtain wall) and `east_gatehouse_south` (`z = [-4.05, 3.30]`) so the East Portal opens cleanly into an inner gatehouse court.
+  - Replaced single boxes with multi-storey `PALACE_WINGS` specifications (colonnades, setbacks, chhajjas, corbel brackets, parapet styles).
+- **Smooth Bastions, Curtain Walls & Rounded Merlons ([junagarh-realism-parts.ts](junagarh-realism-parts.ts)):**
+  - 11 hero East-facing and corner bastions built with `40–48` radial segments (`48` on East Portal & ramp-shoulder bastions, `44` on corners), explicit smooth cylindrical drum normals, hard-edged stepped plinths, projecting horizontal torus/cornice belts, recessed embrasures, and shoulder-to-shoulder rounded semicircular Rajput *kangura* merlons; 26 remaining flank bastions instanced with `36`-segment smooth curved geometry.
+  - Curtain walls built with stepped plinths, battered faces, projecting stone cornice belts, recessed parapet embrasures, inner walkways, and instanced rounded merlons.
+- **Articulated Palaces & Rooflines:**
+  - `pushArticulatedPalaceWing()` constructs real multi-storey setbacks, horizontal string courses, genuine `0.13`-unit-deep recessed pointed-arch window and colonnade bays (with piers, sills, spandrel arches, recessed mullions, and non-coplanar recessed shadow backplanes), sloped *chhajja* eaves with underside soffits and carved corbel brackets, rooftop parapets, 17 octagonal/square *chhatris* with curved domes and *kalash* finials, 24 semi-octagonal and wide triple-bay *jharokhas*, and the two pale rooftop domed pavilions crowning the southern Dulmera red-sandstone palace range.
+- **East Approach & Navigable Vaulted Passage:**
+  - `buildEastGatewayComplex()` constructs the pale buff sandstone portal surround tucked between the flanking bastions, dentil cornice, spandrel medallions, smooth 18-segment two-centered circular-arc nested pointed arches, a `2.2`-unit (`22 m`) deep vaulted tunnel opening into the sunlit inner gatehouse court, recessed hinged double-leaf timber doors with oxidized iron strap bands, the inclined stone ramp behind its sloped crenellated rampart wall (18 recessed embrasures + 28 rounded merlons), and the low foreground street enclosure wall with thin ivory panel borders and 6 sandstone lantern piers.
+
+---
+
+## 3. Material & Viewer Changes
+
+- **Materials ([junagarh-realism-materials.ts](junagarh-realism-materials.ts)):**
+  - Loaded 9 existing local 1K Poly Haven CC0 maps (`red_sandstone_wall`, `old_sandstone_02`, `fine_grained_wood` — Diffuse, Normal, Roughness) without downloading new libraries or bundling excluded `dry_ground_01`/`rusty_metal` assets.
+  - Built 7 `MeshStandardMaterial`s (`M1_DulmeraRedSandstone`, `M2_WarmBuffSandstone`, `M3_RecessedStoneShadow`, `M4_IvoryLimePlaster`, `M5_TimberDoor`, `M6_SandstonePaving`, `M7_OxidizedIron`) reusing the 9 texture objects + 1 shadow map (**10 resident WebGL textures total**).
+  - Applied planar wall-aligned UVs (`0.68` on massive red walls/bastions, `0.36` on buff portal/palace details) and a lightweight world-space GLSL weathering shader (`onBeforeCompile`) to soften repetitive masonry grid lines, break up tiling across 400 m curtain runs, and add subtle plinth base patina.
+- **Viewer & Guarded Verification ([preview.ts](preview.ts), [vite.config.mts](vite.config.mts), [run-guarded.py](run-guarded.py), [verify-junagarh-realism.mjs](verify-junagarh-realism.mjs)):**
+  - Added `?variant=realism` alongside default `?variant=blockout` (preserved intact).
+  - Neutral architectural daylight sky (`#b9cce0`), `2048 × 2048` `PCFSoftShadowMap`, `fov = 26°` for R01 telephoto reference matching (`eastMatch`) and `34°` for the remaining 4 fixed views (`overview`, `palace`, `bastion`, `gateway`), plus orbit/zoom/pan/`Home` reset.
+
+---
+
+## 4. Measured Counts, Hardware & Build Verification
+
+- **TypeScript (`tsc --noEmit`):** 0 errors.
+- **Guarded Vite Build:** `693 ms`, `15` transformed modules, `555.38 kB` minified / `142.15 kB` gzipped preview JS + 9 bundled 1K JPG maps; Min RAM `6,991 MiB`, Peak VRAM `1,387 MiB`, Scope peak `229.5 MiB`.
+- **Fort-Only WebGL 2 Counts (`?variant=realism`):**
+  - **Fort Triangles:** **`121,272`** (within `80,000–150,000` target; well under `200,000` max).
+  - **Fort Draw Calls:** **`18`** (`19` max total scene draw calls including 2-triangle ground helper; well under `40` max).
+  - **Resident WebGL Textures:** **`10`** (`9` image textures + `1` shadow map; under `12` max).
+  - **Bastions / Chhatris / Jharokhas:** `37` / `17` / `24`.
+- **Guarded Chrome Verification (1280 × 720, DPR 1, NVIDIA GeForce RTX 5060 Laptop GPU, Wayland):**
+  - Verified all 4 frozen Phase 05.1F.4 screenshots read-only by SHA-256.
+  - Passed orbit, zoom, pan, `Home` reset, 0 console/page/HTTP errors.
+  - Min host available RAM: **`6,621 MiB`** (above `5,120 MiB` floor); Peak VRAM: **`1,711 MiB`**; Chrome scope peak: **`413.9 MiB`**.
+
+---
+
+## 5. Phase 05.2B.1 Visual Captures (`review/05-2b-1/`)
+
+1. `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/review/05-2b-1/01-east-reference-match.png` (424,157 bytes) — Street-level R01 composition match with foreground enclosure & lantern piers, recessed buff pointed-arch portal between smooth curved bastions, sloped rampart wall with embrasures & merlons, and multi-storey red-sandstone southern palace crowned by two pale domed pavilions.
+2. `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/review/05-2b-1/02-complete-fort.png` (418,187 bytes) — Elevated 3/4 architectural overview confirming N–S OSM perimeter, 37 smooth bastions, open-sky courtyards, and stepped palace clusters.
+3. `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/review/05-2b-1/03-palace-facade.png` (634,935 bytes) — Close inspection of multi-storey southern & SW palace facades showing recessed arched colonnades, mullions, bracketed cantilevered *jharokhas*, *chhajja* eaves, corner *chhatris*, and twin pale rooftop domes.
+4. `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/review/05-2b-1/04-sandstone-bastion.png` (943,379 bytes) — Close inspection of the 48-segment East Portal bastion showing smooth curved masonry, stepped plinth, torus cornice belt, rounded Rajput merlons, and zero coplanar z-fighting.
+5. `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/review/05-2b-1/05-gateway-approach.png` (1,059,193 bytes) — Human-scale inspection of the East Portal showing the buff ashlar surround, dentil cornice, nested two-centered pointed arches, recessed timber doors with iron bands, and deep vaulted passage opening into the sunlit inner court.
+
+---
+
+## 6. Reference Comparison, Remaining Inaccuracies & Limitations
+
+- **Comparison vs Rejected `05-2b`:** Replaced faceted 14-sided drums, flat untextured boxes, painted black window quads, solid white foreground strips, and blocked tunnel geometry with smooth 36–48-segment sandstone bastions, rounded Rajput merlons, genuine recessed arcades/windows, bracketed *jharokhas*, *chhatris*, textured weathered stone, and an open vaulted gateway passage.
+- **Comparison vs `R01` (`india-cine-hub-exterior.jpg`):** Captures the primary silhouette layering (foreground garden wall + lantern piers, recessed buff portal between curved bastions, ascending rampart, eastern citadel drum, and twin-pavilion red-sandstone palace skyline).
+- **Remaining Architectural Inaccuracies (Reported Honestly):**
+  - Historical name of the street-facing portal remains `[UNRESOLVED]`; no unverified Suraj Pol elephants or signage were added.
+  - Palace interior window screens use simplified vertical stone mullions rather than carved octagonal *jali* latticework seen up close in `R02`/`R04`/`R07`.
+  - Unseen western and northern interior palace elevations remain less densely articulated than the camera-facing eastern and southern ranges, and minor OSM outbuildings (`way/803857350`, `803857353–355`, `803857368–377`) are omitted.
+  - The twin pale rooftop pavilions use octagonal domed cupolas rather than curved rectangular *bangla* vaulted roofs, and the `south_ramp_pale_screen` wing (`z = 5.8..8.8`) remains slightly blockier than the recessed lime wall glimpsed in `R01`.
+- **Remaining Visual Limitations (Reported Honestly):**
+  - On `05-gateway-approach.png`, the open timber door leaves inside the deep shadow of the vaulted arch appear very dark on their inward-facing sides; close interior lighting/bounce is uncalibrated because no Chapter 01 interior exists yet.
+  - On `04-sandstone-bastion.png`, subtle rectangular block regularity from `red_sandstone_wall` remains visible at close range despite macro-weathering blend, and the circular spandrel rosettes on the East Portal read softly at oblique angles.
+  - The eastern citadel upper wing (`east_citadel_core`) in `01-east-reference-match.png` still reads slightly taller relative to the far southern palace than in `R01`.
+  - The courtyard paving pads (`COURTYARD_PAVING`) terminate with crisp rectangular edges inside the bare ground helper plane outside palace footprints (`02-complete-fort.png`).
+
+---
+
+## 7. Protected Scope Confirmation
+
+- Page 01 (`src/`), navigation, `artifacts/rajasthan-world/code-first-phase-05-1/` (terrain, western dunes, Aravalli, vegetation, water, roads, lighting, chapter anchors, environment caps), `junagarh-blockout.ts`, `junagarh-data.ts`, and all historical screenshots (`05-1f-4` SHA-256 verified; `05-2b` SHA-256 unchanged) remain untouched.
+- No commits or pushes were performed. **Stopping after Phase 05.2B.1 awaiting explicit owner visual review.**

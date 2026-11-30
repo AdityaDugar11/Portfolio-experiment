@@ -2,26 +2,47 @@ import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { buildJunagarhBlockout } from './junagarh-blockout';
 import { JUNAGARH_PALETTE } from './junagarh-data';
+import { buildJunagarhRealism } from './junagarh-realism';
+import { REALISM_PALETTE } from './junagarh-realism-data';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#fort-canvas')!;
 const message = document.querySelector<HTMLElement>('#message')!;
 const status = document.querySelector<HTMLElement>('#status')!;
 const recovery = document.querySelector<HTMLElement>('#recovery')!;
 
-const VIEW_PRESETS = {
+const BLOCKOUT_VIEWS = {
   east: { pos: [28.5, 1.85, -13.5], target: [9.5, 1.45, 2.0] },
   overview: { pos: [42.0, 28.0, 34.0], target: [0.0, 0.6, 0.0] },
   courtyards: { pos: [-30.0, 38.0, -28.0], target: [0.5, 0.5, 0.5] },
   gateway: { pos: [23.8, 1.45, -7.2], target: [14.8, 1.05, -2.5] },
 } as const;
 
-type ViewKey = keyof typeof VIEW_PRESETS;
-const KEY_MAP: Record<string, ViewKey> = {
+const REALISM_VIEWS = {
+  eastMatch: { pos: [30.5, 0.88, -16.0], target: [10.0, 1.42, 2.5], fov: 26 },
+  overview: { pos: [40.0, 26.0, 32.0], target: [0.0, 0.8, 0.0], fov: 34 },
+  palace: { pos: [5.2, 3.3, 10.6], target: [-2.4, 2.2, 15.6], fov: 34 },
+  bastion: { pos: [19.4, 1.35, -9.2], target: [15.0, 0.90, -6.6], fov: 34 },
+  gateway: { pos: [17.35, 0.72, -5.28], target: [13.4, 0.82, -4.98], fov: 34 },
+} as const;
+
+type BlockoutViewKey = keyof typeof BLOCKOUT_VIEWS;
+type RealismViewKey = keyof typeof REALISM_VIEWS;
+
+const BLOCKOUT_KEYS: Record<string, BlockoutViewKey> = {
   '1': 'east',
   Home: 'east',
   '2': 'overview',
   '3': 'courtyards',
   '4': 'gateway',
+};
+
+const REALISM_KEYS: Record<string, RealismViewKey> = {
+  '1': 'eastMatch',
+  Home: 'eastMatch',
+  '2': 'overview',
+  '3': 'palace',
+  '4': 'bastion',
+  '5': 'gateway',
 };
 
 function showError(text: string) {
@@ -79,25 +100,29 @@ async function start() {
       throw new Error('Shader failed: ' + (gl.getProgramInfoLog(program) || 'unknown error'));
     };
 
-    // Match frozen Phase 05.1F.4 studio tone-mapping & lighting palette
+    const params = new URL(location.href).searchParams;
+    const isRealism = params.get('variant') === 'realism';
+    canvas.dataset.variant = isRealism ? 'realism' : 'blockout';
+
+    // Match frozen Phase 05.1F.4 studio tone-mapping for blockout; neutral architectural daylight for realism
     gpu.setPixelRatio(1);
     gpu.outputColorSpace = T.SRGBColorSpace;
     gpu.toneMapping = T.ACESFilmicToneMapping;
-    gpu.toneMappingExposure = 0.98;
+    gpu.toneMappingExposure = isRealism ? 1.02 : 0.98;
     gpu.shadowMap.enabled = true;
     gpu.shadowMap.type = T.PCFSoftShadowMap;
     gpu.shadowMap.autoUpdate = false;
     gpu.shadowMap.needsUpdate = true;
 
-    scene.background = new T.Color('#583428');
-    scene.fog = new T.Fog('#583428', 95, 210);
+    scene.background = new T.Color(isRealism ? '#b9cce0' : '#583428');
+    scene.fog = new T.Fog(isRealism ? '#c4d4e3' : '#583428', isRealism ? 115 : 95, isRealism ? 250 : 210);
 
     // Neutral warm-earth standalone inspection ground (helper only, not part of fort asset)
     const groundGeom = new T.PlaneGeometry(320, 320);
     groundGeom.rotateX(-Math.PI / 2);
     const groundMat = new T.MeshStandardMaterial({
       name: 'StandaloneInspectionGround',
-      color: JUNAGARH_PALETTE.inspectionGround,
+      color: isRealism ? REALISM_PALETTE.daylightGround : JUNAGARH_PALETTE.inspectionGround,
       roughness: 0.96,
       metalness: 0.0,
     });
@@ -108,38 +133,48 @@ async function start() {
     resources.add(groundGeom);
     resources.add(groundMat);
 
-    // Authentic Junagarh Fort Blockout
-    const fort = buildJunagarhBlockout();
+    // Build selected variant (rejected 05.2B blockout preserved unchanged at default)
+    const fort = isRealism ? await buildJunagarhRealism(gpu) : buildJunagarhBlockout();
     scene.add(fort.group);
     for (const r of fort.resources) resources.add(r);
 
-    // Studio sunlight oriented from ESE/SE so East entrance and southern palaces match R01 relief
-    const sun = new T.DirectionalLight('#fff1da', 2.95);
-    sun.position.set(44, 36, 26);
+    // Directional architectural daylight + soft sky hemisphere fill
+    const sun = new T.DirectionalLight(isRealism ? '#fff3e0' : '#fff1da', isRealism ? 2.85 : 2.95);
+    sun.position.set(isRealism ? 46 : 44, isRealism ? 38 : 36, isRealism ? 22 : 26);
     sun.castShadow = true;
-    sun.shadow.mapSize.set(1024, 1024);
+    sun.shadow.mapSize.set(isRealism ? 2048 : 1024, isRealism ? 2048 : 1024);
     sun.shadow.camera.left = sun.shadow.camera.bottom = -28;
     sun.shadow.camera.right = sun.shadow.camera.top = 28;
     sun.shadow.camera.near = 5;
     sun.shadow.camera.far = 130;
-    sun.shadow.normalBias = 0.14;
-    sun.shadow.bias = -0.0006;
-    scene.add(sun, new T.HemisphereLight('#e4edf7', '#695243', 0.82));
+    sun.shadow.normalBias = isRealism ? 0.04 : 0.14;
+    sun.shadow.bias = isRealism ? -0.0003 : -0.0006;
+    scene.add(
+      sun,
+      new T.HemisphereLight(
+        isRealism ? '#dceaf7' : '#e4edf7',
+        isRealism ? '#a1866e' : '#695243',
+        isRealism ? 1.18 : 0.82,
+      ),
+    );
     resources.add(sun.shadow);
 
     const camera = new T.PerspectiveCamera(34, 1, 0.3, 450);
     const controls = new OrbitControls(camera, canvas);
     orbit = controls;
-    controls.minDistance = 4.5;
+    controls.minDistance = isRealism ? 2.5 : 4.5;
     controls.maxDistance = 120;
     controls.maxPolarAngle = Math.PI * 0.488;
     controls.listenToKeyEvents(canvas);
 
-    const params = new URL(location.href).searchParams;
+    const viewPresets: Record<
+      string,
+      { readonly pos: readonly [number, number, number]; readonly target: readonly [number, number, number]; readonly fov?: number }
+    > = isRealism ? REALISM_VIEWS : BLOCKOUT_VIEWS;
+    const keyMap: Record<string, string> = isRealism ? REALISM_KEYS : BLOCKOUT_KEYS;
+    const defaultView = isRealism ? 'eastMatch' : 'east';
     const requested = params.get('view');
-    let activeView: ViewKey = requested && Object.hasOwn(VIEW_PRESETS, requested)
-      ? (requested as ViewKey)
-      : 'east';
+    let activeView = requested && Object.hasOwn(viewPresets, requested) ? requested : defaultView;
     let atPreset = true;
     let frames = 0;
 
@@ -175,7 +210,12 @@ async function start() {
     };
 
     const resetView = () => {
-      const preset = VIEW_PRESETS[activeView];
+      const preset = viewPresets[activeView];
+      const targetFov = preset.fov ?? 34;
+      if (camera.fov !== targetFov) {
+        camera.fov = targetFov;
+        camera.updateProjectionMatrix();
+      }
       camera.position.fromArray(preset.pos);
       controls.target.fromArray(preset.target);
       controls.update();
@@ -215,9 +255,9 @@ async function start() {
     });
 
     canvas.addEventListener('keydown', (event) => {
-      if (!Object.hasOwn(KEY_MAP, event.key)) return;
+      if (!Object.hasOwn(keyMap, event.key)) return;
       event.preventDefault();
-      activeView = KEY_MAP[event.key];
+      activeView = keyMap[event.key];
       resetView();
       schedule();
     }, { signal });

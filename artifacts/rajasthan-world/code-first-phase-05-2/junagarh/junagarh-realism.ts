@@ -1,0 +1,252 @@
+import * as T from 'three';
+import {
+  BASTIONS_37,
+  CHHATRIS,
+  COURTYARD_PAVING,
+  CURTAIN_SEGMENTS,
+  JHAROKHAS,
+  PALACE_WINGS,
+  REALISM_PALETTE,
+} from './junagarh-realism-data';
+import { loadRealismMaterials } from './junagarh-realism-materials';
+import {
+  buildEastGatewayComplex,
+  createAcc,
+  createChhatriGeometry,
+  createInstancedBastionGeometry,
+  createJharokhaGeometry,
+  createRoundedMerlonUnitGeometry,
+  pushArticulatedPalaceWing,
+  pushBox,
+  pushCurtainWallRun,
+  pushHeroBastion,
+  toBufferGeometry,
+  type MeshAccumulator,
+} from './junagarh-realism-parts';
+
+export interface RealismBuildStats {
+  readonly triangles: number;
+  readonly drawCalls: number;
+  readonly textures: number;
+  readonly bastions: number;
+  readonly chhatris: number;
+  readonly jharokhas: number;
+}
+
+export interface JunagarhRealismResult {
+  readonly group: T.Group;
+  readonly stats: RealismBuildStats;
+  readonly resources: { dispose(): void }[];
+}
+
+export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<JunagarhRealismResult> {
+  const group = new T.Group();
+  group.name = 'JunagarhFortRealism_05_2B_1';
+  const mats = await loadRealismMaterials(renderer);
+  const resources: { dispose(): void }[] = [...mats.resources];
+
+  const redAcc = createAcc();
+  const buffAcc = createAcc();
+  const ivoryAcc = createAcc();
+  const recessAcc = createAcc();
+  const woodAcc = createAcc();
+  const ironAcc = createAcc();
+  const pavingAcc = createAcc();
+
+  const cRed = new T.Color(REALISM_PALETTE.redSandstone);
+  const cPlinth = new T.Color(REALISM_PALETTE.redSandstoneDark);
+  const cBuff = new T.Color(REALISM_PALETTE.buffSandstone);
+  const cIvory = new T.Color(REALISM_PALETTE.warmIvory);
+  const cRecess = new T.Color(REALISM_PALETTE.umberRecess);
+  const cPaving = new T.Color(REALISM_PALETTE.earthPaving);
+
+  const merlonMatrices: T.Matrix4[] = [];
+
+  // 1. Outer Battered Curtain Walls with Stepped Plinths, Cornice Belts & Embrasures
+  for (const seg of CURTAIN_SEGMENTS) {
+    pushCurtainWallRun(redAcc, recessAcc, seg, -0.35, cRed, cPlinth, cRecess, merlonMatrices);
+  }
+
+  // 2. 37 Bastions (11 hero 40-48-seg bastions directly articulated + 26 smooth 36-seg instanced bastions)
+  const instancedBastions = [];
+  for (const b of BASTIONS_37) {
+    if (b.heroSegments) {
+      pushHeroBastion(redAcc, recessAcc, b, cRed, cPlinth, cRecess);
+    } else {
+      instancedBastions.push(b);
+    }
+  }
+
+  // 3. Eastern Citadel Curved Upper Pavilion Drum (seen behind East Portal in R01)
+  pushHeroBastion(
+    redAcc,
+    recessAcc,
+    { x: 12.60, z: -4.45, radius: 1.00, height: 2.38, heroSegments: 40, merlonCount: 14, source: 'INFERRED-REF' },
+    cRed,
+    cPlinth,
+    cRecess,
+  );
+
+  // 4. R01 East Gateway Complex, Deep Vaulted Passage, Ascending Rampart & Foreground Wall
+  buildEastGatewayComplex(
+    { red: redAcc, buff: buffAcc, ivory: ivoryAcc, recess: recessAcc, wood: woodAcc, iron: ironAcc, paving: pavingAcc },
+    { red: cRed, plinth: cPlinth, buff: cBuff, ivory: cIvory, recess: cRecess, paving: cPaving },
+    merlonMatrices,
+  );
+
+  // 5. Articulated Multi-Storey Palace Wings & Twin Pale Rooftop Pavilions
+  for (const wing of PALACE_WINGS) {
+    pushArticulatedPalaceWing(
+      { red: redAcc, buff: buffAcc, ivory: ivoryAcc, recess: recessAcc },
+      { red: cRed, buff: cBuff, ivory: cIvory, recess: cRecess },
+      wing,
+      merlonMatrices,
+    );
+  }
+
+  // 6. Courtyard & Forecourt Sandstone Paving Pads
+  for (const pad of COURTYARD_PAVING) {
+    pushBox(pavingAcc, pad.x0, pad.x1, -0.20, 0.02, pad.z0, pad.z1, cPaving, 0.36, 0, 1.0);
+  }
+
+  let totalTris = 0;
+  let drawCalls = 0;
+
+  const addStaticMesh = (acc: MeshAccumulator, mat: T.MeshStandardMaterial, name: string, castShadow = true) => {
+    if (acc.idx.length === 0) return;
+    const geom = toBufferGeometry(acc, name);
+    resources.push(geom);
+    const mesh = new T.Mesh(geom, mat);
+    mesh.name = name;
+    mesh.castShadow = castShadow;
+    mesh.receiveShadow = true;
+    group.add(mesh);
+    totalTris += acc.idx.length / 3;
+    drawCalls += 1;
+  };
+
+  addStaticMesh(redAcc, mats.red, 'junagarh-realism-red-masonry');
+  addStaticMesh(buffAcc, mats.buff, 'junagarh-realism-buff-masonry');
+  addStaticMesh(ivoryAcc, mats.ivory, 'junagarh-realism-ivory-accents');
+  addStaticMesh(recessAcc, mats.recess, 'junagarh-realism-recesses', false);
+  addStaticMesh(woodAcc, mats.wood, 'junagarh-realism-timber-doors');
+  addStaticMesh(ironAcc, mats.iron, 'junagarh-realism-iron-studs', false);
+  addStaticMesh(pavingAcc, mats.paving, 'junagarh-realism-paving', false);
+
+  // 7. Instanced Smooth 36-Segment Flank Bastions (1 draw call)
+  if (instancedBastions.length > 0) {
+    const bGeom = createInstancedBastionGeometry(REALISM_PALETTE.redSandstone);
+    resources.push(bGeom);
+    const bMesh = new T.InstancedMesh(bGeom, mats.red, instancedBastions.length);
+    bMesh.name = 'junagarh-realism-flank-bastions';
+    bMesh.castShadow = true;
+    bMesh.receiveShadow = true;
+    const dummy = new T.Object3D();
+    instancedBastions.forEach((b, i) => {
+      dummy.position.set(b.x, 0, b.z);
+      dummy.rotation.set(0, (i * 0.41) % (Math.PI * 2), 0);
+      dummy.scale.set(b.radius, b.height, b.radius);
+      dummy.updateMatrix();
+      bMesh.setMatrixAt(i, dummy.matrix);
+    });
+    bMesh.instanceMatrix.needsUpdate = true;
+    group.add(bMesh);
+    totalTris += ((bGeom.index?.count ?? 0) / 3) * instancedBastions.length;
+    drawCalls += 1;
+  }
+
+  // 8. Instanced True Rounded Rajput Merlons along Curtain Walls & Palace Parapets (1 draw call)
+  if (merlonMatrices.length > 0) {
+    const mGeom = createRoundedMerlonUnitGeometry(REALISM_PALETTE.redSandstone);
+    resources.push(mGeom);
+    const mMesh = new T.InstancedMesh(mGeom, mats.red, merlonMatrices.length);
+    mMesh.name = 'junagarh-realism-rounded-merlons';
+    mMesh.castShadow = true;
+    mMesh.receiveShadow = true;
+    merlonMatrices.forEach((mat4, i) => mMesh.setMatrixAt(i, mat4));
+    mMesh.instanceMatrix.needsUpdate = true;
+    group.add(mMesh);
+    totalTris += ((mGeom.index?.count ?? 0) / 3) * merlonMatrices.length;
+    drawCalls += 1;
+  }
+
+  // 9. Instanced Jharokhas (grouped by variant + material)
+  const dummy = new T.Object3D();
+  const jharokhaGroups = new Map<string, { variant: 'octagonal' | 'wide'; matKey: 'red' | 'buff' | 'ivory'; items: typeof JHAROKHAS[number][] }>();
+  for (const j of JHAROKHAS) {
+    const key = `${j.variant}-${j.material}`;
+    let entry = jharokhaGroups.get(key);
+    if (!entry) {
+      entry = { variant: j.variant, matKey: j.material, items: [] };
+      jharokhaGroups.set(key, entry);
+    }
+    entry.items.push(j);
+  }
+  for (const [key, entry] of jharokhaGroups) {
+    const colorHex = entry.matKey === 'ivory' ? REALISM_PALETTE.warmIvory : entry.matKey === 'buff' ? REALISM_PALETTE.buffSandstone : REALISM_PALETTE.redSandstone;
+    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.red;
+    const jGeom = createJharokhaGeometry(entry.variant, colorHex, REALISM_PALETTE.umberRecess);
+    resources.push(jGeom);
+    const jMesh = new T.InstancedMesh(jGeom, mat, entry.items.length);
+    jMesh.name = `junagarh-realism-jharokhas-${key}`;
+    jMesh.castShadow = true;
+    jMesh.receiveShadow = true;
+    entry.items.forEach((item, idx) => {
+      dummy.position.set(item.x, item.y, item.z);
+      dummy.rotation.set(0, item.ry, 0);
+      dummy.scale.setScalar(item.scale);
+      dummy.updateMatrix();
+      jMesh.setMatrixAt(idx, dummy.matrix);
+    });
+    jMesh.instanceMatrix.needsUpdate = true;
+    group.add(jMesh);
+    totalTris += ((jGeom.index?.count ?? 0) / 3) * entry.items.length;
+    drawCalls += 1;
+  }
+
+  // 10. Instanced Rooftop Chhatris (grouped by variant + material)
+  const chhatriGroups = new Map<string, { variant: 'octagonal' | 'square'; matKey: 'red' | 'buff' | 'ivory'; items: typeof CHHATRIS[number][] }>();
+  for (const ch of CHHATRIS) {
+    const key = `${ch.variant}-${ch.material}`;
+    let entry = chhatriGroups.get(key);
+    if (!entry) {
+      entry = { variant: ch.variant, matKey: ch.material, items: [] };
+      chhatriGroups.set(key, entry);
+    }
+    entry.items.push(ch);
+  }
+  for (const [key, entry] of chhatriGroups) {
+    const colorHex = entry.matKey === 'ivory' ? REALISM_PALETTE.warmIvory : entry.matKey === 'buff' ? REALISM_PALETTE.buffSandstone : REALISM_PALETTE.redSandstone;
+    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.red;
+    const cGeom = createChhatriGeometry(entry.variant, colorHex, REALISM_PALETTE.buffSandstone);
+    resources.push(cGeom);
+    const cMesh = new T.InstancedMesh(cGeom, mat, entry.items.length);
+    cMesh.name = `junagarh-realism-chhatris-${key}`;
+    cMesh.castShadow = true;
+    cMesh.receiveShadow = true;
+    entry.items.forEach((item, idx) => {
+      dummy.position.set(item.x, item.y, item.z);
+      dummy.rotation.set(0, 0, 0);
+      dummy.scale.setScalar(item.scale);
+      dummy.updateMatrix();
+      cMesh.setMatrixAt(idx, dummy.matrix);
+    });
+    cMesh.instanceMatrix.needsUpdate = true;
+    group.add(cMesh);
+    totalTris += ((cGeom.index?.count ?? 0) / 3) * entry.items.length;
+    drawCalls += 1;
+  }
+
+  return {
+    group,
+    stats: {
+      triangles: Math.round(totalTris),
+      drawCalls,
+      textures: mats.textureCount,
+      bastions: BASTIONS_37.length,
+      chhatris: CHHATRIS.length,
+      jharokhas: JHAROKHAS.length,
+    },
+    resources,
+  };
+}

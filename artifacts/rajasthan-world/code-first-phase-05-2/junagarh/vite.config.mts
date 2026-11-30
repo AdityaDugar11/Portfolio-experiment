@@ -14,7 +14,7 @@ export default defineConfig({
     port: 4074,
     strictPort: true,
     fs: {
-      allow: [local('.'), local('../../../../node_modules/')],
+      allow: [local('.'), local('../../research/junagarh/materials/'), local('../../../../node_modules/')],
     },
     watch: { ignored: ['**/review/**'] },
   },
