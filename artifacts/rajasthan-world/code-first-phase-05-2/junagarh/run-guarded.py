@@ -29,6 +29,7 @@ PROFILES = {
     'verify': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh.mjs')]),
     'verify-realism': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh-realism.mjs')]),
     'verify-rich': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh-rich.mjs')]),
+    'verify-05-2b-3': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh-v3.mjs')]),
 }
 SYSTEMCTL = ['systemctl', '--user']
 

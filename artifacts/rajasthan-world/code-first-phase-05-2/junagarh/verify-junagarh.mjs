@@ -11,7 +11,8 @@ const require = createRequire(import.meta.url);
 const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
 
-const url = 'http://127.0.0.1:4074/';
+const url = 'http://127.0.0.1:4074/?variant=blockout';
+const writeScreenshots = process.env.JUNAGARH_WRITE_SCREENSHOTS === '1';
 const viewport = { width: 1280, height: 720 };
 const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
 const wayland = Boolean(process.env.WAYLAND_DISPLAY);
@@ -88,6 +89,8 @@ try {
   const stats = await canvas.evaluate((el) => ({ ...el.dataset, w: el.width, h: el.height }));
   console.log('Initial WebGL2 frame stats:', JSON.stringify(stats));
 
+  assert.equal(stats.variant, 'blockout');
+  assert.equal(stats.materials, 'blockout');
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.equal(stats.w, 1280);
   assert.equal(stats.h, 720);
@@ -116,9 +119,9 @@ try {
   await canvas.evaluate((el) => el.blur());
   console.log('Passed orbit, zoom, pan, and Home reset.');
 
-  // Capture the 4 required review PNGs sequentially
+  // Verify the 4 historical views (never overwrite historical screenshots unless JUNAGARH_WRITE_SCREENSHOTS=1)
   const outDir = new URL('./review/05-2b/', import.meta.url);
-  await mkdir(outDir, { recursive: true });
+  if (writeScreenshots) await mkdir(outDir, { recursive: true });
   const views = [
     ['east', '1', '01-east-exterior.png'],
     ['overview', '2', '02-elevated-overview.png'],
@@ -137,11 +140,13 @@ try {
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 50000, `Screenshot ${file} unexpectedly small`);
-    const dest = fileURLToPath(new URL(file, outDir));
-    await writeFile(dest + '.tmp', png);
-    await rename(dest + '.tmp', dest);
+    if (writeScreenshots) {
+      const dest = fileURLToPath(new URL(file, outDir));
+      await writeFile(dest + '.tmp', png);
+      await rename(dest + '.tmp', dest);
+    }
     hashes.add(createHash('sha256').update(png).digest('hex'));
-    console.log(`Captured 05-2b/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles}`);
+    console.log(`${writeScreenshots ? 'Captured' : 'Verified'} 05-2b/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles}`);
   }
   assert.equal(hashes.size, 4, 'Expected 4 distinct captures');
 

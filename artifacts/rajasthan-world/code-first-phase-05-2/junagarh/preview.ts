@@ -4,6 +4,7 @@ import { buildJunagarhBlockout } from './junagarh-blockout';
 import { JUNAGARH_PALETTE } from './junagarh-data';
 import { buildJunagarhRealism } from './junagarh-realism';
 import { REALISM_PALETTE } from './junagarh-realism-data';
+import { resolveJunagarhVariant } from './junagarh-variant';
 
 const canvas = document.querySelector<HTMLCanvasElement>('#fort-canvas')!;
 const message = document.querySelector<HTMLElement>('#message')!;
@@ -101,8 +102,10 @@ async function start() {
     };
 
     const params = new URL(location.href).searchParams;
-    const isRealism = params.get('variant') === 'realism';
-    canvas.dataset.variant = isRealism ? 'realism' : 'blockout';
+    const resolved = resolveJunagarhVariant(location.search);
+    const isRealism = resolved.isRealism;
+    canvas.dataset.variant = resolved.variant;
+    canvas.dataset.materials = resolved.materialTier;
 
     // Match frozen Phase 05.1F.4 studio tone-mapping for blockout; neutral architectural daylight for realism
     gpu.setPixelRatio(1);
@@ -133,8 +136,8 @@ async function start() {
     resources.add(groundGeom);
     resources.add(groundMat);
 
-    // Build selected variant (rejected 05.2B blockout preserved unchanged at default)
-    const fort = isRealism ? await buildJunagarhRealism(gpu) : buildJunagarhBlockout();
+    // Build selected variant (root `/` defaults to latest Phase 05.2B.3; `?variant=blockout` selects historical blockout)
+    const fort = isRealism ? await buildJunagarhRealism(gpu, resolved) : buildJunagarhBlockout();
     scene.add(fort.group);
     for (const r of fort.resources) resources.add(r);
 

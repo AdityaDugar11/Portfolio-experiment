@@ -12,6 +12,7 @@ const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dep
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
 
 const url = 'http://127.0.0.1:4074/?variant=realism';
+const writeScreenshots = process.env.JUNAGARH_WRITE_SCREENSHOTS === '1';
 const viewport = { width: 1280, height: 720 };
 const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
 const wayland = Boolean(process.env.WAYLAND_DISPLAY);
@@ -89,6 +90,7 @@ try {
   console.log('Realism WebGL2 frame stats:', JSON.stringify(stats));
 
   assert.equal(stats.variant, 'realism');
+  assert.equal(stats.materials, '05-2b-1');
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.equal(stats.w, 1280);
   assert.equal(stats.h, 720);
@@ -116,9 +118,9 @@ try {
   await canvas.evaluate((el) => el.blur());
   console.log('Passed orbit, zoom, pan, and Home reset.');
 
-  // Capture the 5 required review PNGs sequentially
+  // Verify historical views without overwriting 05-2b-1 captures unless JUNAGARH_WRITE_SCREENSHOTS=1
   const outDir = new URL('./review/05-2b-1/', import.meta.url);
-  await mkdir(outDir, { recursive: true });
+  if (writeScreenshots) await mkdir(outDir, { recursive: true });
   const views = [
     ['eastMatch', '1', '01-east-reference-match.png'],
     ['overview', '2', '02-complete-fort.png'],
@@ -138,11 +140,13 @@ try {
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 50000, `Screenshot ${file} unexpectedly small`);
-    const dest = fileURLToPath(new URL(file, outDir));
-    await writeFile(dest + '.tmp', png);
-    await rename(dest + '.tmp', dest);
+    if (writeScreenshots) {
+      const dest = fileURLToPath(new URL(file, outDir));
+      await writeFile(dest + '.tmp', png);
+      await rename(dest + '.tmp', dest);
+    }
     hashes.add(createHash('sha256').update(png).digest('hex'));
-    console.log(`Captured 05-2b-1/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
+    console.log(`${writeScreenshots ? 'Captured' : 'Verified'} 05-2b-1/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
   }
   assert.equal(hashes.size, 5, 'Expected 5 distinct captures');
 

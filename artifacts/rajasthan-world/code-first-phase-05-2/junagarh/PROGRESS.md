@@ -212,3 +212,54 @@ Preserved `junagarh-data.ts`, `junagarh-blockout.ts`, and `review/05-2b/*.png` u
   - In `05-gateway-approach.png`, the shadow-facing inward wooden door leaf remains dark under directional lighting with no interior portal bounce light yet.
   - Courtyard paving pads (`COURTYARD_PAVING`) still show rectangular patch boundaries where they meet the unmodeled base helper ground plane (`02-complete-fort.png`).
 - **Verdict:** Technical: **PASS** | Visual: **AWAITING OWNER REVIEW**. No commits or pushes were performed.
+
+---
+
+## 9. Phase 05.2B.3 — Final Texture Refinement and Default Preview Correction (Root Default -> `05-2b-3`)
+
+### Default Preview & Centralized Variant Resolution
+- Created [`junagarh-variant.ts`](./junagarh-variant.ts) (`resolveJunagarhVariant(search)`) and wired it across [`preview.ts`](./preview.ts), [`junagarh-realism.ts`](./junagarh-realism.ts), [`junagarh-realism-materials.ts`](./junagarh-realism-materials.ts), and [`index.html`](./index.html) so:
+  - `http://127.0.0.1:4074/` (root URL) opens the latest rich-material realism fort (`variant="realism"`, `materials="05-2b-3"`).
+  - `?variant=blockout` explicitly opens the historical blockout (`materials="blockout"`).
+  - `?variant=realism` preserves the original Phase 05.2B.1 realism model (`materials="05-2b-1"`).
+  - `?variant=realism&materials=05-2b-2` preserves Phase 05.2B.2 (`materials="05-2b-2"`).
+  - `?variant=realism&materials=rich` resolves to the latest `05-2b-3` rich-material fort.
+- Updated [`verify-junagarh.mjs`](./verify-junagarh.mjs), [`verify-junagarh-realism.mjs`](./verify-junagarh-realism.mjs), and [`verify-junagarh-rich.mjs`](./verify-junagarh-rich.mjs) to request their explicit variants (`?variant=blockout`, `?variant=realism`, `?variant=realism&materials=05-2b-2`), assert `materials`, and guard historical screenshot writes behind `JUNAGARH_WRITE_SCREENSHOTS=1` so historical captures are never overwritten.
+- Added [`verify-junagarh-v3.mjs`](./verify-junagarh-v3.mjs) and the `verify-05-2b-3` profile in [`run-guarded.py`](./run-guarded.py).
+
+### Material, UV Scale & Shader Refinements (`05-2b-3`)
+- Preserved all `121,272` triangles (`37` bastions, `17` chhatris, `24` jharokhas), `05-2b-1`, and `05-2b-2` code paths verbatim. Zero extra image textures added (`21` fort CC0 PBR maps, max `2048 × 2048`; `22` resident WebGL textures total including the 2K shadow map; `272.00 MiB` decoded mipmapped RGBA + shadow estimate).
+- Fixed non-uniform `instanceMatrix` inverse-length normal scaling in the vertex shader (`applyV3StoneShader` in `junagarh-realism-materials.ts`).
+- Removed `contrastSoften` washout from the earlier shader and bound axis-aligned (non-rotating, tangent-space safe) `old_sandstone_02_2k` secondary detail diffuse + normal maps (`2.25` / `2.45` scale) on defensive (`sandstone_blocks_04`) and palace (`sandstone_blocks_08`) stone without adding extra texture slots.
+- **Defensive sandstone:** Calibrated sedimentary strata, vertical rain/erosion streaks, subtle ground dust gradient, wall-vs-bastion tonal nuance, and seam-safe blotch equalization (`blotchEqualize: 0.58`) to reduce visible horizontal macro-blotch repetition on wide curved bastions.
+- **Palace sandstone & ornamental texel density:** Added parameterized ornament UV scaling in [`junagarh-realism-parts.ts`](./junagarh-realism-parts.ts) and tuned [`junagarh-realism.ts`](./junagarh-realism.ts) (`0.68` instanced bastions, `0.22` jharokhas/eaves/chhatris, `0.20` pavilion domes) so carved *jharokhas*, brackets, *chhajjas*, and fluted domes do not stretch wall-scale masonry blocks across small geometry.
+- **Golden buff & aged lime plaster:** Calibrated `old_sandstone_02_2k` (champagne ochre portal surround and cornices) and `white_stucco_02` (`normalScale 0.74`, warm *araish* ivory `[1.14, 1.02, 0.87]`).
+- **Courtyard paving:** Calibrated `stone_pavers` (`pow(rgb, 0.56)` + warm sandstone lift, `1.60` UV scale, and noise-feathered edge transition toward `#c4ae94` while keeping the portal approach continuous) so the courtyard reads as sun-weathered sandstone slabs instead of a dark rectangular carpet.
+- **Gateway doors & arch fittings:** Enhanced plank-grain contrast (`[1.58, 1.40, 1.20]` albedo, four-plank tint nuance) and `rust_coarse_01` oxidized iron bands (`metalness: 0.48`, `roughness: 0.84`), plus one localized non-emissive warm sandstone bounce `THREE.PointLight('#ecc08c', 0.38, 2.6, 1.4)` inside the gateway passage (`(14.78, 0.68, -4.98)`), disposed cleanly on teardown.
+
+### Verification & Telemetry
+- **TypeScript (`tsc --noEmit`):** Exit `0` (isolated `artifacts/rajasthan-world/code-first-phase-05-2/junagarh/tsconfig.json`).
+- **Guarded Vite Build (`run-guarded.py build`):** Exit `0` (`16` modules, `1.61 s`, `dist/index.html 2.66 kB`, `dist/assets/preview-DjwpIKMI.js 571.48 kB` / `146.38 kB` gzip; Min RAM `5,741 MiB`, Peak VRAM `1,644 MiB`, Scope peak `261.9 MiB`).
+- **Guarded `verify-05-2b-3` (`http://127.0.0.1:4074/` + explicit selectors):** Exit `0` (Preflight `MemAvailable=5,817 MiB`, Min RAM `5,112 MiB`, Peak VRAM `2,171 MiB`, Scope peak `618.9 MiB`; zero console/page/HTTP errors; passed orbit, zoom, pan, and `Home` reset; SHA-256 verified all `4` `05-1f-4`, `4` `05-2b`, `5` `05-2b-1`, and `6` `05-2b-2` preserved PNGs).
+  - **Root `/` (`variant="realism"`, `materials="05-2b-3"`):** `121,272` fort triangles, `19` fort draw calls (`13–20` scene calls across views), `21` fort textures, `22` resident WebGL textures, `37` bastions, `17` chhatris, `24` jharokhas.
+  - Confirmed `?variant=realism&materials=rich` -> `05-2b-3` (`22` tex), `?variant=realism&materials=05-2b-2` -> `05-2b-2` (`22` tex), `?variant=realism` -> `05-2b-1` (`10` tex), and `?variant=blockout` -> `blockout` (`1` tex, `8,638` fort triangles).
+- **Historical Verification Scripts (No Screenshot Overwrites):**
+  - `run-guarded.py verify` (`?variant=blockout`): Exit `0`, Min RAM `6,474 MiB`, Peak VRAM `1,856 MiB`, Scope peak `297.1 MiB`.
+  - `run-guarded.py verify-realism` (`?variant=realism`): Exit `0`, Min RAM `6,279 MiB`, Peak VRAM `1,987 MiB`, Scope peak `383.8 MiB`.
+  - `run-guarded.py verify-rich` (`?variant=realism&materials=05-2b-2`): Exit `0`, Min RAM `6,174 MiB`, Peak VRAM `2,192 MiB`, Scope peak `448.1 MiB`.
+- **Saved Captures (`review/05-2b-3/`, 1280 × 720, DPR 1, NVIDIA RTX 5060):**
+  1. `01-east-reference-match.png` (466,707 bytes)
+  2. `02-complete-fort.png` (440,411 bytes)
+  3. `03-palace-facade.png` (671,981 bytes)
+  4. `04-sandstone-bastion.png` (1,130,987 bytes)
+  5. `05-gateway-approach.png` (1,334,552 bytes)
+  6. `before-vs-after-comparison.png` (2,207,730 bytes, 5-row comparison against `05-2b-2`)
+
+### Known Remaining Limitations
+- Individual courtyard paving blocks in `COURTYARD_PAVING` still terminate over the unmodeled base helper ground outside the fortified footprint until integrated into the frozen Rajasthan ground in a later milestone.
+- While directional plank grain and oxidized iron straps on both inward-open gateway door leaves are now clearly readable (`05-gateway-approach.png`), the timber sits deep in a shadowed vaulted passage with no interior courtyard architecture behind it yet (deferred per milestone scope).
+
+### Protected Scope & Guarded Preview
+- Page 01 (`src/`), navigation, frozen Rajasthan environment (`code-first-phase-05-1/`), terrain, dunes, Aravalli mountains, vegetation, water, roads, chapter anchors, `junagarh-blockout.ts`, `junagarh-data.ts`, and all prior screenshots (`05-1f-4`, `05-2b`, `05-2b-1`, `05-2b-2`) remain untouched and SHA-256 intact.
+- Guarded preview server (`run-guarded.py preview`) kept running on `http://127.0.0.1:4074/` with `MemAvailable > 6,800 MiB`.
+- **Verdict:** Technical: **PASS** | Visual: **AWAITING OWNER REVIEW**. No commits or pushes were performed.

@@ -421,19 +421,19 @@ export function pushHeroBastion(
 }
 
 /** Shared smooth 36-segment instanced bastion drum unit for secondary perimeter bastions (radius=1, height=1). */
-export function createInstancedBastionGeometry(colorHex: string): T.BufferGeometry {
+export function createInstancedBastionGeometry(colorHex: string, uvScale = 0.50): T.BufferGeometry {
   const acc = createAcc();
   const c = new T.Color(colorHex);
   const segs = 36;
-  pushSmoothCylinderBand(acc, 0, 0, 1.07, -0.35, 1.05, 0.10, segs, c, 0.50, 0.94);
-  pushAnnularRing(acc, 0, 0, 0.96, 1.05, 0.10, segs, true, c, 0.50, 1.02);
-  pushSmoothCylinderBand(acc, 0, 0, 1.00, 0.10, 0.90, 0.84, segs, c, 0.50, 1.00);
-  pushAnnularRing(acc, 0, 0, 0.88, 0.95, 0.84, segs, false, c, 0.50, 0.78);
-  pushSmoothCylinderBand(acc, 0, 0, 0.95, 0.84, 0.945, 0.89, segs, c, 0.50, 1.04);
-  pushAnnularRing(acc, 0, 0, 0.88, 0.945, 0.89, segs, true, c, 0.50, 1.05);
-  pushSmoothCylinderBand(acc, 0, 0, 0.89, 0.89, 0.885, 1.00, segs, c, 0.50, 1.00);
-  pushSmoothCylinderBand(acc, 0, 0, 0.77, 0.91, 0.77, 1.00, segs, c, 0.50, 0.86, false);
-  pushAnnularRing(acc, 0, 0, 0.77, 0.885, 1.00, segs, true, c, 0.50, 1.04);
+  pushSmoothCylinderBand(acc, 0, 0, 1.07, -0.35, 1.05, 0.10, segs, c, uvScale, 0.94);
+  pushAnnularRing(acc, 0, 0, 0.96, 1.05, 0.10, segs, true, c, uvScale, 1.02);
+  pushSmoothCylinderBand(acc, 0, 0, 1.00, 0.10, 0.90, 0.84, segs, c, uvScale, 1.00);
+  pushAnnularRing(acc, 0, 0, 0.88, 0.95, 0.84, segs, false, c, uvScale, 0.78);
+  pushSmoothCylinderBand(acc, 0, 0, 0.95, 0.84, 0.945, 0.89, segs, c, uvScale, 1.04);
+  pushAnnularRing(acc, 0, 0, 0.88, 0.945, 0.89, segs, true, c, uvScale, 1.05);
+  pushSmoothCylinderBand(acc, 0, 0, 0.89, 0.89, 0.885, 1.00, segs, c, uvScale, 1.00);
+  pushSmoothCylinderBand(acc, 0, 0, 0.77, 0.91, 0.77, 1.00, segs, c, uvScale, 0.86, false);
+  pushAnnularRing(acc, 0, 0, 0.77, 0.885, 1.00, segs, true, c, uvScale, 1.04);
 
   const floorBase = acc.pos.length / 3;
   acc.pos.push(0, 0.91, 0);
@@ -453,7 +453,7 @@ export function createInstancedBastionGeometry(colorHex: string): T.BufferGeomet
   for (let i = 0; i < merlons; i++) {
     const a = ((i + 0.5) / merlons) * Math.PI * 2;
     const nx = Math.cos(a), nz = Math.sin(a);
-    pushRoundedMerlon(acc, nx * 0.83, 1.00, nz * 0.83, nx, nz, 0.36, 0.14, 0.11, c, 0.50, 6);
+    pushRoundedMerlon(acc, nx * 0.83, 1.00, nz * 0.83, nx, nz, 0.36, 0.14, 0.11, c, uvScale, 6);
   }
   return toBufferGeometry(acc, 'junagarh-bastion-smooth-unit');
 }
@@ -636,6 +636,7 @@ export function pushArticulatedPalaceWing(
   colors: { red: T.Color; buff: T.Color; ivory: T.Color; recess: T.Color },
   wing: PalaceWingSpec,
   merlonMatrices: T.Matrix4[],
+  ornamentUvScale = 0.36,
 ): void {
   let curY = wing.baseY === 0 ? 0.0 : wing.baseY;
   // Ground plinth skirt if anchored at terrain level
@@ -746,15 +747,15 @@ export function pushArticulatedPalaceWing(
       const ey = eY - drop;
       const eaveAcc = st.material === 'ivory' ? accs.ivory : accs.buff;
       const eaveCol = st.material === 'ivory' ? colors.ivory : colors.buff;
-      pushQuad(eaveAcc, [ox0, ey, oz1], [ox1, ey, oz1], [sx1, eY, sz1], [sx0, eY, sz1], eaveCol, 0.98, 0.36);
-      pushQuad(eaveAcc, [ox1, ey, oz0], [ox0, ey, oz0], [sx0, eY, sz0], [sx1, eY, sz0], eaveCol, 0.94, 0.36);
-      pushQuad(eaveAcc, [ox1, ey, oz1], [ox1, ey, oz0], [sx1, eY, sz0], [sx1, eY, sz1], eaveCol, 1.02, 0.36);
-      pushQuad(eaveAcc, [ox0, ey, oz0], [ox0, ey, oz1], [sx0, eY, sz1], [sx0, eY, sz0], eaveCol, 0.92, 0.36);
+      pushQuad(eaveAcc, [ox0, ey, oz1], [ox1, ey, oz1], [sx1, eY, sz1], [sx0, eY, sz1], eaveCol, 0.98, ornamentUvScale);
+      pushQuad(eaveAcc, [ox1, ey, oz0], [ox0, ey, oz0], [sx0, eY, sz0], [sx1, eY, sz0], eaveCol, 0.94, ornamentUvScale);
+      pushQuad(eaveAcc, [ox1, ey, oz1], [ox1, ey, oz0], [sx1, eY, sz0], [sx1, eY, sz1], eaveCol, 1.02, ornamentUvScale);
+      pushQuad(eaveAcc, [ox0, ey, oz0], [ox0, ey, oz1], [sx0, eY, sz1], [sx0, eY, sz0], eaveCol, 0.92, ornamentUvScale);
       // Eave underside shadow strip
-      pushQuad(eaveAcc, [sx0, eY - 0.015, sz1], [sx1, eY - 0.015, sz1], [ox1, ey - 0.012, oz1], [ox0, ey - 0.012, oz1], eaveCol, 0.72, 0.36);
-      pushQuad(eaveAcc, [sx1, eY - 0.015, sz0], [sx0, eY - 0.015, sz0], [ox0, ey - 0.012, oz0], [ox1, ey - 0.012, oz0], eaveCol, 0.70, 0.36);
-      pushQuad(eaveAcc, [sx1, eY - 0.015, sz1], [sx1, eY - 0.015, sz0], [ox1, ey - 0.012, oz0], [ox1, ey - 0.012, oz1], eaveCol, 0.74, 0.36);
-      pushQuad(eaveAcc, [sx0, eY - 0.015, sz0], [sx0, eY - 0.015, sz1], [ox0, ey - 0.012, oz1], [ox0, ey - 0.012, oz0], eaveCol, 0.68, 0.36);
+      pushQuad(eaveAcc, [sx0, eY - 0.015, sz1], [sx1, eY - 0.015, sz1], [ox1, ey - 0.012, oz1], [ox0, ey - 0.012, oz1], eaveCol, 0.72, ornamentUvScale);
+      pushQuad(eaveAcc, [sx1, eY - 0.015, sz0], [sx0, eY - 0.015, sz0], [ox0, ey - 0.012, oz0], [ox1, ey - 0.012, oz0], eaveCol, 0.70, ornamentUvScale);
+      pushQuad(eaveAcc, [sx1, eY - 0.015, sz1], [sx1, eY - 0.015, sz0], [ox1, ey - 0.012, oz0], [ox1, ey - 0.012, oz1], eaveCol, 0.74, ornamentUvScale);
+      pushQuad(eaveAcc, [sx0, eY - 0.015, sz0], [sx0, eY - 0.015, sz1], [ox0, ey - 0.012, oz1], [ox0, ey - 0.012, oz0], eaveCol, 0.68, ornamentUvScale);
 
       if (st.brackets) {
         const bStep = 0.36;
@@ -765,10 +766,10 @@ export function pushArticulatedPalaceWing(
           const bc = Math.max(2, Math.floor(span / bStep));
           for (let i = 0; i < bc; i++) {
             const p = (isNS ? sx0 : sz0) + ((i + 0.5) / bc) * span;
-            if (face === 'E') pushBox(matAcc, sx1, sx1 + 0.07, bY0, bY1, p - 0.025, p + 0.025, matCol, uvScale, 0, 0.85, true);
-            else if (face === 'W') pushBox(matAcc, sx0 - 0.07, sx0, bY0, bY1, p - 0.025, p + 0.025, matCol, uvScale, 0, 0.85, true);
-            else if (face === 'S') pushBox(matAcc, p - 0.025, p + 0.025, bY0, bY1, sz1, sz1 + 0.07, matCol, uvScale, 0, 0.85, true);
-            else pushBox(matAcc, p - 0.025, p + 0.025, bY0, bY1, sz0 - 0.07, sz0, matCol, uvScale, 0, 0.85, true);
+            if (face === 'E') pushBox(matAcc, sx1, sx1 + 0.07, bY0, bY1, p - 0.025, p + 0.025, matCol, ornamentUvScale, 0, 0.85, true);
+            else if (face === 'W') pushBox(matAcc, sx0 - 0.07, sx0, bY0, bY1, p - 0.025, p + 0.025, matCol, ornamentUvScale, 0, 0.85, true);
+            else if (face === 'S') pushBox(matAcc, p - 0.025, p + 0.025, bY0, bY1, sz1, sz1 + 0.07, matCol, ornamentUvScale, 0, 0.85, true);
+            else pushBox(matAcc, p - 0.025, p + 0.025, bY0, bY1, sz0 - 0.07, sz0, matCol, ornamentUvScale, 0, 0.85, true);
           }
         }
       }
@@ -825,8 +826,8 @@ export function pushArticulatedPalaceWing(
     const rx = (topX1 - topX0) * 0.46;
     const yDrum = curY + 0.06;
     // Octagonal collar drum transitioning smoothly into curved dome
-    pushSmoothCylinderBand(accs.ivory, cx, cz, rx * 0.88, yDrum, rx * 0.84, yDrum + 0.07, 16, colors.ivory, 0.36, 1.02);
-    pushAnnularRing(accs.ivory, cx, cz, 0, rx * 0.88, yDrum + 0.07, 16, true, colors.ivory, 0.36, 1.04);
+    pushSmoothCylinderBand(accs.ivory, cx, cz, rx * 0.88, yDrum, rx * 0.84, yDrum + 0.07, 16, colors.ivory, ornamentUvScale, 1.02);
+    pushAnnularRing(accs.ivory, cx, cz, 0, rx * 0.88, yDrum + 0.07, 16, true, colors.ivory, ornamentUvScale, 1.04);
     // Smooth 16-segment curved cupola dome + kalash finial
     const domeSegs = 16;
     const yD0 = yDrum + 0.07;
@@ -840,9 +841,9 @@ export function pushArticulatedPalaceWing(
     for (let r = 0; r < rings.length - 1; r++) {
       const [s0, y0] = rings[r];
       const [s1, y1] = rings[r + 1];
-      pushSmoothCylinderBand(accs.ivory, cx, cz, rx * s0, y0, rx * s1, y1, domeSegs, colors.ivory, 0.36, 1.04);
+      pushSmoothCylinderBand(accs.ivory, cx, cz, rx * s0, y0, rx * s1, y1, domeSegs, colors.ivory, ornamentUvScale, 1.04);
     }
-    pushSmoothCylinderBand(accs.buff, cx, cz, 0.04, yD0 + 0.26, 0.008, yD0 + 0.36, 10, colors.buff, 0.36, 1.05);
+    pushSmoothCylinderBand(accs.buff, cx, cz, 0.04, yD0 + 0.26, 0.008, yD0 + 0.36, 10, colors.buff, ornamentUvScale, 1.05);
   }
 }
 
@@ -851,6 +852,7 @@ export function createJharokhaGeometry(
   variant: 'octagonal' | 'wide',
   colorHex: string,
   recessHex: string,
+  uvScale = 0.36,
 ): T.BufferGeometry {
   const acc = createAcc();
   const c = new T.Color(colorHex);
@@ -862,35 +864,35 @@ export function createJharokhaGeometry(
   // 1. Stepped carved stone corbel brackets underneath
   for (let i = 0; i < bracketCount; i++) {
     const bx = -halfW * 0.78 + (halfW * 1.56 * i) / (bracketCount - 1);
-    pushBox(acc, bx - 0.022, bx + 0.022, -0.14, -0.07, 0.0, proj * 0.55, c, 0.36, 0, 0.80, true);
-    pushBox(acc, bx - 0.024, bx + 0.024, -0.07, 0.0, 0.0, proj * 0.90, c, 0.36, 0, 0.88, true);
+    pushBox(acc, bx - 0.022, bx + 0.022, -0.14, -0.07, 0.0, proj * 0.55, c, uvScale, 0, 0.80, true);
+    pushBox(acc, bx - 0.024, bx + 0.024, -0.07, 0.0, 0.0, proj * 0.90, c, uvScale, 0, 0.88, true);
   }
 
   // 2. Moulded balcony sill slab & carved balustrade apron
-  pushBox(acc, -halfW - 0.02, halfW + 0.02, 0.0, 0.035, 0.0, proj + 0.02, c, 0.36, 0, 0.98, true);
-  pushBox(acc, -halfW, halfW, 0.035, 0.115, 0.0, proj, c, 0.36, 0.005, 1.00);
+  pushBox(acc, -halfW - 0.02, halfW + 0.02, 0.0, 0.035, 0.0, proj + 0.02, c, uvScale, 0, 0.98, true);
+  pushBox(acc, -halfW, halfW, 0.035, 0.115, 0.0, proj, c, uvScale, 0.005, 1.00);
 
   // 3. Recessed window chamber + slender corner colonnettes
   const wTop = 0.27;
-  pushBox(acc, -halfW * 0.78, halfW * 0.78, 0.115, wTop, 0.0, proj * 0.72, cRec, 0.36, 0, 0.72);
+  pushBox(acc, -halfW * 0.78, halfW * 0.78, 0.115, wTop, 0.0, proj * 0.72, cRec, uvScale, 0, 0.72);
   // Corner piers/colonnettes
   for (const sx of [-1, 1]) {
     const cx = sx * (halfW - 0.025);
-    pushBox(acc, cx - 0.024, cx + 0.024, 0.115, wTop, proj - 0.048, proj, c, 0.36, 0, 1.02);
-    pushBox(acc, cx - 0.024, cx + 0.024, 0.115, wTop, 0.0, 0.048, c, 0.36, 0, 1.00);
+    pushBox(acc, cx - 0.024, cx + 0.024, 0.115, wTop, proj - 0.048, proj, c, uvScale, 0, 1.02);
+    pushBox(acc, cx - 0.024, cx + 0.024, 0.115, wTop, 0.0, 0.048, c, uvScale, 0, 1.00);
   }
   if (variant === 'wide') {
     for (const mx of [-halfW * 0.32, halfW * 0.32]) {
-      pushBox(acc, mx - 0.018, mx + 0.018, 0.115, wTop, proj - 0.036, proj, c, 0.36, 0, 1.00);
+      pushBox(acc, mx - 0.018, mx + 0.018, 0.115, wTop, proj - 0.036, proj, c, uvScale, 0, 1.00);
     }
   }
 
   // 4. Curved / sloped overhanging Bengal chhajja canopy & cornice
   const eProj = proj + 0.07;
   const eW = halfW + 0.06;
-  pushQuad(acc, [-eW, wTop - 0.04, eProj], [eW, wTop - 0.04, eProj], [halfW, wTop + 0.03, 0], [-halfW, wTop + 0.03, 0], c, 1.04, 0.36);
-  pushQuad(acc, [halfW, wTop + 0.03, 0], [eW, wTop - 0.04, eProj], [eW, wTop - 0.04, 0], [halfW, wTop + 0.03, 0], c, 0.96, 0.36);
-  pushBox(acc, -halfW * 0.9, halfW * 0.9, wTop + 0.03, wTop + 0.08, 0.0, proj * 0.82, c, 0.36, 0.04, 1.05);
+  pushQuad(acc, [-eW, wTop - 0.04, eProj], [eW, wTop - 0.04, eProj], [halfW, wTop + 0.03, 0], [-halfW, wTop + 0.03, 0], c, 1.04, uvScale);
+  pushQuad(acc, [halfW, wTop + 0.03, 0], [eW, wTop - 0.04, eProj], [eW, wTop - 0.04, 0], [halfW, wTop + 0.03, 0], c, 0.96, uvScale);
+  pushBox(acc, -halfW * 0.9, halfW * 0.9, wTop + 0.03, wTop + 0.08, 0.0, proj * 0.82, c, uvScale, 0.04, 1.05);
 
   return toBufferGeometry(acc, `junagarh-jharokha-${variant}`);
 }
@@ -900,6 +902,7 @@ export function createChhatriGeometry(
   variant: 'octagonal' | 'square',
   colorHex: string,
   finialHex: string,
+  uvScale = 0.36,
 ): T.BufferGeometry {
   const acc = createAcc();
   const c = new T.Color(colorHex);
@@ -908,8 +911,8 @@ export function createChhatriGeometry(
   const pillars = variant === 'octagonal' ? 8 : 4;
 
   // Moulded plinth
-  pushSmoothCylinderBand(acc, 0, 0, r * 1.12, 0.0, r * 1.06, 0.06, pillars, c, 0.36, 0.96);
-  pushAnnularRing(acc, 0, 0, 0, r * 1.06, 0.06, pillars, true, c, 0.36, 1.02);
+  pushSmoothCylinderBand(acc, 0, 0, r * 1.12, 0.0, r * 1.06, 0.06, pillars, c, uvScale, 0.96);
+  pushAnnularRing(acc, 0, 0, 0, r * 1.06, 0.06, pillars, true, c, uvScale, 1.02);
 
   // Pillars + capitals
   const pH = 0.25;
@@ -917,15 +920,15 @@ export function createChhatriGeometry(
   for (let i = 0; i < pillars; i++) {
     const a = (i / pillars) * Math.PI * 2 + (variant === 'square' ? Math.PI * 0.25 : 0);
     const px = Math.cos(a) * rP, pz = Math.sin(a) * rP;
-    pushBox(acc, px - 0.025, px + 0.025, 0.06, 0.06 + pH, pz - 0.025, pz + 0.025, c, 0.36, 0.002, 0.96);
-    pushBox(acc, px - 0.036, px + 0.036, 0.06 + pH - 0.04, 0.06 + pH, pz - 0.036, pz + 0.036, c, 0.36, 0, 1.00, true);
+    pushBox(acc, px - 0.025, px + 0.025, 0.06, 0.06 + pH, pz - 0.025, pz + 0.025, c, uvScale, 0.002, 0.96);
+    pushBox(acc, px - 0.036, px + 0.036, 0.06 + pH - 0.04, 0.06 + pH, pz - 0.036, pz + 0.036, c, uvScale, 0, 1.00, true);
   }
 
   // Projecting sloped chhajja eave + drum
   const yE = 0.06 + pH;
-  pushSmoothCylinderBand(acc, 0, 0, r * 1.30, yE - 0.05, r * 1.02, yE + 0.03, pillars, c, 0.36, 1.02);
-  pushAnnularRing(acc, 0, 0, r * 0.72, r * 1.30, yE - 0.05, pillars, false, c, 0.36, 0.72);
-  pushAnnularRing(acc, 0, 0, 0, r * 1.02, yE + 0.03, pillars, true, c, 0.36, 1.04);
+  pushSmoothCylinderBand(acc, 0, 0, r * 1.30, yE - 0.05, r * 1.02, yE + 0.03, pillars, c, uvScale, 1.02);
+  pushAnnularRing(acc, 0, 0, r * 0.72, r * 1.30, yE - 0.05, pillars, false, c, uvScale, 0.72);
+  pushAnnularRing(acc, 0, 0, 0, r * 1.02, yE + 0.03, pillars, true, c, uvScale, 1.04);
 
   // Smooth curved dome (16 radial segments x 5 profile rings)
   const dSegs = 16;
@@ -938,10 +941,10 @@ export function createChhatriGeometry(
     [r * 0.08, yD + 0.27],
   ];
   for (let k = 0; k < domeRings.length - 1; k++) {
-    pushSmoothCylinderBand(acc, 0, 0, domeRings[k][0], domeRings[k][1], domeRings[k + 1][0], domeRings[k + 1][1], dSegs, c, 0.36, 1.04);
+    pushSmoothCylinderBand(acc, 0, 0, domeRings[k][0], domeRings[k][1], domeRings[k + 1][0], domeRings[k + 1][1], dSegs, c, uvScale, 1.04);
   }
   // Kalash spire finial
-  pushSmoothCylinderBand(acc, 0, 0, 0.032, yD + 0.27, 0.006, yD + 0.37, 10, cFin, 0.36, 1.08);
+  pushSmoothCylinderBand(acc, 0, 0, 0.032, yD + 0.27, 0.006, yD + 0.37, 10, cFin, uvScale, 1.08);
   return toBufferGeometry(acc, `junagarh-chhatri-${variant}`);
 }
 
