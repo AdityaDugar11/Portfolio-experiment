@@ -28,6 +28,7 @@ PROFILES = {
     'build': (640, 896, 90, [VITE, 'build', '--config', CONFIG]),
     'verify': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh.mjs')]),
     'verify-realism': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh-realism.mjs')]),
+    'verify-rich': (1152, 1536, 150, ['node', str(HERE / 'verify-junagarh-rich.mjs')]),
 }
 SYSTEMCTL = ['systemctl', '--user']
 

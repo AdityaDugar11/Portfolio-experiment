@@ -153,5 +153,240 @@
         "md5": "f928726e24cf06765877ae77b9a04b4a"
       }
     ]
+  },
+  {
+    "id": "sandstone_blocks_04",
+    "polyhaven_id": "sandstone_blocks_04",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "source": "https://polyhaven.com/a/sandstone_blocks_04",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "2k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "2k",
+        "size_bytes": 2066659,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_04/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_04/sandstone_blocks_04_diff_2k.jpg",
+        "md5": "39ac3bfa91d59f767113b6856301a72a"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "2k",
+        "size_bytes": 2182355,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_04/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_04/sandstone_blocks_04_nor_gl_2k.jpg",
+        "md5": "b1ee056aedf467dc930335afaf9ce08a"
+      },
+      {
+        "channel": "arm",
+        "resolution": "2k",
+        "size_bytes": 833744,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_04/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_04/sandstone_blocks_04_arm_2k.jpg",
+        "md5": "2b7986180a9c4d7f3cf7cc3203c3e516"
+      }
+    ]
+  },
+  {
+    "id": "sandstone_blocks_08",
+    "polyhaven_id": "sandstone_blocks_08",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "source": "https://polyhaven.com/a/sandstone_blocks_08",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "2k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "2k",
+        "size_bytes": 1129500,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_08/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_diff_2k.jpg",
+        "md5": "2bd2a87974f1870fad58e25da35ed706"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "2k",
+        "size_bytes": 954422,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_08/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_nor_gl_2k.jpg",
+        "md5": "5156759065d1550ef60475c46611b89b"
+      },
+      {
+        "channel": "arm",
+        "resolution": "2k",
+        "size_bytes": 310135,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/sandstone_blocks_08/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_08/sandstone_blocks_08_arm_2k.jpg",
+        "md5": "a8eb587e6eea805266bc5e23401b5d7c"
+      }
+    ]
+  },
+  {
+    "id": "old_sandstone_02_2k",
+    "polyhaven_id": "old_sandstone_02",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "source": "https://polyhaven.com/a/old_sandstone_02",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "2k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "2k",
+        "size_bytes": 3149934,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/old_sandstone_02_2k/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_diff_2k.jpg",
+        "md5": "a9ffa9168384297e720cbe0bb7de9c0a"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "2k",
+        "size_bytes": 4060255,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/old_sandstone_02_2k/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_nor_gl_2k.jpg",
+        "md5": "9ca8b9c1e883878828c7e7f615330ea8"
+      },
+      {
+        "channel": "arm",
+        "resolution": "2k",
+        "size_bytes": 2754193,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/old_sandstone_02_2k/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_arm_2k.jpg",
+        "md5": "71c58e41fd5023c7d1a7a920d152cf8a"
+      }
+    ]
+  },
+  {
+    "id": "white_stucco_02",
+    "polyhaven_id": "white_stucco_02",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "source": "https://polyhaven.com/a/white_stucco_02",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "1k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "1k",
+        "size_bytes": 704132,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/white_stucco_02/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco_02/white_stucco_02_diff_1k.jpg",
+        "md5": "388388828a5999a17da48921494a4039"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "1k",
+        "size_bytes": 1223733,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/white_stucco_02/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco_02/white_stucco_02_nor_gl_1k.jpg",
+        "md5": "07670dfc9f6198642f621ad1aa5e3e08"
+      },
+      {
+        "channel": "arm",
+        "resolution": "1k",
+        "size_bytes": 944603,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/white_stucco_02/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco_02/white_stucco_02_arm_1k.jpg",
+        "md5": "9ca7b12a7b90da5d518b46866d7613db"
+      }
+    ]
+  },
+  {
+    "id": "stone_pavers",
+    "polyhaven_id": "stone_pavers",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "source": "https://polyhaven.com/a/stone_pavers",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "1k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "1k",
+        "size_bytes": 772390,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/stone_pavers/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_diff_1k.jpg",
+        "md5": "f4105e343506abd2fbeca014fe62c22a"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "1k",
+        "size_bytes": 910668,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/stone_pavers/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_nor_gl_1k.jpg",
+        "md5": "bcc54ee7f372d58789b28fbc56c0f417"
+      },
+      {
+        "channel": "arm",
+        "resolution": "1k",
+        "size_bytes": 664699,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/stone_pavers/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_arm_1k.jpg",
+        "md5": "06dbe57b8e4bc3a94b3e85cdcbe500d5"
+      }
+    ]
+  },
+  {
+    "id": "rust_coarse_01",
+    "polyhaven_id": "rust_coarse_01",
+    "author": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "source": "https://polyhaven.com/a/rust_coarse_01",
+    "license": "CC0 1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial": "yes",
+    "attribution": "not required; appreciated",
+    "resolution": "1k",
+    "maps": [
+      {
+        "channel": "Diffuse",
+        "resolution": "1k",
+        "size_bytes": 845196,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/rust_coarse_01/Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_diff_1k.jpg",
+        "md5": "c2d2facc7184f216d15a8f9957d3aa4c"
+      },
+      {
+        "channel": "nor_gl",
+        "resolution": "1k",
+        "size_bytes": 763053,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/rust_coarse_01/nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_nor_gl_1k.jpg",
+        "md5": "77f701cbbf5042f6531e7a5af3a4d171"
+      },
+      {
+        "channel": "arm",
+        "resolution": "1k",
+        "size_bytes": 833378,
+        "path": "artifacts/rajasthan-world/research/junagarh/materials/rust_coarse_01/arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_arm_1k.jpg",
+        "md5": "28b26e393942bc25ef62f76b55fe4649"
+      }
+    ]
   }
 ]

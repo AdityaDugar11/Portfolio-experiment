@@ -28,6 +28,7 @@ export interface RealismBuildStats {
   readonly triangles: number;
   readonly drawCalls: number;
   readonly textures: number;
+  readonly decodedTextureMiB?: number;
   readonly bastions: number;
   readonly chhatris: number;
   readonly jharokhas: number;
@@ -43,9 +44,11 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
   const group = new T.Group();
   group.name = 'JunagarhFortRealism_05_2B_1';
   const mats = await loadRealismMaterials(renderer);
+  const isRich = mats.palace !== mats.red;
   const resources: { dispose(): void }[] = [...mats.resources];
 
   const redAcc = createAcc();
+  const palaceAcc = isRich ? createAcc() : redAcc;
   const buffAcc = createAcc();
   const ivoryAcc = createAcc();
   const recessAcc = createAcc();
@@ -53,12 +56,21 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
   const ironAcc = createAcc();
   const pavingAcc = createAcc();
 
-  const cRed = new T.Color(REALISM_PALETTE.redSandstone);
-  const cPlinth = new T.Color(REALISM_PALETTE.redSandstoneDark);
-  const cBuff = new T.Color(REALISM_PALETTE.buffSandstone);
-  const cIvory = new T.Color(REALISM_PALETTE.warmIvory);
-  const cRecess = new T.Color(REALISM_PALETTE.umberRecess);
-  const cPaving = new T.Color(REALISM_PALETTE.earthPaving);
+  const redColorHex = isRich ? '#e4cec7' : REALISM_PALETTE.redSandstone;
+  const palaceColorHex = isRich ? '#ebd9ce' : REALISM_PALETTE.redSandstone;
+  const buffColorHex = isRich ? '#efe4d4' : REALISM_PALETTE.buffSandstone;
+  const ivoryColorHex = isRich ? '#f3eadb' : REALISM_PALETTE.warmIvory;
+  const recessColorHex = isRich ? '#b3988c' : REALISM_PALETTE.umberRecess;
+
+  const cRed = new T.Color(redColorHex);
+  const cPlinth = new T.Color(isRich ? '#bc9c90' : REALISM_PALETTE.redSandstoneDark);
+  const cPalace = new T.Color(palaceColorHex);
+  const cBuff = new T.Color(buffColorHex);
+  const cIvory = new T.Color(ivoryColorHex);
+  const cRecess = new T.Color(recessColorHex);
+  const cPaving = new T.Color(isRich ? '#ece4d7' : REALISM_PALETTE.earthPaving);
+  const cWood = isRich ? new T.Color('#f5ebe0') : undefined;
+  const cIron = isRich ? new T.Color('#cfc6be') : undefined;
 
   const merlonMatrices: T.Matrix4[] = [];
 
@@ -90,23 +102,34 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
   // 4. R01 East Gateway Complex, Deep Vaulted Passage, Ascending Rampart & Foreground Wall
   buildEastGatewayComplex(
     { red: redAcc, buff: buffAcc, ivory: ivoryAcc, recess: recessAcc, wood: woodAcc, iron: ironAcc, paving: pavingAcc },
-    { red: cRed, plinth: cPlinth, buff: cBuff, ivory: cIvory, recess: cRecess, paving: cPaving },
+    {
+      red: cRed,
+      plinth: cPlinth,
+      buff: cBuff,
+      ivory: cIvory,
+      recess: cRecess,
+      paving: cPaving,
+      wood: cWood,
+      iron: cIron,
+      pavingUvScale: isRich ? 1.45 : 0.36,
+    },
     merlonMatrices,
   );
 
   // 5. Articulated Multi-Storey Palace Wings & Twin Pale Rooftop Pavilions
   for (const wing of PALACE_WINGS) {
     pushArticulatedPalaceWing(
-      { red: redAcc, buff: buffAcc, ivory: ivoryAcc, recess: recessAcc },
-      { red: cRed, buff: cBuff, ivory: cIvory, recess: cRecess },
+      { red: palaceAcc, buff: buffAcc, ivory: ivoryAcc, recess: recessAcc },
+      { red: cPalace, buff: cBuff, ivory: cIvory, recess: cRecess },
       wing,
       merlonMatrices,
     );
   }
 
   // 6. Courtyard & Forecourt Sandstone Paving Pads
+  const pavingUvScale = isRich ? 1.45 : 0.36;
   for (const pad of COURTYARD_PAVING) {
-    pushBox(pavingAcc, pad.x0, pad.x1, -0.20, 0.02, pad.z0, pad.z1, cPaving, 0.36, 0, 1.0);
+    pushBox(pavingAcc, pad.x0, pad.x1, -0.20, 0.02, pad.z0, pad.z1, cPaving, pavingUvScale, 0, 1.0);
   }
 
   let totalTris = 0;
@@ -126,6 +149,7 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
   };
 
   addStaticMesh(redAcc, mats.red, 'junagarh-realism-red-masonry');
+  if (palaceAcc !== redAcc) addStaticMesh(palaceAcc, mats.palace, 'junagarh-rich-palace-stone');
   addStaticMesh(buffAcc, mats.buff, 'junagarh-realism-buff-masonry');
   addStaticMesh(ivoryAcc, mats.ivory, 'junagarh-realism-ivory-accents');
   addStaticMesh(recessAcc, mats.recess, 'junagarh-realism-recesses', false);
@@ -135,7 +159,7 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
 
   // 7. Instanced Smooth 36-Segment Flank Bastions (1 draw call)
   if (instancedBastions.length > 0) {
-    const bGeom = createInstancedBastionGeometry(REALISM_PALETTE.redSandstone);
+    const bGeom = createInstancedBastionGeometry(redColorHex);
     resources.push(bGeom);
     const bMesh = new T.InstancedMesh(bGeom, mats.red, instancedBastions.length);
     bMesh.name = 'junagarh-realism-flank-bastions';
@@ -157,7 +181,7 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
 
   // 8. Instanced True Rounded Rajput Merlons along Curtain Walls & Palace Parapets (1 draw call)
   if (merlonMatrices.length > 0) {
-    const mGeom = createRoundedMerlonUnitGeometry(REALISM_PALETTE.redSandstone);
+    const mGeom = createRoundedMerlonUnitGeometry(redColorHex);
     resources.push(mGeom);
     const mMesh = new T.InstancedMesh(mGeom, mats.red, merlonMatrices.length);
     mMesh.name = 'junagarh-realism-rounded-merlons';
@@ -183,9 +207,9 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
     entry.items.push(j);
   }
   for (const [key, entry] of jharokhaGroups) {
-    const colorHex = entry.matKey === 'ivory' ? REALISM_PALETTE.warmIvory : entry.matKey === 'buff' ? REALISM_PALETTE.buffSandstone : REALISM_PALETTE.redSandstone;
-    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.red;
-    const jGeom = createJharokhaGeometry(entry.variant, colorHex, REALISM_PALETTE.umberRecess);
+    const colorHex = entry.matKey === 'ivory' ? ivoryColorHex : entry.matKey === 'buff' ? buffColorHex : palaceColorHex;
+    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.palace;
+    const jGeom = createJharokhaGeometry(entry.variant, colorHex, recessColorHex);
     resources.push(jGeom);
     const jMesh = new T.InstancedMesh(jGeom, mat, entry.items.length);
     jMesh.name = `junagarh-realism-jharokhas-${key}`;
@@ -216,9 +240,9 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
     entry.items.push(ch);
   }
   for (const [key, entry] of chhatriGroups) {
-    const colorHex = entry.matKey === 'ivory' ? REALISM_PALETTE.warmIvory : entry.matKey === 'buff' ? REALISM_PALETTE.buffSandstone : REALISM_PALETTE.redSandstone;
-    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.red;
-    const cGeom = createChhatriGeometry(entry.variant, colorHex, REALISM_PALETTE.buffSandstone);
+    const colorHex = entry.matKey === 'ivory' ? ivoryColorHex : entry.matKey === 'buff' ? buffColorHex : palaceColorHex;
+    const mat = entry.matKey === 'ivory' ? mats.ivory : entry.matKey === 'buff' ? mats.buff : mats.palace;
+    const cGeom = createChhatriGeometry(entry.variant, colorHex, buffColorHex);
     resources.push(cGeom);
     const cMesh = new T.InstancedMesh(cGeom, mat, entry.items.length);
     cMesh.name = `junagarh-realism-chhatris-${key}`;
@@ -243,6 +267,7 @@ export async function buildJunagarhRealism(renderer: T.WebGLRenderer): Promise<J
       triangles: Math.round(totalTris),
       drawCalls,
       textures: mats.textureCount,
+      decodedTextureMiB: mats.decodedTextureMiB,
       bastions: BASTIONS_37.length,
       chhatris: CHHATRIS.length,
       jharokhas: JHAROKHAS.length,

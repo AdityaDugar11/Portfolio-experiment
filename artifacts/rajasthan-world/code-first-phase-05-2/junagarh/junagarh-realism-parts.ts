@@ -963,6 +963,9 @@ export function buildEastGatewayComplex(
     ivory: T.Color;
     recess: T.Color;
     paving: T.Color;
+    wood?: T.Color;
+    iron?: T.Color;
+    pavingUvScale?: number;
   },
   merlonMatrices: T.Matrix4[],
 ): void {
@@ -1056,8 +1059,8 @@ export function buildEastGatewayComplex(
   }
 
   // Recessed hinged double-leaf timber doors folded partially open inside gateway reveal (fine_grained_wood + iron bands)
-  const cWood = new T.Color('#aa754d');
-  const cIron = new T.Color('#3a322e');
+  const cWood = colors.wood ?? new T.Color('#aa754d');
+  const cIron = colors.iron ?? new T.Color('#3a322e');
   for (const side of [-1, 1] as const) {
     const zJamb = zMid + side * (archInnerHW - 0.02);
     const zTip = zJamb - side * 0.16;
@@ -1071,7 +1074,7 @@ export function buildEastGatewayComplex(
   }
 
   // Paved stone gateway floor running continuously through tunnel into inner courtyard
-  pushBox(accs.paving, xTunnelEnd - 0.85, xFront + 0.40, -0.25, 0.02, zMid - archInnerHW - 0.05, zMid + archInnerHW + 0.05, colors.paving, 0.36, 0, 1.0);
+  pushBox(accs.paving, xTunnelEnd - 0.85, xFront + 0.40, -0.25, 0.02, zMid - archInnerHW - 0.05, zMid + archInnerHW + 0.05, colors.paving, colors.pavingUvScale ?? 0.36, 0, 1.0);
 
   // Higher red sandstone curtain wall behind/above the East Portal (visible directly over the gate in R01)
   pushBox(accs.red, xTunnelEnd + 0.2, xMidWall + 0.15, frameTopY - 0.05, 1.72, zN - 0.15, zS + 0.15, colors.red, 0.42, 0.02, 1.00);

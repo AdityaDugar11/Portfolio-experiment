@@ -175,5 +175,40 @@ Preserved `junagarh-data.ts`, `junagarh-blockout.ts`, and `review/05-2b/*.png` u
 
 ## 7. Protected Scope Confirmation
 
-- Page 01 (`src/`), navigation, `artifacts/rajasthan-world/code-first-phase-05-1/` (terrain, western dunes, Aravalli, vegetation, water, roads, lighting, chapter anchors, environment caps), `junagarh-blockout.ts`, `junagarh-data.ts`, and all historical screenshots (`05-1f-4` SHA-256 verified; `05-2b` SHA-256 unchanged) remain untouched.
-- No commits or pushes were performed. **Stopping after Phase 05.2B.1 awaiting explicit owner visual review.**
+- Page 01 (`src/`), navigation, `artifacts/rajasthan-world/code-first-phase-05-1/` (terrain, western dunes, Aravalli, vegetation, water, roads, lighting, chapter anchors, environment caps), `junagarh-blockout.ts`, `junagarh-data.ts`, and all historical screenshots (`05-1f-4` SHA-256 verified; `05-2b` and `05-2b-1` preserved) remain untouched.
+
+---
+
+## 8. Phase 05.2B.2 — Material Realism & Texture Enhancement (`?variant=realism&materials=rich`)
+
+### Material & Texture Upgrade (Zero Geometry Reconstruction)
+- Preserved all Phase 05.2B.1 geometry (`121,272` triangles, `37` bastions, `17` chhatris, `24` jharokhas) and kept `?variant=realism` untouched (`10` resident textures, `18` fort draw calls).
+- Replaced preliminary procedural textures with 21 genuine Poly Haven CC0 1.0 photographic PBR maps across seven architectural surface families (`22` resident WebGL textures total including the 2K shadow map; all documented with URLs, authors, sizes, and MD5 checksums in `artifacts/rajasthan-world/research/junagarh/materials/inventory.json`):
+  - **A. Weathered Dulmera red sandstone (`M1_DulmeraRedSandstone`):** `sandstone_blocks_04` (2K `Diffuse`, `nor_gl`, `arm` on `channel=0` for AO + roughness) with calibrated terracotta hue lift and reduced UV repetition (`0.82 × 0.88`).
+  - **B. Fine-cut palace sandstone (`M2_FineCutPalaceSandstone`):** `sandstone_blocks_08` (2K `Diffuse`, `nor_gl`, `arm`) assigned to palace wings, *jharokhas*, and red palace *chhatris* (separating refined palace masonry from rough defensive walls).
+  - **C. Golden & buff sandstone (`M3_GoldenBuffSandstone`):** `old_sandstone_02_2k` (2K `Diffuse`, `nor_gl`, `arm`) for East Portal surround, dentil cornices, *chhajjas*, and buff accents.
+  - **D. Aged lime plaster (`M4_AgedLimePlaster`):** `white_stucco_02` (1K `Diffuse`, `nor_gl`, `arm`) calibrated to warm Rajasthan *araish* ivory rather than pure white.
+  - **E. Historic courtyard & ramp paving (`M5_HistoricCourtyardPaving`):** `stone_pavers` (1K `Diffuse`, `nor_gl`, `arm`) with enlarged `1.45` courtyard UV scale so slabs read at architectural scale rather than a small tile grid.
+  - **F. Aged timber (`M6_AgedTimberDoor`):** `fine_grained_wood` (1K `Diffuse`, `nor_gl`, `Rough`) with brighter neutral vertex color (`#f5ebe0`) and albedo lift so recessed doorway plank grain remains visible in tunnel shadow.
+  - **G. Weathered iron (`M7_WeatheredWroughtIron`):** `rust_coarse_01` (1K `Diffuse`, `nor_gl`, `arm` driving AO, roughness, and metalness) for oxidized wrought-iron door straps and stud bars.
+  - **Recessed stone (`M3B_RecessedStoneShadow`):** Shares `sandstone_blocks_04` maps (`0` extra texture slots).
+
+### Telemetry & Guarded Verification (`materials=rich`)
+- **TypeScript (`tsc --noEmit`):** 0 errors.
+- **Guarded Vite Build:** `876 ms`, `15` modules, `560.41 kB` minified / `143.63 kB` gzipped preview JS; Min RAM `5,482 MiB`, Peak VRAM `1,587 MiB`, Scope peak `360.5 MiB`.
+- **Fort-Only WebGL 2 Counts (`?variant=realism&materials=rich`):**
+  - **Fort Triangles:** **`121,272`** (under `200,000` ceiling).
+  - **Fort Draw Calls:** **`19`** (under `40` ceiling; `13–20` scene draw calls across views).
+  - **Resident WebGL Textures:** **`22`** (`21` fort maps + `1` shadow map; under `24` ceiling); estimated decoded texture memory ~`272 MiB`.
+- **Guarded Chrome Captures (`review/05-2b-2/`, 1280 × 720, DPR 1, NVIDIA RTX 5060):**
+  1. `01-east-reference-match.png` (449,053 bytes)
+  2. `02-complete-fort.png` (437,034 bytes)
+  3. `03-palace-facade.png` (613,545 bytes)
+  4. `04-sandstone-bastion.png` (1,061,554 bytes)
+  5. `05-gateway-approach.png` (1,222,804 bytes)
+  6. `before-vs-after-comparison.png` (1,840,239 bytes, `1280 × 1466`)
+- **Remaining Limitations (Reported Honestly):**
+  - Subtle horizontal blotch periodicity on `sandstone_blocks_04` can still be faintly perceived on the wide curved hero bastion in `04-sandstone-bastion.png`.
+  - In `05-gateway-approach.png`, the shadow-facing inward wooden door leaf remains dark under directional lighting with no interior portal bounce light yet.
+  - Courtyard paving pads (`COURTYARD_PAVING`) still show rectangular patch boundaries where they meet the unmodeled base helper ground plane (`02-complete-fort.png`).
+- **Verdict:** Technical: **PASS** | Visual: **AWAITING OWNER REVIEW**. No commits or pushes were performed.
