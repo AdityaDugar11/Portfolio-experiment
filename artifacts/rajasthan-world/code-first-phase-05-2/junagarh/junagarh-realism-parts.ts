@@ -142,7 +142,7 @@ export function pushBox(
 }
 
 /** Smooth-normal lathed ring band between (r0, y0) and (r1, y1). Hard-edged horizontally, smooth radially. */
-function pushSmoothCylinderBand(
+export function pushSmoothCylinderBand(
   acc: MeshAccumulator,
   cx: number,
   cz: number,
@@ -200,7 +200,7 @@ function pushSmoothCylinderBand(
 }
 
 /** Flat horizontal annular cap ring between inner radius rIn and outer radius rOut at height y. */
-function pushAnnularRing(
+export function pushAnnularRing(
   acc: MeshAccumulator,
   cx: number,
   cz: number,

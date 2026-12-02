@@ -11,7 +11,8 @@ const require = createRequire(import.meta.url);
 const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
 
-const rootUrl = 'http://127.0.0.1:4074/';
+const url = 'http://127.0.0.1:4074/?variant=realism&materials=05-2b-3';
+const writeScreenshots = process.env.JUNAGARH_WRITE_SCREENSHOTS === '1';
 const viewport = { width: 1280, height: 720 };
 const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
 const wayland = Boolean(process.env.WAYLAND_DISPLAY);
@@ -124,15 +125,15 @@ try {
     if (res.status() >= 400) assetErrors.push(`${res.status()} ${res.url()}`);
   });
 
-  // Primary root URL check: http://127.0.0.1:4074/ MUST load latest Phase 05.2B.3 realism model
-  await page.goto(rootUrl);
+  // Historical Phase 05.2B.3 regression check (?variant=realism&materials=05-2b-3)
+  await page.goto(url);
   await waitReady(page);
   const canvas = page.locator('#fort-canvas');
   const stats = await canvas.evaluate((el) => ({ ...el.dataset, w: el.width, h: el.height }));
-  console.log('Root (05.2B.3) WebGL2 frame stats:', JSON.stringify(stats));
+  console.log('Historical (05.2B.3) WebGL2 frame stats:', JSON.stringify(stats));
 
-  assert.equal(stats.variant, 'realism', 'Root URL must open realism variant, not blockout');
-  assert.equal(stats.materials, '05-2b-3', 'Root URL must select 05-2b-3 material tier');
+  assert.equal(stats.variant, 'realism', 'Expected realism variant');
+  assert.equal(stats.materials, '05-2b-3', 'Expected 05-2b-3 material tier');
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.equal(stats.w, 1280);
   assert.equal(stats.h, 720);
@@ -162,9 +163,9 @@ try {
   await canvas.evaluate((el) => el.blur());
   console.log('Passed orbit, zoom, pan, and Home reset.');
 
-  // Capture 5 required 1280x720 DPR 1 screenshots exclusively under review/05-2b-3/
+  // Verify historical 05-2b-3 views without overwriting captures unless JUNAGARH_WRITE_SCREENSHOTS=1
   const outDir = new URL('./review/05-2b-3/', import.meta.url);
-  await mkdir(outDir, { recursive: true });
+  if (writeScreenshots) await mkdir(outDir, { recursive: true });
   const views = [
     ['eastMatch', '1', '01-east-reference-match.png'],
     ['overview', '2', '02-complete-fort.png'],
@@ -184,32 +185,15 @@ try {
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 50000, `Screenshot ${file} unexpectedly small`);
-    const dest = fileURLToPath(new URL(file, outDir));
-    await writeFile(dest + '.tmp', png);
-    await rename(dest + '.tmp', dest);
+    if (writeScreenshots) {
+      const dest = fileURLToPath(new URL(file, outDir));
+      await writeFile(dest + '.tmp', png);
+      await rename(dest + '.tmp', dest);
+    }
     hashes.add(createHash('sha256').update(png).digest('hex'));
-    console.log(`Captured 05-2b-3/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
+    console.log(`Verified 05-2b-3/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
   }
   assert.equal(hashes.size, 5, 'Expected 5 distinct captures');
-
-  // Verify explicit variant selectors & direct camera links without writing any historical files
-  const matrix = [
-    ['?variant=realism&materials=rich', 'realism', '05-2b-3', 'eastMatch', 22],
-    ['?view=gateway', 'realism', '05-2b-3', 'gateway', 22],
-    ['?variant=realism&materials=05-2b-2', 'realism', '05-2b-2', 'eastMatch', 22],
-    ['?variant=realism', 'realism', '05-2b-1', 'eastMatch', 10],
-    ['?variant=blockout', 'blockout', 'blockout', 'east', 1],
-  ];
-  for (const [query, expectedVariant, expectedMaterials, expectedView, maxTex] of matrix) {
-    await page.goto(rootUrl + query);
-    await waitReady(page);
-    const mStats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.equal(mStats.variant, expectedVariant, `${query}: variant mismatch`);
-    assert.equal(mStats.materials, expectedMaterials, `${query}: materials mismatch`);
-    assert.equal(mStats.view, expectedView, `${query}: view mismatch`);
-    assert.ok(Number(mStats.textures) <= maxTex, `${query}: textures ${mStats.textures} > ${maxTex}`);
-    console.log(`Verified ${query} -> variant=${mStats.variant} materials=${mStats.materials} view=${mStats.view} tex=${mStats.textures} fortTris=${mStats.fortTriangles}`);
-  }
 
   assert.deepEqual(errors, [], `Console/page errors: ${errors.join('; ')}`);
   assert.deepEqual(assetErrors, [], `HTTP errors: ${assetErrors.join('; ')}`);

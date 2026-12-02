@@ -26,8 +26,18 @@ const REALISM_VIEWS = {
   gateway: { pos: [17.35, 0.72, -5.28], target: [13.4, 0.82, -4.98], fov: 34 },
 } as const;
 
+const V4_VIEWS = {
+  frontalEntrance: { pos: [26.8, 0.88, -5.00], target: [13.6, 1.22, -5.00], fov: 39 },
+  widePanorama: { pos: [33.5, 1.35, -18.5], target: [9.5, 1.45, 2.2], fov: 32 },
+  leftEntrance: { pos: [24.2, 1.85, 3.8], target: [14.8, 1.05, -2.0], fov: 36 },
+  rightEntrance: { pos: [24.6, 1.95, -14.8], target: [14.6, 1.15, -8.2], fov: 36 },
+  gatewayCloseup: { pos: [19.35, 0.88, -5.24], target: [14.4, 1.02, -4.98], fov: 34 },
+  completeFort: { pos: [41.5, 26.5, 33.0], target: [0.0, 0.8, 0.0], fov: 34 },
+} as const;
+
 type BlockoutViewKey = keyof typeof BLOCKOUT_VIEWS;
 type RealismViewKey = keyof typeof REALISM_VIEWS;
+type V4ViewKey = keyof typeof V4_VIEWS;
 
 const BLOCKOUT_KEYS: Record<string, BlockoutViewKey> = {
   '1': 'east',
@@ -44,6 +54,16 @@ const REALISM_KEYS: Record<string, RealismViewKey> = {
   '3': 'palace',
   '4': 'bastion',
   '5': 'gateway',
+};
+
+const V4_KEYS: Record<string, V4ViewKey> = {
+  '1': 'frontalEntrance',
+  Home: 'frontalEntrance',
+  '2': 'widePanorama',
+  '3': 'leftEntrance',
+  '4': 'rightEntrance',
+  '5': 'gatewayCloseup',
+  '6': 'completeFort',
 };
 
 function showError(text: string) {
@@ -104,6 +124,7 @@ async function start() {
     const params = new URL(location.href).searchParams;
     const resolved = resolveJunagarhVariant(location.search);
     const isRealism = resolved.isRealism;
+    const isV4 = resolved.isV4;
     canvas.dataset.variant = resolved.variant;
     canvas.dataset.materials = resolved.materialTier;
 
@@ -111,7 +132,7 @@ async function start() {
     gpu.setPixelRatio(1);
     gpu.outputColorSpace = T.SRGBColorSpace;
     gpu.toneMapping = T.ACESFilmicToneMapping;
-    gpu.toneMappingExposure = isRealism ? 1.02 : 0.98;
+    gpu.toneMappingExposure = isV4 ? 1.00 : isRealism ? 1.02 : 0.98;
     gpu.shadowMap.enabled = true;
     gpu.shadowMap.type = T.PCFSoftShadowMap;
     gpu.shadowMap.autoUpdate = false;
@@ -136,14 +157,14 @@ async function start() {
     resources.add(groundGeom);
     resources.add(groundMat);
 
-    // Build selected variant (root `/` defaults to latest Phase 05.2B.3; `?variant=blockout` selects historical blockout)
+    // Build selected variant (root `/` defaults to latest Phase 05.2B.4; `?variant=blockout` selects historical blockout)
     const fort = isRealism ? await buildJunagarhRealism(gpu, resolved) : buildJunagarhBlockout();
     scene.add(fort.group);
     for (const r of fort.resources) resources.add(r);
 
-    // Directional architectural daylight + soft sky hemisphere fill
-    const sun = new T.DirectionalLight(isRealism ? '#fff3e0' : '#fff1da', isRealism ? 2.85 : 2.95);
-    sun.position.set(isRealism ? 46 : 44, isRealism ? 38 : 36, isRealism ? 22 : 26);
+    // Directional architectural daylight + calibrated sky hemisphere fill
+    const sun = new T.DirectionalLight(isRealism ? '#fff3e0' : '#fff1da', isV4 ? 3.05 : isRealism ? 2.85 : 2.95);
+    sun.position.set(isRealism ? 46 : 44, isRealism ? 36 : 36, isRealism ? 20 : 26);
     sun.castShadow = true;
     sun.shadow.mapSize.set(isRealism ? 2048 : 1024, isRealism ? 2048 : 1024);
     sun.shadow.camera.left = sun.shadow.camera.bottom = -28;
@@ -157,7 +178,7 @@ async function start() {
       new T.HemisphereLight(
         isRealism ? '#dceaf7' : '#e4edf7',
         isRealism ? '#a1866e' : '#695243',
-        isRealism ? 1.18 : 0.82,
+        isV4 ? 0.86 : isRealism ? 1.18 : 0.82,
       ),
     );
     resources.add(sun.shadow);
@@ -173,9 +194,9 @@ async function start() {
     const viewPresets: Record<
       string,
       { readonly pos: readonly [number, number, number]; readonly target: readonly [number, number, number]; readonly fov?: number }
-    > = isRealism ? REALISM_VIEWS : BLOCKOUT_VIEWS;
-    const keyMap: Record<string, string> = isRealism ? REALISM_KEYS : BLOCKOUT_KEYS;
-    const defaultView = isRealism ? 'eastMatch' : 'east';
+    > = isV4 ? V4_VIEWS : isRealism ? REALISM_VIEWS : BLOCKOUT_VIEWS;
+    const keyMap: Record<string, string> = isV4 ? V4_KEYS : isRealism ? REALISM_KEYS : BLOCKOUT_KEYS;
+    const defaultView = isV4 ? 'frontalEntrance' : isRealism ? 'eastMatch' : 'east';
     const requested = params.get('view');
     let activeView = requested && Object.hasOwn(viewPresets, requested) ? requested : defaultView;
     let atPreset = true;
@@ -231,7 +252,9 @@ async function start() {
       const h = Math.max(1, window.innerHeight);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
-      const scale = Math.min(1, 1280 / w, 720 / h);
+      const maxW = isV4 ? 2560 : 1280;
+      const maxH = isV4 ? 1440 : 720;
+      const scale = Math.min(1, maxW / w, maxH / h);
       gpu.setSize(Math.floor(w * scale), Math.floor(h * scale), false);
       if (atPreset) resetView();
       schedule();
