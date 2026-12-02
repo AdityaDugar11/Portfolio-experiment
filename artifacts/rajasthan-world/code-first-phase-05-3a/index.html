@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rajasthan World · Junagarh Fort</title>
+  <meta name="theme-color" content="#3f251b">
+  <link rel="icon" href="data:,">
+  <style>
+    body { margin: 0; background: #583428; color: #faf0dc; font: 14px/1.5 system-ui, sans-serif; }
+    main { position: fixed; inset: 0; display: grid; place-items: center; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    :focus-visible { outline: 2px solid #fde09a; outline-offset: 3px; }
+    canvas:focus-visible { outline-offset: -4px; }
+    #message { max-width: min(34rem, calc(100vw - 4rem)); padding: 1rem 1.25rem; background: #3f251b; }
+    #panel { position: absolute; top: .8rem; left: .8rem; max-width: calc(100% - 3rem); padding: .65rem .8rem;
+      background: #302015f2; border: 1px solid #f0ca9659; border-radius: 5px; }
+    h1 { margin: 0 0 .4rem; font-size: 14px; font-weight: 650; }
+    select, button { touch-action: manipulation; background: #f8ecd9; color: #38271f; font: inherit; border: 0; border-radius: 3px; min-height: 2rem; }
+    select { max-width: 100%; padding: .2rem .45rem; }
+    button { margin-left: .25rem; padding: .2rem .6rem; cursor: pointer; }
+    #panel p { margin: .4rem 0 0; color: #e5d2b6; font-size: 12px; }
+    a { color: #fde09a; }
+    [hidden] { display: none !important; }
+    @media (pointer: coarse) { #desktop-help { display: none; } select, button { min-height: 44px; } }
+    @media (pointer: fine) { #touch-help { display: none; } }
+  </style>
+</head>
+<body data-state="loading">
+  <main>
+    <canvas id="terrain" tabindex="0" hidden aria-label="Interactive 3D model of Rajasthan World and Junagarh Fort. Drag to orbit. Right-drag or use arrow keys to pan. Scroll or pinch to zoom. Press 1 to 7 for the inspection cameras or Home to reset."></canvas>
+    <section id="message" role="status">
+      <p id="status">Loading the Rajasthan World and Junagarh Fort…</p>
+      <p id="recovery" hidden><a href="./">Reload the preview</a> after checking that the local server is running and WebGL 2 is enabled.</p>
+      <noscript><p>Enable JavaScript to view the interactive world.</p></noscript>
+    </section>
+    <section id="panel" aria-label="Inspection controls" hidden>
+      <h1>Rajasthan World · Junagarh Fort</h1>
+      <select id="views" aria-label="Inspection camera">
+        <option value="wide">1 · Rajasthan landscape</option>
+        <option value="placement">2 · Placement and roads</option>
+        <option value="panorama">3 · Exterior panorama</option>
+        <option value="approach">4 · Ground-level approach</option>
+        <option value="entrance">5 · Frontal entrance</option>
+        <option value="foundation">6 · Foundation contact</option>
+        <option value="rear">7 · Rear and side</option>
+      </select>
+      <button type="button" id="reset">Reset</button>
+      <p id="desktop-help">Drag to orbit · Right-drag to pan · Scroll to zoom</p>
+      <p id="touch-help">Drag to orbit · Two fingers to pan or zoom</p>
+    </section>
+  </main>
+  <script>
+    window.phase053StartTimeout = setTimeout(() => {
+      if (document.body.dataset.state !== 'loading') return;
+      document.body.dataset.state = 'error';
+      document.querySelector('#status').textContent = 'The preview did not start.';
+      document.querySelector('#recovery').hidden = false;
+      window.dispatchEvent(new Event('integration-timeout'));
+    }, 30000);
+  </script>
+  <script type="module" src="./preview.ts"></script>
+</body>
+</html>
