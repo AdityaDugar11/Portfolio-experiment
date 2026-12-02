@@ -65,11 +65,13 @@ export async function buildJunagarhRealism(
   variant: JunagarhResolvedVariant = resolveJunagarhVariant(),
 ): Promise<JunagarhRealismResult> {
   const group = new T.Group();
-  group.name = variant.isV4
-    ? 'JunagarhFortRealism_05_2B_4'
-    : variant.isV3
-      ? 'JunagarhFortRealism_05_2B_3'
-      : 'JunagarhFortRealism_05_2B_1';
+  group.name = variant.isV5
+    ? 'JunagarhFortRealism_05_2B_5'
+    : variant.isV4
+      ? 'JunagarhFortRealism_05_2B_4'
+      : variant.isV3
+        ? 'JunagarhFortRealism_05_2B_3'
+        : 'JunagarhFortRealism_05_2B_1';
   const mats = await loadRealismMaterials(renderer, variant);
   const isRich = variant.isRich;
   const isV3 = variant.isV3;

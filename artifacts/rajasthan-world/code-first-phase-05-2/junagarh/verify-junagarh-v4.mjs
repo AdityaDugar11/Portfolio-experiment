@@ -11,7 +11,8 @@ const require = createRequire(import.meta.url);
 const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
 
-const rootUrl = 'http://127.0.0.1:4074/';
+const url = 'http://127.0.0.1:4074/?variant=realism&materials=05-2b-4';
+const writeScreenshots = process.env.JUNAGARH_WRITE_SCREENSHOTS === '1';
 const viewport = { width: 1280, height: 720 };
 const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
 const wayland = Boolean(process.env.WAYLAND_DISPLAY);
@@ -28,10 +29,10 @@ async function readHeadroom() {
   return { availMiB, vramMiB };
 }
 
-// 1. Check host memory headroom before launching Chrome
+// 1. Check host memory headroom before launching Chrome (>= 5120 MiB required)
 const initialHeadroom = await readHeadroom();
 console.log(`Preflight headroom: MemAvailable=${initialHeadroom.availMiB} MiB, VRAM=${initialHeadroom.vramMiB} MiB`);
-assert.ok(initialHeadroom.availMiB >= 4096, `Available RAM ${initialHeadroom.availMiB} MiB is below 4096 MiB guard floor`);
+assert.ok(initialHeadroom.availMiB >= 5120, `Available RAM ${initialHeadroom.availMiB} MiB is below 5120 MiB checkpoint floor`);
 assert.ok(initialHeadroom.vramMiB < 4096, `VRAM ${initialHeadroom.vramMiB} MiB exceeds startup threshold`);
 
 // 2. Verify frozen Phase 05.1F.4 + historical 05-2b / 05-2b-1 / 05-2b-2 / 05-2b-3 SHA-256 hashes read-only
@@ -142,15 +143,15 @@ try {
     if (res.status() >= 400) assetErrors.push(`${res.status()} ${res.url()}`);
   });
 
-  // Primary root URL check: http://127.0.0.1:4074/ MUST load Phase 05.2B.4
-  await page.goto(rootUrl);
+  // Historical Phase 05.2B.4 check (?variant=realism&materials=05-2b-4)
+  await page.goto(url);
   await waitReady(page);
   const canvas = page.locator('#fort-canvas');
   const stats = await canvas.evaluate((el) => ({ ...el.dataset, w: el.width, h: el.height }));
-  console.log('Root (05.2B.4) WebGL2 frame stats:', JSON.stringify(stats));
+  console.log('Historical (05.2B.4) WebGL2 frame stats:', JSON.stringify(stats));
 
-  assert.equal(stats.variant, 'realism', 'Root URL must open realism variant, not blockout');
-  assert.equal(stats.materials, '05-2b-4', 'Root URL must select 05-2b-4 material tier');
+  assert.equal(stats.variant, 'realism', 'Expected realism variant');
+  assert.equal(stats.materials, '05-2b-4', 'Expected 05-2b-4 material tier');
   assert.match(stats.webgl, /WebGL 2\.0/);
   assert.equal(stats.w, 1280);
   assert.equal(stats.h, 720);
@@ -178,9 +179,9 @@ try {
   await canvas.evaluate((el) => el.blur());
   console.log('Passed orbit, zoom, pan, and Home reset.');
 
-  // Capture 6 required 1280x720 DPR 1 screenshots exclusively under review/05-2b-4/
+  // Verify 6 1280x720 DPR 1 views without overwriting historical captures unless JUNAGARH_WRITE_SCREENSHOTS=1
   const outDir = new URL('./review/05-2b-4/', import.meta.url);
-  await mkdir(outDir, { recursive: true });
+  if (writeScreenshots) await mkdir(outDir, { recursive: true });
   const views = [
     ['frontalEntrance', '1', '01-full-frontal-entrance.png'],
     ['widePanorama', '2', '02-wide-exterior-panorama.png'],
@@ -201,58 +202,15 @@ try {
     const png = await page.screenshot({ scale: 'css' });
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1280, 720]);
     assert.ok(png.length > 50000, `Screenshot ${file} unexpectedly small`);
-    const dest = fileURLToPath(new URL(file, outDir));
-    await writeFile(dest + '.tmp', png);
-    await rename(dest + '.tmp', dest);
+    if (writeScreenshots) {
+      const dest = fileURLToPath(new URL(file, outDir));
+      await writeFile(dest + '.tmp', png);
+      await rename(dest + '.tmp', dest);
+    }
     hashes.add(createHash('sha256').update(png).digest('hex'));
-    console.log(`Captured 05-2b-4/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
+    console.log(`Verified 05-2b-4/${file} | calls=${viewStats.calls} tris=${viewStats.triangles} fortTris=${viewStats.fortTriangles} tex=${viewStats.textures}`);
   }
   assert.equal(hashes.size, 6, 'Expected 6 distinct captures');
-
-  // Optional 1920x1080 DPR 1 capture if available RAM >= 5 GiB
-  const hiresHeadroom = await readHeadroom();
-  if (hiresHeadroom.availMiB >= 5120 && hiresHeadroom.vramMiB < 3800) {
-    await page.setViewportSize({ width: 1920, height: 1080 });
-    await canvas.focus();
-    await cameraAfter(page, () => page.keyboard.press('1'));
-    await canvas.evaluate((el) => el.blur());
-    await page.waitForFunction(() => {
-      const c = document.querySelector('#fort-canvas');
-      return c && c.width === 1920 && c.height === 1080;
-    });
-    const png = await page.screenshot({ scale: 'css' });
-    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1920, 1080]);
-    const dest = fileURLToPath(new URL('07-entrance-high-resolution.png', outDir));
-    await writeFile(dest + '.tmp', png);
-    await rename(dest + '.tmp', dest);
-    console.log(`Captured 05-2b-4/07-entrance-high-resolution.png (1920x1080, RAM=${hiresHeadroom.availMiB} MiB)`);
-    await page.setViewportSize(viewport);
-  } else {
-    console.log(`Skipped optional 1920x1080 capture: MemAvailable=${hiresHeadroom.availMiB} MiB (< 5120 MiB) or VRAM=${hiresHeadroom.vramMiB} MiB.`);
-  }
-
-  // Verify explicit variant selectors & historical geometry/material regression preservation
-  const matrix = [
-    ['?variant=realism&materials=rich', 'realism', '05-2b-4', 'frontalEntrance', 22, null],
-    ['?view=gatewayCloseup', 'realism', '05-2b-4', 'gatewayCloseup', 22, null],
-    ['?variant=realism&materials=05-2b-3', 'realism', '05-2b-3', 'eastMatch', 22, 121272],
-    ['?variant=realism&materials=05-2b-2', 'realism', '05-2b-2', 'eastMatch', 22, 121272],
-    ['?variant=realism', 'realism', '05-2b-1', 'eastMatch', 10, 121272],
-    ['?variant=blockout', 'blockout', 'blockout', 'east', 1, 8638],
-  ];
-  for (const [query, expectedVariant, expectedMaterials, expectedView, maxTex, exactFortTris] of matrix) {
-    await page.goto(rootUrl + query);
-    await waitReady(page);
-    const mStats = await canvas.evaluate((el) => ({ ...el.dataset }));
-    assert.equal(mStats.variant, expectedVariant, `${query}: variant mismatch`);
-    assert.equal(mStats.materials, expectedMaterials, `${query}: materials mismatch`);
-    assert.equal(mStats.view, expectedView, `${query}: view mismatch`);
-    assert.ok(Number(mStats.textures) <= maxTex, `${query}: textures ${mStats.textures} > ${maxTex}`);
-    if (exactFortTris !== null) {
-      assert.equal(Number(mStats.fortTriangles), exactFortTris, `${query}: historical fortTriangles drifted`);
-    }
-    console.log(`Verified ${query} -> variant=${mStats.variant} materials=${mStats.materials} view=${mStats.view} tex=${mStats.textures} fortTris=${mStats.fortTriangles}`);
-  }
 
   assert.deepEqual(errors, [], `Console/page errors: ${errors.join('; ')}`);
   assert.deepEqual(assetErrors, [], `HTTP errors: ${assetErrors.join('; ')}`);

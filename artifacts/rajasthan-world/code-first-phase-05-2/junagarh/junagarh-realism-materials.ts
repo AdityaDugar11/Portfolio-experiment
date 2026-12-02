@@ -440,6 +440,198 @@ function applyV4StoneShader(mat: T.MeshStandardMaterial, opts: V4StoneShaderOpts
   };
 }
 
+interface V5StoneShaderOpts {
+  readonly tag: string;
+  readonly colorLift: readonly [number, number, number];
+  readonly gammaContrast: number;
+  readonly macroStrength: number;
+  readonly baseDarkenHeight: number;
+  readonly blotchEqualize?: number;
+  readonly sedimentaryStrength?: number;
+  readonly streakStrength?: number;
+  readonly blockVariance?: number;
+  readonly slopeDustBoost?: number;
+  readonly mipBias?: number;
+  readonly courseDiff?: T.Texture;
+  readonly courseNorm?: T.Texture;
+  readonly courseScale?: number;
+  readonly courseWeight?: number;
+  readonly detailDiff?: T.Texture;
+  readonly detailNorm?: T.Texture;
+  readonly detailScale?: number;
+  readonly detailWeight?: number;
+  readonly isPaving?: boolean;
+  readonly isWood?: boolean;
+}
+
+function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts): void {
+  const sed = opts.sedimentaryStrength ?? 0;
+  const streak = opts.streakStrength ?? 0;
+  const blk = opts.blockVariance ?? 0;
+  const eq = opts.blotchEqualize ?? 0;
+  const slopeBoost = opts.slopeDustBoost ?? 0.28;
+  const mipBias = opts.mipBias ?? -0.30;
+  const hasCourse = Boolean(opts.courseDiff && opts.courseNorm);
+  const hasDetail = Boolean(opts.detailDiff && opts.detailNorm);
+  const courseScale = (opts.courseScale ?? 1.15).toFixed(3);
+  const courseWeight = (opts.courseWeight ?? 0.26).toFixed(3);
+  const detailScale = (opts.detailScale ?? 1.95).toFixed(3);
+  const detailWeight = (opts.detailWeight ?? 0.28).toFixed(3);
+
+  mat.customProgramCacheKey = () => `junagarh-v5-${opts.tag}-${mipBias.toFixed(2)}`;
+  mat.onBeforeCompile = (shader) => {
+    if (hasCourse) {
+      shader.uniforms.uCourseDiff = { value: opts.courseDiff! };
+      shader.uniforms.uCourseNorm = { value: opts.courseNorm! };
+    }
+    if (hasDetail) {
+      shader.uniforms.uDetailDiff = { value: opts.detailDiff! };
+      shader.uniforms.uDetailNorm = { value: opts.detailNorm! };
+    }
+
+    shader.vertexShader = shader.vertexShader
+      .replace(
+        '#include <common>',
+        `#include <common>
+        varying vec3 vRealWorldPos;
+        varying vec3 vRealWorldNormal;`,
+      )
+      .replace(
+        '#include <project_vertex>',
+        `#include <project_vertex>
+        vec4 jWPos = vec4(transformed, 1.0);
+        vec3 jWNorm = objectNormal;
+        #ifdef USE_INSTANCING
+          jWPos = instanceMatrix * jWPos;
+          mat3 jInstMat = mat3(instanceMatrix);
+          jWNorm /= vec3(
+            max(0.0001, dot(jInstMat[0], jInstMat[0])),
+            max(0.0001, dot(jInstMat[1], jInstMat[1])),
+            max(0.0001, dot(jInstMat[2], jInstMat[2]))
+          );
+          jWNorm = jInstMat * jWNorm;
+        #endif
+        jWPos = modelMatrix * jWPos;
+        vRealWorldPos = jWPos.xyz;
+        vRealWorldNormal = normalize(mat3(modelMatrix) * jWNorm);`,
+      );
+
+    shader.fragmentShader = shader.fragmentShader
+      .replace(
+        '#include <common>',
+        `#include <common>
+        varying vec3 vRealWorldPos;
+        varying vec3 vRealWorldNormal;
+        ${hasCourse ? 'uniform sampler2D uCourseDiff;\nuniform sampler2D uCourseNorm;' : ''}
+        ${hasDetail ? 'uniform sampler2D uDetailDiff;\nuniform sampler2D uDetailNorm;' : ''}
+        float jHash(vec3 p) {
+          p = fract(p * 0.3183099 + 0.1);
+          p *= 17.0;
+          return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+        }
+        float jNoise(vec3 x) {
+          vec3 i = floor(x);
+          vec3 f = fract(x);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(
+            mix(mix(jHash(i + vec3(0,0,0)), jHash(i + vec3(1,0,0)), f.x),
+                mix(jHash(i + vec3(0,1,0)), jHash(i + vec3(1,1,0)), f.x), f.y),
+            mix(mix(jHash(i + vec3(0,0,1)), jHash(i + vec3(1,0,1)), f.x),
+                mix(jHash(i + vec3(0,1,1)), jHash(i + vec3(1,1,1)), f.x), f.y), f.z);
+        }
+        ${opts.isPaving ? `float jBoxMargin(vec2 p, vec2 b0, vec2 b1) {
+          vec2 d = min(p - b0, b1 - p);
+          return min(d.x, d.y);
+        }` : ''}`,
+      )
+      .replace(
+        'vec4 sampledDiffuseColor = texture2D( map, vMapUv );',
+        `vec4 sampledDiffuseColor = texture2D( map, vMapUv, ${mipBias.toFixed(2)} );`,
+      )
+      .replace(
+        '#include <map_fragment>',
+        `#include <map_fragment>
+        float jViewDist = length(cameraPosition - vRealWorldPos);
+        // Smooth distance weights: crisp fine detail close up without distant aliasing/noise mud
+        float jCloseFade = 1.0 - smoothstep(10.0, 28.0, jViewDist);
+        float jCourseMask = 1.0 - 0.25 * smoothstep(34.0, 68.0, jViewDist);
+        ${eq > 0 ? `
+        // Seam-safe regional albedo equalization suppresses large repeating sandstone blotches at distance
+        float diffuseLuma = dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114));
+        vec3 equalizedTone = diffuseColor.rgb * (0.45 / max(0.08, diffuseLuma));
+        diffuseColor.rgb = mix(diffuseColor.rgb, equalizedTone, ${eq.toFixed(3)});` : ''}
+        ${hasCourse ? `
+        // Multi-scale photographic ashlar course definition (mipmapped, zero extra textures)
+        vec3 jCourseRgb = texture2D(uCourseDiff, vMapUv * ${courseScale}, ${mipBias.toFixed(2)}).rgb;
+        float jCourseLuma = dot(jCourseRgb, vec3(0.299, 0.587, 0.114));
+        float jCourseFactor = clamp(jCourseLuma / 0.44, 0.68, 1.24);
+        diffuseColor.rgb *= mix(1.0, jCourseFactor, ${courseWeight} * jCourseMask);` : ''}
+        ${hasDetail ? `
+        // Close-range photographic sandstone mineral grain that fades smoothly by 28 units
+        vec3 jDetRgb = texture2D(uDetailDiff, vMapUv * ${detailScale}, ${(mipBias * 0.5).toFixed(2)}).rgb;
+        float jDetLuma = dot(jDetRgb, vec3(0.299, 0.587, 0.114));
+        float jDetFactor = clamp(jDetLuma / 0.48, 0.74, 1.22);
+        diffuseColor.rgb *= mix(1.0, jDetFactor, ${detailWeight} * jCloseFade);` : ''}
+        diffuseColor.rgb = pow(max(diffuseColor.rgb, vec3(0.0005)), vec3(${opts.gammaContrast.toFixed(3)}));
+        ${opts.isPaving ? `diffuseColor.rgb = pow(max(diffuseColor.rgb, vec3(0.001)), vec3(0.54));` : ''}
+        // Distance-faded fine mineral grain (keeps close-ups tactile, avoids subpixel mush at 59 units)
+        float jFineGrain = (jNoise(vRealWorldPos * 22.0) - 0.5) * 0.65 + (jNoise(vRealWorldPos * 46.0) - 0.5) * 0.35;
+        diffuseColor.rgb *= (1.0 + jFineGrain * 0.08 * jCloseFade);
+        ${blk > 0 ? `
+        float blockTint = jHash(vec3(floor(vMapUv.x * 2.5), floor(vMapUv.y * 4.5), floor((vRealWorldPos.x + vRealWorldPos.z) * 0.25))) - 0.5;
+        diffuseColor.rgb *= (1.0 + blockTint * ${blk.toFixed(3)});
+        diffuseColor.rgb += vec3(0.020, 0.008, -0.008) * blockTint * ${(blk * 0.60).toFixed(3)};` : ''}
+        ${opts.isWood ? `
+        float plankHash = jHash(vec3(floor(vMapUv.x * 4.0), 1.0, 2.0)) - 0.5;
+        diffuseColor.rgb *= (1.0 + plankHash * 0.16);` : ''}
+        float nLarge = jNoise(vRealWorldPos * 0.34);
+        float nMed = jNoise(vRealWorldPos * 1.15);
+        float macroDrift = (nLarge * 0.62 + nMed * 0.38) - 0.5;
+        diffuseColor.rgb *= vec3(${opts.colorLift[0].toFixed(3)}, ${opts.colorLift[1].toFixed(3)}, ${opts.colorLift[2].toFixed(3)});
+        diffuseColor.rgb *= (1.0 + macroDrift * ${opts.macroStrength.toFixed(3)});
+        ${sed > 0 ? `
+        float strata = sin(vRealWorldPos.y * 14.0 + nMed * 2.2) * 0.5 + 0.5;
+        diffuseColor.rgb *= mix(1.0 - ${(sed * 0.5).toFixed(3)}, 1.0 + ${(sed * 0.5).toFixed(3)}, strata);` : ''}
+        ${streak > 0 ? `
+        float rainStreak = jNoise(vec3(vRealWorldPos.xz * 4.8, vRealWorldPos.y * 0.20));
+        diffuseColor.rgb *= (1.0 - smoothstep(0.56, 0.90, rainStreak) * ${streak.toFixed(3)});` : ''}
+        diffuseColor.rgb += vec3(0.018, 0.008, -0.005) * (nMed - 0.5) * ${opts.macroStrength.toFixed(3)};
+        // Ground-contact weathering & dust patina near plinth base
+        float groundMask = smoothstep(0.0, ${opts.baseDarkenHeight.toFixed(3)}, max(0.0, vRealWorldPos.y));
+        diffuseColor.rgb = mix(diffuseColor.rgb * 0.80 + vec3(0.040, 0.026, 0.017), diffuseColor.rgb, groundMask);
+        // Crisp upward-facing cornice & rampart catch-light / sand dust separation (aids distant silhouette)
+        float topMask = smoothstep(0.58, 0.98, vRealWorldNormal.y);
+        diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.06 + vec3(0.032, 0.025, 0.017), topMask * ${slopeBoost.toFixed(2)});
+        ${opts.isPaving ? `
+        vec2 xz = vRealWorldPos.xz;
+        float m1 = jBoxMargin(xz, vec2(-11.08, 7.78), vec2(-4.22, 11.82));
+        float m2 = jBoxMargin(xz, vec2(-0.40, -5.80), vec2(11.55, 6.50));
+        float m3 = jBoxMargin(xz, vec2(-11.50, -17.20), vec2(10.50, -9.50));
+        float m4 = jBoxMargin(xz, vec2(11.55, -6.20), vec2(15.42, -3.80));
+        float m5 = jBoxMargin(xz, vec2(14.80, -14.00), vec2(20.60, 13.10));
+        float padEdge = max(max(m1, m2), max(m3, max(m4, m5)));
+        float edgeNoise = (nMed - 0.5) * 0.40 + (nLarge - 0.5) * 0.32;
+        float sandDrift = 1.0 - smoothstep(0.04, 0.58, padEdge + edgeNoise);
+        if (xz.x > 11.8 && xz.x < 20.6 && abs(xz.y + 5.0) < 1.35) sandDrift *= 0.04;
+        diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.550, 0.422, 0.296), clamp(sandDrift * 0.82 + (1.0 - topMask) * 0.55, 0.0, 0.88));` : ''}`,
+      )
+      .replace(
+        'vec3 mapN = texture2D( normalMap, vNormalMapUv ).xyz * 2.0 - 1.0;',
+        `vec3 mapN = texture2D( normalMap, vNormalMapUv, ${mipBias.toFixed(2)} ).xyz * 2.0 - 1.0;
+        ${hasCourse ? `
+        float jNormDist = length(cameraPosition - vRealWorldPos);
+        float jNormCourseMask = 1.0 - 0.30 * smoothstep(34.0, 68.0, jNormDist);
+        vec3 jCourseN = texture2D(uCourseNorm, vNormalMapUv * ${courseScale}, ${mipBias.toFixed(2)}).xyz * 2.0 - 1.0;
+        mapN.xy += jCourseN.xy * ${(Number(courseWeight) * 1.45).toFixed(3)} * jNormCourseMask;` : ''}
+        ${hasDetail ? `
+        float jNormClose = 1.0 - smoothstep(10.0, 28.0, length(cameraPosition - vRealWorldPos));
+        vec3 jDetN = texture2D(uDetailNorm, vNormalMapUv * ${detailScale}, ${(mipBias * 0.5).toFixed(2)}).xyz * 2.0 - 1.0;
+        mapN.xy += jDetN.xy * ${(Number(detailWeight) * 1.15).toFixed(3)} * jNormClose;` : ''}
+        mapN = normalize(mapN);`,
+      );
+  };
+}
+
 function estimateDecodedMiB(textures: readonly T.Texture[]): number {
   let bytes = 0;
   for (const tex of textures) {
@@ -458,6 +650,7 @@ export async function loadRealismMaterials(
 ): Promise<RealismMaterialSet> {
   const loader = new T.TextureLoader();
   const isV4 = variant.isV4;
+  const isV5 = variant.isV5;
   const maxAniso = Math.min(isV4 ? 16 : 8, renderer.capabilities.getMaxAnisotropy());
   const resources: { dispose(): void }[] = [];
   const loadedTextures: T.Texture[] = [];
@@ -476,10 +669,12 @@ export async function loadRealismMaterials(
 
   if (variant.isRich) {
     const isV3 = variant.isV3;
-    const rRed: readonly [number, number] = isV4 ? [1.0, 1.0] : isV3 ? [0.92, 0.96] : [0.82, 0.88];
-    const rPalace: readonly [number, number] = isV4 ? [1.0, 1.0] : isV3 ? [1.18, 1.18] : [1.05, 1.05];
-    const rBuff: readonly [number, number] = isV4 ? [1.0, 1.0] : isV3 ? [1.02, 1.02] : [0.95, 0.95];
-    const rIvory: readonly [number, number] = isV4 ? [1.4, 1.4] : isV3 ? [1.45, 1.45] : [1.25, 1.25];
+    const isV5 = variant.isV5;
+    const rRed: readonly [number, number] = isV5 ? [0.76, 0.80] : isV4 ? [1.0, 1.0] : isV3 ? [0.92, 0.96] : [0.82, 0.88];
+    const rPalace: readonly [number, number] = isV5 ? [0.84, 0.86] : isV4 ? [1.0, 1.0] : isV3 ? [1.18, 1.18] : [1.05, 1.05];
+    const rBuff: readonly [number, number] = isV5 ? [0.90, 0.92] : isV4 ? [1.0, 1.0] : isV3 ? [1.02, 1.02] : [0.95, 0.95];
+    const rIvory: readonly [number, number] = isV5 ? [1.22, 1.22] : isV4 ? [1.4, 1.4] : isV3 ? [1.45, 1.45] : [1.25, 1.25];
+    const rPaving: readonly [number, number] = isV5 ? [0.84, 0.84] : [1.0, 1.0];
 
     // Load 21 genuine Poly Haven CC0 photographic PBR maps (22 resident textures total incl. 1 shadow map).
     const [
@@ -503,9 +698,9 @@ export async function loadRealismMaterials(
       loadTex(RICH_MATERIAL_URLS.ivoryDiff, true, rIvory),
       loadTex(RICH_MATERIAL_URLS.ivoryNorm, false, rIvory),
       loadTex(RICH_MATERIAL_URLS.ivoryArm, false, rIvory),
-      loadTex(RICH_MATERIAL_URLS.pavingDiff, true, [1.0, 1.0]),
-      loadTex(RICH_MATERIAL_URLS.pavingNorm, false, [1.0, 1.0]),
-      loadTex(RICH_MATERIAL_URLS.pavingArm, false, [1.0, 1.0]),
+      loadTex(RICH_MATERIAL_URLS.pavingDiff, true, rPaving),
+      loadTex(RICH_MATERIAL_URLS.pavingNorm, false, rPaving),
+      loadTex(RICH_MATERIAL_URLS.pavingArm, false, rPaving),
       loadTex(RICH_MATERIAL_URLS.woodDiff, true, [1.15, 1.15]),
       loadTex(RICH_MATERIAL_URLS.woodNorm, false, [1.15, 1.15]),
       loadTex(RICH_MATERIAL_URLS.woodRough, false, [1.15, 1.15]),
@@ -513,6 +708,221 @@ export async function loadRealismMaterials(
       loadTex(RICH_MATERIAL_URLS.ironNorm, false, [1.5, 1.5]),
       loadTex(RICH_MATERIAL_URLS.ironArm, false, [1.5, 1.5]),
     ]);
+
+    if (isV5) {
+      const rawBias = Number(new URLSearchParams(location.search).get('mipBias'));
+      const v5Bias = Number.isFinite(rawBias) && rawBias >= -0.75 && rawBias <= 0.5 ? rawBias : -0.30;
+
+      const red = new T.MeshStandardMaterial({
+        name: 'M1_DulmeraRedSandstone',
+        map: redDiff,
+        normalMap: redNorm,
+        normalScale: new T.Vector2(1.18, 1.18),
+        aoMap: redArm,
+        aoMapIntensity: 0.86,
+        roughnessMap: redArm,
+        roughness: 1.0,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(red, {
+        tag: 'red',
+        colorLift: [1.15, 0.62, 0.43],
+        gammaContrast: 1.20,
+        macroStrength: 0.20,
+        baseDarkenHeight: 0.48,
+        blotchEqualize: 0.64,
+        sedimentaryStrength: 0.05,
+        streakStrength: 0.08,
+        slopeDustBoost: 0.34,
+        mipBias: v5Bias,
+        courseDiff: palaceDiff,
+        courseNorm: palaceNorm,
+        courseScale: 1.08,
+        courseWeight: 0.34,
+        detailDiff: buffDiff,
+        detailNorm: buffNorm,
+        detailScale: 2.05,
+        detailWeight: 0.26,
+      });
+      resources.push(red);
+
+      const palace = new T.MeshStandardMaterial({
+        name: 'M2_FineCutPalaceSandstone',
+        map: palaceDiff,
+        normalMap: palaceNorm,
+        normalScale: new T.Vector2(1.06, 1.06),
+        aoMap: palaceArm,
+        aoMapIntensity: 0.80,
+        roughnessMap: palaceArm,
+        roughness: 1.0,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(palace, {
+        tag: 'palace',
+        colorLift: [1.16, 0.78, 0.60],
+        gammaContrast: 1.22,
+        macroStrength: 0.15,
+        baseDarkenHeight: 0.26,
+        sedimentaryStrength: 0.04,
+        streakStrength: 0.05,
+        blockVariance: 0.14,
+        slopeDustBoost: 0.28,
+        mipBias: v5Bias,
+        detailDiff: buffDiff,
+        detailNorm: buffNorm,
+        detailScale: 1.95,
+        detailWeight: 0.22,
+      });
+      resources.push(palace);
+
+      const buff = new T.MeshStandardMaterial({
+        name: 'M3_GoldenBuffSandstone',
+        map: buffDiff,
+        normalMap: buffNorm,
+        normalScale: new T.Vector2(1.14, 1.14),
+        aoMap: buffArm,
+        aoMapIntensity: 0.80,
+        roughnessMap: buffArm,
+        roughness: 1.0,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(buff, {
+        tag: 'buff',
+        colorLift: [1.22, 0.98, 0.74],
+        gammaContrast: 1.14,
+        macroStrength: 0.14,
+        baseDarkenHeight: 0.26,
+        sedimentaryStrength: 0.04,
+        streakStrength: 0.05,
+        blockVariance: 0.11,
+        slopeDustBoost: 0.28,
+        mipBias: v5Bias,
+      });
+      resources.push(buff);
+
+      const recess = new T.MeshStandardMaterial({
+        name: 'M3B_RecessedStoneShadow',
+        map: redDiff,
+        normalMap: redNorm,
+        normalScale: new T.Vector2(0.75, 0.75),
+        aoMap: redArm,
+        aoMapIntensity: 0.78,
+        roughnessMap: redArm,
+        roughness: 1.0,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(recess, {
+        tag: 'recess',
+        colorLift: [0.92, 0.62, 0.48],
+        gammaContrast: 1.12,
+        macroStrength: 0.12,
+        baseDarkenHeight: 0.30,
+        mipBias: 0.0,
+      });
+      resources.push(recess);
+
+      const ivory = new T.MeshStandardMaterial({
+        name: 'M4_AgedLimePlaster',
+        map: ivoryDiff,
+        normalMap: ivoryNorm,
+        normalScale: new T.Vector2(0.84, 0.84),
+        aoMap: ivoryArm,
+        aoMapIntensity: 0.64,
+        roughnessMap: ivoryArm,
+        roughness: 1.0,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(ivory, {
+        tag: 'ivory',
+        colorLift: [1.12, 1.03, 0.90],
+        gammaContrast: 1.09,
+        macroStrength: 0.16,
+        baseDarkenHeight: 0.22,
+        streakStrength: 0.06,
+        slopeDustBoost: 0.25,
+        mipBias: v5Bias * 0.5,
+      });
+      resources.push(ivory);
+
+      const paving = new T.MeshStandardMaterial({
+        name: 'M5_HistoricCourtyardPaving',
+        map: pavingDiff,
+        normalMap: pavingNorm,
+        normalScale: new T.Vector2(0.96, 0.96),
+        aoMap: pavingArm,
+        aoMapIntensity: 0.44,
+        roughnessMap: pavingArm,
+        roughness: 0.98,
+        metalness: 0.0,
+        vertexColors: true,
+      });
+      applyV5StoneShader(paving, {
+        tag: 'paving',
+        colorLift: [1.44, 1.30, 1.08],
+        gammaContrast: 1.06,
+        macroStrength: 0.16,
+        baseDarkenHeight: 0.12,
+        slopeDustBoost: 0.22,
+        mipBias: v5Bias,
+        isPaving: true,
+      });
+      resources.push(paving);
+
+      const wood = new T.MeshStandardMaterial({
+        name: 'M6_AgedTimberDoor',
+        map: woodDiff,
+        normalMap: woodNorm,
+        normalScale: new T.Vector2(0.98, 0.98),
+        roughnessMap: woodRough,
+        roughness: 0.84,
+        metalness: 0.03,
+        vertexColors: true,
+      });
+      applyV5StoneShader(wood, {
+        tag: 'wood',
+        colorLift: [1.56, 1.38, 1.16],
+        gammaContrast: 1.06,
+        macroStrength: 0.12,
+        baseDarkenHeight: 0.10,
+        mipBias: v5Bias * 0.5,
+        isWood: true,
+      });
+      resources.push(wood);
+
+      const iron = new T.MeshStandardMaterial({
+        name: 'M7_WeatheredWroughtIron',
+        map: ironDiff,
+        normalMap: ironNorm,
+        normalScale: new T.Vector2(0.88, 0.88),
+        aoMap: ironArm,
+        aoMapIntensity: 0.72,
+        roughnessMap: ironArm,
+        roughness: 0.82,
+        metalnessMap: ironArm,
+        metalness: 0.52,
+        vertexColors: true,
+      });
+      resources.push(iron);
+
+      return {
+        red,
+        palace,
+        buff,
+        recess,
+        ivory,
+        wood,
+        paving,
+        iron,
+        textureCount: loadedTextures.length,
+        decodedTextureMiB: estimateDecodedMiB(loadedTextures),
+        resources,
+      };
+    }
 
     if (isV4) {
       const red = new T.MeshStandardMaterial({

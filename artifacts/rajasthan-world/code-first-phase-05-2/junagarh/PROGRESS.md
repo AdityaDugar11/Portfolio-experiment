@@ -263,3 +263,56 @@ Preserved `junagarh-data.ts`, `junagarh-blockout.ts`, and `review/05-2b/*.png` u
 - Page 01 (`src/`), navigation, frozen Rajasthan environment (`code-first-phase-05-1/`), terrain, dunes, Aravalli mountains, vegetation, water, roads, chapter anchors, `junagarh-blockout.ts`, `junagarh-data.ts`, and all prior screenshots (`05-1f-4`, `05-2b`, `05-2b-1`, `05-2b-2`) remain untouched and SHA-256 intact.
 - Guarded preview server (`run-guarded.py preview`) kept running on `http://127.0.0.1:4074/` with `MemAvailable > 6,800 MiB`.
 - **Verdict:** Technical: **PASS** | Visual: **AWAITING OWNER REVIEW**. No commits or pushes were performed.
+
+---
+
+## 10. Phase 05.2B.4 — Entrance Reconstruction & Revised Palace Elevations (`f604742`, `?variant=realism&materials=05-2b-4`)
+
+### Architectural & Data Updates (Zero Terrain/Environment Changes)
+- Created [`junagarh-v4-data.ts`](./junagarh-v4-data.ts) and [`junagarh-v4-parts.ts`](./junagarh-v4-parts.ts), and wired V4 geometry selection in [`junagarh-realism.ts`](./junagarh-realism.ts) and [`preview.ts`](./preview.ts) (`V4_VIEWS` cameras 1–6: `frontalEntrance`, `widePanorama`, `leftEntrance`, `rightEntrance`, `gatewayCloseup`, `completeFort`).
+- Reconstructed the East gateway complex with a central pointed-arch vaulted passage, flanking rounded bastions with continuous north/south walls, ascending inner rampart, dual foreground approach boundary walls with stone chhatri piers, curved citadel drum behind the left flanking bastion (`pushV4CurvedPalaceDrum`), tall ogival parapet merlons (`pushV4Merlon`), and expanded palace elevations (`154,224` fort triangles, `21` fort draw calls, `37` bastions, `20` *chhatris*, `28` *jharokhas*, `21` fort PBR maps / `22` resident textures).
+- Added [`applyV4StoneShader`](./junagarh-realism-materials.ts) and [`verify-junagarh-v4.mjs`](./verify-junagarh-v4.mjs) capturing 6 historical screenshots in `review/05-2b-4/`:
+  1. `01-full-frontal-entrance.png` (643,159 bytes)
+  2. `02-wide-exterior-panorama.png` (392,731 bytes)
+  3. `03-left-entrance-inspection.png` (895,737 bytes)
+  4. `04-right-entrance-inspection.png` (834,539 bytes)
+  5. `05-gateway-material-closeup.png` (1,292,145 bytes)
+  6. `06-complete-fort.png` (485,903 bytes)
+
+---
+
+## 11. Phase 05.2B.5 — Distance Rendering, Texture Sharpness & Resolution Correction (Root Default -> `05-2b-5`)
+
+### Root Causes Diagnosed for Distance Blur
+1. **Canvas DPR under-sampling:** `preview.ts` hardcoded `gpu.setPixelRatio(1)`, locking the drawing buffer to `1280 × 720` even on `1.25×` (`bufToPhysical = 0.80`), `1.5×` (`0.67`), and `2.0×` (`0.50`) displays, while `getBoundingClientRect()` fractional layout also caused `719px` rounding on `!isV5` under subpixel CSS boxes. At `completeFort` (`dist = 58.92` scene units, `FOV 34°`), `1` scene unit spanned only `20.0` CSS pixels (`720p`).
+2. **Texture UV over-tiling & mip collapse at distance:** V4 masonry (`uvScale = 0.56`, `repeat = [1.0, 1.0]`) packed an entire 2K ashlar texture sheet into `0.56` scene units (~`11.2 px` in `completeFort` and ~`22.2 px` in `widePanorama`), pushing `LinearMipmapLinearFilter` down to mip levels `6–7` (`16×16`–`32×32` texels) and smearing masonry courses into smooth clay/tan blotches on `sandstone_blocks_04`.
+3. **Sub-Nyquist procedural derivative noise & removed photographic multi-scale detail:** `applyV4StoneShader` removed `05-2b-3`'s photographic secondary detail maps and perturbed `mapN.xy` using `dFdx`/`dFdy` of `jNoise(vRealWorldPos * 34..78)`, creating coarse 2×2 quad noise above Nyquist at `32–59` units.
+4. **Courtyard paving contrast & historical sun regression:** V4 darkened `stone_pavers` (`pow(0.68)`) with wide perimeter sand-drift borders (creating a dark rectangular halo at distance) and changed `sun.position` globally for older realism tiers (`(46, 36, 20)` instead of `(46, 38, 22)`).
+
+### Rendering, Filtering & Material Fixes (`05-2b-5`, Zero Geometry Changes)
+- **Centralized variant & quality routing ([`junagarh-variant.ts`](./junagarh-variant.ts), [`preview.ts`](./preview.ts)):**
+  - Root `http://127.0.0.1:4074/` and `?variant=realism&materials=rich` select `05-2b-5` (`quality='balanced'`), preserving `?variant=realism&materials=05-2b-4`, `?variant=realism&materials=05-2b-3`, `?variant=realism&materials=05-2b-2`, `?variant=realism` (`05-2b-1`), and `?variant=blockout`.
+  - Added bounded DPR sizing capped strictly at `2560 × 1440` AFTER DPR (`balanced` defaults to `min(2.0, max(nativeDpr, 1.5))` -> `1920 × 1080` backing buffer at `1280 × 720` DPR `1`; `?quality=high` targets `max(nativeDpr, 2.0)` -> `2560 × 1440`; `?quality=standard` uses `nativeDpr`), synced `window.visualViewport` resize updates, rounded integer layout CSS dimensions (`1280 × 720`), kept stationary idle redraws at `0`, and tightened `05-2b-5` shadow bias (`normalBias = 0.028`, `bias = -0.00022`).
+  - Restored exact historical sun positions (`(46, 38, 22)` for `05-2b-1`..`05-2b-3`, `(44, 36, 26)` for `blockout`, `(46, 36, 20)` for `05-2b-4` & `05-2b-5`).
+- **Distance-aware multi-scale shader (`applyV5StoneShader` in [`junagarh-realism-materials.ts`](./junagarh-realism-materials.ts)):**
+  - Preserved trilinear mipmaps (`LinearMipmapLinearFilter`) and `16×` anisotropic filtering (`EXT_texture_filter_anisotropic = 16`); removed `dFdx(jNoise)` normal aliasing; faded high-frequency grain smoothly between `10` and `28` scene units (`jCloseFade`).
+  - Re-balanced masonry scale (`rRed = [0.76, 0.80]`, `rPalace = [0.84, 0.86]`, `rBuff = [0.90, 0.92]`, `rIvory = [1.22, 1.22]`, `rPaving = [0.84, 0.84]`), blended already-resident photographic `palaceDiff`/`palaceNorm` ashlar courses (`courseScale: 1.08`, `courseWeight: 0.34`) and `buffDiff`/`buffNorm` close-up mineral grain (`0` extra textures), applied regional `blotchEqualize: 0.64` on `red`, tested reversible `-0.30` mip bias vs `?mipBias=0` cleanly with no crawling shimmer, and brightened `paving` (`pow(0.54)`, `aoMapIntensity: 0.44`, `[1.44, 1.30, 1.08]`) to eliminate the distant rectangular dark halo.
+
+### Verification, Frame Times & Budgets (Post-Final Code Edit)
+- **TypeScript (`tsc --noEmit`):** Exit `0`.
+- **Guarded Vite Build (`run-guarded.py build`):** Exit `0` (`18` modules, `1.02 s`, `preview-CBbAJ4Lb.js 630.35 kB` / `158.44 kB` gzip; Min RAM `6,790 MiB`, Peak VRAM `2,542 MiB`, Scope peak `272.8 MiB`).
+- **Guarded `verify-05-2b-5` (`run-guarded.py verify-05-2b-5`):** Exit `0` (Preflight `MemAvailable = 6,999 MiB`, Min RAM `6,053 MiB`, Peak VRAM `3,043 MiB`, Scope peak `832.9 MiB`; zero console/page/HTTP errors; zero stationary idle redraws; SHA-256 verified all `31` prior captures across `05-1f-4`, `05-2b`, `05-2b-1`, `05-2b-2`, `05-2b-3`, `05-2b-4`; passed continuous orbit/zoom/pan/`Home` sweep & HiDPI `1920 × 1080 @ 2x` ceiling cap at `2560 × 1440`).
+  - **Root `/` (`05-2b-5`, `balanced`):** `1280 × 720` CSS → `1920 × 1080` backing buffer (`effectiveDpr = 1.500`), `154,224` fort triangles (geometry unchanged), `21` fort draw calls (`21–22` scene calls), `21` fort PBR textures (`<= 2048 × 2048`), `22` resident WebGL textures (`<= 24`), `37` bastions, `20` *chhatris*, `28` *jharokhas*, steady-state `renderMs`: `0.80–1.20 ms` across views (`0.40–0.90 ms` across `?dpr=1`..`2`, `?quality=high`, `?mipBias=0`, and interactive sweep).
+- **Historical Variant Regression Scripts (Zero Overwrites):** `verify`, `verify-realism`, `verify-rich`, `verify-05-2b-3`, and `verify-05-2b-4` all exited `0` with Min RAM `6,211–6,755 MiB`.
+- **Saved Captures (`review/05-2b-5/`, NVIDIA RTX 5060):**
+  1. `01-distant-complete-fort.png` (482,432 bytes, `1280 × 720` view / `1920 × 1080` buffer)
+  2. `02-medium-exterior-panorama.png` (383,635 bytes, `1280 × 720` view / `1920 × 1080` buffer)
+  3. `03-frontal-entrance.png` (639,679 bytes, `1280 × 720` view / `1920 × 1080` buffer)
+  4. `04-gateway-closeup.png` (1,332,272 bytes, `1280 × 720` view / `1920 × 1080` buffer)
+  5. `05-before-vs-after-distance-comparison.png` (1,606,193 bytes, matched-camera `V4` vs `V5` comparison)
+  6. `06-high-resolution-complete-fort.png` (998,446 bytes, `1920 × 1080` view / `2560 × 1440` ceiling buffer)
+
+### Known Remaining Limitations
+- Distant subpixel details narrower than 1 screen pixel at full overview distance (`~59` scene units) remain naturally band-limited by trilinear mipmapping so continuous orbit/zoom stays shimmer-free.
+- Courtyard paving pads remain standalone planar slabs resting on the preview inspection ground until integrated into the frozen Rajasthan terrain in an approved future milestone.
+- **Verdict:** Technical: **PASS** | Visual: **AWAITING OWNER REVIEW**. No commits or pushes were performed.

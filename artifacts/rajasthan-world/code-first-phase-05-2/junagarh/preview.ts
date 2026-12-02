@@ -125,8 +125,10 @@ async function start() {
     const resolved = resolveJunagarhVariant(location.search);
     const isRealism = resolved.isRealism;
     const isV4 = resolved.isV4;
+    const isV5 = resolved.isV5;
     canvas.dataset.variant = resolved.variant;
     canvas.dataset.materials = resolved.materialTier;
+    canvas.dataset.quality = resolved.quality;
 
     // Match frozen Phase 05.1F.4 studio tone-mapping for blockout; neutral architectural daylight for realism
     gpu.setPixelRatio(1);
@@ -157,22 +159,28 @@ async function start() {
     resources.add(groundGeom);
     resources.add(groundMat);
 
-    // Build selected variant (root `/` defaults to latest Phase 05.2B.4; `?variant=blockout` selects historical blockout)
+    // Build selected variant (root `/` defaults to latest Phase 05.2B.5; `?variant=blockout` selects historical blockout)
     const fort = isRealism ? await buildJunagarhRealism(gpu, resolved) : buildJunagarhBlockout();
     scene.add(fort.group);
     for (const r of fort.resources) resources.add(r);
 
-    // Directional architectural daylight + calibrated sky hemisphere fill
+    // Directional architectural daylight + calibrated sky hemisphere fill (preserve exact historical sun positions)
     const sun = new T.DirectionalLight(isRealism ? '#fff3e0' : '#fff1da', isV4 ? 3.05 : isRealism ? 2.85 : 2.95);
-    sun.position.set(isRealism ? 46 : 44, isRealism ? 36 : 36, isRealism ? 20 : 26);
+    if (isV4) {
+      sun.position.set(46, 36, 20);
+    } else if (isRealism) {
+      sun.position.set(46, 38, 22);
+    } else {
+      sun.position.set(44, 36, 26);
+    }
     sun.castShadow = true;
     sun.shadow.mapSize.set(isRealism ? 2048 : 1024, isRealism ? 2048 : 1024);
     sun.shadow.camera.left = sun.shadow.camera.bottom = -28;
     sun.shadow.camera.right = sun.shadow.camera.top = 28;
     sun.shadow.camera.near = 5;
     sun.shadow.camera.far = 130;
-    sun.shadow.normalBias = isRealism ? 0.04 : 0.14;
-    sun.shadow.bias = isRealism ? -0.0003 : -0.0006;
+    sun.shadow.normalBias = isV5 ? 0.028 : isRealism ? 0.04 : 0.14;
+    sun.shadow.bias = isV5 ? -0.00022 : isRealism ? -0.0003 : -0.0006;
     scene.add(
       sun,
       new T.HemisphereLight(
@@ -202,8 +210,13 @@ async function start() {
     let atPreset = true;
     let frames = 0;
 
+    const parsedDpr = Number(params.get('dpr'));
+    const dprOverride = isV5 && Number.isFinite(parsedDpr) && parsedDpr >= 1 && parsedDpr <= 2 ? parsedDpr : null;
+
     const draw = () => {
+      const t0 = performance.now();
       gpu.render(scene, camera);
+      const renderMs = performance.now() - t0;
       const { render, memory } = gpu.info;
       Object.assign(canvas.dataset, {
         calls: render.calls,
@@ -217,6 +230,9 @@ async function start() {
         textures: memory.textures,
         geometries: memory.geometries,
         frames: ++frames,
+        renderMs: renderMs.toFixed(2),
+        bufW: canvas.width,
+        bufH: canvas.height,
         camera: [...camera.position.toArray(), ...controls.target.toArray()].join(','),
       });
     };
@@ -248,14 +264,39 @@ async function start() {
     };
 
     const resize = () => {
-      const w = Math.max(1, window.innerWidth);
-      const h = Math.max(1, window.innerHeight);
+      const hostRect = canvas.parentElement?.getBoundingClientRect();
+      const w = Math.max(1, hostRect && hostRect.width > 0 ? Math.round(hostRect.width) : window.innerWidth);
+      const h = Math.max(1, hostRect && hostRect.height > 0 ? Math.round(hostRect.height) : window.innerHeight);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
-      const maxW = isV4 ? 2560 : 1280;
-      const maxH = isV4 ? 1440 : 720;
-      const scale = Math.min(1, maxW / w, maxH / h);
-      gpu.setSize(Math.floor(w * scale), Math.floor(h * scale), false);
+      const maxW = isV5 || isV4 ? 2560 : 1280;
+      const maxH = isV5 || isV4 ? 1440 : 720;
+      const nativeDpr = Math.max(1, window.devicePixelRatio || 1);
+      if (isV5) {
+        const desiredDpr = dprOverride ?? (
+          resolved.quality === 'high'
+            ? Math.max(nativeDpr, 2.0)
+            : resolved.quality === 'standard'
+              ? nativeDpr
+              : Math.min(2.0, Math.max(nativeDpr, 1.5))
+        );
+        const maxDprForCeiling = Math.min(maxW / w, maxH / h);
+        const effectiveDpr = Math.max(0.5, Math.min(desiredDpr, maxDprForCeiling));
+        const bufW = Math.min(maxW, Math.max(1, Math.round(w * effectiveDpr)));
+        const bufH = Math.min(maxH, Math.max(1, Math.round(h * effectiveDpr)));
+        gpu.setPixelRatio(1);
+        gpu.setSize(bufW, bufH, false);
+        canvas.dataset.nativeDpr = nativeDpr.toFixed(3);
+        canvas.dataset.effectiveDpr = effectiveDpr.toFixed(3);
+      } else {
+        const scale = Math.min(1, maxW / w, maxH / h);
+        gpu.setPixelRatio(1);
+        gpu.setSize(Math.floor(w * scale), Math.floor(h * scale), false);
+        canvas.dataset.nativeDpr = nativeDpr.toFixed(3);
+        canvas.dataset.effectiveDpr = scale.toFixed(3);
+      }
+      canvas.dataset.cssWidth = w.toFixed(2);
+      canvas.dataset.cssHeight = h.toFixed(2);
       if (atPreset) resetView();
       schedule();
     };
@@ -289,6 +330,7 @@ async function start() {
     }, { signal });
 
     window.addEventListener('resize', resize, { signal });
+    window.visualViewport?.addEventListener('resize', resize, { signal });
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) schedule();
       else {
