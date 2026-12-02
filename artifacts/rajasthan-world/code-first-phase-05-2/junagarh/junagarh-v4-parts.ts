@@ -4,6 +4,7 @@ import {
   type PalaceWingSpec,
   type WallSegmentSpec,
 } from './junagarh-realism-data';
+import { V4_BASTIONS_37, V4_CURTAIN_SEGMENTS } from './junagarh-v4-data';
 import {
   createAcc,
   type MeshAccumulator,
@@ -278,6 +279,7 @@ export function pushV4CurtainWallRun(
   cPlinth: T.Color,
   cRecess: T.Color,
   merlonMatrices: T.Matrix4[],
+  connectedMasonry = false,
 ): void {
   const dx = seg.x1 - seg.x0;
   const dz = seg.z1 - seg.z0;
@@ -293,11 +295,25 @@ export function pushV4CurtainWallRun(
   const yTop = seg.height;
   const uvScale = 0.56;
 
-  const pt = (along: number, y: number, outOffset: number): [number, number, number] => [
-    seg.x0 + tx * along + nx * outOffset,
-    y,
-    seg.z0 + tz * along + nz * outOffset,
-  ];
+  // Adjacent runs share the same offset point at each profile level.
+  const neighbor = (start: boolean) => V4_CURTAIN_SEGMENTS.find((other) => start
+    ? other.x1 === seg.x0 && other.z1 === seg.z0
+    : other.x0 === seg.x1 && other.z0 === seg.z1);
+  const previous = connectedMasonry ? neighbor(true) : undefined;
+  const next = connectedMasonry ? neighbor(false) : undefined;
+  const miter = (other: WallSegmentSpec) => {
+    const x = other.z1 - other.z0, z = other.x0 - other.x1;
+    const length = Math.hypot(x, z);
+    const dot = nx * x / length + nz * z / length;
+    return [(nx + x / length) / (1 + dot), (nz + z / length) / (1 + dot)];
+  };
+  const startOffset = previous && miter(previous);
+  const endOffset = next && miter(next);
+  const pt = (along: number, y: number, outOffset: number): [number, number, number] => {
+    const joint = along === 0 ? startOffset : along === len ? endOffset : undefined;
+    return [seg.x0 + tx * along + (joint?.[0] ?? nx) * outOffset, y,
+      seg.z0 + tz * along + (joint?.[1] ?? nz) * outOffset];
+  };
 
   // Stepped plinth base
   const pOut = htBase + 0.05;
@@ -322,9 +338,20 @@ export function pushV4CurtainWallRun(
   pushQuad(redAcc, pt(len, yTop, htTop), pt(0, yTop, htTop), pt(0, yTop, htTop - pThick), pt(len, yTop, htTop - pThick), cRed, 1.05, uvScale);
   pushQuad(redAcc, pt(len, yBelt1, htTop - pThick), pt(0, yBelt1, htTop - pThick), pt(0, yBelt1, -htTop), pt(len, yBelt1, -htTop), cRed, 0.98, uvScale);
 
-  // End caps so no wall run ever exposes an open hollow cross-section
-  pushQuad(redAcc, pt(0, yBot, -htBase), pt(0, yBot, htBase), pt(0, yTop, htTop), pt(0, yTop, -htTop), cRed, 0.90, uvScale);
-  pushQuad(redAcc, pt(len, yBot, htBase), pt(len, yBot, -htBase), pt(len, yTop, -htTop), pt(len, yTop, htTop), cRed, 0.90, uvScale);
+  // Wind exposed caps outward and omit caps between identical shared profiles.
+  if (connectedMasonry) {
+    if (!previous || previous.height !== seg.height || previous.thickness !== seg.thickness) {
+      pushQuad(redAcc, pt(0, yBot, pOut), pt(0, yBot, -htBase),
+        pt(0, yTop, -htTop), pt(0, yTop, htTop), cRed, .90, uvScale);
+    }
+    if (!next || next.height !== seg.height || next.thickness !== seg.thickness) {
+      pushQuad(redAcc, pt(len, yBot, -htBase), pt(len, yBot, pOut),
+        pt(len, yTop, htTop), pt(len, yTop, -htTop), cRed, .90, uvScale);
+    }
+  } else {
+    pushQuad(redAcc, pt(0, yBot, -htBase), pt(0, yBot, htBase), pt(0, yTop, htTop), pt(0, yTop, -htTop), cRed, .90, uvScale);
+    pushQuad(redAcc, pt(len, yBot, htBase), pt(len, yBot, -htBase), pt(len, yTop, -htTop), pt(len, yTop, htTop), cRed, .90, uvScale);
+  }
 
   if (seg.embrasureStep && len > 0.65) {
     const eCount = Math.max(2, Math.floor(len / seg.embrasureStep));
@@ -849,6 +876,7 @@ export function buildV4EastGatewayComplex(
     iron: T.Color;
   },
   merlonMatrices: T.Matrix4[],
+  connectedMasonry = false,
 ): void {
   const zN = -6.08;
   const zS = -3.92;
@@ -1087,7 +1115,9 @@ export function buildV4EastGatewayComplex(
   pushBox(accs.red, xTunnelEnd + 0.15, xMidWall - 0.05, frameTopY, 1.84, zN - 0.25, zS + 0.25, colors.red, redUv, 0.01, 1.00);
 
   // 3. Ascending Left Rampart Wall & Lower Stepped Crenellated Terrace (Ref C)
-  const rx0 = 15.46, rz0 = -0.60, ry0 = 0.94;
+  const rampBastion = V4_BASTIONS_37[8];
+  // Sink the low ramp into the flanking drum at the narrow shaft radius.
+  const rx0 = 15.46, rz0 = connectedMasonry ? rampBastion.z + rampBastion.radius * .69 : -0.60, ry0 = 0.94;
   const rx1 = 15.18, rz1 = 10.10, ry1 = 1.90;
   const rLen = Math.hypot(rx1 - rx0, rz1 - rz0);
   const rtx = (rx1 - rx0) / rLen, rtz = (rz1 - rz0) / rLen;
@@ -1107,6 +1137,10 @@ export function buildV4EastGatewayComplex(
   ];
 
   pushQuad(accs.red, rBasePt(1, -0.35, rThick + 0.04), rBasePt(0, -0.35, rThick + 0.04), rBasePt(0, 0.14, rThick + 0.03), rBasePt(1, 0.14, rThick + 0.03), colors.plinth, 0.94, redUv);
+  if (connectedMasonry) {
+    pushQuad(accs.red, rBasePt(1, .14, rThick + .03), rBasePt(0, .14, rThick + .03),
+      rBasePt(0, .14, rThick), rBasePt(1, .14, rThick), colors.plinth, 1.03, redUv);
+  }
   pushQuad(accs.red, rBasePt(1, 0.14, rThick), rBasePt(0, 0.14, rThick), rPt(0, -0.14, rTopThick), rPt(1, -0.14, rTopThick), colors.red, 1.00, redUv);
   pushQuad(accs.red, rBasePt(0, -0.35, -rThick), rBasePt(1, -0.35, -rThick), rPt(1, 0.0, -rTopThick), rPt(0, 0.0, -rTopThick), colors.red, 0.88, redUv);
   pushQuad(accs.red, rPt(1, -0.14, rTopThick + 0.04), rPt(0, -0.14, rTopThick + 0.04), rPt(0, -0.08, rTopThick + 0.04), rPt(1, -0.08, rTopThick + 0.04), colors.red, 1.05, redUv);

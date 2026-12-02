@@ -63,6 +63,7 @@ export interface JunagarhRealismResult {
 export async function buildJunagarhRealism(
   renderer: T.WebGLRenderer,
   variant: JunagarhResolvedVariant = resolveJunagarhVariant(),
+  connectedMasonry = false,
 ): Promise<JunagarhRealismResult> {
   const group = new T.Group();
   group.name = variant.isV5
@@ -114,7 +115,7 @@ export async function buildJunagarhRealism(
   // 1. Outer Battered Curtain Walls with Stepped Plinths, Cornice Belts & Embrasures
   for (const seg of curtainSegs) {
     if (isV4) {
-      pushV4CurtainWallRun(redAcc, recessAcc, seg, -0.35, cRed, cPlinth, cRecess, merlonMatrices);
+      pushV4CurtainWallRun(redAcc, recessAcc, seg, -0.35, cRed, cPlinth, cRecess, merlonMatrices, connectedMasonry);
     } else {
       pushCurtainWallRun(redAcc, recessAcc, seg, -0.35, cRed, cPlinth, cRecess, merlonMatrices);
     }
@@ -167,6 +168,7 @@ export async function buildJunagarhRealism(
         iron: cIron ?? new T.Color('#dfd6cf'),
       },
       merlonMatrices,
+      connectedMasonry,
     );
   } else {
     buildEastGatewayComplex(

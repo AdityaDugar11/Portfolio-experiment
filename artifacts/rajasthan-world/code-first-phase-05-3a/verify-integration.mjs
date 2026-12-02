@@ -10,11 +10,12 @@ const require = createRequire(import.meta.url);
 const bundled = join(homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || bundled);
 const viewport = { width: 1280, height: 720 };
-const root = 'http://127.0.0.1:4075/';
+const phaseB = process.env.PHASE053B === '1';
+const root = `http://127.0.0.1:4075/?revision=${phaseB ? '05.3b' : '05.3a'}`;
 const views = ['wide', 'placement', 'panorama', 'approach', 'entrance', 'foundation', 'rear'];
 const review = process.env.PHASE053A_WRITE_REVIEW === '1';
 const comparison = process.env.PHASE053A_COMPARE_BASELINES === '1';
-const output = fileURLToPath(new URL('./review/', import.meta.url));
+const output = fileURLToPath(new URL(phaseB ? '../code-first-phase-05-3b/review/' : './review/', import.meta.url));
 const wayland = Boolean(process.env.WAYLAND_DISPLAY);
 const software = process.env.RAJASTHAN_SOFTWARE_GL === '1';
 const availableMiB = Number((await readFile('/proc/meminfo', 'utf8')).match(/^MemAvailable:\s+(\d+)/m)?.[1]) / 1024;
@@ -62,7 +63,13 @@ function stats(page, selector = '#terrain') {
 
 function checkBudget(view, mobile = false) {
   assert.equal(view.materialTier, '05-2b-5');
-  assert.equal(+view.fortTriangles, 154224);
+  if (phaseB) {
+    assert.equal(view.revision, '05.3b');
+    assert.ok(Math.abs(+view.fortTriangles - 154224) < 350);
+  } else {
+    assert.equal(view.revision, '05.3a');
+    assert.equal(+view.fortTriangles, 154224);
+  }
   assert.equal(+view.fortTextures, 21);
   assert.equal(+view.fortDrawCalls, 21);
   assert.deepEqual([+view.bastions, +view.chhatris, +view.jharokhas], [37, 20, 28]);
@@ -70,8 +77,8 @@ function checkBudget(view, mobile = false) {
   assert.equal(+view.roofTriangles, 282337);
   assert.ok(software || /NVIDIA.*5060/i.test(view.renderer), `Hardware renderer required: ${view.renderer}`);
   assert.ok(+view.anisotropy >= 4);
-  assert.ok(+view.vegetationCleared > 0 && +view.vegetationCleared < 60);
-  assert.ok(+view.gradedVertices > 0 && +view.gradedVertices < 1000);
+  assert.ok(+view.vegetationCleared > 0 && +view.vegetationCleared < (phaseB ? 180 : 60));
+  assert.ok(+view.gradedVertices > 0 && +view.gradedVertices < (phaseB ? 6500 : 1000));
   assert.ok(+view.contactError <= .003);
   assert.ok(+view.textures <= 32, JSON.stringify(view));
   assert.ok(+view.calls <= 56, JSON.stringify(view));
@@ -220,7 +227,7 @@ try {
   console.log('Active two-second orbit sweeps:', JSON.stringify(timings));
 
   for (const [query, width, height] of [['quality=standard', 1280, 720], ['dpr=1.25', 1600, 900], ['quality=high', 2560, 1440]]) {
-    const result = await ready(desktop, root + '?view=panorama&' + query);
+    const result = await ready(desktop, root + '&view=panorama&' + query);
     checkBudget(result);
     assert.equal(result.view, 'panorama');
     assert.deepEqual([result.width, result.height], [width, height]);
@@ -228,9 +235,35 @@ try {
   }
 
   const widePair = {}, fortPair = {};
+  const scaleOptions = {};
+  if (phaseB) {
+    for (const scale of [1, 2.5, 3, 3.5, 4]) {
+      const pose = await ready(desktop, root + '&scale=' + scale);
+      checkBudget(pose);
+      assert.equal(+pose.scale, scale);
+      assert.equal(pose.camera, allViews.wide.camera);
+      assert.deepEqual([pose.width, pose.height], [1920, 1080]);
+      scaleOptions[scale] = pose;
+      if (review) await desktop.screenshot({ path: join(output, `scale-${scale}.png`), style: screenshotStyle });
+    }
+    for (const view of ['joint', 'foundation', 'courtyard', 'side']) {
+      const after = await ready(desktop, root + '&view=' + view);
+      checkBudget(after);
+      allViews[view] = after;
+      if (review && view !== 'foundation') await desktop.screenshot({ path: join(output, `detail-${view}.png`), style: screenshotStyle });
+      if (view !== 'joint' && view !== 'foundation') continue;
+      const before = await ready(desktop, 'http://127.0.0.1:4075/?revision=05.3a&view=' + view);
+      const local = (pose) => {
+        const origin = pose.siteOrigin.split(',').map(Number);
+        return pose.camera.split(',').map((n, i) => (+n - origin[i % 3]) / +pose.scale);
+      };
+      closeNumbers(local(after), local(before));
+      if (review) await desktop.screenshot({ path: join(output, `before-${view}.png`), style: screenshotStyle });
+    }
+  }
   if (comparison) {
     // Reuse the same tab, loading only one scene at a time. The standalone root is explicitly V5.
-    const integratedLandscape = await ready(desktop, root + '?quality=standard');
+    const integratedLandscape = await ready(desktop, root + '&quality=standard');
     assert.deepEqual([integratedLandscape.width, integratedLandscape.height], [1280, 720]);
     widePair.after = integratedLandscape;
     if (review) await desktop.screenshot({ path: join(output, 'compare-integrated-landscape-tmp.png'), style: screenshotStyle });
@@ -252,7 +285,7 @@ try {
   await desktop.close();
 
   const dpi = await watched(await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 }));
-  const high = await ready(dpi, root + '?view=placement');
+  const high = await ready(dpi, root + '&view=placement');
   assert.deepEqual([high.width, high.height, high.nativeDpr], [2560, 1440, '2.000']);
   await dpi.setViewportSize({ width: 1000, height: 640 });
   await dpi.waitForFunction(() => document.querySelector('#terrain').width === 2000
@@ -316,6 +349,7 @@ try {
   assert.deepEqual(errors, []);
   assert.deepEqual(failedRequests, []);
   console.log('Passed orbit, pan, zoom, reset, keyboard, touch, WebGL fallback, DPR and idle redraw checks.');
+  if (phaseB && review) execFileSync('python3', [fileURLToPath(new URL('../code-first-phase-05-3b/make-review.py', import.meta.url))]);
   if (comparison) console.log('Both source baselines matched to integrated camera poses.');
   if (comparison && review) {
     execFileSync('python3', ['-c', `
@@ -348,7 +382,7 @@ for file in out.glob('compare-*-tmp.png'):
   }
   if (review) {
     await writeFile(join(output, 'measurements.json'),
-      JSON.stringify({ views: allViews, timings, resolutions, comparison: { widePair, fortPair }, browser: browser.version() }, null, 2) + '\n');
+      JSON.stringify({ views: allViews, timings, resolutions, comparison: { widePair, fortPair }, ...(phaseB ? { scaleOptions } : {}), browser: browser.version() }, null, 2) + '\n');
   }
 } finally {
   await browser.close();

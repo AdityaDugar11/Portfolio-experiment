@@ -21,6 +21,24 @@ const roads: readonly (readonly Point[])[] = [
     [-45.5, -149.9], [-43.5, -155.6], [-43.4, -164.0], [-44.3, -173.8]],
 ];
 
+function siteRoads(scale: number, revised: boolean) {
+  if (!revised || scale === 1) return roads;
+  const at = (x: number, z: number): Point => [anchorX + x * scale, anchorZ + z * scale];
+  const east = at(24, -3);
+  const eastJoin: Point = scale === 4 ? [42, -176] : [6, -173];
+  const south = at(4, 25.5);
+  // Tie into the original west, north and south raster approaches outside the enlarged grade.
+  const westJoin: Point = [-138, -121];
+  const northJoin: Point = [-15, -265];
+  const southJoin: Point = [-28, -76];
+  return [
+    [at(20.4, -5), at(22.2, -5), east, eastJoin],
+    [east, at(24.5, -16), at(23.5, -22.5), at(20, -25.5), northJoin],
+    [east, at(24.5, 13), at(21, 23), at(15, 25.5), south, southJoin],
+    [westJoin, at(-22, 12), at(-21, 21), at(-15, 25.5), south],
+  ];
+}
+
 function rectangleDistance(x: number, z: number) {
   const [x0, z0, x1, z1] = siteBounds;
   return Math.hypot(Math.max(0, x0 - x, x - x1), Math.max(0, z0 - z, z - z1));
@@ -32,9 +50,13 @@ function segmentDistance(x: number, z: number, a: Point, b: Point) {
   return Math.hypot(x - a[0] - t * dx, z - a[1] - t * dz);
 }
 
-const roadSegments = roads.flatMap((path) => path.slice(1).map((end, i) => [path[i], end] as const));
-
-export function gradeSite(data: Terrain) {
+export function gradeSite(data: Terrain, scale = 1, revised = false) {
+  const roadSegments = siteRoads(scale, revised).flatMap((path) =>
+    path.slice(1).map((end, i) => [path[i], end] as const));
+  const clearance = revised ? .003 * scale : pavementClearance;
+  const roadExtent = Math.ceil(Math.max(31, ...roadSegments.flat().flatMap(([x, z]) =>
+    [Math.abs(x - anchorX), Math.abs(z - anchorZ)])) + 5);
+  const blend = revised ? Math.max(feather, 6 * scale) : feather;
   const source = data.tiles[0].getAttribute('position') as T.BufferAttribute;
   const down = new T.Ray(new T.Vector3(), new T.Vector3(0, -1, 0));
   const a = new T.Vector3(), b = new T.Vector3(), c = new T.Vector3(), hit = new T.Vector3();
@@ -56,8 +78,8 @@ export function gradeSite(data: Terrain) {
   const height = surfaceAt(anchorX, anchorZ);
   const origin = new T.Vector3(anchorX, height, anchorZ);
   const grade = (x: number, y: number, z: number) =>
-    T.MathUtils.lerp(height - pavementClearance, y,
-      T.MathUtils.smoothstep(rectangleDistance(x - anchorX, z - anchorZ), 0, feather));
+    T.MathUtils.lerp(height - clearance, y,
+      T.MathUtils.smoothstep(rectangleDistance((x - anchorX) / scale, (z - anchorZ) / scale) * scale, 0, blend));
 
   const changed = new Set<number>();
   let maxCut = 0, maxFill = 0;
@@ -98,17 +120,20 @@ export function gradeSite(data: Terrain) {
     [[x0, z0], [x0, z1], [x1, z0], [x1, z1]] as const);
   const checks = [...curtain, ...paving, [15.42, -5], [18, -5], [20.6, -5]];
   const worstContactError = Math.max(...checks.map(([x, z]) =>
-    Math.abs(surfaceAt(anchorX + x, anchorZ + z) - height + pavementClearance)));
+    Math.abs(surfaceAt(anchorX + x * scale, anchorZ + z * scale) - height + clearance)));
   if (worstContactError > .003) throw new Error(`Ground contact is uneven by ${worstContactError.toFixed(4)} units.`);
-  return { origin, grade, changedVertices: changed.size, maxCut, maxFill, worstContactError };
+  return { origin, grade, scale, revised, roadSegments, roadExtent, changedVertices: changed.size, maxCut, maxFill, worstContactError };
 }
 
-export function connectApproach(material: T.MeshStandardMaterial) {
+export function connectApproach(material: T.MeshStandardMaterial, site: ReturnType<typeof gradeSite>) {
+  const { scale, revised, roadSegments, roadExtent } = site;
+  const padMargins = V4_COURTYARD_PAVING.map(({ x0, z0, x1, z1 }) =>
+    `margin = min(margin, length(max(vec2(0.), max(vec2(${x0}, ${z0}) - local, local - vec2(${x1}, ${z1})))));`).join('\n');
   const original = material.onBeforeCompile;
   const glslPoint = (p: Point) => `vec2(${p[0].toFixed(3)}, ${p[1].toFixed(3)})`;
   const segments = roadSegments.map(([a, b]) =>
     `roadDistance = min(roadDistance, siteSegment(p, ${glslPoint(a)}, ${glslPoint(b)}));`).join('\n');
-  material.customProgramCacheKey = () => 'rajasthan-foundation-053a';
+  material.customProgramCacheKey = () => `rajasthan-foundation-${revised ? '053b' : '053a'}-${scale}`;
   material.onBeforeCompile = (shader, renderer) => {
     original(shader, renderer);
     shader.fragmentShader = shader.fragmentShader
@@ -119,21 +144,33 @@ export function connectApproach(material: T.MeshStandardMaterial) {
         }`)
       .replace('vec3 coverMask = texture2D(vegetationGround, groundUv).rgb;', `
         vec3 coverMask = texture2D(vegetationGround, groundUv).rgb;
-        vec2 centre = p - vec2(${anchorX}, ${anchorZ});
+        vec2 centre = (p - vec2(${anchorX}, ${anchorZ})) / ${scale.toFixed(2)};
         vec2 outside = max(vec2(0.), max(vec2(${siteBounds[0]}, ${siteBounds[1]}) - centre,
           centre - vec2(${siteBounds[2]}, ${siteBounds[3]})));
         float precinct = 1.0 - smoothstep(0.0, 2.0, length(outside));
         float roadDistance = 5.0;
-        if (abs(centre.x) < 33.0 && abs(centre.y) < 30.0) {
+        if (abs(centre.x) < ${revised ? (roadExtent / scale).toFixed(3) : "33.0"} && abs(centre.y) < ${revised ? (roadExtent / scale).toFixed(3) : "30.0"}) {
           ${segments}
         }
         float roadGrain = groundNoise(p * 1.8) - .5;
-        float approachRoad = 1.0 - smoothstep(.36, 1.04, roadDistance + roadGrain * .29);
+        float approachRoad = 1.0 - smoothstep(${revised ? (.36 * scale).toFixed(3) : ".36"}, ${revised ? (1.04 * scale).toFixed(3) : "1.04"}, roadDistance + roadGrain * .29);
         coverMask *= 1.0 - max(precinct * .94, approachRoad);
       `)
       .replace('float roadMask = wrMask.g', 'float roadMask = (wrMask.g * (1.0 - precinct))')
       .replace('float roadShoulder =', 'roadMask = max(roadMask, approachRoad);\n      float roadShoulder =')
       .replace('roadCore * (.31 + groundVar * .10)', 'roadCore * (.31 + groundVar * .10 + approachRoad * .07)');
+    if (revised) shader.fragmentShader = shader.fragmentShader.replace(
+      'diffuseColor.rgb = mix(diffuseColor.rgb, paleEarthRoad, roadCore * (.31 + groundVar * .10 + approachRoad * .07));',
+      `$&
+        vec2 local = centre;
+        float margin = 10.;
+        if (precinct > 0.) {
+          ${padMargins}
+          float apronShoulder = 1. - smoothstep(.04, 1.7 + groundNoise(p * .68) * .8, margin);
+          vec3 stoneDust = vec3(.46, .34, .216) * (.87 + groundVar * .22);
+          diffuseColor.rgb = mix(diffuseColor.rgb, stoneDust, apronShoulder * .55);
+        }`,
+    );
   };
 }
 
@@ -152,6 +189,7 @@ export function prepareVegetationDraw(root: T.Group, site: ReturnType<typeof gra
   const restore: (() => void)[] = [];
   let cleared = 0;
   const local = new T.Vector3();
+  const inspectionExtent = site.revised ? Math.max(34, site.roadExtent / site.scale) : 34;
   for (const mesh of meshes) {
     if (!mesh.visible || !mesh.count) continue;
     const matrices = mesh.instanceMatrix.array;
@@ -161,19 +199,19 @@ export function prepareVegetationDraw(root: T.Group, site: ReturnType<typeof gra
     let saved: { matrices: Float32Array; colors: Float32Array } | undefined;
     for (let index = 0, out = 0; index < count; index++) {
       const at = index * 16;
-      local.fromArray(matrices, at + 12).sub(site.origin);
+      local.fromArray(matrices, at + 12).sub(site.origin).divideScalar(site.scale);
       let y = matrices[at + 13];
       let remove = false;
-      if (Math.abs(local.x) < 34 && Math.abs(local.z) < 34) {
+      if (Math.abs(local.x) < inspectionExtent && Math.abs(local.z) < inspectionExtent) {
         const x = matrices[at + 12], z = matrices[at + 14];
         const canopy = Math.max(Math.hypot(matrices[at], matrices[at + 1], matrices[at + 2]),
           Math.hypot(matrices[at + 8], matrices[at + 9], matrices[at + 10]));
         const height = Math.hypot(matrices[at + 4], matrices[at + 5], matrices[at + 6]);
-        const clearance = 1.55 + canopy;
+        const clearance = 1.55 + canopy / site.scale;
         const forecourt = local.x >= 14.4 - clearance && local.x <= 20.8 + clearance
           && local.z >= -14 - clearance && local.z <= 13.1 + clearance;
         remove = forecourt || insideCurtain(local.x, local.z, clearance)
-          || roadSegments.some(([a, b]) => segmentDistance(x, z, a, b) < 1.14 + canopy * .72);
+          || site.roadSegments.some(([a, b]) => segmentDistance(x, z, a, b) < 1.14 * site.scale + canopy * .72);
         const sink = Math.min(.10, height * .05);
         y = site.grade(x, y + sink, z) - sink;
       }
@@ -206,7 +244,7 @@ export function prepareVegetationDraw(root: T.Group, site: ReturnType<typeof gra
   return { cleared, restore: () => restore.forEach((undo) => undo()) };
 }
 
-export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, resources: Set<{ dispose(): void }>) {
+export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, resources: Set<{ dispose(): void }>, scale = 1) {
   const seen = new Set<T.Material>();
   group.traverse((child) => {
     if (child instanceof T.InstancedMesh) resources.add(child);
@@ -216,15 +254,15 @@ export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, r
     seen.add(material);
     const original = material.onBeforeCompile;
     const cacheKey = material.customProgramCacheKey();
-    material.customProgramCacheKey = () => `${cacheKey}-053a`;
+    material.customProgramCacheKey = () => `${cacheKey}-fort-${scale}`;
     material.onBeforeCompile = (shader, renderer) => {
       original(shader, renderer);
       if (!shader.vertexShader.includes('vRealWorldPos = jWPos.xyz;')) return;
       shader.uniforms.uFortOrigin = { value: origin };
       shader.vertexShader = shader.vertexShader.replace('#include <common>', '#include <common>\nuniform vec3 uFortOrigin;')
-        .replace('vRealWorldPos = jWPos.xyz;', 'vRealWorldPos = jWPos.xyz - uFortOrigin;');
+        .replace('vRealWorldPos = jWPos.xyz;', `vRealWorldPos = (jWPos.xyz - uFortOrigin) / ${scale.toFixed(2)};`);
       shader.fragmentShader = shader.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uFortOrigin;')
-        .replaceAll('cameraPosition - vRealWorldPos', 'cameraPosition - uFortOrigin - vRealWorldPos');
+        .replaceAll('cameraPosition - vRealWorldPos', `(cameraPosition - uFortOrigin) / ${scale.toFixed(2)} - vRealWorldPos`);
     };
   });
 }

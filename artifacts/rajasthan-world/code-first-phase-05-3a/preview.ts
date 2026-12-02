@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { landmarkScale } from '../code-first-phase-05-3b/presentation';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { createTerrainMaterial } from '../code-first-phase-05-1/foundation/desert-material';
 import { loadCutawayNormal, loadTerrain, swatch } from '../code-first-phase-05-1/foundation/terrain';
@@ -24,7 +25,13 @@ const localViews = {
   foundation: { position: [-18.8, 1.12, 20.6], target: [-13.55, .29, 18.46], fov: 42 },
   rear: { position: [-42, 8.9, -41], target: [-4, 1, -7], fov: 36 },
 } as const;
-const viewIds = ['wide', ...Object.keys(localViews)] as readonly ('wide' | keyof typeof localViews)[];
+const detailViews = {
+  joint: { position: [-15.5, 1.65, 22.3], target: [-13.2, .63, 19.15], fov: 38 },
+  courtyard: { position: [5, 8, 6.5], target: [4, 0, -2], fov: 48 },
+  side: { position: [3, 5, -52], target: [0, .75, -16], fov: 40 },
+} as const;
+const presets = { ...localViews, ...detailViews };
+const viewIds = ['wide', ...Object.keys(presets)] as readonly ('wide' | keyof typeof presets)[];
 type View = typeof viewIds[number];
 
 interface TimerQuery {
@@ -73,6 +80,19 @@ async function start() {
 
   try {
     const params = new URLSearchParams(location.search);
+    const revised = params.get('revision') !== '05.3a';
+    const scale = landmarkScale(params);
+    const scalePicker = document.querySelector<HTMLSelectElement>('#scale')!;
+    if (revised) {
+      scalePicker.hidden = false;
+      scalePicker.value = String(scale);
+      scalePicker.addEventListener('change', () => {
+        const url = new URL(location.href);
+        url.searchParams.set('scale', scalePicker.value);
+        url.searchParams.set('view', select.value);
+        location.assign(url);
+      }, { signal });
+    }
     const requestQuality = resolveJunagarhVariant(`?materials=05-2b-5&quality=${encodeURIComponent(params.get('quality') ?? '')}`).quality;
     const fortVariant = resolveJunagarhVariant('?materials=05-2b-5');
     const forcedDpr = Number(params.get('dpr'));
@@ -112,10 +132,10 @@ async function start() {
     }
     terrain.tiles.forEach(register);
     register(terrain.wall);
-    const site = gradeSite(terrain);
+    const site = gradeSite(terrain, scale, revised);
     const top = await createTerrainMaterial(normal, signal, resources, false);
     register(top);
-    connectApproach(top);
+    connectApproach(top, site);
 
     const add = (geometry: T.BufferGeometry, material: T.Material, castShadow: boolean) => {
       const mesh = new T.Mesh(geometry, material);
@@ -137,7 +157,7 @@ async function start() {
     scene.add(await createWaterMesh(signal, resources));
     const vegetation = await createVegetation(signal, resources, false);
     scene.add(vegetation.root);
-    const fort = await buildJunagarhRealism(gpu, fortVariant);
+    const fort = await buildJunagarhRealism(gpu, fortVariant, revised);
     if (signal.aborted) {
       for (const asset of fort.resources) asset.dispose();
       fort.group.traverse((child) => { if (child instanceof T.InstancedMesh) child.dispose(); });
@@ -146,7 +166,14 @@ async function start() {
     fort.resources.forEach(register);
     const fortBounds = new T.Box3().setFromObject(fort.group);
     fort.group.position.copy(site.origin);
-    keepFortMaterialCoordinates(fort.group, site.origin, resources);
+    fort.group.scale.setScalar(scale);
+    fort.group.traverse((asset) => {
+      if (asset instanceof T.PointLight) {
+        asset.distance *= scale;
+        asset.intensity *= scale * scale;
+      }
+    });
+    keepFortMaterialCoordinates(fort.group, site.origin, resources, scale);
     scene.add(fort.group);
 
     const sunOffset = new T.Vector3(-660, 510, -90);
@@ -165,11 +192,20 @@ async function start() {
     orbit.listenToKeyEvents(canvas);
     const requestedView = params.get('view') as View | null;
     let view = requestedView && viewIds.includes(requestedView) ? requestedView : 'wide';
+    if (revised) {
+      for (const [value, title] of [['joint', '8 · Bastion joint'], ['courtyard', '9 · Courtyard contact'], ['side', '0 · North perimeter']]) {
+        select.add(new Option(title, value));
+      }
+    } else if (view in detailViews) {
+      select.add(new Option('Historical inspection', view));
+    }
     let atPreset = true;
     let frames = 0;
     let gpuSamples = 0;
 
     Object.assign(canvas.dataset, {
+      revision: revised ? '05.3b' : '05.3a',
+      scale,
       materialTier: fortVariant.materialTier,
       fortTriangles: fort.stats.triangles,
       fortDrawCalls: fort.stats.drawCalls,
@@ -210,7 +246,7 @@ async function start() {
 
     const draw = () => {
       const distance = camera.position.distanceTo(site.origin);
-      const nearSite = distance < (localShadow ? 178 : 153);
+      const nearSite = distance < (localShadow ? 178 : 153) * scale;
       const cameraNear = distance < 190 ? .35 : 1;
       if (camera.near !== cameraNear) {
         camera.near = cameraNear;
@@ -220,23 +256,23 @@ async function start() {
         localShadow = nearSite;
         sun.shadow.map?.dispose();
         sun.shadow.map = null;
-        const span = nearSite ? 58 : 565;
+        const span = nearSite ? 58 * scale : 565;
         sun.shadow.mapSize.setScalar(nearSite ? 2048 : 1024);
         sun.target.position.copy(nearSite ? site.origin : new T.Vector3());
-        sun.position.copy(sunOffset).setLength(nearSite ? 130 : sunOffset.length()).add(sun.target.position);
+        sun.position.copy(sunOffset).setLength(nearSite ? 130 * scale : sunOffset.length()).add(sun.target.position);
         Object.assign(sun.shadow.camera, {
           left: -span, right: span, bottom: -span, top: span,
-          near: nearSite ? 5 : 100, far: nearSite ? 275 : 1700,
+          near: nearSite ? 5 * scale : 100, far: nearSite ? 275 * scale : 1700,
         });
-        sun.shadow.normalBias = nearSite ? .035 : .31;
+        sun.shadow.normalBias = nearSite ? .035 * scale : .31;
         sun.shadow.bias = nearSite ? -.00013 : -.00018;
         gpu.shadowMap.needsUpdate = true;
       }
 
-      const groundAir = 1 - T.MathUtils.smoothstep(distance, 135, 290);
+      const groundAir = 1 - T.MathUtils.smoothstep(distance, 135 * scale, Math.min(800, 290 * scale));
       (scene.background as T.Color).copy(backdrop).lerp(horizon, groundAir);
-      fog.near = T.MathUtils.lerp(10000, 115, groundAir);
-      fog.far = T.MathUtils.lerp(16000, 610, groundAir);
+      fog.near = T.MathUtils.lerp(10000, 115 * scale, groundAir);
+      fog.far = T.MathUtils.lerp(16000, 610 * scale, groundAir);
 
       const terrainBefore = performance.now();
       const detail = vegetation.setDetail(camera);
@@ -279,16 +315,16 @@ async function start() {
     }
 
     function applyPreset() {
-      camera.fov = view === 'wide' ? 34 : localViews[view].fov;
+      camera.fov = view === 'wide' ? 34 : presets[view].fov;
       camera.updateProjectionMatrix();
       if (view === 'wide') {
         fitMap(camera, orbit.target, terrain);
       } else {
-        const preset = localViews[view];
-        orbit.target.fromArray(preset.target).add(site.origin);
+        const preset = presets[view];
+        orbit.target.fromArray(preset.target).multiplyScalar(scale).add(site.origin);
         // Keep the ground-level camera inside the clear approach on narrow screens.
         const fit = view === 'approach' || view === 'entrance' ? 1 : Math.max(1, 1.12 / camera.aspect);
-        camera.position.fromArray(preset.position).add(site.origin).sub(orbit.target)
+        camera.position.fromArray(preset.position).multiplyScalar(scale).add(site.origin).sub(orbit.target)
           .multiplyScalar(fit).add(orbit.target);
       }
       orbit.minDistance = .9;
@@ -342,7 +378,7 @@ async function start() {
     }, { passive: false, signal });
     window.addEventListener('keydown', (event) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.target === select) return;
-      const next = event.key === 'Home' ? view : /^\d$/.test(event.key) ? viewIds[Number(event.key) - 1] : undefined;
+      const next = event.key === 'Home' ? view : /^\d$/.test(event.key) ? viewIds[(Number(event.key) || 10) - 1] : undefined;
       if (!next) return;
       event.preventDefault();
       changeView(next);
