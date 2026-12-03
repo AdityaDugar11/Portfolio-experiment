@@ -1,20 +1,22 @@
 # Page 02 — Interactive Rajasthan terrain map
 
-## Current owner direction · 27 November 2026
+## Current owner direction · 3 December 2026
 
-Page 01 exits into a geographically grounded map of Rajasthan. Visitors can follow the chapter sequence by scrolling or select a fort directly. Each destination opens with an exterior and animated gateway, continues into horizontal interior storytelling, then returns to the map. The ten chapter titles and texts come from [STORY_CONTENT.md](STORY_CONTENT.md).
+Page 01 is approved and protected. The Journey will lead into a geographically grounded, raised Rajasthan map with visible boundaries. Preserve geography, destination anchors and regional character. Compress travel time. An enlarged landmark on the overview is a presentation choice with a separately documented physical footprint.
 
-The current checkpoint covers the editable Blender map and five offline compositions. Chapter positions, data attribution, camera treatments and proposed web delivery budgets are recorded in the [terrain map package](../artifacts/rajasthan-world/map-phase-01/README.md). Approval of those compositions comes before production integration. Fort work is paused.
+The finished map will show all ten forts. Clickable architecture, map labels and the chapter panel will select destinations from the map. Visible geographic labels use chapter titles only. Continuing to scroll starts Chapter 01 at Junagarh. Map selection and sequential scrolling both include a cinematic approach, opening doors and interior storytelling. Vertical scroll drives horizontal interior camera movement. Completing a chapter returns to the map before the next approach. Camera, door state and narrative progression are reversible. Chapter shortcuts are map-only. Optional map orbit and interior exploration are planned. Approach and return interruptions, early exits, precise interior controls and the Page 02 portrait are unresolved. Mobile uses the same world with adaptive rendering, framing, touch input and accessibility.
 
-## Historical continuous-world specification
+The canon, review gates and next dependencies are recorded in the [decision log](continuity/DECISION_LOG.md) and [roadmap](continuity/ROADMAP.md). The frozen terrain and V5 Junagarh asset are in place. Phase 05.3C covers an isolated regional-scale comparison and a local Junagarh exterior environment. The working state and evidence are in the [current state](continuity/CURRENT_STATE.md). Production transition, gateway animation, interiors and other forts await later authorization. Phase 05.3B and 05.3C visual approval remain pending.
 
-The following material records the earlier route and architectural research. The map journey above supersedes its navigation architecture, compressed distances and phase sequence.
+## Historical planning record
+
+The material below preserves earlier reference research and planning. Its single continuous scene, compressed geography, proposed landmark associations and phase numbering are superseded by the owner direction and continuity records above.
 
 ## Art direction and journey
 
 A continuous, realistic real-time Three.js interpretation of Rajasthan at the warm sunset established by Page 01. Recognizable forts retain their architectural identity, materials and local environmental character; travel distances and relative geography are artistically compressed, not represented as a literal map. Open with an elevated panorama, approach Junagarh Fort at Bikaner, open its wooden entrance doors with reversible scroll, enter for Chapter 01, then exit and travel onward. Destinations share a horizon, light and paths, with varied terrain concealing streaming boundaries. No portraits, floating cards, orbital rings, abstract objects, cartoon treatment or generic low-poly castles.
 
-### Proposed route and chapter associations
+### Historical proposed route and chapter associations
 
 These associations are editorial suggestions, not claims about the forts' history or exact adjacency. Select after owner review and reference research for each monument.
 
@@ -72,7 +74,7 @@ Start with installed Three.js, GSAP/ScrollTrigger and Lenis; no new dependency i
 
 Page 01 uses its existing video, GSAP/Lenis choreography and cinematic opening. Work, Systems and Journey currently target the transition runway; Contact opens the modal. The existing Page 01-to-02 WebGL transition source and assets remain detached for later reconnection. No Page 01 redesign is authorized.
 
-## Roadmap and approval gates
+## Historical roadmap and approval gates
 
 Each phase requires explicit owner approval before the next.
 
@@ -88,7 +90,7 @@ Each phase requires explicit owner approval before the next.
 - **06 — Chapters 03–10:** implement and approve each individually.
 - **07 — Optimization and integration:** device profiling, accessibility, progressive loading, disposal, regression and final transition integration.
 
-## Unresolved decisions
+## Unresolved decisions at the historical planning checkpoint
 
 Owner approval is needed for the nine proposed forts and chapter associations, geographic compression and sequence, visual overview framing, exact entry gate, narrative treatment, asset budget and acquisition approach. Authentic reference coverage, permissions, physical-device performance and the quality of any candidate model are unresolved. No image, video, purchase, production scene or chapter was created in Phase 01A.
 
@@ -107,7 +109,7 @@ These schematics use the Page 01 warm sunset family. They are planning illustrat
 5. [Overview to Junagarh camera journey](world-map-planning/05-junagarh-camera.png)
 6. [Junagarh modular asset inventory](world-map-planning/06-asset-inventory.png)
 
-### Spatial assumptions and zones
+### Historical spatial assumptions and zones
 
 Planning coordinates use the top-down diagram's arbitrary coordinate system, **not real geography**. A unit tentatively represents 250 m of virtual world before camera and asset scale tests; straight-line estimates are not travel measurements. Approximate route legs in km, in chapter order: 01–02 0.38, 02–03 0.37, 03–04 0.39, 04–05 0.40, 05–06 0.37, 06–07 0.38, 07–08 0.37, 08–09 0.35, 09–10 0.33. Suggested local elevations above the desert datum: Junagarh 0 m; Mehrangarh +60 m; Kumbhalgarh +120 m; Amber +75 m; Chittorgarh +85 m; Jaisalmer +35 m; Gagron +10 m; Ranthambore +90 m; Taragarh +110 m; Nahargarh +100 m. Values are art-direction estimates only, not survey data or historical fort elevations. An inter-fort path follows the dashed corridor; actual gradients and lengths require a future blockout.
 
@@ -128,7 +130,7 @@ Rough, unvalidated single-experienced-artist estimate: Junagarh reference resear
 Owner review is needed for the nine remaining fort associations, route/scale, layout and camera framing, gate/exit selection and realism target. A reliable free Junagarh model, licensed multi-angle reference, measurements, vegetation candidates and Blender availability remain blockers or open checks for later modeling. No production world or architectural asset is created in Phase 01B.
 
 
-## Revised Phase 01B sequence
+## Historical Phase 01B sequence
 
 - **01B.1 — Geographical foundation:** verified elevation and spatial reference, fort locations, editable master terrain and validation renders.
 - **01B.2 — Environmental realism and cinematic lighting:** only after approval of 01B.1.

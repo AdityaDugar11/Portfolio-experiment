@@ -64,6 +64,9 @@
       window.dispatchEvent(new Event('integration-timeout'));
     }, 30000);
   </script>
-  <script type="module" src="./preview.ts"></script>
+  <script type="module">
+    import { start } from './preview.ts';
+    void start();
+  </script>
 </body>
 </html>

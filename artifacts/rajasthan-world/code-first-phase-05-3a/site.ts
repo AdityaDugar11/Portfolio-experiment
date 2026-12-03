@@ -244,7 +244,8 @@ export function prepareVegetationDraw(root: T.Group, site: ReturnType<typeof gra
   return { cleared, restore: () => restore.forEach((undo) => undo()) };
 }
 
-export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, resources: Set<{ dispose(): void }>, scale = 1) {
+export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, resources: Set<{ dispose(): void }>,
+  scale = 1, activeScale?: { value: number }) {
   const seen = new Set<T.Material>();
   group.traverse((child) => {
     if (child instanceof T.InstancedMesh) resources.add(child);
@@ -254,15 +255,19 @@ export function keepFortMaterialCoordinates(group: T.Group, origin: T.Vector3, r
     seen.add(material);
     const original = material.onBeforeCompile;
     const cacheKey = material.customProgramCacheKey();
-    material.customProgramCacheKey = () => `${cacheKey}-fort-${scale}`;
+    material.customProgramCacheKey = () => `${cacheKey}-fort-${activeScale ? 'switchable' : scale}`;
     material.onBeforeCompile = (shader, renderer) => {
       original(shader, renderer);
       if (!shader.vertexShader.includes('vRealWorldPos = jWPos.xyz;')) return;
       shader.uniforms.uFortOrigin = { value: origin };
-      shader.vertexShader = shader.vertexShader.replace('#include <common>', '#include <common>\nuniform vec3 uFortOrigin;')
-        .replace('vRealWorldPos = jWPos.xyz;', `vRealWorldPos = (jWPos.xyz - uFortOrigin) / ${scale.toFixed(2)};`);
-      shader.fragmentShader = shader.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uFortOrigin;')
-        .replaceAll('cameraPosition - vRealWorldPos', `(cameraPosition - uFortOrigin) / ${scale.toFixed(2)} - vRealWorldPos`);
+      if (activeScale) shader.uniforms.uFortScale = activeScale;
+      const units = activeScale ? 'uFortScale' : scale.toFixed(2);
+      const uniforms = '#include <common>\nuniform vec3 uFortOrigin;' +
+        (activeScale ? '\nuniform float uFortScale;' : '');
+      shader.vertexShader = shader.vertexShader.replace('#include <common>', uniforms)
+        .replace('vRealWorldPos = jWPos.xyz;', `vRealWorldPos = (jWPos.xyz - uFortOrigin) / ${units};`);
+      shader.fragmentShader = shader.fragmentShader.replace('#include <common>', uniforms)
+        .replaceAll('cameraPosition - vRealWorldPos', `(cameraPosition - uFortOrigin) / ${units} - vRealWorldPos`);
     };
   });
 }

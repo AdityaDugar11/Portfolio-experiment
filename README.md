@@ -24,6 +24,10 @@ This repository is documentation-first. The project source of truth is governed 
 
 ---
 
+## Page 02 continuity
+
+The [Page 02 world specification](docs/PAGE_02_WORLD_SPEC.md) and [continuity handover](docs/continuity/HANDOVER.md) record the current Rajasthan world, latest owner decisions and next review gate.
+
 ## Important Workflow Discipline
 
 1. Do not delete or overwrite the previous experiment backup.

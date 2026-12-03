@@ -1,0 +1,9 @@
+# Project context
+
+The Living Signal is Aditya Dugar's cinematic ten-chapter portfolio. Page 01 introduces the story with the approved sunset lakeside composition, portrait and scroll choreography. Page 02 uses a realistic raised Rajasthan map and reference-led fort environments. Regional geography and chapter anchors are retained while travel time is compressed. Landmark size on the map is a presentation decision, with physical architectural units used in the local environment.
+
+The repository is [Portfolio-experiment](https://github.com/AdityaDugar11/Portfolio-experiment). The local checkout is `~/Documents/Projects/Portfolio-experiment` on Fedora. The production stack uses Vite, React, TypeScript, Three.js, GSAP and Lenis. The isolated world review uses the existing Three.js implementation and guarded Vite and Chrome workflows.
+
+The budget is ₹0. Assets must be original or have verified public portfolio reuse rights. Keep source attribution and license records with reused assets. Existing photographic references are subject to their recorded permission limits. Audio remains silent by default and requires separate owner approval and a licensed track.
+
+Protect the approved Page 01, production pages and routes, original assets, frozen Rajasthan terrain and anchors, historical captures and canonical story content. The latest owner directives take precedence, followed by the current [Page 02 world specification](../PAGE_02_WORLD_SPEC.md), [master creative brief](../MASTER_CREATIVE_BRIEF.md), Act 01 storyboard and detailed design specifications. The existing public portfolio is a content and functionality reference. The [decision log](DECISION_LOG.md#canonical-destinations) contains the ten canonical destinations. Story copy comes from [Story Content](../STORY_CONTENT.md). Repository protections are in [AGENTS.md](../../AGENTS.md).
