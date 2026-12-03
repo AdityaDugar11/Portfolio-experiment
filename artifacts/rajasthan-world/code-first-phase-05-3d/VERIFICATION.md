@@ -1,0 +1,41 @@
+# Phase 05.3D verification
+
+## Build and browser
+
+Commands ran from the repository root. `D=artifacts/rajasthan-world`.
+
+| Check | Command | Result |
+| --- | --- | --- |
+| Initial Git state | `git status --short --branch`, `git rev-parse HEAD origin/main`, `git ls-remote origin refs/heads/main` | Exit 0. Clean `main` at `c282ad8a5b0c458dcb5f08cb811980a09ce30e71`, equal to remote. |
+| Scoped TypeScript | `./node_modules/.bin/tsc --noEmit -p "$D/code-first-phase-05-3d/tsconfig.json"` | Exit 0 on final source. An initial return-type inference error in the optional refinement diagnostics was resolved by typing the returned evidence map. |
+| Isolated production build | `python3 "$D/code-first-phase-05-3d/run-guarded.py" build` | Exit 0. Vite emitted a 711.57 kB entry chunk (190.70 kB gzip) and the standard large-chunk warning. |
+| Hardware Chrome smoke run | `WAYLAND_DISPLAY=wayland-0 PHASE053D_SMOKE=1 python3 "$D/code-first-phase-05-3d/run-guarded.py" verify` | Exit 0. Six browser views inspected before final geometry and shot refinements. |
+| Hardware Chrome final comparison | `WAYLAND_DISPLAY=wayland-0 PHASE053D_WRITE_REVIEW=1 python3 "$D/code-first-phase-05-3d/run-guarded.py" verify` | Exit 0. Chrome 158.0.8127.88, hardware WebGL2 on NVIDIA RTX 5060 Laptop GPU. Zero page, shader, console or unexpected HTTP errors. An earlier comparison run was interrupted by a stop signal at the scale-picker check. The completed run separately waited for the navigation URL and ready state. |
+| Review sheet generation | `python3 "$D/code-first-phase-05-3d/make-review.py" --entry-photo /tmp/living-signal-053d-reference/entry.jpg --range-photo /tmp/living-signal-053d-reference/street.jpg` | Exit 0. Matched screenshots plus two annotated, individually licensed reference sheets. |
+
+The final browser verifier checks 15 paired inspection poses including mobile, all five scale choices, local footing contact, six threshold rays at varied heights, anchor and +X face orientation, zero stationary redraws, repeated map/local resource residency, the desktop drawing-buffer ceiling at 2560 × 1440, touch orbit and reset at 390 × 844 CSS pixels (665 × 1440 drawing buffer), lost-context fallback and reload, page-exit disposal, and no-WebGL fallback. The older full regression runs cover orbit, pan, fast and slow zoom, reverse input, keyboard, reset and production-scale composition of the frozen terrain preview. Device verification used hardware Chrome on Fedora with mobile emulation. Physical phones were not tested.
+
+## Historical and integrity checks
+
+| Check | Command | Result |
+| --- | --- | --- |
+| Historical 05.3C | `WAYLAND_DISPLAY=wayland-0 python3 "$D/code-first-phase-05-3c/run-guarded.py" verify` | Exit 0 with historical capture writing disabled. |
+| Historical 05.3A | `WAYLAND_DISPLAY=wayland-0 PHASE053A_COMPARE_BASELINES=1 python3 "$D/code-first-phase-05-3a/run-guarded.py" verify` | Exit 0. Both source camera poses matched. |
+| Historical 05.3B | `WAYLAND_DISPLAY=wayland-0 PHASE053B=1 python3 "$D/code-first-phase-05-3a/run-guarded.py" verify` | Exit 0. Five landmark scale paths and historical controls passed. |
+| Frozen terrain and standalone Junagarh | `WAYLAND_DISPLAY=wayland-0 python3 "$D/code-first-phase-05-3a/run-guarded.py" verify-baselines` | Retry exit 0. Frozen Foundation and six standalone fort scripts passed. The first attempt exited 1 when its 4074 preview stopped during V5 checks. The service was relaunched under its original guard. Historical capture output from this command went to scratch. |
+| Protected files and historical review captures | `git diff --check` and `git diff --exit-code c282ad8 -- .` with exclusions for the shared viewer and the five updated governance files listed in [PROGRESS.md](PROGRESS.md). | Exit 0. Prior preview directories, historical V5 builders, world data, production pages and dependencies remain intact. All 160 tracked historical review images matched the committed baseline. |
+
+The original 4075 listener was present before the task. The task-owned 4073, 4074, 4076 and 4077 preview scopes were stopped using their guard scripts. The 4075 listener was left in place.
+
+## Guard measurements
+
+| Completed profile | Minimum available host RAM | Peak scope RAM | Peak whole-device VRAM |
+| --- | ---: | ---: | ---: |
+| Phase 05.3D verification | 6,167 MiB | 897.5 MiB | 3,057 MiB |
+| Historical Phase 05.3C verification | 6,072 MiB | 736.4 MiB | 2,766 MiB |
+| Historical Phase 05.3A verification | 6,022 MiB | 719.5 MiB | 2,817 MiB |
+| Historical Phase 05.3B verification | 6,100 MiB | 727.1 MiB | 2,930 MiB |
+| Frozen terrain and standalone fort retry | 6,198 MiB | 661.3 MiB | 2,799 MiB |
+| Isolated Phase 05.3D release build | 6,454 MiB | 330.1 MiB | 2,103 MiB |
+
+All completed profiles stayed above 5,120 MiB available RAM. The 05.3D browser guard applied that floor on every poll with the inherited VRAM, scope RAM and timeout limits. Heavy tasks ran sequentially. The [browser measurements](review/measurements.json) contain the raw frames, camera and render data. Scoped GPU memory is unavailable; VRAM figures are for the whole device.

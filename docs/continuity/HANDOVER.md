@@ -1,16 +1,16 @@
-# Phase 05.3C handover
+# Phase 05.3D handover
 
-Start from `main` at `4d35b6624e7ae2e3768be9ab5f2927a51d450058` plus the local Phase 05.3C working tree. Read the [current state](CURRENT_STATE.md), [decisions](DECISION_LOG.md) and full [milestone report](../../artifacts/rajasthan-world/code-first-phase-05-3c/PROGRESS.md). The report includes the changed file inventory, diagnoses, coordinate conversions, tested commands and resource measurements.
+Start from `c282ad8a5b0c458dcb5f08cb811980a09ce30e71` on `main` plus the local Phase 05.3D working tree. This checkpoint is committed Phase 05.3C. The original 05.3C report records its then-local working state. Current decisions and protected baselines are in the [current state](CURRENT_STATE.md) and [decision log](DECISION_LOG.md).
 
-Launch the guarded preview from the repository root:
+Launch from the repository root:
 
 ```bash
-python3 artifacts/rajasthan-world/code-first-phase-05-3c/run-guarded.py preview
+python3 artifacts/rajasthan-world/code-first-phase-05-3d/run-guarded.py preview
 ```
 
-- [Regional map](http://127.0.0.1:4076/) and [frontal entrance](http://127.0.0.1:4076/?view=entrance).
-- [Inspection entry](../../artifacts/rajasthan-world/code-first-phase-05-3c/preview.ts), [district](../../artifacts/rajasthan-world/code-first-phase-05-3c/district.ts), [ground](../../artifacts/rajasthan-world/code-first-phase-05-3c/ground.ts) and [vegetation](../../artifacts/rajasthan-world/code-first-phase-05-3c/vegetation.ts) extend the [shared renderer](../../artifacts/rajasthan-world/code-first-phase-05-3a/preview.ts).
-- [Matched evidence](../../artifacts/rajasthan-world/code-first-phase-05-3c/review/18-matched-before-after.jpg) and [raw Chrome measurements](../../artifacts/rajasthan-world/code-first-phase-05-3c/review/measurements.json) belong to this phase.
-- Technical verification passed. Matched local panorama and entrance submitted about 370,000 triangles and 29–30 calls, with 36 textures after visiting the map. The final browser scope peaked at 918.0 MiB RAM and 3,650 MiB whole-device VRAM, with 6,821 MiB minimum available system RAM.
-- The history routes remain at 4075. Phase 05.3C controls switch inspection frames; production interaction rules are recorded in the [decision log](DECISION_LOG.md). The local street layout, planting, atmospheric light and unverified rear details are provisional.
-- Preserve the production pages, frozen environment and anchors, historical captures, canonical story and original assets. The new isolated preview and evidence are the stopping point. Owner visual approval is pending. Request authorization after visual review before advancing to [later dependencies](ROADMAP.md).
+- Review the [overview](http://127.0.0.1:4077/), [close gateway](http://127.0.0.1:4077/?view=threshold) and [east roofline](http://127.0.0.1:4077/?view=roofline). The phase uses the original renderer and V5 geometry with an opt-in architecture pass. The baseline 05.3C entry remains at 4076.
+- The [phase report](../../artifacts/rajasthan-world/code-first-phase-05-3d/PROGRESS.md) lists all implementation files, scope protections, techniques, performance and remaining differences. The [reference ledger](../../artifacts/rajasthan-world/code-first-phase-05-3d/REFERENCES.md) distinguishes the outer east gateway from the palace-facing Suraj Pol and identifies uncertain attributions.
+- [Matched review sheet](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/matched-before-after.jpg), [gateway annotations](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/reference-outer-gateway.jpg) and [palace annotations](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/reference-palace-range.jpg) are ready for review.
+- The final matched panorama submitted 366,527 triangles / 30 draws / 36 textures after the atlas. The Chrome scope peaked at 897.5 MiB, with 6,167 MiB minimum host RAM available and 3,057 MiB peak whole-device VRAM. [Verification details](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md)
+
+The review stops here. Visual approval is pending. Keep the frozen terrain, district, historical builders and captures, original assets, Page 01/02, story, navigation and audio protected. Camera travel, door animation, interior work and other forts require later authorization under the [roadmap](ROADMAP.md).

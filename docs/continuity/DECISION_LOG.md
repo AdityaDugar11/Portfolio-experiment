@@ -16,11 +16,11 @@ Page 01 and the frozen Rajasthan terrain and environment. The canonical chapter 
 
 ### Implemented and awaiting visual review
 
-Phase 05.3B's combined view and connected masonry. Phase 05.3C's isolated regional and local inspection, terrain contact, road, vegetation and atmosphere. Neither integration is a visually approved baseline.
+Phase 05.3B's combined view and connected masonry. Phase 05.3C's isolated regional and local inspection, terrain contact, road, vegetation and atmosphere, committed at `c282ad8`. Phase 05.3D's isolated architectural refinement of the outer east gateway, selected palace ranges and bastion cornice. Recorded visual approvals for 05.3B, 05.3C and 05.3D remain pending.
 
 ### Provisional engineering choices
 
-Phase 05.3C defaults to 2.5× for overview inspection. Regional scale, local resource budget, road routing, terrain and vegetation placement, lighting and the rebasing implementation await review. The local environment represents a plausible arid setting using the current gate axis.
+Phase 05.3C defaults to 2.5× for overview inspection. Regional scale, local resource budget, road routing, terrain and vegetation placement, lighting and the rebasing implementation await review. The local environment represents a plausible arid setting using the current gate axis. Phase 05.3D keeps the 2.5× overview default and native-scale district. It uses the documented historic Karan Pol approach as a working attribution for the outer east gateway. Modeled heights, reveal depth, static leaf details and the exact site of each subsequent gate are provisional.
 
 ### Rejected or superseded
 
@@ -28,7 +28,7 @@ Compressed geographic adjacency, always-available chapter shortcuts, disconnecte
 
 ### Unresolved
 
-Portrait, precise interior controls, approach and return interruption handling, voluntary early exits, gate identification and hinge evidence, and final overview landmark scale. Phase 05.3C implements no portrait or interactions from later milestones.
+Portrait, precise interior controls, approach and return interruption handling, voluntary early exits, gate identification and hinge evidence, and final overview landmark scale. Phase 05.3D is an exterior inspection. The north and west ranges require better coverage to revise their connections.
 
 ## Canonical destinations
 

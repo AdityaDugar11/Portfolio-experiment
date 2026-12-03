@@ -5,7 +5,7 @@ import { createTerrainMaterial } from '../code-first-phase-05-1/foundation/deser
 import { loadCutawayNormal, loadTerrain, swatch } from '../code-first-phase-05-1/foundation/terrain';
 import { createVegetation } from '../code-first-phase-05-1/foundation/vegetation';
 import { createWaterMesh } from '../code-first-phase-05-1/foundation/water-roads';
-import { buildJunagarhRealism } from '../code-first-phase-05-2/junagarh/junagarh-realism';
+import { buildJunagarhRealism, type JunagarhRealismResult, type RealismBuildStats } from '../code-first-phase-05-2/junagarh/junagarh-realism';
 import { resolveJunagarhVariant } from '../code-first-phase-05-2/junagarh/junagarh-variant';
 import { addFoundationStage, fitMap } from './foundation-stage';
 import { connectApproach, gradeSite, keepFortMaterialCoordinates, prepareVegetationDraw } from './site';
@@ -45,6 +45,11 @@ export interface District {
 }
 
 interface Inspection {
+  revision?: '05.3d';
+  refineFort?(fort: JunagarhRealismResult, query: URLSearchParams): {
+    stats: RealismBuildStats;
+    evidence: Record<string, string | number>;
+  };
   cameras: Record<string, CameraPreset>;
   makeDistrict(signal: AbortSignal, register: (resource: { dispose(): void }) => void): Promise<District>;
 }
@@ -185,6 +190,8 @@ export async function start(inspection?: Inspection) {
       return;
     }
     fort.resources.forEach(register);
+    const refinement = inspection?.refineFort?.(fort, params);
+    const fortStats = refinement?.stats ?? fort.stats;
     const fortBounds = new T.Box3().setFromObject(fort.group);
     fort.group.position.copy(site.origin);
     fort.group.scale.setScalar(scale);
@@ -234,17 +241,18 @@ export async function start(inspection?: Inspection) {
     let gpuSamples = 0;
 
     Object.assign(canvas.dataset, {
-      revision: inspection ? '05.3c' : revised ? '05.3b' : '05.3a',
+      revision: inspection ? inspection.revision ?? '05.3c' : revised ? '05.3b' : '05.3a',
       scale,
+      ...refinement?.evidence,
       materialTier: fortVariant.materialTier,
-      fortTriangles: fort.stats.triangles,
-      fortDrawCalls: fort.stats.drawCalls,
+      fortTriangles: fortStats.triangles,
+      fortDrawCalls: fortStats.drawCalls,
       fortBounds: [...fortBounds.min.toArray(), ...fortBounds.max.toArray()].map((n) => n.toFixed(3)).join(','),
-      bastions: fort.stats.bastions,
-      chhatris: fort.stats.chhatris,
-      jharokhas: fort.stats.jharokhas,
-      fortTextures: fort.stats.textures,
-      fortDecodedTextureMiB: fort.stats.decodedTextureMiB,
+      bastions: fortStats.bastions,
+      chhatris: fortStats.chhatris,
+      jharokhas: fortStats.jharokhas,
+      fortTextures: fortStats.textures,
+      fortDecodedTextureMiB: fortStats.decodedTextureMiB,
       anisotropy: gpu.capabilities.getMaxAnisotropy(),
       vegetation: vegetation.instances,
       roofTriangles: terrain.roofTriangles,
@@ -448,7 +456,7 @@ export async function start(inspection?: Inspection) {
     const firstRender = performance.now();
     draw();
     if (inspection) canvas.dataset.firstRenderMs = (performance.now() - firstRender).toFixed(2);
-    if (context.isContextLost() || context.getError() !== context.NO_ERROR || gpu.info.render.triangles < fort.stats.triangles) {
+    if (context.isContextLost() || context.getError() !== context.NO_ERROR || gpu.info.render.triangles < fortStats.triangles) {
       throw new Error('WebGL did not produce the first combined-world frame.');
     }
     orbit.addEventListener('change', () => {
