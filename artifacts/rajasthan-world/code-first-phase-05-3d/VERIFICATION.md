@@ -1,5 +1,24 @@
 # Phase 05.3D verification
 
+## 05.3D-R1 gateway restoration
+
+Commands ran from the repository root with `D=artifacts/rajasthan-world`.
+
+| Check | Command and result |
+| --- | --- |
+| Scoped types | `./node_modules/.bin/tsc --noEmit -p "$D/code-first-phase-05-3d/tsconfig.json"` exited 0. |
+| Guarded build | `python3 "$D/code-first-phase-05-3d/run-guarded.py" build` exited 0. Standard Vite bundle-size warning. |
+| Guarded R1 browser check | `WAYLAND_DISPLAY=wayland-0 PHASE053D_WRITE_REVIEW=1 python3 "$D/code-first-phase-05-3d/run-guarded.py" verify` exited 0. Chrome hardware WebGL on RTX 5060, no errors. |
+| Exact RGB comparison | `python3 "$D/code-first-phase-05-3d/review-r1.py"` exited 0. Four identical full frames and identical elevated entrance crop. The full elevated frame differed in 29,082 pixels around retained changes. |
+| Historical 05.3C regression | `WAYLAND_DISPLAY=wayland-0 python3 "$D/code-first-phase-05-3c/run-guarded.py" verify` exited 0. Capture writing was disabled. |
+| Protected scope | Git comparison against `96204b5` verified prior evidence, V5 builders, original assets, production pages, frozen terrain and the 05.3C district. `git diff --check` exited 0. |
+
+At the matched elevated pose, 05.3C submitted 370,451 triangles and 30 draws. R1 submitted 369,935 triangles and 31 draws. The extra draw separates the original eastern instances from the revised remote ones. Direct local loads used 26 textures in both versions. Three R1 map/local round trips held at 48 resident geometries and 32 map / 36 local textures. The R1 verifier had a 6,870 MiB minimum available RAM, 1,054.3 MiB peak browser-scope RAM and 2,794 MiB peak whole-device VRAM. GPU frame timing and physical mobile performance were outside the scoped R1 comparison. [Browser results](review/r1/measurements.json) · [RGB results](review/r1/pixel-comparison.json)
+
+## Historical 05.3D at `96204b5`
+
+The results below are from the original D checkpoint. Its browser commands refer to the verifier at that commit. The R1 browser command writes directly to `review/r1/`.
+
 ## Build and browser
 
 Commands ran from the repository root. `D=artifacts/rajasthan-world`.

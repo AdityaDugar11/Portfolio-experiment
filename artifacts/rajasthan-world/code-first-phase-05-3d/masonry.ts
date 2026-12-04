@@ -1,34 +1,12 @@
-import { BufferAttribute, Color, Mesh } from 'three';
+import { BufferAttribute, Group, InstancedMesh, Matrix4, Mesh } from 'three';
 import { V4_BASTIONS_37 } from '../code-first-phase-05-2/junagarh/junagarh-v4-data';
 
-const originalPlinth = new Color('#d4b8ab');
-const adjacentAshlar = new Color('#f7ece6');
-
-
-export function nearGroundStone(mesh: Mesh) {
-  const p = mesh.geometry.getAttribute('position') as BufferAttribute;
-  const c = mesh.geometry.getAttribute('color') as BufferAttribute;
-  let edits = 0;
-  const sameStone = originalPlinth.clone().lerp(adjacentAshlar, .62);
-  for (let i = 0; i < p.count; i++) {
-    // Rebalance the baked skirt tint where it compounds the retained V5 ground darkening.
-    if (p.getY(i) > .141 || p.getX(i) > 16.58) continue;
-    const brightness = c.getX(i) / originalPlinth.r;
-    if (Math.abs(c.getY(i) - brightness * originalPlinth.g) > 1e-5 ||
-      Math.abs(c.getZ(i) - brightness * originalPlinth.b) > 1e-5) continue;
-    c.setXYZ(i, sameStone.r * brightness, sameStone.g * brightness, sameStone.b * brightness);
-    edits++;
-  }
-  c.needsUpdate = edits > 0;
-  return edits;
-}
-
-export function refineBastionCornice(mesh: Mesh, instanced = false) {
+function refineBastionCornice(mesh: Mesh, instanced = false) {
   const geometry = mesh.geometry;
   const p = geometry.getAttribute('position') as BufferAttribute;
   const n = geometry.getAttribute('normal') as BufferAttribute;
   const drums = instanced ? [{ x: 0, z: 0, radius: 1, height: 1 }] :
-    V4_BASTIONS_37.filter((bastion) => bastion.heroSegments);
+    V4_BASTIONS_37.filter((bastion) => bastion.heroSegments && bastion.x < 0);
   let edits = 0;
   const upperRatio = instanced ? .940 : .945 * .995;
   const revisedUpper = instanced ? .912 : .918 * .995;
@@ -54,4 +32,31 @@ export function refineBastionCornice(mesh: Mesh, instanced = false) {
   }
   p.needsUpdate = n.needsUpdate = edits > 0;
   return edits;
+}
+
+export function refineRemoteBastions(group: Group, register: (resource: { dispose(): void }) => void) {
+  const red = group.getObjectByName('junagarh-realism-red-masonry') as Mesh;
+  const flanks = group.getObjectByName('junagarh-realism-flank-bastions') as InstancedMesh;
+  const eastern: Matrix4[] = [], remote: Matrix4[] = [];
+  for (let i = 0; i < flanks.count; i++) {
+    const matrix = new Matrix4();
+    flanks.getMatrixAt(i, matrix);
+    (matrix.elements[12] > 10 ? eastern : remote).push(matrix);
+  }
+
+  // Preserve the entrance-side instances of the original drum geometry and material.
+  const remoteGeometry = flanks.geometry.clone();
+  register(remoteGeometry);
+  const remoteFlanks = new InstancedMesh(remoteGeometry, flanks.material, remote.length);
+  register(remoteFlanks);
+  remoteFlanks.name = 'junagarh-r1-remote-bastions';
+  remoteFlanks.castShadow = flanks.castShadow;
+  remoteFlanks.receiveShadow = flanks.receiveShadow;
+  remote.forEach((matrix, i) => remoteFlanks.setMatrixAt(i, matrix));
+  eastern.forEach((matrix, i) => flanks.setMatrixAt(i, matrix));
+  flanks.count = eastern.length;
+  flanks.instanceMatrix.needsUpdate = true;
+  flanks.computeBoundingSphere();
+  group.add(remoteFlanks);
+  return refineBastionCornice(red) + refineBastionCornice(remoteFlanks, true);
 }

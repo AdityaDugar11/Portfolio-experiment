@@ -1,6 +1,6 @@
 # Roadmap and approval dependencies
 
-1. Review the committed Phase 05.3C integration and the isolated Phase 05.3D architectural refinement. Obtain owner visual approval before the camera work.
+1. Review the committed Phase 05.3C integration and the isolated Phase 05.3D-R1 entrance restoration and retained architectural refinements. Obtain owner visual approval before the camera work.
 2. Design and implement the cinematic regional-to-local camera journey.
 3. Verify and implement reversible Junagarh gateway choreography.
 4. Develop the authentic Chapter 01 interior and canonical storytelling.
@@ -9,4 +9,4 @@
 7. Develop and review the other nine destinations individually.
 8. Integrate the finished world into production and verify optimization and accessibility.
 
-The latest 3 December 2026 brief authorizes Phase 05.3D only. Each later step requires explicit owner authorization after review of the preceding milestone.
+The 4 December 2026 brief authorizes the Phase 05.3D-R1 restoration and verification only. Each later step requires explicit owner authorization after review of the preceding milestone.

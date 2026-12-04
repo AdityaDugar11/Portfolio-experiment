@@ -25,16 +25,7 @@ export function reviseWing(wing: PalaceWingSpec): PalaceWingSpec | undefined {
       return { ...wing, x1: 2.55, roofParapet: 'cornice' };
     case 'south_east_terrace':
       return { ...wing, x0: 4.10, roofParapet: 'cornice' };
-    case 'south_ramp_palace_gallery':
-      return { ...wing, z0: 4.48, roofParapet: 'cornice', storeys: [
-        wing.storeys[0],
-        { ...wing.storeys[1], height: .91, material: 'red', bays: { side: 'E', pitch: .72 } },
-        { height: .62, inset: .16, material: 'buff', bays: { side: 'E', pitch: .66 }, chhajja: true, brackets: true },
-      ] };
-    case 'east_gatehouse_south':
-      return { ...wing, x0: 13.225, roofParapet: 'cornice' };
-    case 'east_gatehouse_north_inner':
-    case 'east_right_upper_wing':
+    // Keep the east gatehouse, ramp gallery and their roofline in the 05.3C entrance composition.
     case 'south_palace_main':
       return { ...wing, roofParapet: 'cornice' };
     default:

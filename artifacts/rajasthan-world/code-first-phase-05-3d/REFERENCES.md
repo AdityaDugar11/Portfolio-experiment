@@ -1,5 +1,8 @@
 # Phase 05.3D reference ledger
 
+The owner rejected the gateway redesign documented in this historical ledger. The active preview restores the original 05.3C entrance. Only the unrelated southern palace and remote bastion work carries forward for review. [R1 decision and evidence](PROGRESS.md#053d-r1--original-entrance-restored--4-december-2026)
+
+
 Reviewed 3 December 2026. The architecture remains a proportional, code-first study. The street facade is aligned to the existing model axis. Photo proportions and map footprints do not give surveyed heights or historic interior alignments.
 
 | Source | Observed | Phase 05.3D use and confidence |

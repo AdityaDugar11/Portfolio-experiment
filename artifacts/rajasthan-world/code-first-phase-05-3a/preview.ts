@@ -46,7 +46,8 @@ export interface District {
 
 interface Inspection {
   revision?: '05.3d';
-  refineFort?(fort: JunagarhRealismResult, query: URLSearchParams): {
+  refineFort?(fort: JunagarhRealismResult, query: URLSearchParams,
+    register: (resource: { dispose(): void }) => void): {
     stats: RealismBuildStats;
     evidence: Record<string, string | number>;
   };
@@ -190,7 +191,7 @@ export async function start(inspection?: Inspection) {
       return;
     }
     fort.resources.forEach(register);
-    const refinement = inspection?.refineFort?.(fort, params);
+    const refinement = inspection?.refineFort?.(fort, params, register);
     const fortStats = refinement?.stats ?? fort.stats;
     const fortBounds = new T.Box3().setFromObject(fort.group);
     fort.group.position.copy(site.origin);

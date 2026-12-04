@@ -1,5 +1,9 @@
 # Decision log
 
+## 4 December 2026
+
+The owner rejected the Phase 05.3D entrance redesign at `96204b5` and selected the Phase 05.3C geometry, materials, approach and lighting response from `c282ad8` as the entrance baseline. R1 restores the original gateway and its surrounding east frontage. The three southern wing revisions, mapped southern return and remote bastion cornices remain pending review. The regional 2.5× default remains provisional.
+
 ## 3 December 2026
 
 ### Owner-approved requirements
@@ -16,7 +20,7 @@ Page 01 and the frozen Rajasthan terrain and environment. The canonical chapter 
 
 ### Implemented and awaiting visual review
 
-Phase 05.3B's combined view and connected masonry. Phase 05.3C's isolated regional and local inspection, terrain contact, road, vegetation and atmosphere, committed at `c282ad8`. Phase 05.3D's isolated architectural refinement of the outer east gateway, selected palace ranges and bastion cornice. Recorded visual approvals for 05.3B, 05.3C and 05.3D remain pending.
+Phase 05.3B's combined view and connected masonry. Phase 05.3C's isolated regional and local inspection, terrain contact, road, vegetation and atmosphere, committed at `c282ad8`. Phase 05.3D's isolated architectural refinement of the outer east gateway, selected palace ranges and bastion cornice. This describes the state before the 4 December 2026 gateway decision above.
 
 ### Provisional engineering choices
 

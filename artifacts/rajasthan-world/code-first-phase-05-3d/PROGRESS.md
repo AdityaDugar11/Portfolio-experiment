@@ -1,8 +1,47 @@
 # Phase 05.3D — Junagarh Architectural Authenticity & Entrance Refinement
 
-**Technical verification** PASS  
-**Visual readiness** READY FOR OWNER REVIEW  
+## 05.3D-R1 · Original entrance restored · 4 December 2026
+
+**Technical verification** PASS
+
 **Owner visual approval** PENDING
+
+The owner rejected the Phase 05.3D gateway redesign. R1 started from clean `main` at `96204b5` and reinstates the Phase 05.3C entrance from `c282ad8` as the required visual baseline. The original V5 builder now supplies the complete entrance and adjoining masonry. Its steep arch and vault, sandstone and original shader response, approach walls and lanterns, decoration, parapets, flagpole, threshold and static doors are the original model components.
+
+The four nearby east palace and ramp wings, the adjoining eastern bastions and the continuous plinth use the original build because they affect the entrance view or stone continuity. Three revised southern palace wings and their rooflines, the mapped southern return, and the remote bastion cornices remain available for review. The regional default stays at the provisional 2.5×. The atlas, geographic anchors, district environment, production pages and prior review evidence are protected.
+
+[Matched entrance review](review/r1/matched-entrance.jpg) · [Exact RGB comparisons](review/r1/pixel-comparison.json) · [Browser measurements](review/r1/measurements.json)
+
+| Matched view | Result at 1920 × 1080 |
+| --- | --- |
+| [Ground-level approach](review/r1/approach-r1.png) | Full frame pixel-identical to 05.3C |
+| [Frontal entrance](review/r1/entrance-r1.png) | Full frame pixel-identical |
+| [Gateway close-up](review/r1/threshold-r1.png) | Full frame pixel-identical |
+| [Oblique wall connections](review/r1/street-r1.png) | Full frame pixel-identical |
+| [Elevated overview](review/r1/panorama-r1.png) | Entrance crop pixel-identical. Differences elsewhere show the retained southern and remote bastion work. |
+
+The hardware Chrome run matched camera, FOV, light configuration and viewport. The close-up and oblique poses used the 05.3C model through the same D inspection camera because those two poses were added in D. Three regional/local round trips stabilized resource residency and reproduced the 05.3C material tier and terrain datum. Exit disposal and draw-on-demand passed. The task observed no new entrance seams or colour breaks against the baseline. Mobile testing was outside this scoped comparison.
+
+Changed `architecture.ts`, `ranges.ts` and `masonry.ts` to limit refinements to the retained components. Removed the rejected `gate.ts` replacement. The shared viewer passes resource registration to the optional refinement so the remote bastion geometry is disposed with the scene. The guarded verifier and image comparison now write R1 evidence separately in `review/r1/`. Prior Phase 05.3D evidence below documents the rejected gateway as it was reviewed.
+
+From the repository root, start the preview with:
+
+```bash
+python3 artifacts/rajasthan-world/code-first-phase-05-3d/run-guarded.py preview
+```
+
+[Frontal entrance](http://127.0.0.1:4077/?view=entrance) · [Gateway close-up](http://127.0.0.1:4077/?view=threshold) · [Guarded verification](VERIFICATION.md#053d-r1-gateway-restoration)
+
+Review of the restoration and retained refinements is the stopping point.
+
+## Historical Phase 05.3D review at `96204b5`
+
+
+**Technical verification** PASS
+
+**Gateway decision** REJECTED ON 4 DECEMBER 2026
+
+**Other refinements** PENDING OWNER APPROVAL
 
 ## Starting point
 
@@ -35,7 +74,7 @@ Only the shared inspection viewer has a tracked source extension outside this ph
 | Files | Purpose |
 | --- | --- |
 | [architecture.ts](architecture.ts) | Opt-in V5 geometry replacement, roof instance reuse and startup clearance verification. |
-| [gate.ts](gate.ts), [ranges.ts](ranges.ts), [masonry.ts](masonry.ts) | Street arch, surround and static leaves; palace revisions; scoped belt and plinth corrections. |
+| `gate.ts` at `96204b5`, [ranges.ts](ranges.ts), [masonry.ts](masonry.ts) | Street arch, surround and static leaves; palace revisions; scoped belt and plinth corrections. |
 | [preview.ts](preview.ts), [index.html](index.html), [vite.config.mts](vite.config.mts), [tsconfig.json](tsconfig.json) | Isolated review entry, fixed inspection poses and scoped toolchain. |
 | [run-guarded.py](run-guarded.py), [verify.mjs](verify.mjs), [make-review.py](make-review.py) | Guarded build and browser checks, matched capture generation and annotated sheets. |
 | [Shared viewer](../code-first-phase-05-3a/preview.ts) | Optional Phase 05.3D refinement hook. |
