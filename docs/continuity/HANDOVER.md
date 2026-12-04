@@ -1,13 +1,13 @@
-# Phase 05.4B handover
+# Phase 05.4C handover
 
-Start from `5632b47` on `main`. That commit contains the preserved 05.4A exterior the owner declined visually. Junagarh R2 remains the accepted Chapter 01 exterior.
+The starting commit is `3c0ccb2` on `main`. It contains technically verified, visually unapproved Phase 05.4B. The owner requested a new reconstruction with the supplied image as the architectural composition target.
 
-Run the isolated 05.4B viewer from the repository root.
+Run the separate inspection from the repository root.
 
 ```sh
-python3 artifacts/rajasthan-world/code-first-phase-05-4b/run-guarded.py preview
+python3 artifacts/rajasthan-world/code-first-phase-05-4c/run-guarded.py preview
 ```
 
-Open the [elevated frontage](http://127.0.0.1:4079/?view=hero). The view picker includes Jai Pol, its threshold, the palace court, cliff contact, masonry close-up and north-up plan. The [Phase 05.4B report](../../artifacts/rajasthan-world/code-first-phase-05-4b/PROGRESS.md) links the paired captures and sources. The historical 05.4A preview uses its own command and port 4078.
+Open [the frontal reconstruction](http://127.0.0.1:4080/?view=hero). The historic B angle is selectable as the [matched comparison](http://127.0.0.1:4080/?view=matched). The [milestone report](../../artifacts/rajasthan-world/code-first-phase-05-4c/PROGRESS.md) links the hero, close inspections, and verification.
 
-Await the owner's visual review of 05.4B. Regional integration and Junagarh camera or interior work require separate authorization.
+Await the owner's visual review. The unnamed frontal gate is an interpretation of the attachment. Jai Pol retains its separate northeastern inspection. Production integration and camera or interior work remain separate milestones.

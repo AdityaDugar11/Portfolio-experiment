@@ -1,0 +1,13 @@
+{
+  "hero":{"label":"Frontal reconstruction","eye":[332,238,-70],"target":[52,86,-50],"fov":37},
+  "matched":{"label":"05.4B comparison camera","eye":[266,224,-195],"target":[-46,69,-24],"fov":44},
+  "entrance":{"label":"Monumental entrance","eye":[191,43,-47.5],"target":[137,73,-48],"fov":48},
+  "bastions":{"label":"Gateway bastions and curtain","eye":[219,104,-29],"target":[128,69,-41],"fov":46},
+  "palace":{"label":"Upper palace ranges","eye":[152,144,-70],"target":[49,126,-52],"fov":43},
+  "court":{"label":"Courtyard and terraces","eye":[91,167,13],"target":[23,116,-59],"fov":44},
+  "foundation":{"label":"Cliff and foundations","eye":[240,72,77],"target":[115,55,7],"fov":45},
+  "detail":{"label":"Carved gallery and stonework","eye":[157,92,-48],"target":[140,88,-48],"fov":39},
+  "rear":{"label":"Elevated western side","eye":[-276,218,-195],"target":[-29,81,-29],"fov":45},
+  "plan":{"label":"North-up footprint","eye":[-39,695,14],"target":[-39,84,13],"fov":45},
+  "jai":{"label":"Documented Jai Pol approach","eye":[93,88.4,-189.5],"target":[67,90,-191.3],"fov":55}
+}

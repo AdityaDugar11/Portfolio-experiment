@@ -2,6 +2,8 @@
 
 ## 4 December 2026
 
+The owner directed Phase 05.4C to reconstruct the architectural composition of the supplied image. Phase 05.4B at `3c0ccb2` is the technically verified and visually unapproved comparison. The monumental east-shoulder gateway and new lower defensive tiers are reference-driven. The established anchor, north-up orientation, and documented northeastern Jai Pol approach carry through. The next step is the owner's visual review of the isolated frontage and matched renders. [05.4C milestone](../../artifacts/rajasthan-world/code-first-phase-05-4c/PROGRESS.md)
+
 The owner rejected the visual appearance of Mehrangarh 05.4A at `5632b47` and authorized the isolated 05.4B correction. The attachment governs appearance. Documented photography and site references govern the architecture. Keep the same native footprint, court voids, orientation and geographic anchor. Compare both versions in hardware Chrome at identical framing before the next owner review. [Phase 05.4B milestone](../../artifacts/rajasthan-world/code-first-phase-05-4b/PROGRESS.md)
 
 The owner accepted the committed Junagarh R2 at `9b3e26b` as the workable exterior baseline. The next authorized work is Phase 05.4A, a standalone native-scale Mehrangarh exterior for Chapter 02, Beyond the Interface. The first review covers the rocky ridge, defensive works, palace massing, entrance approach and sandstone. Camera choreography and interiors for Junagarh are deferred until separately authorized. Regional terrain and anchors stay frozen. [Phase 05.4A milestone](../../artifacts/rajasthan-world/code-first-phase-05-4a/PROGRESS.md)
