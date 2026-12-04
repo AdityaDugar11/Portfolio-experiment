@@ -2,9 +2,11 @@
 
 ## 4 December 2026
 
+The owner accepted the committed Junagarh R2 at `9b3e26b` as the workable exterior baseline. The next authorized work is Phase 05.4A, a standalone native-scale Mehrangarh exterior for Chapter 02, Beyond the Interface. The first review covers the rocky ridge, defensive works, palace massing, entrance approach and sandstone. Camera choreography and interiors for Junagarh are deferred until separately authorized. Regional terrain and anchors stay frozen. [Phase 05.4A milestone](../../artifacts/rajasthan-world/code-first-phase-05-4a/PROGRESS.md)
+
 The owner rejected the Phase 05.3D entrance redesign at `96204b5` and selected the Phase 05.3C geometry, materials, approach and lighting response from `c282ad8` as the entrance baseline. R1 restores the original gateway and its surrounding east frontage. The three southern wing revisions, mapped southern return and remote bastion cornices remain pending review. The regional 2.5× default remains provisional.
 
-After R1 was committed at `78b05e4`, the owner rejected the flat orange sandstone finish around the gateway. R2 restores the existing V5 sandstone layers for the defensive masonry and fine-cut palace stone in the 05.3D preview and keeps the R1 geometry. The earliest measured loss was in standalone V5 at `153e735`. The [checkpoint comparison](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/r2/checkpoint-diagnosis.jpg) records the diagnosis. Owner visual approval remains pending.
+After R1 was committed at `78b05e4`, the owner rejected the flat orange sandstone finish around the gateway. R2 restores the existing V5 sandstone layers for the defensive masonry and fine-cut palace stone in the 05.3D preview and keeps the R1 geometry. The earliest measured loss was in standalone V5 at `153e735`. The [checkpoint comparison](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/r2/checkpoint-diagnosis.jpg) records the diagnosis. The owner subsequently accepted R2 as recorded above.
 
 ## 3 December 2026
 

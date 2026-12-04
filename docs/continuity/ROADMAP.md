@@ -1,12 +1,7 @@
 # Roadmap and approval dependencies
 
-1. Review the Phase 05.3C integration, the R1 entrance restoration and retained architectural refinements, and the R2 sandstone finish. Obtain owner visual approval before the camera work.
-2. Design and implement the cinematic regional-to-local camera journey.
-3. Verify and implement reversible Junagarh gateway choreography.
-4. Develop the authentic Chapter 01 interior and canonical storytelling.
-5. Implement chapter completion and return-to-map behavior.
-6. Verify Chapter 01 end to end, including reverse scrolling and mobile, and obtain approval.
-7. Develop and review the other nine destinations individually.
-8. Integrate the finished world into production and verify optimization and accessibility.
-
-The current brief authorizes the Phase 05.3D-R2 material restoration and verification. Each later step requires explicit owner authorization after review of the preceding milestone.
+1. Junagarh R2 is the accepted workable exterior baseline at `9b3e26b`.
+2. Phase 05.4A establishes the standalone native-scale Mehrangarh exterior for Chapter 02. The next review is the owner's visual assessment of its ridge, footprint, entrance and palace massing.
+3. Mehrangarh revisions or regional integration require explicit authorization after that review.
+4. Junagarh camera choreography, reversible gates and Chapter 01 interiors remain deferred. Resume them only with explicit authorization.
+5. The eventual plan includes chapter completion and return-to-map behavior, end-to-end chapter reviews, the remaining destinations and production integration. The order of those milestones after 05.4A remains open.

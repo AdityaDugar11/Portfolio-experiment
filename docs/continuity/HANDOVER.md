@@ -1,14 +1,13 @@
-# Phase 05.3D-R2 handover
+# Phase 05.4A handover
 
-Start from `78b05e4` on `main` plus the local R2 edits. R1's geometry is the approved restoration source for this pass. The owner requested restoration of sandstone texture fidelity across the fort.
+The committed starting point is `9b3e26b` on `main`. The owner accepted Junagarh R2 as the workable exterior baseline and directed the next milestone to Mehrangarh.
 
-Launch from the repository root:
+Run the isolated Mehrangarh preview from the repository root.
 
-```bash
-python3 artifacts/rajasthan-world/code-first-phase-05-3d/run-guarded.py preview
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-4a/run-guarded.py preview
 ```
 
-- [R2 frontal entrance](http://127.0.0.1:4077/?view=entrance) and [wall joint](http://127.0.0.1:4077/?view=joint) show the corrected material. Add `masonry=r1` to inspect the previous finish on the same geometry.
-- Review [matched V5, R1 and R2 views](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/r2/matched-v5-r1-r2.jpg), [scale switching](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/r2/regional-local-switch.jpg) and the [verification record](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md). The [R1 entrance comparison](../../artifacts/rajasthan-world/code-first-phase-05-3d/review/r1/matched-entrance.jpg) remains the geometry reference.
+Open the [elevated overview](http://127.0.0.1:4078/?view=overview). The view picker includes the north-up plan, silhouette, rock contact, approach, palace court and masonry. The [Phase 05.4A report](../../artifacts/rajasthan-world/code-first-phase-05-4a/PROGRESS.md) links the saved browser captures. Use the unchanged [Junagarh R2 verification record](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md) for the previous milestone and command.
 
-The task-owned previews were stopped after testing. Owner visual approval is pending. Later work follows the [roadmap](ROADMAP.md).
+Await the owner's Mehrangarh exterior review. Junagarh camera and interior work require separate authorization.
