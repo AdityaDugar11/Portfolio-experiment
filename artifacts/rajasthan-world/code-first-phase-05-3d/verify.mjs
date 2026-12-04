@@ -75,7 +75,7 @@ try {
     const before = await ready(page, baselineUrl);
     assert.ok(before.revision === '05.3c' || before.model === 'baseline');
     await save(page, view + '-053c');
-    const after = await ready(page, query(d, { view }));
+    const after = await ready(page, query(d, { view, masonry: 'r1' }));
     assert.equal(after.model, 'r1');
     assert.equal(after.entranceSource, 'c282ad8');
     assert.equal(after.representation, 'local');

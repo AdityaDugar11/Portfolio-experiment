@@ -64,6 +64,7 @@ export async function buildJunagarhRealism(
   renderer: T.WebGLRenderer,
   variant: JunagarhResolvedVariant = resolveJunagarhVariant(),
   connectedMasonry = false,
+  restoreMasonry = false,
 ): Promise<JunagarhRealismResult> {
   const group = new T.Group();
   group.name = variant.isV5
@@ -73,7 +74,7 @@ export async function buildJunagarhRealism(
       : variant.isV3
         ? 'JunagarhFortRealism_05_2B_3'
         : 'JunagarhFortRealism_05_2B_1';
-  const mats = await loadRealismMaterials(renderer, variant);
+  const mats = await loadRealismMaterials(renderer, variant, restoreMasonry);
   const isRich = variant.isRich;
   const isV3 = variant.isV3;
   const isV4 = variant.isV4;

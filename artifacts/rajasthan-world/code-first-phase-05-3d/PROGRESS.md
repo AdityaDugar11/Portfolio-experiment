@@ -1,5 +1,21 @@
 # Phase 05.3D — Junagarh Architectural Authenticity & Entrance Refinement
 
+## 05.3D-R2 · Sandstone material restoration · 4 December 2026
+
+The owner rejected the smooth orange appearance around the restored entrance at `78b05e4`. R2 keeps the R1 geometry and restores the sandstone detail in the separate 05.3D exterior preview.
+
+[Matched V5, R1 and R2 views](review/r2/matched-v5-r1-r2.jpg) · [Checkpoint diagnosis](review/r2/checkpoint-diagnosis.jpg) · [Regional and local comparison](review/r2/regional-local-switch.jpg) · [Verification](VERIFICATION.md#053d-r2-masonry-restoration)
+
+Standalone V5 at `153e735` is the first measured loss of masonry contrast. With exposure, light and pose matched, the same bastion patch in 05.3A, 05.3B, 05.3C and R1 reproduces the V5 appearance. V5 flattens red albedo at all distances, clamps nearly the entire buff detail layer after sRGB decoding, and tries to patch normal and mip sampling before Three.js expands the shader includes. The switchable coordinate transform preserves fort-relative distance and is working.
+
+R2 activates the original V5 normal sampling and mip bias for Dulmera red and fine-cut palace stone. It uses the mean linear luminance of each existing overlay map, limits the red albedo equalization to the existing distance fade, and reuses the historical V3 red stone calibration for the same map. The buff portal, recesses, plaster, timber and paving retain their original materials. R1 geometry, geographic anchors, the district, terrain, original assets, historical previews and production pages are preserved.
+
+The material change is in [junagarh-realism-materials.ts](../code-first-phase-05-2/junagarh/junagarh-realism-materials.ts). The [builder](../code-first-phase-05-2/junagarh/junagarh-realism.ts) and [shared viewer](../code-first-phase-05-3a/preview.ts) pass the opt-in from the [05.3D preview](preview.ts). The guarded [R2 verifier](verify-r2.mjs) captures to `review/r2/`. The [R1 verifier](verify.mjs) explicitly selects the committed material appearance. The [world specification](../../../docs/PAGE_02_WORLD_SPEC.md) and [continuity handover](../../../docs/continuity/HANDOVER.md) record the review decision.
+
+[R2 entrance](http://127.0.0.1:4077/?view=entrance) · [R2 wall joint](http://127.0.0.1:4077/?view=joint) · [R1 material comparison](http://127.0.0.1:4077/?view=joint&masonry=r1)
+
+Use the existing guarded preview command below. Owner visual approval is pending.
+
 ## 05.3D-R1 · Original entrance restored · 4 December 2026
 
 **Technical verification** PASS

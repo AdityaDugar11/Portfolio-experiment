@@ -442,6 +442,7 @@ function applyV4StoneShader(mat: T.MeshStandardMaterial, opts: V4StoneShaderOpts
 
 interface V5StoneShaderOpts {
   readonly tag: string;
+  readonly restoreMasonry?: boolean;
   readonly colorLift: readonly [number, number, number];
   readonly gammaContrast: number;
   readonly macroStrength: number;
@@ -477,8 +478,16 @@ function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts
   const courseWeight = (opts.courseWeight ?? 0.26).toFixed(3);
   const detailScale = (opts.detailScale ?? 1.95).toFixed(3);
   const detailWeight = (opts.detailWeight ?? 0.28).toFixed(3);
+  const restore = opts.restoreMasonry;
+  // Mean luminance of the original fine-cut and buff diffuse maps after sRGB decoding.
+  const courseLuma = restore ? '0.303' : '0.44';
+  const detailLuma = restore ? '0.164' : '0.48';
+  // Three expands includes after onBeforeCompile.
+  const baseMap = restore ? T.ShaderChunk.map_fragment.replace(
+    'texture2D( map, vMapUv );', `texture2D( map, vMapUv, ${mipBias.toFixed(2)} );`,
+  ) : '#include <map_fragment>';
 
-  mat.customProgramCacheKey = () => `junagarh-v5-${opts.tag}-${mipBias.toFixed(2)}`;
+  mat.customProgramCacheKey = () => `junagarh-v5-${opts.tag}-${mipBias.toFixed(2)}${restore ? '-masonry' : ''}`;
   mat.onBeforeCompile = (shader) => {
     if (hasCourse) {
       shader.uniforms.uCourseDiff = { value: opts.courseDiff! };
@@ -545,12 +554,8 @@ function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts
         }` : ''}`,
       )
       .replace(
-        'vec4 sampledDiffuseColor = texture2D( map, vMapUv );',
-        `vec4 sampledDiffuseColor = texture2D( map, vMapUv, ${mipBias.toFixed(2)} );`,
-      )
-      .replace(
         '#include <map_fragment>',
-        `#include <map_fragment>
+        `${baseMap}
         float jViewDist = length(cameraPosition - vRealWorldPos);
         // Smooth distance weights: crisp fine detail close up without distant aliasing/noise mud
         float jCloseFade = 1.0 - smoothstep(10.0, 28.0, jViewDist);
@@ -559,18 +564,18 @@ function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts
         // Seam-safe regional albedo equalization suppresses large repeating sandstone blotches at distance
         float diffuseLuma = dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114));
         vec3 equalizedTone = diffuseColor.rgb * (0.45 / max(0.08, diffuseLuma));
-        diffuseColor.rgb = mix(diffuseColor.rgb, equalizedTone, ${eq.toFixed(3)});` : ''}
+        diffuseColor.rgb = mix(diffuseColor.rgb, equalizedTone, ${eq.toFixed(3)}${restore ? ' * smoothstep(34.0, 68.0, jViewDist)' : ''});` : ''}
         ${hasCourse ? `
         // Multi-scale photographic ashlar course definition (mipmapped, zero extra textures)
         vec3 jCourseRgb = texture2D(uCourseDiff, vMapUv * ${courseScale}, ${mipBias.toFixed(2)}).rgb;
         float jCourseLuma = dot(jCourseRgb, vec3(0.299, 0.587, 0.114));
-        float jCourseFactor = clamp(jCourseLuma / 0.44, 0.68, 1.24);
+        float jCourseFactor = clamp(jCourseLuma / ${courseLuma}, 0.68, 1.24);
         diffuseColor.rgb *= mix(1.0, jCourseFactor, ${courseWeight} * jCourseMask);` : ''}
         ${hasDetail ? `
         // Close-range photographic sandstone mineral grain that fades smoothly by 28 units
         vec3 jDetRgb = texture2D(uDetailDiff, vMapUv * ${detailScale}, ${(mipBias * 0.5).toFixed(2)}).rgb;
         float jDetLuma = dot(jDetRgb, vec3(0.299, 0.587, 0.114));
-        float jDetFactor = clamp(jDetLuma / 0.48, 0.74, 1.22);
+        float jDetFactor = clamp(jDetLuma / ${detailLuma}, 0.74, 1.22);
         diffuseColor.rgb *= mix(1.0, jDetFactor, ${detailWeight} * jCloseFade);` : ''}
         diffuseColor.rgb = pow(max(diffuseColor.rgb, vec3(0.0005)), vec3(${opts.gammaContrast.toFixed(3)}));
         ${opts.isPaving ? `diffuseColor.rgb = pow(max(diffuseColor.rgb, vec3(0.001)), vec3(0.54));` : ''}
@@ -614,8 +619,9 @@ function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts
         float sandDrift = 1.0 - smoothstep(0.04, 0.58, padEdge + edgeNoise);
         if (xz.x > 11.8 && xz.x < 20.6 && abs(xz.y + 5.0) < 1.35) sandDrift *= 0.04;
         diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.550, 0.422, 0.296), clamp(sandDrift * 0.82 + (1.0 - topMask) * 0.55, 0.0, 0.88));` : ''}`,
-      )
-      .replace(
+      );
+    if (restore) {
+      const normals = T.ShaderChunk.normal_fragment_maps.replace(
         'vec3 mapN = texture2D( normalMap, vNormalMapUv ).xyz * 2.0 - 1.0;',
         `vec3 mapN = texture2D( normalMap, vNormalMapUv, ${mipBias.toFixed(2)} ).xyz * 2.0 - 1.0;
         ${hasCourse ? `
@@ -629,6 +635,8 @@ function applyV5StoneShader(mat: T.MeshStandardMaterial, opts: V5StoneShaderOpts
         mapN.xy += jDetN.xy * ${(Number(detailWeight) * 1.15).toFixed(3)} * jNormClose;` : ''}
         mapN = normalize(mapN);`,
       );
+      shader.fragmentShader = shader.fragmentShader.replace('#include <normal_fragment_maps>', normals);
+    }
   };
 }
 
@@ -647,6 +655,7 @@ function estimateDecodedMiB(textures: readonly T.Texture[]): number {
 export async function loadRealismMaterials(
   renderer: T.WebGLRenderer,
   variant: JunagarhResolvedVariant = resolveJunagarhVariant(),
+  restoreMasonry = false,
 ): Promise<RealismMaterialSet> {
   const loader = new T.TextureLoader();
   const isV4 = variant.isV4;
@@ -710,8 +719,10 @@ export async function loadRealismMaterials(
     ]);
 
     if (isV5) {
-      const rawBias = Number(new URLSearchParams(location.search).get('mipBias'));
+      const mipParameter = new URLSearchParams(location.search).get('mipBias');
+      const rawBias = Number(mipParameter);
       const v5Bias = Number.isFinite(rawBias) && rawBias >= -0.75 && rawBias <= 0.5 ? rawBias : -0.30;
+      const masonryBias = restoreMasonry && mipParameter === null ? -0.30 : v5Bias;
 
       const red = new T.MeshStandardMaterial({
         name: 'M1_DulmeraRedSandstone',
@@ -727,7 +738,9 @@ export async function loadRealismMaterials(
       });
       applyV5StoneShader(red, {
         tag: 'red',
-        colorLift: [1.15, 0.62, 0.43],
+        restoreMasonry,
+        // Reuse the original V3 calibration for this same Dulmera sandstone map.
+        colorLift: restoreMasonry ? [1.08, 0.68, 0.54] : [1.15, 0.62, 0.43],
         gammaContrast: 1.20,
         macroStrength: 0.20,
         baseDarkenHeight: 0.48,
@@ -735,7 +748,7 @@ export async function loadRealismMaterials(
         sedimentaryStrength: 0.05,
         streakStrength: 0.08,
         slopeDustBoost: 0.34,
-        mipBias: v5Bias,
+        mipBias: masonryBias,
         courseDiff: palaceDiff,
         courseNorm: palaceNorm,
         courseScale: 1.08,
@@ -761,6 +774,7 @@ export async function loadRealismMaterials(
       });
       applyV5StoneShader(palace, {
         tag: 'palace',
+        restoreMasonry,
         colorLift: [1.16, 0.78, 0.60],
         gammaContrast: 1.22,
         macroStrength: 0.15,
@@ -769,7 +783,7 @@ export async function loadRealismMaterials(
         streakStrength: 0.05,
         blockVariance: 0.14,
         slopeDustBoost: 0.28,
-        mipBias: v5Bias,
+        mipBias: masonryBias,
         detailDiff: buffDiff,
         detailNorm: buffNorm,
         detailScale: 1.95,

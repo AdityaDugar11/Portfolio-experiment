@@ -1,5 +1,31 @@
 # Phase 05.3D verification
 
+## 05.3D-R2 masonry restoration
+
+### Render diagnosis
+
+The [checkpoint sheet](review/r2/checkpoint-diagnosis.jpg) uses live renders from standalone V4 and V5, the 05.3A and 05.3B integration modes, 05.3C and committed R1's material path. Native lighting darkens the east face in 05.3A/B and warms it in 05.3C/R1. With lighting matched, V5 is the first checkpoint with degraded definition. The grayscale high-pass standard deviation in the same 185 × 180 bastion patch fell from 3.89 in V4 to 2.26 in V5 and stayed at 2.26 through R1. R2 measures 5.96 in the same patch. The value uses a 3 px Gaussian low-pass subtraction and describes local contrast in this view.
+
+Chrome's submitted GLSL showed that V5's map and normal replacements operated on unexpanded Three.js includes. The diffuse base mip bias and both added tangent-space normal layers were absent. V5 also applied red stone equalization at close range. Its old luma divisors placed 44.3% of fine-cut course pixels and over 99.9% of buff detail pixels at the low clamp after sRGB decoding. R2 restores the existing samples, uses linear-map mean luminance for the overlay references, and fades the equalizer in between the existing 34 and 68 native-unit thresholds. The red shader also reuses the V3 colour calibration for the same photo source. UVs, texture repeats, roughness and AO maps, base normal strength, vertex colours and the coordinate rebasing are preserved.
+
+### Matched hardware captures
+
+The 1280 × 720 comparison uses an identical fort-relative camera position, target, FOV, display resolution, ACES exposure and daylight. The harness sets a common directional and hemisphere light and disables shadow maps for these material comparisons. The individual scenes keep their own backgrounds and ground. The [five-view sheet](review/r2/matched-v5-r1-r2.jpg) shows stronger courses across the bastion, curtain, cap and adjacent parapets. The original buff gateway remains visibly distinct. The [switch sheet](review/r2/regional-local-switch.jpg) includes normal preview lighting on the regional map and native entrance plus matched close inspection at 1× and 2.5×. Inspected connections showed no new colour breaks on the same stone. At map-wide distance individual courses become subpixel. Physical mobile and an R2 GPU frame-time profile were outside this check.
+
+### Commands and results
+
+Commands ran from the repository root with `D=artifacts/rajasthan-world`. The matched verifier uses guarded previews on ports 4074–4077.
+
+| Check | Command and result |
+| --- | --- |
+| Scoped TypeScript | `./node_modules/.bin/tsc --noEmit -p "$D/code-first-phase-05-3d/tsconfig.json"` exited 0. |
+| Guarded build | `python3 "$D/code-first-phase-05-3d/run-guarded.py" build` exited 0. Vite emitted the standard chunk-size warning. |
+| Guarded R2 hardware Chrome | `WAYLAND_DISPLAY=wayland-0 PHASE053D_WRITE_R2=1 python3 "$D/code-first-phase-05-3d/run-guarded.py" verify-r2` exited 0. Chrome 158.0.8127.88 on NVIDIA RTX 5060. The shader features compiled, the R1/R2 geometry and active instance bytes matched, and three scale round trips held at 48 geometries and 32 regional / 36 local textures. Idle redraw and disposal checks passed. Browser scope peaked at 1,047.9 MiB with 7,204 MiB minimum host RAM available and 3,246 MiB peak whole-device VRAM. An initial run stopped at an expired 4075 preview and passed after relaunch. [Raw measurements](review/r2/measurements.json) |
+| R1 entrance and 05.3C regressions | Respective guarded `verify` profiles exited 0 with capture writes disabled. |
+| 05.3A and 05.3B integration regressions | Guarded 05.3A `verify` with `PHASE053A_COMPARE_BASELINES=1` and 05.3B `verify` with `PHASE053B=1` both exited 0. The 05.3A attempts before the pass hit a missing 4073 source preview and a transient Chrome context closure. |
+| Standalone V5 regression | The original V5 verifier exited 0 under the guard from a scratch copy of the historical review tree. It verified older captures, variants, DPR bounds and camera controls. Its fixture captures were written to scratch. |
+| Protected paths and existing captures | `git diff --check` and scoped Git diffs against `78b05e4` passed. All 207 tracked historical review images retain their committed contents. |
+
 ## 05.3D-R1 gateway restoration
 
 Commands ran from the repository root with `D=artifacts/rajasthan-world`.

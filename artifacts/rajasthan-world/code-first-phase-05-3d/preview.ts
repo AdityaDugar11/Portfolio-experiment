@@ -5,6 +5,7 @@ import { refineFort } from './architecture';
 
 void start({
   revision: '05.3d',
+  restoreMasonry: (query) => query.get('model') !== 'baseline' && query.get('masonry') !== 'r1',
   refineFort,
   makeDistrict,
   cameras: {

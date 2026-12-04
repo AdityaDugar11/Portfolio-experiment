@@ -46,6 +46,7 @@ export interface District {
 
 interface Inspection {
   revision?: '05.3d';
+  restoreMasonry?(query: URLSearchParams): boolean;
   refineFort?(fort: JunagarhRealismResult, query: URLSearchParams,
     register: (resource: { dispose(): void }) => void): {
     stats: RealismBuildStats;
@@ -184,7 +185,8 @@ export async function start(inspection?: Inspection) {
     regional.add(await createWaterMesh(signal, resources));
     const vegetation = await createVegetation(signal, resources, false);
     regional.add(vegetation.root);
-    const fort = await buildJunagarhRealism(gpu, fortVariant, revised);
+    const restoreMasonry = inspection?.restoreMasonry?.(params) ?? false;
+    const fort = await buildJunagarhRealism(gpu, fortVariant, revised, restoreMasonry);
     if (signal.aborted) {
       for (const asset of fort.resources) asset.dispose();
       fort.group.traverse((child) => { if (child instanceof T.InstancedMesh) child.dispose(); });
@@ -245,6 +247,7 @@ export async function start(inspection?: Inspection) {
       revision: inspection ? inspection.revision ?? '05.3c' : revised ? '05.3b' : '05.3a',
       scale,
       ...refinement?.evidence,
+      ...(restoreMasonry ? { masonry: 'r2' } : {}),
       materialTier: fortVariant.materialTier,
       fortTriangles: fortStats.triangles,
       fortDrawCalls: fortStats.drawCalls,

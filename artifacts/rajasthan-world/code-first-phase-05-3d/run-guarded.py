@@ -14,17 +14,18 @@ PROFILES = {
     'preview': (384, 512, None, [BASE['VITE'], '--config', CONFIG]),
     'build': (640, 896, 90, [BASE['VITE'], 'build', '--config', CONFIG]),
     'verify': (1152, 1536, 150, ['node', str(HERE / 'verify.mjs')]),
+    'verify-r2': (1152, 1536, 150, ['node', str(HERE / 'verify-r2.mjs')]),
 }
 
 
 def main():
     if len(sys.argv) != 2 or sys.argv[1] not in {*PROFILES, 'stop'}:
-        raise SystemExit('Usage: run-guarded.py {preview|build|verify|stop}')
+        raise SystemExit('Usage: run-guarded.py {preview|build|verify|verify-r2|stop}')
     profile = sys.argv[1]
     if profile == 'stop':
         raise SystemExit(GUARD['stop'](f'{PREFIX}-preview.scope'))
 
-    if profile == 'verify':
+    if profile in ('verify', 'verify-r2'):
         # Apply to the parent's periodic scope/VRAM monitor as well as preflight.
         guard_globals = GUARD['run'].__globals__
         original = guard_globals['pressure']
