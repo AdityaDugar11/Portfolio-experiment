@@ -1,13 +1,13 @@
-# Phase 05.4A handover
+# Phase 05.4B handover
 
-The committed starting point is `9b3e26b` on `main`. The owner accepted Junagarh R2 as the workable exterior baseline and directed the next milestone to Mehrangarh.
+Start from `5632b47` on `main`. That commit contains the preserved 05.4A exterior the owner declined visually. Junagarh R2 remains the accepted Chapter 01 exterior.
 
-Run the isolated Mehrangarh preview from the repository root.
+Run the isolated 05.4B viewer from the repository root.
 
 ```sh
-python3 artifacts/rajasthan-world/code-first-phase-05-4a/run-guarded.py preview
+python3 artifacts/rajasthan-world/code-first-phase-05-4b/run-guarded.py preview
 ```
 
-Open the [elevated overview](http://127.0.0.1:4078/?view=overview). The view picker includes the north-up plan, silhouette, rock contact, approach, palace court and masonry. The [Phase 05.4A report](../../artifacts/rajasthan-world/code-first-phase-05-4a/PROGRESS.md) links the saved browser captures. Use the unchanged [Junagarh R2 verification record](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md) for the previous milestone and command.
+Open the [elevated frontage](http://127.0.0.1:4079/?view=hero). The view picker includes Jai Pol, its threshold, the palace court, cliff contact, masonry close-up and north-up plan. The [Phase 05.4B report](../../artifacts/rajasthan-world/code-first-phase-05-4b/PROGRESS.md) links the paired captures and sources. The historical 05.4A preview uses its own command and port 4078.
 
-Await the owner's Mehrangarh exterior review. Junagarh camera and interior work require separate authorization.
+Await the owner's visual review of 05.4B. Regional integration and Junagarh camera or interior work require separate authorization.

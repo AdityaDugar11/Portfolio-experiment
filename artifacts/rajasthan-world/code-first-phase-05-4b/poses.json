@@ -1,0 +1,11 @@
+{
+  "hero": {"label":"Elevated frontage","eye":[266,224,-195],"target":[-46,69,-24],"fov":44},
+  "overview": {"label":"Elevated northeast","eye":[261,286,-253],"target":[-47,71,-12],"fov":40},
+  "foundation": {"label":"Rock and foundations","eye":[226,75,61],"target":[41,65,-12],"fov":52},
+  "approach": {"label":"Jai Pol approach","eye":[93,88.4,-189.5],"target":[67,90,-191.3],"fov":55},
+  "vault": {"label":"Jai Pol threshold and vault","eye":[80.9,87.55,-191.1],"target":[70.0,91.75,-192.3],"fov":62},
+  "palace": {"label":"Palace court facade","eye":[16,118,-36],"target":[24,122,-60],"fov":56},
+  "bastion": {"label":"Bastion and curtain","eye":[123,104,-100],"target":[77,103,-112],"fov":48},
+  "masonry": {"label":"Masonry close-up","eye":[91,102,-99],"target":[78,102,-103],"fov":47},
+  "plan": {"label":"North-up footprint","eye":[-72,740,22],"target":[-72,85,21],"fov":41}
+}
