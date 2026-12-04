@@ -2,6 +2,8 @@
 
 ## 4 December 2026
 
+The owner accepted committed Mehrangarh 05.4D at `d0636db` as the workable standalone exterior and authorized isolated regional integration alongside Junagarh R2. The supplied Rajasthan miniature guides the composition. The frozen anchors govern placement. The owner excluded all background houses and deferred the other eight forts. The provisional scale and regional integration await owner visual review. [05.5A milestone](../../artifacts/rajasthan-world/code-first-phase-05-5a/PROGRESS.md)
+
 The owner visually rejected Phase 05.4C at `cbc55a8` and directed 05.4D to rebuild the frontal composition and strengthen visible masonry. The isolated 05.4D scene excludes all background houses and retains the chapter anchor and documented northeastern Jai Pol. The owner image guides the interpreted monumental frontage. Technical checks and visual review remain separate. [05.4D milestone](../../artifacts/rajasthan-world/code-first-phase-05-4d/PROGRESS.md)
 
 The owner directed Phase 05.4C to reconstruct the architectural composition of the supplied image. Phase 05.4B at `3c0ccb2` is the technically verified and visually unapproved comparison. The monumental east-shoulder gateway and new lower defensive tiers are reference-driven. The established anchor, north-up orientation, and documented northeastern Jai Pol approach carry through. The next step is the owner's visual review of the isolated frontage and matched renders. [05.4C milestone](../../artifacts/rajasthan-world/code-first-phase-05-4c/PROGRESS.md)
