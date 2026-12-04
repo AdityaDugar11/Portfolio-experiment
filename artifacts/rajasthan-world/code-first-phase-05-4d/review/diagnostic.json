@@ -1,0 +1,53 @@
+{
+  "samples": {
+    "close": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "size": [
+        2048,
+        1024
+      ],
+      "repeat": [
+        0.3846153846153846,
+        0.7142857142857143
+      ],
+      "mipmaps": true,
+      "anisotropy": 8,
+      "color": "srgb",
+      "normal": "",
+      "roughness": ""
+    },
+    "medium": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "size": [
+        2048,
+        1024
+      ],
+      "repeat": [
+        0.3846153846153846,
+        0.7142857142857143
+      ],
+      "mipmaps": true,
+      "anisotropy": 8,
+      "color": "srgb",
+      "normal": "",
+      "roughness": ""
+    },
+    "hero": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "size": [
+        2048,
+        1024
+      ],
+      "repeat": [
+        0.3846153846153846,
+        0.7142857142857143
+      ],
+      "mipmaps": true,
+      "anisotropy": 8,
+      "color": "srgb",
+      "normal": "",
+      "roughness": ""
+    }
+  },
+  "errors": []
+}

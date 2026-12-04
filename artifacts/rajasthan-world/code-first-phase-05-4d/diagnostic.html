@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Mehrangarh · Masonry diagnostic</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {margin:0;background:#302d29;color:#fff5e9;font:14px system-ui,sans-serif}
+    canvas {width:100vw;height:100vh;display:block}
+    header {pointer-events:none;position:absolute;top:0;left:0;width:100%;display:grid;
+      grid-template-columns:repeat(3,1fr);text-align:center;background:#25201bd9;padding:.54rem}
+    output {position:absolute;left:.85rem;bottom:.64rem;background:#25201bee;padding:.38rem .58rem}
+  </style>
+</head>
+<body data-state="loading">
+  <header><span>Source maps · Standard PBR</span><span>05.4C · Committed shader</span><span>05.4D · Corrected material</span></header>
+  <canvas aria-label="Identically lit flat masonry, curved masonry and rock coupons"></canvas>
+  <output></output>
+  <script type="module" src="./diagnostic.ts"></script>
+</body>
+</html>

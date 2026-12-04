@@ -1,0 +1,212 @@
+{
+  "hero": {
+    "label": "Frontal palace and gateway",
+    "eye": [
+      319,
+      205,
+      -65
+    ],
+    "target": [
+      59,
+      87,
+      -50
+    ],
+    "fov": 38
+  },
+  "matched": {
+    "label": "05.4C matched camera",
+    "eye": [
+      332,
+      238,
+      -70
+    ],
+    "target": [
+      52,
+      86,
+      -50
+    ],
+    "fov": 37
+  },
+  "entrance": {
+    "label": "Monumental entrance",
+    "eye": [
+      191,
+      43,
+      -47.5
+    ],
+    "target": [
+      137,
+      73,
+      -48
+    ],
+    "fov": 48
+  },
+  "bastions": {
+    "label": "Gateway bastions and curtain",
+    "eye": [
+      219,
+      104,
+      -29
+    ],
+    "target": [
+      128,
+      69,
+      -41
+    ],
+    "fov": 46
+  },
+  "palace": {
+    "label": "Upper palace ranges",
+    "eye": [
+      152,
+      144,
+      -70
+    ],
+    "target": [
+      49,
+      126,
+      -52
+    ],
+    "fov": 43
+  },
+  "court": {
+    "label": "Upper court and rear enclosure",
+    "eye": [
+      87,
+      176,
+      14
+    ],
+    "target": [
+      31,
+      117,
+      -49
+    ],
+    "fov": 48
+  },
+  "foundation": {
+    "label": "Cliff and wall foundations",
+    "eye": [
+      210,
+      63,
+      64
+    ],
+    "target": [
+      109,
+      59,
+      24
+    ],
+    "fov": 47
+  },
+  "detail": {
+    "label": "Carved gallery and stonework",
+    "eye": [
+      157,
+      92,
+      -48
+    ],
+    "target": [
+      140,
+      88,
+      -48
+    ],
+    "fov": 39
+  },
+  "rear": {
+    "label": "Elevated western side",
+    "eye": [
+      -276,
+      218,
+      -195
+    ],
+    "target": [
+      -29,
+      81,
+      -29
+    ],
+    "fov": 45
+  },
+  "plan": {
+    "label": "North-up footprint",
+    "eye": [
+      -39,
+      695,
+      14
+    ],
+    "target": [
+      -39,
+      84,
+      13
+    ],
+    "fov": 45
+  },
+  "jai": {
+    "label": "Documented Jai Pol approach",
+    "eye": [
+      93,
+      88.4,
+      -189.5
+    ],
+    "target": [
+      67,
+      90,
+      -191.3
+    ],
+    "fov": 55
+  },
+  "masonry": {
+    "label": "Bastion block and mortar close-up",
+    "eye": [
+      166,
+      72.5,
+      -69.1
+    ],
+    "target": [
+      138,
+      71,
+      -70
+    ],
+    "fov": 37
+  },
+  "flat": {
+    "label": "Flat sandstone close-up",
+    "eye": [
+      153,
+      74,
+      16
+    ],
+    "target": [
+      132,
+      72.5,
+      13
+    ],
+    "fov": 42
+  },
+  "wall": {
+    "label": "Medium-distance curtain",
+    "eye": [
+      194,
+      85,
+      19
+    ],
+    "target": [
+      134,
+      77,
+      -2
+    ],
+    "fov": 43
+  },
+  "foliage": {
+    "label": "Terrace vegetation",
+    "eye": [
+      177,
+      97,
+      -13
+    ],
+    "target": [
+      119,
+      82,
+      -22
+    ],
+    "fov": 46
+  }
+}

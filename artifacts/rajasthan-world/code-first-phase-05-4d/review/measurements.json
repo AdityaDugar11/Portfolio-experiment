@@ -1,0 +1,518 @@
+{
+  "chrome": "158.0.8127.88",
+  "desktop": {
+    "hero": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "hero",
+      "camera": "[[318.99999999999994,205,-65.00000000000001],[59,87,-50],38]",
+      "frames": "2",
+      "triangles": "767032",
+      "calls": "36",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.800",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.30000000074505806,
+          "p95": 0.5
+        },
+        "gpuMs": {
+          "median": 2.321536,
+          "p95": 3.559968
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "matched": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "matched",
+      "camera": "[[332,238.00000000000003,-70.00000000000003],[52,86,-50],37]",
+      "frames": "15",
+      "triangles": "767284",
+      "calls": "37",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.700",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.30000000074505806,
+          "p95": 0.5
+        },
+        "gpuMs": {
+          "median": 2.287168,
+          "p95": 3.327072
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "entrance": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "entrance",
+      "camera": "[[198.77285151744138,73.19407409379755,-47.42802915261628],[137,73,-48.00000000000001],48]",
+      "frames": "28",
+      "triangles": "765852",
+      "calls": "32",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.500",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 2.18272,
+          "p95": 2.521664
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "bastions": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "bastions",
+      "camera": "[[219,104,-29],[128,69,-40.99999999999999],46]",
+      "frames": "41",
+      "triangles": "765852",
+      "calls": "32",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.400",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 2.254112,
+          "p95": 2.556608
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "palace": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "palace",
+      "camera": "[[152,144,-69.99999999999999],[49,126,-52],43]",
+      "frames": "54",
+      "triangles": "764028",
+      "calls": "30",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.19999999925494194,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 1.91952,
+          "p95": 2.299264
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "court": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "court",
+      "camera": "[[87.00000000000001,176,14],[31,117,-49.00000000000001],48]",
+      "frames": "67",
+      "triangles": "764016",
+      "calls": "29",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.400",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.19999999925494194,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 2.403552,
+          "p95": 3.695744
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "foundation": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "foundation",
+      "camera": "[[210,62.999999999999986,64],[108.99999999999999,58.99999999999999,24],47]",
+      "frames": "80",
+      "triangles": "765852",
+      "calls": "32",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.400",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.19999999925494194,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 2.160576,
+          "p95": 3.238976
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "detail": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "detail",
+      "camera": "[[157,92,-48],[140,88,-48],39]",
+      "frames": "93",
+      "triangles": "764412",
+      "calls": "31",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 2.374496,
+          "p95": 3.736096
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "rear": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "rear",
+      "camera": "[[-276,217.99999999999997,-195.00000000000003],[-29,81,-29],45]",
+      "frames": "106",
+      "triangles": "767284",
+      "calls": "37",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.400",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.19999999925494194,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 1.283584,
+          "p95": 1.438592
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "plan": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "plan",
+      "camera": "[[-39,695,14.000000000001998],[-39,84,13],45]",
+      "frames": "119",
+      "triangles": "767284",
+      "calls": "37",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 1.616448,
+          "p95": 3.028288
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "jai": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "jai",
+      "camera": "[[93.0488213116988,90.08203093406058,-189.49662006303623],[67,90,-191.3],55]",
+      "frames": "132",
+      "triangles": "666158",
+      "calls": "25",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.30000000074505806
+        },
+        "gpuMs": {
+          "median": 1.322528,
+          "p95": 1.467456
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "masonry": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "masonry",
+      "camera": "[[166,72.5,-69.1],[138,71,-70],37]",
+      "frames": "145",
+      "triangles": "765840",
+      "calls": "31",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.200",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 2.294816,
+          "p95": 3.685344
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "flat": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "flat",
+      "camera": "[[153,74,16],[132,72.5,13],42]",
+      "frames": "158",
+      "triangles": "764028",
+      "calls": "30",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.19999999925494194,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 1.83952,
+          "p95": 2.318752
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "wall": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "wall",
+      "camera": "[[194,85,19],[134,77,-2],43]",
+      "frames": "171",
+      "triangles": "765852",
+      "calls": "32",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.400",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 2.556288,
+          "p95": 3.553568
+        },
+        "samples": 12,
+        "timer": true
+      }
+    },
+    "foliage": {
+      "engine": "three.js r174",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "anchor": "[26.298055555556,73.018888888889]",
+      "exposure": "1.07",
+      "view": "foliage",
+      "camera": "[[177,96.99999999999999,-13.000000000000004],[119,81.99999999999999,-21.999999999999996],46]",
+      "frames": "184",
+      "triangles": "765852",
+      "calls": "32",
+      "geometries": "37",
+      "textures": "11",
+      "cpuMs": "0.300",
+      "startupMs": "3187.70",
+      "width": 1440,
+      "height": 960,
+      "timing": {
+        "cpuMs": {
+          "median": 0.2000000011175871,
+          "p95": 0.40000000037252903
+        },
+        "gpuMs": {
+          "median": 2.530336,
+          "p95": 3.699296
+        },
+        "samples": 12,
+        "timer": true
+      }
+    }
+  },
+  "mobile": {
+    "engine": "three.js r174",
+    "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+    "anchor": "[26.298055555556,73.018888888889]",
+    "exposure": "1.07",
+    "view": "hero",
+    "camera": "[[360.5999999999999,223.88,-67.40000000000002],[59,87,-50],64]",
+    "frames": "4",
+    "triangles": "765852",
+    "calls": "32",
+    "geometries": "37",
+    "textures": "11",
+    "cpuMs": "0.600",
+    "startupMs": "2816.90",
+    "width": 585,
+    "height": 1266,
+    "timing": {
+      "cpuMs": {
+        "median": 0.599999999627471,
+        "p95": 0.7000000011175871
+      },
+      "gpuMs": {
+        "median": 1.352064,
+        "p95": 3.570432
+      },
+      "samples": 12,
+      "timer": true
+    },
+    "touchAndReset": true,
+    "reducedMotion": true
+  },
+  "checks": {
+    "shader": {
+      "bakedMasonryRGB": true,
+      "matchedNormalAndRoughness": true,
+      "noLegacyBedding": true
+    },
+    "settlementGeneratorAbsent": true,
+    "idle": true,
+    "slowFastReverseZoomAndReset": true,
+    "desktopBuffer": [
+      1920,
+      1200
+    ],
+    "contextLossAndDisposal": true,
+    "identicalFramingAndExposure": true,
+    "noWebGLFallback": true,
+    "unexpectedErrors": []
+  },
+  "baseline": {
+    "engine": "three.js r174",
+    "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+    "anchor": "[26.298055555556,73.018888888889]",
+    "exposure": "1.07",
+    "view": "hero",
+    "camera": "[[332,238.00000000000003,-70.00000000000003],[52,86,-50],37]",
+    "frames": "1",
+    "triangles": "695670",
+    "calls": "34",
+    "geometries": "34",
+    "textures": "12",
+    "cpuMs": "719.700",
+    "startupMs": "2585.30",
+    "width": 1440,
+    "height": 960,
+    "timing": {
+      "cpuMs": {
+        "median": 0.40000000037252903,
+        "p95": 1.099999999627471
+      },
+      "gpuMs": {
+        "median": 2.55808,
+        "p95": 3.741088
+      },
+      "samples": 12,
+      "timer": true
+    }
+  }
+}
