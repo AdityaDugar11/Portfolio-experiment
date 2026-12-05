@@ -1,4 +1,14 @@
-# Phase 05.6A handover
+# Phase 05.6B handover
+
+Phase 05.6A passed the technical checks and its visual appearance was rejected. The [Phase 05.6B milestone](../../artifacts/rajasthan-world/code-first-phase-05-6b/PROGRESS.md) links the new hardware renders, fixed-camera evidence, material test and owner comparison.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-6b/run-guarded.py preview
+```
+
+[Cinematic entrance and hero](http://127.0.0.1:4084/?view=hero) · [Documented Ram Pol](http://127.0.0.1:4084/?view=ram-pol) · [Original camera](http://127.0.0.1:4084/?view=matched)
+
+## Phase 05.6A archive
 
 The owner accepted Mehrangarh 05.5A at 170×. The [isolated Kumbhalgarh milestone](../../artifacts/rajasthan-world/code-first-phase-05-6a/PROGRESS.md) records the Chapter 03 exterior study, reference comparisons, hardware results and review gate.
 

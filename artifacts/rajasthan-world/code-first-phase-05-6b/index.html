@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Kumbhalgarh Fort · The Living Signal</title>
+  <style>
+    :root { font: 15px system-ui,sans-serif; color: #261f18; background: #b9cbd1 }
+    body { margin: 0; overflow: hidden }
+    canvas { display: block; width: 100vw; height: 100dvh; touch-action: none }
+    .controls { position: fixed; z-index: 1; bottom: max(14px,env(safe-area-inset-bottom)); left: 14px;
+      max-width: calc(100vw - 52px); padding: 11px 12px; background: #f8f1e6; border: 1px solid #b3a794; border-radius: 5px }
+    h1 { font-size: 16px; margin: 0 0 8px }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px }
+    select,button { font: inherit; padding: 5px 8px; min-height: 33px; color: inherit; background: #fffaf2;
+      border: 1px solid #a49581; border-radius: 3px; max-width: 100% }
+    #reset { touch-action: manipulation }
+    #status { margin: 0; max-width: 38ch }
+    body[data-state="ready"] #status { display: none }
+    body:not([data-state="ready"]) .row { display: none }
+  </style>
+</head>
+<body data-state="loading">
+  <canvas id="scene" aria-label="Three-dimensional exterior of Kumbhalgarh Fort"></canvas>
+  <section class="controls" aria-label="Fort inspection">
+    <h1>Kumbhalgarh Fort</h1>
+    <p id="status" role="status">Preparing the 3D view…</p>
+    <div class="row"><label for="view">View</label><select id="view"></select><button id="reset" type="button">Reset view</button></div>
+  </section>
+  <script type="module" src="./preview.ts"></script>
+</body>
+</html>

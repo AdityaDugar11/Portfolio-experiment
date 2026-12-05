@@ -1,0 +1,179 @@
+{
+  "original": {
+    "close": {
+      "eye": [
+        0,
+        5.415,
+        33
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        6.735,
+        57
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        9.1,
+        100
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  },
+  "candidate": {
+    "close": {
+      "eye": [
+        0,
+        5.415,
+        33
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        6.735,
+        57
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        9.1,
+        100
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  },
+  "final": {
+    "close": {
+      "eye": [
+        0,
+        5.415,
+        33
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        6.735,
+        57
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        9.1,
+        100
+      ],
+      "target": [
+        0,
+        2.35,
+        0
+      ],
+      "fov": 40,
+      "exposure": 1.12,
+      "buffer": [
+        1000,
+        560
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  }
+}

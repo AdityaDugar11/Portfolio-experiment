@@ -2,6 +2,8 @@
 
 ## 5 December 2026
 
+The owner rejected the technically verified Kumbhalgarh Phase 05.6A at `02793cf`. The requested Phase 05.6B reconstruction prioritizes gateway and bastion mass, palace and court articulation, realistic masonry, rock and dense seasonal vegetation. The documented low Ram Pol and any taller cinematic interpretation remain separately inspectable. The final entrance and visual acceptance remain owner decisions. [Phase 05.6B visual diagnosis](../../artifacts/rajasthan-world/code-first-phase-05-6b/VISUAL_DIAGNOSIS.md)
+
 The owner accepted Phase 05.5A at 170× as the Mehrangarh regional integration baseline. The approved exterior, Jodhpur terrain adapter, materials, anchor and review captures are protected. [05.5A milestone](../../artifacts/rajasthan-world/code-first-phase-05-5a/PROGRESS.md)
 
 The owner authorized Phase 05.6A for Chapter 03. It covers a reference-led Kumbhalgarh exterior, extended contour-following defenses with simplified distant walls, and a lush seasonal Aravalli environment in a standalone metre-scale preview. The owner provided architectural and landscape direction through the primary Kumbhalgarh image and a secondary Rajasthan miniature reference. The resulting scene and the final chapter entrance require a visual decision. Regional integration is a separate milestone.

@@ -6,6 +6,6 @@ The owner visually rejected Mehrangarh 05.4C at `cbc55a8`, despite its passing t
 
 Phase 05.5A mounts the same exterior beside Junagarh R2 in the isolated regional viewer. It adapts the Jodhpur ridge on a copy of the frozen terrain and compares 135×, 170× and 205× display scales from a fixed camera. The owner accepted the regional terrain contact and 170× display as the integration baseline. [Regional milestone](../../artifacts/rajasthan-world/code-first-phase-05-5a/PROGRESS.md)
 
-Phase 05.6A is the standalone Kumbhalgarh exterior study for Chapter 03. Its approved scope includes a reference-led reconstruction, extended walls with simplified distant fortifications, and lush seasonal Aravalli terrain. See the [Kumbhalgarh milestone record](../../artifacts/rajasthan-world/code-first-phase-05-6a/PROGRESS.md) for the verified state, visual limitations and review evidence.
+The owner rejected the appearance of the technically verified Kumbhalgarh Phase 05.6A exterior at `02793cf`. Phase 05.6B reconstructs the standalone Chapter 03 exterior, preserves both entrance options and keeps the 05.6A comparison intact. See the [Phase 05.6B milestone](../../artifacts/rajasthan-world/code-first-phase-05-6b/PROGRESS.md) for the hardware evidence and remaining visual gaps.
 
 The Page 01 implementation, production routes, historical preview trees, original assets and regional terrain with its geographic anchors are protected. Junagarh camera choreography and interiors are deferred until separately authorized.
