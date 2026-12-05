@@ -1,4 +1,17 @@
-# Phase 05.7C handover
+# Kumbhalgarh 05.7D and Amber 05.8A handover
+
+The [Kumbhalgarh correction](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) and [Amber standalone preview](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) passed technical verification and are ready for owner visual review. The Chapter 03 and 04 entrance choices and Kumbhalgarh's final scale remain open.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-7d/run-guarded.py preview
+python3 artifacts/rajasthan-world/code-first-phase-05-8a/run-guarded.py preview
+```
+
+[Kumbhalgarh regional](http://127.0.0.1:4089/?view=k-medium&scale=208) · [Kumbhalgarh approach](http://127.0.0.1:4089/?view=k-approach) · [Amber hero](http://127.0.0.1:4090/?view=hero) · [Amber Suraj Pol](http://127.0.0.1:4090/?view=suraj-pol)
+
+The next authorized milestone is owner review. Any Amber regional integration requires a new decision.
+
+## Phase 05.7C archive
 
 The owner rejected the 05.7B regional materials at `f643b81`. [Phase 05.7C](../../artifacts/rajasthan-world/code-first-phase-05-7c/PROGRESS.md) links controlled colour and PBR tests, matched hardware evidence, and verification of the protected 208× integration.
 

@@ -2,6 +2,10 @@
 
 ## 5 December 2026
 
+The owner reviewed Phase 05.7C and reported broken wall and walkway junctions near the gate and differing colour across the atlas and close profiles. They authorized [Phase 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) for the specified defects only. The three junction repairs and unified Kumbhalgarh light profile passed the technical gate, including before-and-after hardware evidence. The 208× scale is provisional. Appearance and the final Chapter 03 entrance await owner review.
+
+The owner authorized [Phase 05.8A](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) after the Kumbhalgarh technical gate. The standalone Amber model passed technical verification. Suraj Pol and Chand Pol are the documented outer candidates, and Ganesh Pol is an internal threshold. Both phase appearances and the final Chapter 04 entrance await approval. Regional integration, further forts, chapter interiors and cinematic transitions await new authorization.
+
 The owner rejected the colour and texture response of the technically verified Phase 05.7B at `f643b81`, with the regional architecture more legible. They authorized [Phase 05.7C](../../artifacts/rajasthan-world/code-first-phase-05-7c/PROGRESS.md) for architectural photographic materials only. The existing geometry, terrain, woodland and provisional 208× scale carry forward. The corrected appearance, final scale and entrance selection remain owner decisions.
 
 The owner rejected the technically verified 05.7A regional presentation at `2490458`. They authorized [Phase 05.7B](../../artifacts/rajasthan-world/code-first-phase-05-7b/PROGRESS.md) for a matched full-map diagnosis, a more legible Kumbhalgarh presentation, localized terrain and woodland correction, and a fresh scale comparison. The 05.6C native exterior, frozen Chapter 03 anchor and both entrance options remain the working baseline. The regional result and the final entrance remain owner decisions.
