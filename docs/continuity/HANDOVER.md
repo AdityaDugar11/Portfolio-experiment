@@ -1,4 +1,14 @@
-# Phase 05.7B handover
+# Phase 05.7C handover
+
+The owner rejected the 05.7B regional materials at `f643b81`. [Phase 05.7C](../../artifacts/rajasthan-world/code-first-phase-05-7c/PROGRESS.md) links controlled colour and PBR tests, matched hardware evidence, and verification of the protected 208× integration.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-7c/run-guarded.py preview
+```
+
+[Full map](http://127.0.0.1:4088/) · [Regional Kumbhalgarh](http://127.0.0.1:4088/?view=k-medium) · [Approach preset](http://127.0.0.1:4088/?view=k-approach)
+
+## Phase 05.7B archive
 
 The owner rejected the 05.7A regional result at `2490458`. [Phase 05.7B](../../artifacts/rajasthan-world/code-first-phase-05-7b/PROGRESS.md) documents the visibility diagnosis and contains the original-camera comparison, provisional scale and native inspections.
 
