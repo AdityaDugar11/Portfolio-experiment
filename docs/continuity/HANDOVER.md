@@ -1,4 +1,14 @@
-# Phase 05.6B handover
+# Phase 05.6C handover
+
+The owner accepted the Phase 05.6B structure. The [isolated Phase 05.6C refinement](../../artifacts/rajasthan-world/code-first-phase-05-6c/PROGRESS.md) links the matched photographic PBR evidence and structural integrity checks. The material and standalone visual decisions are pending.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-6c/run-guarded.py preview
+```
+
+[Refined hero](http://127.0.0.1:4085/?view=hero) · [05.6B material baseline](http://127.0.0.1:4085/?view=hero&materials=baseline) · [PBR diagnostic](http://127.0.0.1:4085/diagnostic.html?variant=refined)
+
+## Phase 05.6B archive
 
 Phase 05.6A passed the technical checks and its visual appearance was rejected. The [Phase 05.6B milestone](../../artifacts/rajasthan-world/code-first-phase-05-6b/PROGRESS.md) links the new hardware renders, fixed-camera evidence, material test and owner comparison.
 

@@ -1,0 +1,4300 @@
+{
+  "method": {
+    "samples": 20,
+    "tool": "EXT_disjoint_timer_query_webgl2",
+    "warmup": 4,
+    "wayland": true,
+    "chrome": "/usr/bin/google-chrome",
+    "playwright": "/home/adityadugar/.local/lib/node_modules/omniroute/node_modules/playwright",
+    "note": "Elapsed GPU queries around warmed renderer.render with cached shadows. CPU measures submission and JavaScript preparation. Display composition and interaction latency are excluded. Draw intervals include asynchronous query polling and browser scheduling."
+  },
+  "desktop": {
+    "startupMs": 3730.0999999996275,
+    "textureLoadMs": 28.40000000037253,
+    "hero": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 2,
+        "calls": 75,
+        "triangles": 1565898,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 76,
+        "textures": 23
+      },
+      "programs": 17,
+      "eye": [
+        260,
+        139.39999999999998,
+        320
+      ],
+      "look": [
+        118,
+        88.39999999999999,
+        130.99999999999997
+      ],
+      "fov": 36.4,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 2.1596,
+        "p95": 2.329568
+      },
+      "cpuMs": {
+        "median": 0.4500000001862645,
+        "p95": 0.6000000014901161
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.300000000000182,
+        "p95": 13.099999999999909
+      },
+      "rawMs": {
+        "gpu": [
+          2.026496,
+          2.270848,
+          1.968256,
+          2.122656,
+          1.942976,
+          2.12336,
+          1.88992,
+          2.022592,
+          1.9328,
+          1.964864,
+          2.16192,
+          2.329568,
+          2.207808,
+          2.196032,
+          2.231712,
+          2.171232,
+          2.368672,
+          2.20272,
+          2.17312,
+          2.15728
+        ],
+        "cpu": [
+          0.5,
+          0.6000000014901161,
+          0.40000000037252903,
+          0.3999999985098839,
+          0.30000000074505806,
+          0.30000000074505806,
+          0.40000000037252903,
+          0.5,
+          0.30000000074505806,
+          0.40000000037252903,
+          0.5,
+          0.599999999627471,
+          0.6999999992549419,
+          0.5,
+          0.599999999627471,
+          0.5,
+          0.599999999627471,
+          0.30000000074505806,
+          0.30000000074505806,
+          0.09999999962747097
+        ],
+        "drawIntervals": [
+          8.599999999999909,
+          7.600000000000364,
+          8.699999999999818,
+          8.599999999999909,
+          7.800000000000182,
+          8.299999999999727,
+          9,
+          7.700000000000273,
+          8.799999999999727,
+          8.200000000000273,
+          8,
+          13,
+          7.900000000000091,
+          13.099999999999909,
+          7.699999999999818,
+          8.400000000000091,
+          8.300000000000182,
+          12.599999999999909,
+          8.299999999999727
+        ]
+      }
+    },
+    "matched": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 27,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 76,
+        "textures": 23
+      },
+      "programs": 17,
+      "eye": [
+        207,
+        133,
+        257
+      ],
+      "look": [
+        148,
+        107,
+        162
+      ],
+      "fov": 43,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 1.7675999999999998,
+        "p95": 1.943232
+      },
+      "cpuMs": {
+        "median": 0.30000000074505806,
+        "p95": 0.599999999627471
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.399999999999636,
+        "p95": 8.5
+      },
+      "rawMs": {
+        "gpu": [
+          1.747744,
+          1.943232,
+          1.705376,
+          1.904256,
+          1.787456,
+          1.720704,
+          1.67984,
+          1.643488,
+          1.678048,
+          1.803776,
+          1.871776,
+          1.936288,
+          1.862624,
+          1.81728,
+          2.74784,
+          1.897792,
+          1.633536,
+          1.632224,
+          1.647392,
+          1.664128
+        ],
+        "cpu": [
+          0.30000000074505806,
+          0.2999999988824129,
+          0.40000000037252903,
+          0.30000000074505806,
+          0.5,
+          0.2999999988824129,
+          0.40000000037252903,
+          0.2999999988824129,
+          0.2999999988824129,
+          0.30000000074505806,
+          0.5,
+          0.599999999627471,
+          0.599999999627471,
+          0.6000000014901161,
+          0.30000000074505806,
+          0.3999999985098839,
+          0.30000000074505806,
+          0.19999999925494194,
+          0.19999999925494194,
+          0.40000000037252903
+        ],
+        "drawIntervals": [
+          8.300000000000182,
+          8.399999999999636,
+          8.199999999999818,
+          8.400000000000546,
+          8.399999999999636,
+          8.300000000000182,
+          8.300000000000182,
+          8.399999999999636,
+          8.400000000000546,
+          8.199999999999818,
+          8.5,
+          8.300000000000182,
+          8.299999999999272,
+          8.400000000000546,
+          8.199999999999818,
+          8.399999999999636,
+          8.5,
+          8.400000000000546,
+          8.300000000000182
+        ]
+      }
+    },
+    "ram-pol": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 52,
+        "calls": 55,
+        "triangles": 1532700,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 91,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        154,
+        93,
+        225
+      ],
+      "look": [
+        158,
+        89,
+        187
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "overview": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 53,
+        "calls": 75,
+        "triangles": 1565898,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 91,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        -129.99999999999997,
+        254.00000000000006,
+        437
+      ],
+      "look": [
+        112,
+        110.99999999999999,
+        103
+      ],
+      "fov": 39,
+      "exposure": 1.13
+    },
+    "aerial": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 54,
+        "calls": 78,
+        "triangles": 1566842,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        650,
+        2450,
+        1590
+      ],
+      "look": [
+        530,
+        44,
+        -352
+      ],
+      "fov": 45,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 1.941408,
+        "p95": 2.003488
+      },
+      "cpuMs": {
+        "median": 0.5,
+        "p95": 0.599999999627471
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.399999999999636,
+        "p95": 8.899999999999636
+      },
+      "rawMs": {
+        "gpu": [
+          1.773888,
+          1.96048,
+          2.036832,
+          1.924448,
+          1.965312,
+          1.70336,
+          1.904768,
+          1.69536,
+          1.821408,
+          1.990784,
+          1.950976,
+          1.932672,
+          1.92816,
+          1.963808,
+          1.950144,
+          2.003488,
+          1.954208,
+          1.959232,
+          1.889824,
+          1.895392
+        ],
+        "cpu": [
+          0.2999999988824129,
+          0.5,
+          0.5,
+          0.5,
+          0.599999999627471,
+          0.2999999988824129,
+          0.3999999985098839,
+          0.2999999988824129,
+          0.5,
+          0.40000000037252903,
+          0.40000000037252903,
+          0.30000000074505806,
+          0.5,
+          0.40000000037252903,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.40000000037252903,
+          0.599999999627471
+        ],
+        "drawIntervals": [
+          8.599999999999454,
+          8.100000000000364,
+          8.399999999999636,
+          8.5,
+          8,
+          8.400000000000546,
+          8.399999999999636,
+          8.199999999999818,
+          8.400000000000546,
+          8.5,
+          8.099999999999454,
+          8.400000000000546,
+          8.800000000000182,
+          7.899999999999636,
+          8.300000000000182,
+          8.699999999999818,
+          8,
+          8.300000000000182,
+          8.899999999999636
+        ]
+      }
+    },
+    "entrance": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 79,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        196,
+        100,
+        233
+      ],
+      "look": [
+        159,
+        94,
+        189
+      ],
+      "fov": 53,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 1.49664,
+        "p95": 1.601984
+      },
+      "cpuMs": {
+        "median": 0.39999999944120646,
+        "p95": 0.5
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.300000000000182,
+        "p95": 8.400000000000546
+      },
+      "rawMs": {
+        "gpu": [
+          1.289952,
+          1.410368,
+          1.577632,
+          1.532128,
+          1.485152,
+          1.281728,
+          1.321664,
+          1.279072,
+          1.2656,
+          1.345952,
+          1.617152,
+          1.59088,
+          1.525376,
+          1.295104,
+          1.298112,
+          1.508128,
+          1.550592,
+          1.540096,
+          1.601984,
+          1.575488
+        ],
+        "cpu": [
+          0.30000000074505806,
+          0.30000000074505806,
+          0.3999999985098839,
+          0.5,
+          0.40000000037252903,
+          0.19999999925494194,
+          0.40000000037252903,
+          0.2000000011175871,
+          0.09999999962747097,
+          0.30000000074505806,
+          0.40000000037252903,
+          0.5,
+          0.5,
+          0.30000000074505806,
+          0.2999999988824129,
+          0.2999999988824129,
+          0.40000000037252903,
+          0.40000000037252903,
+          0.5,
+          0.5
+        ],
+        "drawIntervals": [
+          8.099999999999454,
+          8.400000000000546,
+          8.300000000000182,
+          8.399999999999636,
+          8.300000000000182,
+          8.399999999999636,
+          8.300000000000182,
+          8.300000000000182,
+          8.399999999999636,
+          8.400000000000546,
+          8.299999999999272,
+          8.300000000000182,
+          8.400000000000546,
+          8.299999999999272,
+          8.300000000000182,
+          8.400000000000546,
+          8.299999999999272,
+          8.400000000000546,
+          8.300000000000182
+        ]
+      }
+    },
+    "approach": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 104,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        192.10163421966408,
+        91.25031490382177,
+        227.3117976416305
+      ],
+      "look": [
+        160,
+        92,
+        192
+      ],
+      "fov": 60,
+      "exposure": 1.13
+    },
+    "palace": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 105,
+        "calls": 42,
+        "triangles": 1523962,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        112.99999999999999,
+        207,
+        98.99999999999999
+      ],
+      "look": [
+        9.999999999999998,
+        157,
+        -3
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 1.705248,
+        "p95": 1.788576
+      },
+      "cpuMs": {
+        "median": 0.2999999988824129,
+        "p95": 0.40000000037252903
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.300000000000182,
+        "p95": 8.5
+      },
+      "rawMs": {
+        "gpu": [
+          1.497824,
+          1.588704,
+          1.714912,
+          1.802592,
+          1.735008,
+          1.788576,
+          1.779296,
+          1.49104,
+          1.592032,
+          1.695584,
+          1.664544,
+          1.778464,
+          1.752576,
+          1.74784,
+          1.668864,
+          1.743488,
+          1.660064,
+          1.572832,
+          1.538656,
+          1.72192
+        ],
+        "cpu": [
+          0.10000000149011612,
+          0.30000000074505806,
+          0.2999999988824129,
+          0.2999999988824129,
+          0.2000000011175871,
+          0.2999999988824129,
+          0.3999999985098839,
+          0.30000000074505806,
+          0.19999999925494194,
+          0.2999999988824129,
+          0.2999999988824129,
+          0.40000000037252903,
+          0.40000000037252903,
+          0.40000000037252903,
+          0.40000000037252903,
+          0.19999999925494194,
+          0.5,
+          0.2000000011175871,
+          0.2999999988824129,
+          0.40000000037252903
+        ],
+        "drawIntervals": [
+          8.299999999999272,
+          8.400000000000546,
+          8.300000000000182,
+          8.299999999999272,
+          8.400000000000546,
+          8.300000000000182,
+          8.399999999999636,
+          8.399999999999636,
+          8.300000000000182,
+          8.300000000000182,
+          8.399999999999636,
+          8.300000000000182,
+          8.400000000000546,
+          8.299999999999272,
+          8.300000000000182,
+          8.5,
+          8.300000000000182,
+          8.399999999999636,
+          8.200000000000728
+        ]
+      }
+    },
+    "courtyard": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 130,
+        "calls": 48,
+        "triangles": 1525338,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        88,
+        171,
+        101
+      ],
+      "look": [
+        14,
+        152,
+        26
+      ],
+      "fov": 52,
+      "exposure": 1.13
+    },
+    "rampart": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 131,
+        "calls": 69,
+        "triangles": 1563566,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        212,
+        101.00000000000001,
+        228
+      ],
+      "look": [
+        177,
+        90.00000000000001,
+        195
+      ],
+      "fov": 46,
+      "exposure": 1.13
+    },
+    "masonry": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 132,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        154.10048581829537,
+        85.75164550681826,
+        214.50242909147678
+      ],
+      "look": [
+        151,
+        86,
+        199
+      ],
+      "fov": 44,
+      "exposure": 1.13
+    },
+    "terrain": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 133,
+        "calls": 74,
+        "triangles": 1565886,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        188,
+        85.99999999999999,
+        260
+      ],
+      "look": [
+        147,
+        75.99999999999999,
+        223
+      ],
+      "fov": 47,
+      "exposure": 1.13
+    },
+    "forest": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 134,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        326,
+        123,
+        257
+      ],
+      "look": [
+        270,
+        92,
+        173
+      ],
+      "fov": 52,
+      "exposure": 1.13
+    },
+    "medium-masonry": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 135,
+        "calls": 70,
+        "triangles": 1563578,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        187.99999999999997,
+        90.99999999999999,
+        227
+      ],
+      "look": [
+        177.99999999999997,
+        89.99999999999999,
+        198
+      ],
+      "fov": 47,
+      "exposure": 1.13
+    },
+    "side": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 136,
+        "calls": 75,
+        "triangles": 1565898,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        490,
+        176,
+        56.99999999999996
+      ],
+      "look": [
+        128,
+        119,
+        94.99999999999999
+      ],
+      "fov": 46,
+      "exposure": 1.13
+    },
+    "rear": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 137,
+        "calls": 78,
+        "triangles": 1566842,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        -154,
+        191.99999999999997,
+        -281
+      ],
+      "look": [
+        52,
+        119,
+        34.99999999999999
+      ],
+      "fov": 46,
+      "exposure": 1.13
+    },
+    "distant": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 138,
+        "calls": 78,
+        "triangles": 1566842,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        786.0000000000001,
+        197.9999999999999,
+        879
+      ],
+      "look": [
+        112,
+        117.99999999999999,
+        40
+      ],
+      "fov": 25,
+      "exposure": 1.13
+    },
+    "timber-detail": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 139,
+        "calls": 69,
+        "triangles": 1563566,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        166.5,
+        90.30000000000001,
+        197.70000000000002
+      ],
+      "look": [
+        159.9,
+        89.80000000000001,
+        190.00000000000003
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "stair-detail": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 140,
+        "calls": 69,
+        "triangles": 1563566,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        184.6,
+        84.7,
+        217.1
+      ],
+      "look": [
+        172.1,
+        81.5,
+        204.1
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "bastion-south": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 141,
+        "calls": 45,
+        "triangles": 1520546,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        151.09395897292146,
+        104.6,
+        231.10195673852593
+      ],
+      "look": [
+        151.09395897292146,
+        87,
+        203.10195673852593
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "bastion-east": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 142,
+        "calls": 49,
+        "triangles": 1522854,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        179.09395897292146,
+        104.6,
+        203.10195673852593
+      ],
+      "look": [
+        151.09395897292146,
+        87,
+        203.10195673852593
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "bastion-north": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 143,
+        "calls": 47,
+        "triangles": 1521222,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        151.09395897292146,
+        104.6,
+        175.10195673852593
+      ],
+      "look": [
+        151.09395897292146,
+        87,
+        203.10195673852593
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    },
+    "bastion-west": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        1440,
+        960
+      ],
+      "dpr": 1.0000000298023224,
+      "render": {
+        "frame": 144,
+        "calls": 38,
+        "triangles": 1512862,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 94,
+        "textures": 23
+      },
+      "programs": 19,
+      "eye": [
+        123.09395897292146,
+        104.6,
+        203.10195673852593
+      ],
+      "look": [
+        151.09395897292146,
+        87,
+        203.10195673852593
+      ],
+      "fov": 49,
+      "exposure": 1.13
+    }
+  },
+  "mobile": {
+    "startupMs": 3368.9000000003725,
+    "textureLoadMs": 26.09999999962747,
+    "mobile-overview": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        619,
+        1258
+      ],
+      "dpr": 1.5,
+      "render": {
+        "frame": 2,
+        "calls": 69,
+        "triangles": 1563566,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 76,
+        "textures": 23
+      },
+      "programs": 17,
+      "eye": [
+        254.00000000000003,
+        159,
+        301
+      ],
+      "look": [
+        143,
+        107,
+        164
+      ],
+      "fov": 48,
+      "exposure": 1.13
+    },
+    "mobile-entrance": {
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "buffer": [
+        619,
+        1258
+      ],
+      "dpr": 1.5,
+      "render": {
+        "frame": 3,
+        "calls": 69,
+        "triangles": 1563566,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 76,
+        "textures": 23
+      },
+      "programs": 17,
+      "eye": [
+        204,
+        99,
+        241
+      ],
+      "look": [
+        158,
+        92,
+        189
+      ],
+      "fov": 60,
+      "exposure": 1.13,
+      "gpuMs": {
+        "median": 1.324992,
+        "p95": 1.525824
+      },
+      "cpuMs": {
+        "median": 0.5,
+        "p95": 0.900000000372529
+      },
+      "queryDrawIntervalsMs": {
+        "median": 8.300000000000182,
+        "p95": 13.599999999999909
+      },
+      "rawMs": {
+        "gpu": [
+          0.930784,
+          1.525824,
+          1.118624,
+          1.101408,
+          1.251904,
+          1.518528,
+          1.243616,
+          1.394976,
+          1.442048,
+          1.4144,
+          1.119168,
+          1.340064,
+          1.341184,
+          1.351008,
+          1.389504,
+          1.30992,
+          1.602336,
+          1.065408,
+          1.054848,
+          1.115968
+        ],
+        "cpu": [
+          0.900000000372529,
+          1.099999999627471,
+          0.5,
+          0.30000000074505806,
+          0.5,
+          0.599999999627471,
+          0.599999999627471,
+          0.599999999627471,
+          0.6999999992549419,
+          0.599999999627471,
+          0.5,
+          0.3999999985098839,
+          0.5,
+          0.5,
+          0.40000000037252903,
+          0.5,
+          0.5,
+          0.2999999988824129,
+          0.30000000074505806,
+          0.3999999985098839
+        ],
+        "drawIntervals": [
+          13.5,
+          8.099999999999909,
+          7.900000000000091,
+          8.199999999999818,
+          8.300000000000182,
+          8.300000000000182,
+          12.5,
+          9.799999999999727,
+          6.800000000000182,
+          13.299999999999727,
+          8.800000000000182,
+          7.199999999999818,
+          13.200000000000273,
+          7.900000000000091,
+          13.599999999999909,
+          8.099999999999909,
+          11.800000000000182,
+          9.199999999999818,
+          7.099999999999909
+        ]
+      }
+    }
+  },
+  "checks": {
+    "desktop": {
+      "idle": true,
+      "orbit": true,
+      "zoomBothDirections": true,
+      "reset": true,
+      "bounded": [
+        1710,
+        1212
+      ],
+      "contextRestored": true,
+      "disposed": {
+        "geometries": 0,
+        "textures": 0
+      }
+    },
+    "mobile": {
+      "emulated": "Pixel 7",
+      "touchOrbit": true,
+      "reset": true,
+      "resetPointer": "touch",
+      "reducedMotion": true
+    },
+    "denialFallback": true,
+    "reproducibleSite": true,
+    "structure": {
+      "rootGroups": 13,
+      "positionTopologyTransformsBoundsAndInstances": "Identical SHA-256 evidence",
+      "uvOnly": [
+        "Detailed defensive structure",
+        "Detailed kanguras",
+        "Simplified distant F1 wall",
+        "Gateway sequence and stone approaches",
+        "Cinematic entrance | interpreted gallery and talus",
+        "Interpretive stepped courts and occupied terraces",
+        "Palace ranges and open courtyards",
+        "Palace roof pavilions and projections",
+        "Vedi, Neelkanth, terraces and catchment"
+      ]
+    },
+    "archive": "05.6B hardware render, anchor, inherited camera, geometry counts, timing and disposal. No writes to its review directory.",
+    "errors": []
+  },
+  "chrome": "158.0.8127.88",
+  "seams": [
+    {
+      "groups": 4,
+      "endpoints": 20,
+      "largestScaleChange": 0.030526201683150123,
+      "largestSeamError": 1.616397167225614e-07
+    },
+    {
+      "groups": 2,
+      "endpoints": 4,
+      "largestScaleChange": 0.046921337726906875,
+      "largestSeamError": 5.091651029687227e-07
+    },
+    {
+      "groups": 67,
+      "endpoints": 134,
+      "largestScaleChange": 0.06633153082108123,
+      "largestSeamError": 1.1153140313524545e-06
+    },
+    {
+      "groups": 0,
+      "endpoints": 0,
+      "largestScaleChange": 0,
+      "largestSeamError": 0
+    },
+    {
+      "groups": 67,
+      "endpoints": 134,
+      "largestScaleChange": 0.02667673563912809,
+      "largestSeamError": 3.5560737217110727e-06
+    }
+  ],
+  "mappedArchReveals": 22656,
+  "site": {
+    "anchor": {
+      "chapter": 3,
+      "fort": "Kumbhalgarh Fort",
+      "latitude": 25.14916667,
+      "longitude": 73.58111111,
+      "source": "https://www.wikidata.org/wiki/Q1246283",
+      "statement": "q1246283$A14C1A12-07B3-490F-B071-04B30D34565E",
+      "title": "THE LEARNING CURVE",
+      "elevation_dsm_m": 1025.62,
+      "blender_xyz_km": [
+        -42.20375,
+        -149.43487,
+        3.28199
+      ],
+      "foundation_xyz_km": [
+        -42.20375,
+        23.92693,
+        149.43487
+      ]
+    },
+    "wallMetrics": {
+      "Ram Pol west": {
+        "length": 727.0045487979243,
+        "samples": 270,
+        "lowestFootingMargin": 2.200000000000003
+      },
+      "Ram Pol to Vijay Pol": {
+        "length": 426.9256581543611,
+        "samples": 157,
+        "lowestFootingMargin": 2.200000000000003
+      },
+      "Kartar Garh": {
+        "length": 571.498339813135,
+        "samples": 220,
+        "lowestFootingMargin": 2.1999999999999886
+      },
+      "Terrace return": {
+        "length": 226.91678573174298,
+        "samples": 87,
+        "lowestFootingMargin": 2.1999999999999886
+      },
+      "Extended F1": {
+        "length": 7125.617335837431,
+        "samples": 637,
+        "lowestFootingMargin": 2.1999999999999886
+      }
+    },
+    "wallPoints": [
+      [
+        [
+          141,
+          188
+        ],
+        [
+          125,
+          184
+        ],
+        [
+          110,
+          171
+        ],
+        [
+          83,
+          172
+        ],
+        [
+          67,
+          157
+        ],
+        [
+          46,
+          152
+        ],
+        [
+          33,
+          131
+        ],
+        [
+          15,
+          121
+        ],
+        [
+          -4,
+          125
+        ],
+        [
+          -14,
+          107
+        ],
+        [
+          -32,
+          97
+        ],
+        [
+          -55,
+          95
+        ],
+        [
+          -68,
+          77
+        ],
+        [
+          -91,
+          75
+        ],
+        [
+          -113,
+          60
+        ],
+        [
+          -134.2281879194631,
+          13.422818791946309
+        ],
+        [
+          -120.80536912751678,
+          -53.691275167785236
+        ],
+        [
+          -63.758389261744966,
+          -100.67114093959732
+        ],
+        [
+          -40.26845637583892,
+          -151.00671140939596
+        ],
+        [
+          -46.97986577181208,
+          -208.05369127516778
+        ],
+        [
+          -100.67114093959732,
+          -231.54362416107384
+        ],
+        [
+          -93.95973154362416,
+          -285.23489932885906
+        ]
+      ],
+      [
+        [
+          175,
+          188
+        ],
+        [
+          188,
+          189
+        ],
+        [
+          196,
+          205
+        ],
+        [
+          215,
+          204
+        ],
+        [
+          187.91946308724832,
+          191.2751677852349
+        ],
+        [
+          218.1208053691275,
+          211.40939597315437
+        ],
+        [
+          265.1006711409396,
+          214.76510067114094
+        ],
+        [
+          298.6577181208054,
+          251.6778523489933
+        ],
+        [
+          362.41610738255036,
+          265.1006711409396
+        ],
+        [
+          422.81879194630875,
+          298.6577181208054
+        ],
+        [
+          456.3758389261745,
+          318.79194630872485
+        ],
+        [
+          482,
+          350
+        ]
+      ],
+      [
+        [
+          114,
+          177
+        ],
+        [
+          107,
+          158
+        ],
+        [
+          91,
+          147
+        ],
+        [
+          88,
+          127
+        ],
+        [
+          67,
+          119
+        ],
+        [
+          56,
+          98
+        ],
+        [
+          57,
+          75
+        ],
+        [
+          43,
+          61
+        ],
+        [
+          47,
+          37
+        ],
+        [
+          67,
+          21
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          52,
+          -16
+        ],
+        [
+          22,
+          -26
+        ],
+        [
+          -9,
+          -37
+        ],
+        [
+          -40,
+          -29
+        ],
+        [
+          -49,
+          -4
+        ],
+        [
+          -58,
+          24
+        ],
+        [
+          -46,
+          49
+        ],
+        [
+          -29,
+          64
+        ],
+        [
+          -20,
+          82
+        ],
+        [
+          -3,
+          87
+        ],
+        [
+          16,
+          101
+        ],
+        [
+          35,
+          110
+        ],
+        [
+          47,
+          126
+        ],
+        [
+          55,
+          151
+        ]
+      ],
+      [
+        [
+          28,
+          57
+        ],
+        [
+          50,
+          63
+        ],
+        [
+          67,
+          73
+        ],
+        [
+          91,
+          84
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          121,
+          111
+        ],
+        [
+          139,
+          132
+        ],
+        [
+          165,
+          143
+        ],
+        [
+          192,
+          149
+        ],
+        [
+          211,
+          175
+        ]
+      ],
+      [
+        [
+          496,
+          358
+        ],
+        [
+          540.2684563758389,
+          412.751677852349
+        ],
+        [
+          600.6711409395973,
+          429.5302013422819
+        ],
+        [
+          654.3624161073826,
+          476.51006711409394
+        ],
+        [
+          691.2751677852349,
+          520.1342281879195
+        ],
+        [
+          755.0335570469799,
+          567.1140939597316
+        ],
+        [
+          785.2348993288591,
+          627.51677852349
+        ],
+        [
+          869.1275167785235,
+          697.9865771812081
+        ],
+        [
+          919.4630872483222,
+          714.765100671141
+        ],
+        [
+          1016.7785234899329,
+          755.0335570469799
+        ],
+        [
+          993.2885906040268,
+          697.9865771812081
+        ],
+        [
+          1053.6912751677853,
+          640.9395973154362
+        ],
+        [
+          1177.8523489932886,
+          600.6711409395973
+        ],
+        [
+          1218.1208053691275,
+          661.0738255033557
+        ],
+        [
+          1208.0536912751677,
+          768.4563758389262
+        ],
+        [
+          1241.6107382550335,
+          768.4563758389262
+        ],
+        [
+          1228.1879194630872,
+          684.5637583892618
+        ],
+        [
+          1291.9463087248323,
+          620.8053691275168
+        ],
+        [
+          1362.4161073825503,
+          610.738255033557
+        ],
+        [
+          1399.3288590604027,
+          557.0469798657718
+        ],
+        [
+          1416.1073825503356,
+          429.5302013422819
+        ],
+        [
+          1328.8590604026847,
+          338.9261744966443
+        ],
+        [
+          1342.2818791946308,
+          255.03355704697987
+        ],
+        [
+          1302.013422818792,
+          211.40939597315437
+        ],
+        [
+          1208.0536912751677,
+          184.56375838926175
+        ],
+        [
+          1110.7382550335572,
+          127.51677852348993
+        ],
+        [
+          1026.8456375838925,
+          46.97986577181208
+        ],
+        [
+          1026.8456375838925,
+          3.3557046979865772
+        ],
+        [
+          1067.1140939597315,
+          -70.46979865771812
+        ],
+        [
+          1060.4026845637584,
+          -140.93959731543623
+        ],
+        [
+          1117.4496644295302,
+          -177.8523489932886
+        ],
+        [
+          1151.006711409396,
+          -258.38926174496646
+        ],
+        [
+          1228.1879194630872,
+          -251.6778523489933
+        ],
+        [
+          1255.03355704698,
+          -318.79194630872485
+        ],
+        [
+          1281.8791946308725,
+          -412.751677852349
+        ],
+        [
+          1261.744966442953,
+          -476.51006711409394
+        ],
+        [
+          1312.0805369127518,
+          -526.8456375838927
+        ],
+        [
+          1298.6577181208054,
+          -583.8926174496644
+        ],
+        [
+          1325.503355704698,
+          -697.9865771812081
+        ],
+        [
+          1291.9463087248323,
+          -785.2348993288591
+        ],
+        [
+          1302.013422818792,
+          -869.1275167785235
+        ],
+        [
+          1268.456375838926,
+          -926.1744966442953
+        ],
+        [
+          1291.9463087248323,
+          -993.2885906040268
+        ],
+        [
+          1261.744966442953,
+          -1046.979865771812
+        ],
+        [
+          1184.5637583892617,
+          -1013.4228187919463
+        ],
+        [
+          1100.6711409395973,
+          -1067.1140939597315
+        ],
+        [
+          1080.5369127516778,
+          -1154.3624161073826
+        ],
+        [
+          1030.2013422818793,
+          -1221.476510067114
+        ],
+        [
+          1040.268456375839,
+          -1325.503355704698
+        ],
+        [
+          976.510067114094,
+          -1359.0604026845638
+        ],
+        [
+          932.8859060402684,
+          -1338.9261744966443
+        ],
+        [
+          882.5503355704698,
+          -1399.3288590604027
+        ],
+        [
+          859.0604026845638,
+          -1476.510067114094
+        ],
+        [
+          818.7919463087248,
+          -1500
+        ],
+        [
+          775.1677852348994,
+          -1563.758389261745
+        ],
+        [
+          721.4765100671141,
+          -1580.5369127516778
+        ],
+        [
+          651.006711409396,
+          -1540.268456375839
+        ],
+        [
+          597.3154362416108,
+          -1530.2013422818793
+        ],
+        [
+          567.1140939597316,
+          -1503.3557046979865
+        ],
+        [
+          526.8456375838927,
+          -1583.8926174496644
+        ],
+        [
+          493.28859060402687,
+          -1432.8859060402685
+        ],
+        [
+          449.66442953020135,
+          -1379.1946308724832
+        ],
+        [
+          372.4832214765101,
+          -1372.4832214765102
+        ],
+        [
+          332.2147651006712,
+          -1302.013422818792
+        ],
+        [
+          305.3691275167785,
+          -1265.1006711409395
+        ],
+        [
+          328.8590604026846,
+          -1197.986577181208
+        ],
+        [
+          305.3691275167785,
+          -1140.9395973154362
+        ],
+        [
+          338.9261744966443,
+          -1070.4697986577182
+        ],
+        [
+          298.6577181208054,
+          -1013.4228187919463
+        ],
+        [
+          285.23489932885906,
+          -983.2214765100671
+        ],
+        [
+          181.20805369127518,
+          -983.2214765100671
+        ],
+        [
+          124.16107382550335,
+          -993.2885906040268
+        ],
+        [
+          87.24832214765101,
+          -1053.6912751677853
+        ],
+        [
+          6.7114093959731544,
+          -1060.4026845637584
+        ],
+        [
+          -57.04697986577181,
+          -1107.3825503355704
+        ],
+        [
+          -137.58389261744966,
+          -1073.8255033557048
+        ],
+        [
+          -187.91946308724832,
+          -1087.248322147651
+        ],
+        [
+          -271.81208053691273,
+          -1040.268456375839
+        ],
+        [
+          -261.744966442953,
+          -969.7986577181208
+        ],
+        [
+          -288.59060402684565,
+          -902.6845637583892
+        ],
+        [
+          -281.87919463087246,
+          -832.2147651006711
+        ],
+        [
+          -325.503355704698,
+          -768.4563758389262
+        ],
+        [
+          -322.1476510067114,
+          -721.4765100671141
+        ],
+        [
+          -241.61073825503357,
+          -708.0536912751678
+        ],
+        [
+          -181.20805369127518,
+          -664.4295302013423
+        ],
+        [
+          -208.05369127516778,
+          -597.3154362416108
+        ],
+        [
+          -244.96644295302013,
+          -560.4026845637584
+        ],
+        [
+          -308.7248322147651,
+          -489.93288590604027
+        ],
+        [
+          -318.79194630872485,
+          -416.10738255033556
+        ],
+        [
+          -265.1006711409396,
+          -359.06040268456377
+        ],
+        [
+          -218.1208053691275,
+          -291.9463087248322
+        ],
+        [
+          -144.29530201342283,
+          -285.23489932885906
+        ],
+        [
+          -93.95973154362416,
+          -285.23489932885906
+        ]
+      ]
+    ],
+    "terrain": [
+      87.08673204544257,
+      151.09521308042534,
+      113.62142476305088,
+      84.5008171319685
+    ],
+    "vegetation": {
+      "trees": 13370,
+      "shrubs": 3314
+    },
+    "rocks": 1809
+  },
+  "textures": {
+    "declared": [
+      {
+        "name": "wall/color",
+        "width": 2048,
+        "height": 2048,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          1.2711864406779663,
+          1.3513513513513513
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "wall/normal",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          1.2711864406779663,
+          1.3513513513513513
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "wall/arm",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          1.2711864406779663,
+          1.3513513513513513
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/color",
+        "width": 2048,
+        "height": 2048,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          3.9215686274509802,
+          3.9215686274509802
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/normal",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3.9215686274509802,
+          3.9215686274509802
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/arm",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3.9215686274509802,
+          3.9215686274509802
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/color",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          3.333333333333333,
+          3.333333333333333
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/normal",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3.333333333333333,
+          3.333333333333333
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/arm",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3.333333333333333,
+          3.333333333333333
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "paving/color",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          3,
+          3
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "paving/normal",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3,
+          3
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "paving/arm",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          3,
+          3
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "wood/color",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          9.836065573770492,
+          4.285714285714286
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "wood/normal",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          9.836065573770492,
+          4.285714285714286
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "wood/arm",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          9.836065573770492,
+          4.285714285714286
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "rock/color",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          2.222222222222222,
+          2.222222222222222
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "rock/normal",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          2.222222222222222,
+          2.222222222222222
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "rock/arm",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          2.222222222222222,
+          2.222222222222222
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "soil/color",
+        "width": 1024,
+        "height": 1024,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          2.7906976744186047,
+          2.7906976744186047
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "soil/normal",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          2.7906976744186047,
+          2.7906976744186047
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "soil/arm",
+        "width": 512,
+        "height": 512,
+        "colourSpace": "",
+        "anisotropy": 8,
+        "repeat": [
+          2.7906976744186047,
+          2.7906976744186047
+        ],
+        "mipmaps": true
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colourSpace": "srgb",
+        "anisotropy": 8,
+        "repeat": [
+          1,
+          1
+        ],
+        "mipmaps": true
+      }
+    ],
+    "resident": 23,
+    "estimatedRGBA8MipMiB": 112.33333333333326,
+    "estimateExcludes": "The shadow render target and driver allocations."
+  },
+  "structure": {
+    "refined": [
+      {
+        "order": 0,
+        "name": "Continuous Aravalli ridge and valley terrain",
+        "meshes": 1,
+        "vertices": 208840,
+        "instances": 0,
+        "bounds": [
+          [
+            -12500,
+            -147.1506805419922,
+            -12500
+          ],
+          [
+            12500,
+            598.0864868164062,
+            12500
+          ]
+        ],
+        "structure": "8735e26ca8b68765f5a330b063b178eb8f894ec94f9565c1646bce04efbff6d8",
+        "uv": "da0ffd5ffb1dab6386697811e1680e3efbbd8a569c33ad9d7e3573605e3d644e"
+      },
+      {
+        "order": 1,
+        "name": "Documented Ram Pol road grade",
+        "meshes": 1,
+        "vertices": 3550,
+        "instances": 0,
+        "bounds": [
+          [
+            96.70295715332031,
+            28.231178283691406,
+            131.462646484375
+          ],
+          [
+            258.860107421875,
+            94.0203628540039,
+            289.64569091796875
+          ]
+        ],
+        "structure": "ad2ac462dd1297d85a42955fe4ce596deeedb63ddb53d991b60fdd0a872d58b6",
+        "uv": "a3b7f8fa7adde8cd7841eb669395de9f3eb46370757bfa44d52b5cc78dde8458"
+      },
+      {
+        "order": 2,
+        "name": "Embedded fractured Aravalli stone",
+        "meshes": 1,
+        "vertices": 432,
+        "instances": 1809,
+        "bounds": [
+          [
+            -315.90662357722454,
+            -3.525362902015047,
+            -338.34573748139746
+          ],
+          [
+            527.4369531074135,
+            155.73363022120566,
+            475.5887057448917
+          ]
+        ],
+        "structure": "69669c60ad83b308c0ad30bfd34e031d6daf777b42248dfc65c50d6398ab9019",
+        "uv": "a41511b42be6ca96537986d1a2c4b49faaf871110d0c7369c661e8ca4caeec60"
+      },
+      {
+        "order": 3,
+        "name": "Detailed defensive structure",
+        "meshes": 3,
+        "vertices": 133688,
+        "instances": 0,
+        "bounds": [
+          [
+            -138.55067443847656,
+            46.62993621826172,
+            -285.7744445800781
+          ],
+          [
+            485.3619384765625,
+            164.2061309814453,
+            352.7604064941406
+          ]
+        ],
+        "structure": "83eafa5d68bb9ae59d1560308cbeeb2d13c78830a10ccab07bab0470918946f2",
+        "uv": "74ec8e8c615c56018e40f77c70fc787ce742e56229718b669626acbdf2898b9a"
+      },
+      {
+        "order": 4,
+        "name": "Detailed kanguras",
+        "meshes": 2,
+        "vertices": 176816,
+        "instances": 0,
+        "bounds": [
+          [
+            -136.4161834716797,
+            56.143165588378906,
+            -285.50653076171875
+          ],
+          [
+            483.69256591796875,
+            164.81448364257812,
+            351.38970947265625
+          ]
+        ],
+        "structure": "bae30d3cd052beb77d64aa35c4d342b53d661b06ff55467be22c2de58051f18c",
+        "uv": "85dfd1dfec689a8e5e36f136ba7166340a00bb541d925d5ca858a6e9d520ca33"
+      },
+      {
+        "order": 5,
+        "name": "Simplified distant F1 wall",
+        "meshes": 4,
+        "vertices": 133112,
+        "instances": 0,
+        "bounds": [
+          [
+            -328.0205383300781,
+            17.662940979003906,
+            -1586.4404296875
+          ],
+          [
+            1420.337646484375,
+            143.82469177246094,
+            771.056396484375
+          ]
+        ],
+        "structure": "0a13c142d70b689c5d6fbab6ae5540782e7d089cc2d384a7c0610f6bc0e30c3a",
+        "uv": "81fe6ed799ea4f8bc6054ef304cac068ad47c0f37e9c9d317ff48343f4e5d9e7"
+      },
+      {
+        "order": 6,
+        "name": "Gateway sequence and stone approaches",
+        "meshes": 39,
+        "vertices": 35484,
+        "instances": 0,
+        "bounds": [
+          [
+            26.333026885986328,
+            19.93597412109375,
+            18.332107543945312
+          ],
+          [
+            496.80371732055977,
+            143.56000022888185,
+            360.2548864582082
+          ]
+        ],
+        "structure": "ad86e7578e3e5e136730b124a8b7f102ea738a5e59bdcc8cf236dfa40a620c9a",
+        "uv": "2d2c9e512d29e083099691c164925f961ae5dfc76d0c2bbefe660b1c525b691a"
+      },
+      {
+        "order": 7,
+        "name": "Cinematic entrance | interpreted gallery and talus",
+        "meshes": 14,
+        "vertices": 65604,
+        "instances": 0,
+        "bounds": [
+          [
+            109.06734647249465,
+            50,
+            142.7034538841742
+          ],
+          [
+            209.2734686099335,
+            107.1299991607666,
+            235.96545588069375
+          ]
+        ],
+        "structure": "8fc982f2ffee4065000a2d041f7be6f91bab091638e96bc2688800122112b259",
+        "uv": "b423c1232fbfb39298f479d333efb7a709e59f1e5e872e1bcf607559a00deea4"
+      },
+      {
+        "order": 8,
+        "name": "Interpretive stepped courts and occupied terraces",
+        "meshes": 7,
+        "vertices": 15728,
+        "instances": 0,
+        "bounds": [
+          [
+            2.789484609362063,
+            86.6500015258789,
+            20.759881343237453
+          ],
+          [
+            175.53476039532308,
+            144.4149932861328,
+            201.2708357174866
+          ]
+        ],
+        "structure": "02c2d515e727c9ae0cf0f0f948353d228c7edab2b5c26a5224ad52c066f37371",
+        "uv": "437620f856057cf74731117d32cd016eee6c72f5c9c7090c5dcc427dd4c78957"
+      },
+      {
+        "order": 9,
+        "name": "Palace ranges and open courtyards",
+        "meshes": 6,
+        "vertices": 49328,
+        "instances": 0,
+        "bounds": [
+          [
+            -18.200000762939453,
+            128.18675231933594,
+            -49.334999084472656
+          ],
+          [
+            36.20000076293945,
+            167.60000610351562,
+            62.334999084472656
+          ]
+        ],
+        "structure": "b29edc5a199a6150cf5052fb80daedd39e48d801676558377960a3e82dfde7a5",
+        "uv": "a1d25fc018b33b5fd0dc3c01351c31e967142ba6e0ca173e9a7ad78659db78a0"
+      },
+      {
+        "order": 10,
+        "name": "Palace roof pavilions and projections",
+        "meshes": 4,
+        "vertices": 25512,
+        "instances": 0,
+        "bounds": [
+          [
+            -18.260000228881836,
+            147.98500061035156,
+            -49.279998779296875
+          ],
+          [
+            29.575000762939453,
+            171.16400146484375,
+            61.959999084472656
+          ]
+        ],
+        "structure": "c75de0df60edd6fb3528f36380a015fe8ffd09ba0dfb17ce43888691a9babc65",
+        "uv": "e43b29735db8de896589276ea39bd068c102d63cd1fb80969a4f3acc7591bc69"
+      },
+      {
+        "order": 11,
+        "name": "Vedi, Neelkanth, terraces and catchment",
+        "meshes": 5,
+        "vertices": 15108,
+        "instances": 0,
+        "bounds": [
+          [
+            13.299999237060547,
+            49.04759216308594,
+            -27.700000762939453
+          ],
+          [
+            334.70001220703125,
+            131.3000030517578,
+            187.8350067138672
+          ]
+        ],
+        "structure": "06999c2656f4aea828340325497bf2d053ae4bcaa13abe57a94e567c1511570f",
+        "uv": "723da686ff342072ec4a99bd6cd00717b7ea3a9d051613533703e5e6e9391355"
+      },
+      {
+        "order": 12,
+        "name": "Aravalli woodland canopy, saplings and scrub",
+        "meshes": 6,
+        "vertices": 452,
+        "instances": 18581,
+        "bounds": [
+          [
+            -1202.4322650934832,
+            -17.969614282967683,
+            -1577.168003008455
+          ],
+          [
+            1671.132140679204,
+            200.92620959472583,
+            1222.5562102371919
+          ]
+        ],
+        "structure": "369ca7a160e1d39f6319f77ee958c5a2729839482130a5dfd34e125f89139ef8",
+        "uv": "5555363677be58b434cbdd7bd975126a3a880dd6f00ab8a1eb38756991a27ef3"
+      }
+    ],
+    "baseline": [
+      {
+        "order": 0,
+        "name": "Continuous Aravalli ridge and valley terrain",
+        "meshes": 1,
+        "vertices": 208840,
+        "instances": 0,
+        "bounds": [
+          [
+            -12500,
+            -147.1506805419922,
+            -12500
+          ],
+          [
+            12500,
+            598.0864868164062,
+            12500
+          ]
+        ],
+        "structure": "8735e26ca8b68765f5a330b063b178eb8f894ec94f9565c1646bce04efbff6d8",
+        "uv": "da0ffd5ffb1dab6386697811e1680e3efbbd8a569c33ad9d7e3573605e3d644e"
+      },
+      {
+        "order": 1,
+        "name": "Documented Ram Pol road grade",
+        "meshes": 1,
+        "vertices": 3550,
+        "instances": 0,
+        "bounds": [
+          [
+            96.70295715332031,
+            28.231178283691406,
+            131.462646484375
+          ],
+          [
+            258.860107421875,
+            94.0203628540039,
+            289.64569091796875
+          ]
+        ],
+        "structure": "ad2ac462dd1297d85a42955fe4ce596deeedb63ddb53d991b60fdd0a872d58b6",
+        "uv": "a3b7f8fa7adde8cd7841eb669395de9f3eb46370757bfa44d52b5cc78dde8458"
+      },
+      {
+        "order": 2,
+        "name": "Embedded fractured Aravalli stone",
+        "meshes": 1,
+        "vertices": 432,
+        "instances": 1809,
+        "bounds": [
+          [
+            -315.90662357722454,
+            -3.525362902015047,
+            -338.34573748139746
+          ],
+          [
+            527.4369531074135,
+            155.73363022120566,
+            475.5887057448917
+          ]
+        ],
+        "structure": "69669c60ad83b308c0ad30bfd34e031d6daf777b42248dfc65c50d6398ab9019",
+        "uv": "a41511b42be6ca96537986d1a2c4b49faaf871110d0c7369c661e8ca4caeec60"
+      },
+      {
+        "order": 3,
+        "name": "Detailed defensive structure",
+        "meshes": 3,
+        "vertices": 133688,
+        "instances": 0,
+        "bounds": [
+          [
+            -138.55067443847656,
+            46.62993621826172,
+            -285.7744445800781
+          ],
+          [
+            485.3619384765625,
+            164.2061309814453,
+            352.7604064941406
+          ]
+        ],
+        "structure": "83eafa5d68bb9ae59d1560308cbeeb2d13c78830a10ccab07bab0470918946f2",
+        "uv": "49aaabbef39b336bf28d717e2ec061a0704ced67e826b1c5400b947dbbf12640"
+      },
+      {
+        "order": 4,
+        "name": "Detailed kanguras",
+        "meshes": 2,
+        "vertices": 176816,
+        "instances": 0,
+        "bounds": [
+          [
+            -136.4161834716797,
+            56.143165588378906,
+            -285.50653076171875
+          ],
+          [
+            483.69256591796875,
+            164.81448364257812,
+            351.38970947265625
+          ]
+        ],
+        "structure": "bae30d3cd052beb77d64aa35c4d342b53d661b06ff55467be22c2de58051f18c",
+        "uv": "df30873e1c4cd779156aed867961d96dec7b28552226ddc5d5cad638b4a1b706"
+      },
+      {
+        "order": 5,
+        "name": "Simplified distant F1 wall",
+        "meshes": 4,
+        "vertices": 133112,
+        "instances": 0,
+        "bounds": [
+          [
+            -328.0205383300781,
+            17.662940979003906,
+            -1586.4404296875
+          ],
+          [
+            1420.337646484375,
+            143.82469177246094,
+            771.056396484375
+          ]
+        ],
+        "structure": "0a13c142d70b689c5d6fbab6ae5540782e7d089cc2d384a7c0610f6bc0e30c3a",
+        "uv": "0a311c6604c2fb7a520112396da487e841bcf3d24806d66fbbd10e68ffd669c4"
+      },
+      {
+        "order": 6,
+        "name": "Gateway sequence and stone approaches",
+        "meshes": 39,
+        "vertices": 35484,
+        "instances": 0,
+        "bounds": [
+          [
+            26.333026885986328,
+            19.93597412109375,
+            18.332107543945312
+          ],
+          [
+            496.80371732055977,
+            143.56000022888185,
+            360.2548864582082
+          ]
+        ],
+        "structure": "ad86e7578e3e5e136730b124a8b7f102ea738a5e59bdcc8cf236dfa40a620c9a",
+        "uv": "1d423ea10763f855a00ca3e1dc33954854a606b03ed624fd9d5d7e5029783656"
+      },
+      {
+        "order": 7,
+        "name": "Cinematic entrance | interpreted gallery and talus",
+        "meshes": 14,
+        "vertices": 65604,
+        "instances": 0,
+        "bounds": [
+          [
+            109.06734647249465,
+            50,
+            142.7034538841742
+          ],
+          [
+            209.2734686099335,
+            107.1299991607666,
+            235.96545588069375
+          ]
+        ],
+        "structure": "8fc982f2ffee4065000a2d041f7be6f91bab091638e96bc2688800122112b259",
+        "uv": "00ce4735bc45d01e1f3329c0f0fb7358f901347a1bdf31a9f6907b2f65395725"
+      },
+      {
+        "order": 8,
+        "name": "Interpretive stepped courts and occupied terraces",
+        "meshes": 7,
+        "vertices": 15728,
+        "instances": 0,
+        "bounds": [
+          [
+            2.789484609362063,
+            86.6500015258789,
+            20.759881343237453
+          ],
+          [
+            175.53476039532308,
+            144.4149932861328,
+            201.2708357174866
+          ]
+        ],
+        "structure": "02c2d515e727c9ae0cf0f0f948353d228c7edab2b5c26a5224ad52c066f37371",
+        "uv": "e5d34730622fac5314ee5dfd35e566895f8fc63e2e23805396e403eb89d1ceeb"
+      },
+      {
+        "order": 9,
+        "name": "Palace ranges and open courtyards",
+        "meshes": 6,
+        "vertices": 49328,
+        "instances": 0,
+        "bounds": [
+          [
+            -18.200000762939453,
+            128.18675231933594,
+            -49.334999084472656
+          ],
+          [
+            36.20000076293945,
+            167.60000610351562,
+            62.334999084472656
+          ]
+        ],
+        "structure": "b29edc5a199a6150cf5052fb80daedd39e48d801676558377960a3e82dfde7a5",
+        "uv": "784b719c73853854c317940ec88f0c48bd64515a5e9088c5bc32e671eae58861"
+      },
+      {
+        "order": 10,
+        "name": "Palace roof pavilions and projections",
+        "meshes": 4,
+        "vertices": 25512,
+        "instances": 0,
+        "bounds": [
+          [
+            -18.260000228881836,
+            147.98500061035156,
+            -49.279998779296875
+          ],
+          [
+            29.575000762939453,
+            171.16400146484375,
+            61.959999084472656
+          ]
+        ],
+        "structure": "c75de0df60edd6fb3528f36380a015fe8ffd09ba0dfb17ce43888691a9babc65",
+        "uv": "2dbf17c5cf34cc0079fd680338699eca43cb440f3bf88adeb8695c9e707f39a3"
+      },
+      {
+        "order": 11,
+        "name": "Vedi, Neelkanth, terraces and catchment",
+        "meshes": 5,
+        "vertices": 15108,
+        "instances": 0,
+        "bounds": [
+          [
+            13.299999237060547,
+            49.04759216308594,
+            -27.700000762939453
+          ],
+          [
+            334.70001220703125,
+            131.3000030517578,
+            187.8350067138672
+          ]
+        ],
+        "structure": "06999c2656f4aea828340325497bf2d053ae4bcaa13abe57a94e567c1511570f",
+        "uv": "ce168145b731b7adb3d4630f6c87d95e5ae915c8e85383bbc646c817dbfc581a"
+      },
+      {
+        "order": 12,
+        "name": "Aravalli woodland canopy, saplings and scrub",
+        "meshes": 6,
+        "vertices": 452,
+        "instances": 18581,
+        "bounds": [
+          [
+            -1202.4322650934832,
+            -17.969614282967683,
+            -1577.168003008455
+          ],
+          [
+            1671.132140679204,
+            200.92620959472583,
+            1222.5562102371919
+          ]
+        ],
+        "structure": "369ca7a160e1d39f6319f77ee958c5a2729839482130a5dfd34e125f89139ef8",
+        "uv": "5555363677be58b434cbdd7bd975126a3a880dd6f00ab8a1eb38756991a27ef3"
+      }
+    ],
+    "uvOnly": [
+      "Detailed defensive structure",
+      "Detailed kanguras",
+      "Simplified distant F1 wall",
+      "Gateway sequence and stone approaches",
+      "Cinematic entrance | interpreted gallery and talus",
+      "Interpretive stepped courts and occupied terraces",
+      "Palace ranges and open courtyards",
+      "Palace roof pavilions and projections",
+      "Vedi, Neelkanth, terraces and catchment"
+    ]
+  },
+  "phase056B": {
+    "desktop": {
+      "hero": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 2,
+          "calls": 75,
+          "triangles": 1565898,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 76,
+          "textures": 15
+        },
+        "programs": 15,
+        "eye": [
+          260,
+          139.39999999999998,
+          320
+        ],
+        "look": [
+          118,
+          88.39999999999999,
+          130.99999999999997
+        ],
+        "fov": 36.4,
+        "exposure": 1.13,
+        "gpuMs": {
+          "median": 1.619888,
+          "p95": 1.727072
+        },
+        "cpuMs": {
+          "median": 0.30000000074505806,
+          "p95": 0.5
+        },
+        "queryDrawIntervalsMs": {
+          "median": 8.399999999999636,
+          "p95": 12.700000000000728
+        },
+        "rawMs": {
+          "gpu": [
+            1.727072,
+            1.701536,
+            1.622816,
+            1.600832,
+            1.67056,
+            1.599264,
+            1.608032,
+            1.606816,
+            1.58192,
+            1.666912,
+            1.61696,
+            1.673472,
+            1.679872,
+            1.603488,
+            1.593216,
+            1.637632,
+            1.637696,
+            1.572064,
+            1.825376,
+            1.576384
+          ],
+          "cpu": [
+            0.40000000037252903,
+            0.5,
+            0.30000000074505806,
+            0.19999999925494194,
+            0.30000000074505806,
+            0.40000000037252903,
+            0.30000000074505806,
+            0.2999999988824129,
+            0.2999999988824129,
+            0.30000000074505806,
+            0.30000000074505806,
+            0.3999999985098839,
+            0.19999999925494194,
+            0.30000000074505806,
+            0.2999999988824129,
+            0.19999999925494194,
+            0.2000000011175871,
+            0.40000000037252903,
+            0.599999999627471,
+            0.19999999925494194
+          ],
+          "drawIntervals": [
+            9,
+            7.5,
+            8.799999999999272,
+            8,
+            12.5,
+            9.100000000000364,
+            7.5,
+            8.399999999999636,
+            12.700000000000728,
+            8.199999999999818,
+            8.899999999999636,
+            7.900000000000546,
+            8.399999999999636,
+            8.800000000000182,
+            7.800000000000182,
+            8.299999999999272,
+            8.300000000000182,
+            12.5,
+            8.300000000000182
+          ]
+        }
+      },
+      "matched": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 27,
+          "calls": 70,
+          "triangles": 1563578,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 76,
+          "textures": 15
+        },
+        "programs": 15,
+        "eye": [
+          207,
+          133,
+          257
+        ],
+        "look": [
+          148,
+          107,
+          162
+        ],
+        "fov": 43,
+        "exposure": 1.13,
+        "gpuMs": {
+          "median": 1.455392,
+          "p95": 1.671744
+        },
+        "cpuMs": {
+          "median": 0.3999999985098839,
+          "p95": 0.599999999627471
+        },
+        "queryDrawIntervalsMs": {
+          "median": 8.399999999999636,
+          "p95": 12.5
+        },
+        "rawMs": {
+          "gpu": [
+            1.454912,
+            1.401344,
+            1.455872,
+            1.407872,
+            1.433792,
+            1.622656,
+            1.43552,
+            1.47648,
+            1.45872,
+            1.449472,
+            1.40656,
+            1.438656,
+            1.43152,
+            1.603552,
+            1.646784,
+            1.486624,
+            2.705184,
+            1.461248,
+            1.671744,
+            1.412928
+          ],
+          "cpu": [
+            0.3999999985098839,
+            0.5,
+            0.599999999627471,
+            0.5,
+            0.3999999985098839,
+            0.40000000037252903,
+            0.30000000074505806,
+            0.19999999925494194,
+            0.2999999988824129,
+            0.3999999985098839,
+            0.599999999627471,
+            0.5,
+            0.3999999985098839,
+            0.19999999925494194,
+            0.2000000011175871,
+            0.19999999925494194,
+            0.19999999925494194,
+            0.30000000074505806,
+            0.5,
+            0.40000000037252903
+          ],
+          "drawIntervals": [
+            8.400000000000546,
+            8.299999999999272,
+            8.5,
+            8.400000000000546,
+            8.199999999999818,
+            12.5,
+            8.399999999999636,
+            8.400000000000546,
+            8.300000000000182,
+            8.399999999999636,
+            12.300000000000182,
+            8.399999999999636,
+            8.5,
+            8.300000000000182,
+            8.300000000000182,
+            8.300000000000182,
+            8.399999999999636,
+            8.199999999999818,
+            8.5
+          ]
+        }
+      },
+      "entrance": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 52,
+          "calls": 70,
+          "triangles": 1563578,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 76,
+          "textures": 15
+        },
+        "programs": 15,
+        "eye": [
+          196,
+          100,
+          233
+        ],
+        "look": [
+          159,
+          94,
+          189
+        ],
+        "fov": 53,
+        "exposure": 1.13,
+        "gpuMs": {
+          "median": 1.253712,
+          "p95": 1.532
+        },
+        "cpuMs": {
+          "median": 0.40000000037252903,
+          "p95": 0.599999999627471
+        },
+        "queryDrawIntervalsMs": {
+          "median": 8.300000000000182,
+          "p95": 12.600000000000364
+        },
+        "rawMs": {
+          "gpu": [
+            1.534048,
+            1.288576,
+            1.231424,
+            1.252416,
+            1.236768,
+            1.308192,
+            1.21168,
+            1.449376,
+            1.217728,
+            1.258592,
+            1.532,
+            1.239328,
+            1.206144,
+            1.206784,
+            1.262304,
+            1.211712,
+            1.247456,
+            1.257536,
+            1.255008,
+            1.265408
+          ],
+          "cpu": [
+            0.30000000074505806,
+            0.30000000074505806,
+            0.30000000074505806,
+            0.30000000074505806,
+            0.599999999627471,
+            0.599999999627471,
+            0.599999999627471,
+            0.599999999627471,
+            0.40000000037252903,
+            0.5,
+            0.7000000011175871,
+            0.30000000074505806,
+            0.40000000037252903,
+            0.40000000037252903,
+            0.40000000037252903,
+            0.40000000037252903,
+            0.2999999988824129,
+            0.5,
+            0.5,
+            0.40000000037252903
+          ],
+          "drawIntervals": [
+            8.300000000000182,
+            8.300000000000182,
+            8.299999999999272,
+            8.400000000000546,
+            8.399999999999636,
+            8.300000000000182,
+            8.300000000000182,
+            8.800000000000182,
+            7.899999999999636,
+            8.600000000000364,
+            8.799999999999272,
+            7.5,
+            8.300000000000182,
+            12.600000000000364,
+            8.300000000000182,
+            8.399999999999636,
+            8.399999999999636,
+            8.400000000000546,
+            8.300000000000182
+          ]
+        }
+      },
+      "ram-pol": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 77,
+          "calls": 55,
+          "triangles": 1532700,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 91,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          154,
+          93,
+          225
+        ],
+        "look": [
+          158,
+          89,
+          187
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "overview": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 78,
+          "calls": 75,
+          "triangles": 1565898,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 91,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          -129.99999999999997,
+          254.00000000000006,
+          437
+        ],
+        "look": [
+          112,
+          110.99999999999999,
+          103
+        ],
+        "fov": 39,
+        "exposure": 1.13
+      },
+      "aerial": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 79,
+          "calls": 78,
+          "triangles": 1566842,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          650,
+          2450,
+          1590
+        ],
+        "look": [
+          530,
+          44,
+          -352
+        ],
+        "fov": 45,
+        "exposure": 1.13
+      },
+      "approach": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 80,
+          "calls": 70,
+          "triangles": 1563578,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          192.10163421966408,
+          91.25031490382177,
+          227.3117976416305
+        ],
+        "look": [
+          160,
+          92,
+          192
+        ],
+        "fov": 60,
+        "exposure": 1.13
+      },
+      "courtyard": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 81,
+          "calls": 48,
+          "triangles": 1525338,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          88,
+          171,
+          101
+        ],
+        "look": [
+          14,
+          152,
+          26
+        ],
+        "fov": 52,
+        "exposure": 1.13
+      },
+      "palace": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 82,
+          "calls": 42,
+          "triangles": 1523962,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          112.99999999999999,
+          207,
+          98.99999999999999
+        ],
+        "look": [
+          9.999999999999998,
+          157,
+          -3
+        ],
+        "fov": 40,
+        "exposure": 1.13
+      },
+      "rampart": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 83,
+          "calls": 69,
+          "triangles": 1563566,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          212,
+          101.00000000000001,
+          228
+        ],
+        "look": [
+          177,
+          90.00000000000001,
+          195
+        ],
+        "fov": 46,
+        "exposure": 1.13
+      },
+      "masonry": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 84,
+          "calls": 70,
+          "triangles": 1563578,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          154.10048581829537,
+          85.75164550681826,
+          214.50242909147678
+        ],
+        "look": [
+          151,
+          86,
+          199
+        ],
+        "fov": 44,
+        "exposure": 1.13
+      },
+      "medium-masonry": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 85,
+          "calls": 70,
+          "triangles": 1563578,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          187.99999999999997,
+          90.99999999999999,
+          227
+        ],
+        "look": [
+          177.99999999999997,
+          89.99999999999999,
+          198
+        ],
+        "fov": 47,
+        "exposure": 1.13
+      },
+      "terrain": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 86,
+          "calls": 74,
+          "triangles": 1565886,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          188,
+          85.99999999999999,
+          260
+        ],
+        "look": [
+          147,
+          75.99999999999999,
+          223
+        ],
+        "fov": 47,
+        "exposure": 1.13
+      },
+      "side": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 87,
+          "calls": 75,
+          "triangles": 1565898,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          490,
+          176,
+          56.99999999999996
+        ],
+        "look": [
+          128,
+          119,
+          94.99999999999999
+        ],
+        "fov": 46,
+        "exposure": 1.13
+      },
+      "rear": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 88,
+          "calls": 78,
+          "triangles": 1566842,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          -154,
+          191.99999999999997,
+          -281
+        ],
+        "look": [
+          52,
+          119,
+          34.99999999999999
+        ],
+        "fov": 46,
+        "exposure": 1.13
+      },
+      "timber-detail": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 89,
+          "calls": 69,
+          "triangles": 1563566,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          166.5,
+          90.30000000000001,
+          197.70000000000002
+        ],
+        "look": [
+          159.9,
+          89.80000000000001,
+          190.00000000000003
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "stair-detail": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 90,
+          "calls": 69,
+          "triangles": 1563566,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          184.6,
+          84.7,
+          217.1
+        ],
+        "look": [
+          172.1,
+          81.5,
+          204.1
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "bastion-south": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 91,
+          "calls": 45,
+          "triangles": 1520546,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          151.09395897292146,
+          104.6,
+          231.10195673852593
+        ],
+        "look": [
+          151.09395897292146,
+          87,
+          203.10195673852593
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "bastion-east": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 92,
+          "calls": 49,
+          "triangles": 1522854,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          179.09395897292146,
+          104.6,
+          203.10195673852593
+        ],
+        "look": [
+          151.09395897292146,
+          87,
+          203.10195673852593
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "bastion-north": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 93,
+          "calls": 47,
+          "triangles": 1521222,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          151.09395897292146,
+          104.6,
+          175.10195673852593
+        ],
+        "look": [
+          151.09395897292146,
+          87,
+          203.10195673852593
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      },
+      "bastion-west": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          1440,
+          960
+        ],
+        "dpr": 1.0000000298023224,
+        "render": {
+          "frame": 94,
+          "calls": 38,
+          "triangles": 1512862,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 94,
+          "textures": 15
+        },
+        "programs": 17,
+        "eye": [
+          123.09395897292146,
+          104.6,
+          203.10195673852593
+        ],
+        "look": [
+          151.09395897292146,
+          87,
+          203.10195673852593
+        ],
+        "fov": 49,
+        "exposure": 1.13
+      }
+    },
+    "mobile": {
+      "mobile-overview": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          619,
+          1258
+        ],
+        "dpr": 1.5,
+        "render": {
+          "frame": 2,
+          "calls": 69,
+          "triangles": 1563566,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 76,
+          "textures": 15
+        },
+        "programs": 15,
+        "eye": [
+          254.00000000000003,
+          159,
+          301
+        ],
+        "look": [
+          143,
+          107,
+          164
+        ],
+        "fov": 48,
+        "exposure": 1.13
+      },
+      "mobile-entrance": {
+        "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+        "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "buffer": [
+          619,
+          1258
+        ],
+        "dpr": 1.5,
+        "render": {
+          "frame": 3,
+          "calls": 69,
+          "triangles": 1563566,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 76,
+          "textures": 15
+        },
+        "programs": 15,
+        "eye": [
+          204,
+          99,
+          241
+        ],
+        "look": [
+          158,
+          92,
+          189
+        ],
+        "fov": 60,
+        "exposure": 1.13,
+        "gpuMs": {
+          "median": 1.006464,
+          "p95": 1.364608
+        },
+        "cpuMs": {
+          "median": 0.5,
+          "p95": 0.900000000372529
+        },
+        "queryDrawIntervalsMs": {
+          "median": 8.400000000000546,
+          "p95": 12.600000000000364
+        },
+        "rawMs": {
+          "gpu": [
+            1.61712,
+            1.036928,
+            1.020032,
+            1.015264,
+            1.009408,
+            1.000512,
+            0.999008,
+            1.128416,
+            0.993504,
+            0.926656,
+            0.983552,
+            0.976288,
+            1.022688,
+            0.987936,
+            1.00352,
+            1.003232,
+            1.03472,
+            1.057056,
+            0.931296,
+            1.364608
+          ],
+          "cpu": [
+            1.099999999627471,
+            0.900000000372529,
+            0.599999999627471,
+            0.5,
+            0.5,
+            0.40000000037252903,
+            0.30000000074505806,
+            0.2999999988824129,
+            0.40000000037252903,
+            0.2000000011175871,
+            0.40000000037252903,
+            0.30000000074505806,
+            0.5,
+            0.599999999627471,
+            0.5,
+            0.599999999627471,
+            0.599999999627471,
+            0.6000000014901161,
+            0.5,
+            0.6999999992549419
+          ],
+          "drawIntervals": [
+            12.5,
+            9.199999999999818,
+            8.800000000000182,
+            7,
+            12.600000000000364,
+            9,
+            8.199999999999818,
+            7.699999999999818,
+            8.699999999999818,
+            8,
+            8.400000000000546,
+            8.199999999999818,
+            8.5,
+            8.300000000000182,
+            8.599999999999454,
+            8,
+            8.300000000000182,
+            8.5,
+            8.300000000000182
+          ]
+        }
+      }
+    },
+    "startupMs": 4233.800000000745,
+    "generatedTexturesMs": 840.7000000011176,
+    "residentTextures": 15,
+    "estimatedRGBA8MipMiB": 55.000000000000014,
+    "mobileStartupMs": 4951.60000000149
+  },
+  "archiveRerun": {
+    "startupMs": 4066.300000000745,
+    "render": {
+      "frame": 1,
+      "calls": 70,
+      "triangles": 1563578,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 76,
+      "textures": 15
+    },
+    "rawMs": {
+      "gpu": [
+        1.758528,
+        1.950656,
+        1.44288,
+        1.52,
+        1.544608,
+        1.472192,
+        1.420704,
+        1.50256,
+        1.401184,
+        1.469472,
+        1.482624,
+        1.585888,
+        1.497728,
+        1.516736,
+        1.51248,
+        1.492896,
+        1.491232,
+        1.480224,
+        1.917984,
+        1.7216
+      ],
+      "cpu": [
+        0.8999999985098839,
+        0.7999999988824129,
+        0.599999999627471,
+        0.599999999627471,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.40000000037252903,
+        0.40000000037252903,
+        0.30000000074505806,
+        0.30000000074505806,
+        0.2999999988824129,
+        0.30000000074505806,
+        0.30000000074505806,
+        0.3999999985098839,
+        0.30000000074505806,
+        0.30000000074505806,
+        0.30000000074505806,
+        0.30000000074505806
+      ],
+      "drawIntervals": [
+        11.099999999999909,
+        12.5,
+        8.300000000000182,
+        8.399999999999636,
+        8.400000000000546,
+        8.199999999999818,
+        12.600000000000364,
+        8.299999999999272,
+        12.600000000000364,
+        8.300000000000182,
+        8.300000000000182,
+        8.399999999999636,
+        8.300000000000182,
+        8.399999999999636,
+        8.300000000000182,
+        8.399999999999636,
+        8.300000000000182,
+        8.300000000000182,
+        8.300000000000182
+      ]
+    },
+    "gpuMs": {
+      "median": 1.500144,
+      "p95": 1.917984
+    }
+  },
+  "guard": {
+    "build": {
+      "minimumHostAvailableMiB": 7665,
+      "peakMachineWideVramMiB": 2369,
+      "peakScopeRamMiB": 315.1,
+      "exit": 0
+    },
+    "preview": {
+      "minimumHostAvailableMiB": 6647,
+      "peakMachineWideVramMiB": 2967,
+      "peakScopeRamMiB": 87.3,
+      "exit": 143,
+      "stopExit": 0
+    },
+    "diagnostic": {
+      "minimumHostAvailableMiB": 7149,
+      "peakMachineWideVramMiB": 2638,
+      "peakScopeRamMiB": 455.7,
+      "exit": 0
+    },
+    "verify": {
+      "minimumHostAvailableMiB": 6650,
+      "peakMachineWideVramMiB": 2977,
+      "peakScopeRamMiB": 682.8,
+      "exit": 0
+    },
+    "frozen": {
+      "minimumHostAvailableMiB": 7050,
+      "peakMachineWideVramMiB": 3113,
+      "peakScopeRamMiB": 690.3,
+      "exit": 0
+    },
+    "junagarh-r2": {
+      "minimumHostAvailableMiB": 6603,
+      "peakMachineWideVramMiB": 3036,
+      "peakScopeRamMiB": 820.4,
+      "exit": 0
+    },
+    "mehrangarh-standalone": {
+      "minimumHostAvailableMiB": 7093,
+      "peakMachineWideVramMiB": 2812,
+      "peakScopeRamMiB": 616.6,
+      "exit": 0
+    },
+    "mehrangarh-regional": {
+      "minimumHostAvailableMiB": 6142,
+      "peakMachineWideVramMiB": 3221,
+      "peakScopeRamMiB": 1071.0,
+      "exit": 0
+    }
+  },
+  "scanFiles": {
+    "selectedNewDownloadBytes": 15021480,
+    "shortlistPreviewBytes": 6100788,
+    "deployedEncodedBytes": 6061292,
+    "deployed": [
+      {
+        "file": "ashlar-arm.webp",
+        "bytes": 141096,
+        "sha256": "e912f1a6cde4eb57d976cd85bb00f2b5d897aed5280ba78f89c16fecb4de2302"
+      },
+      {
+        "file": "ashlar-color.webp",
+        "bytes": 826718,
+        "sha256": "1ac3bd31a525b6a2fec7f13814925f96adfcd67c9bcec1ec0145d2dcb63f8dcd"
+      },
+      {
+        "file": "ashlar-normal.webp",
+        "bytes": 432644,
+        "sha256": "d2a57d225d33554973c2eb78f42dd3f48fa66b3a9ad431f300ed3f1c30d07975"
+      },
+      {
+        "file": "paving-arm.webp",
+        "bytes": 45890,
+        "sha256": "8cfa9346b4c326daf5c28132fb75b34b8352257a783e8ede53bec2b1283bffec"
+      },
+      {
+        "file": "paving-color.webp",
+        "bytes": 254328,
+        "sha256": "9e67cf2a9e94bee5aa344883cdc2888aa34ec9d0e489a86f3bec1a3f9d263972"
+      },
+      {
+        "file": "paving-normal.webp",
+        "bytes": 340046,
+        "sha256": "c265daff2daf01af6039d783579086f40b8aac9c3371176f2302dded32f0d27a"
+      },
+      {
+        "file": "plaster-arm.webp",
+        "bytes": 92990,
+        "sha256": "e3aa7a439846bf7b8cce4fa9f69b37cd46f4d942d63996a4c229751f0bb8a523"
+      },
+      {
+        "file": "plaster-color.webp",
+        "bytes": 201556,
+        "sha256": "d2762cf5e02bff5cb77809424524b2e4724a7ad77d1e1cdf4139fcfc466d7a20"
+      },
+      {
+        "file": "plaster-normal.webp",
+        "bytes": 131074,
+        "sha256": "5f81a4dd14380b8e8113210794e92ff91485ca258401f588f245eb8a434bf847"
+      },
+      {
+        "file": "rock-arm.webp",
+        "bytes": 60930,
+        "sha256": "cd88ff80cb0e06718dac08731f8370deefe02881e15e756e2478a47476dfaf08"
+      },
+      {
+        "file": "rock-color.webp",
+        "bytes": 308870,
+        "sha256": "1e38748bc3af32d4cb651510cd000107fa7bf8c9f90f169f342f583da08288be"
+      },
+      {
+        "file": "rock-normal.webp",
+        "bytes": 475972,
+        "sha256": "a44f8015969f1c0f44503f5d6e67783bbf6662b0bf3dfc0d0944667cb53fe76c"
+      },
+      {
+        "file": "soil-arm.webp",
+        "bytes": 77440,
+        "sha256": "5a9410579c41d16ff30be234f77c210b9228bcf45c78118a290493fb0d2aab69"
+      },
+      {
+        "file": "soil-color.webp",
+        "bytes": 522482,
+        "sha256": "bad3c67c5db70c44cb64a0fea0364063f19b8526a55cdc025a7a05ab7edd8048"
+      },
+      {
+        "file": "soil-normal.webp",
+        "bytes": 168018,
+        "sha256": "468caf9d307156dab46ac2775c10359c0b13059fb4f4e478aee4a54df6e0fdd7"
+      },
+      {
+        "file": "wall-arm.webp",
+        "bytes": 227046,
+        "sha256": "dac77d3ce82156b9abdc6c6b477e63721db79c077b62a35d8f67ba9cfb1009ad"
+      },
+      {
+        "file": "wall-color.webp",
+        "bytes": 1023602,
+        "sha256": "522d35ad132c1f7743f9d261dd73ac63c52f7559225d38d0c3e7b948ad2c1705"
+      },
+      {
+        "file": "wall-normal.webp",
+        "bytes": 572764,
+        "sha256": "877ceb22a4c36819e37f5a5f91c88006cd6470eb4e5a3420c00b8e9782de61a4"
+      },
+      {
+        "file": "wood-arm.webp",
+        "bytes": 30622,
+        "sha256": "a686e7608e37116dfcb1185f1e86a881771289948a5fa5bc4762929cfe42f96a"
+      },
+      {
+        "file": "wood-color.webp",
+        "bytes": 119334,
+        "sha256": "da060c509196ba09edce4a786460314104c0754d3c740f8f07ab656317864f5e"
+      },
+      {
+        "file": "wood-normal.webp",
+        "bytes": 7870,
+        "sha256": "e7ce76957c577adf29fc452072b37734f81541001a27d302e42df36617ae767b"
+      }
+    ]
+  },
+  "bundle": {
+    "viteDurationMs": 906.0,
+    "parts": {
+      "preview": {
+        "encodedKB": 56.32,
+        "gzipKB": 20.72
+      },
+      "geometry": {
+        "encodedKB": 514.61,
+        "gzipKB": 134.23
+      },
+      "diagnostic": {
+        "encodedKB": 2.26,
+        "gzipKB": 1.32
+      }
+    }
+  }
+}

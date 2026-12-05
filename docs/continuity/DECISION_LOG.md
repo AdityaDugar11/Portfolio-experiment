@@ -2,6 +2,8 @@
 
 ## 5 December 2026
 
+The owner accepted the Phase 05.6B architectural structure at `a48f710` and authorized 05.6C to refine photographic PBR materials and surfaces using the same structure, terrain, vegetation and cameras. The standalone appearance, final Chapter 03 entrance and future regional integration remain separate owner decisions. [05.6C milestone](../../artifacts/rajasthan-world/code-first-phase-05-6c/PROGRESS.md)
+
 The owner rejected the technically verified Kumbhalgarh Phase 05.6A at `02793cf`. The requested Phase 05.6B reconstruction prioritizes gateway and bastion mass, palace and court articulation, realistic masonry, rock and dense seasonal vegetation. The documented low Ram Pol and any taller cinematic interpretation remain separately inspectable. The final entrance and visual acceptance remain owner decisions. [Phase 05.6B visual diagnosis](../../artifacts/rajasthan-world/code-first-phase-05-6b/VISUAL_DIAGNOSIS.md)
 
 The owner accepted Phase 05.5A at 170× as the Mehrangarh regional integration baseline. The approved exterior, Jodhpur terrain adapter, materials, anchor and review captures are protected. [05.5A milestone](../../artifacts/rajasthan-world/code-first-phase-05-5a/PROGRESS.md)

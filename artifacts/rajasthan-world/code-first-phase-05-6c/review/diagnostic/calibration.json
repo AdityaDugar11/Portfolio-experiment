@@ -1,0 +1,215 @@
+{
+  "baseline": {
+    "resources": {
+      "loadMs": 0,
+      "generationMs": 1055.300000000745,
+      "render": {
+        "frame": 1,
+        "calls": 8,
+        "triangles": 748,
+        "points": 0,
+        "lines": 0
+      },
+      "textures": 12
+    },
+    "close": {
+      "eye": [
+        0,
+        12.04,
+        31
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        19,
+        60
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        30.04,
+        106
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  },
+  "candidate": {
+    "resources": {
+      "loadMs": 25.700000001117587,
+      "generationMs": 0,
+      "render": {
+        "frame": 1,
+        "calls": 8,
+        "triangles": 748,
+        "points": 0,
+        "lines": 0
+      },
+      "textures": 20
+    },
+    "close": {
+      "eye": [
+        0,
+        12.04,
+        31
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        19,
+        60
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        30.04,
+        106
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  },
+  "refined": {
+    "resources": {
+      "loadMs": 20.100000001490116,
+      "generationMs": 0,
+      "render": {
+        "frame": 1,
+        "calls": 8,
+        "triangles": 748,
+        "points": 0,
+        "lines": 0
+      },
+      "textures": 20
+    },
+    "close": {
+      "eye": [
+        0,
+        12.04,
+        31
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "medium": {
+      "eye": [
+        0,
+        19,
+        60
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    },
+    "hero": {
+      "eye": [
+        0,
+        30.04,
+        106
+      ],
+      "target": [
+        0,
+        1.25,
+        -1
+      ],
+      "fov": 40,
+      "exposure": 1.13,
+      "buffer": [
+        1330,
+        620
+      ],
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)"
+    }
+  }
+}
