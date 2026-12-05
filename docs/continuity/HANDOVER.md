@@ -1,6 +1,16 @@
-# Phase 05.7A handover
+# Phase 05.7B handover
 
-The owner accepted 05.6C as the working standalone exterior and authorized [isolated regional integration](../../artifacts/rajasthan-world/code-first-phase-05-7a/PROGRESS.md). Inspect the scale sweep, terrain contact, woodland and both entrances before approving any continuation.
+The owner rejected the 05.7A regional result at `2490458`. [Phase 05.7B](../../artifacts/rajasthan-world/code-first-phase-05-7b/PROGRESS.md) documents the visibility diagnosis and contains the original-camera comparison, provisional scale and native inspections.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-7b/run-guarded.py preview
+```
+
+[Full map](http://127.0.0.1:4087/) · [Three forts](http://127.0.0.1:4087/?view=three) · [Regional Kumbhalgarh](http://127.0.0.1:4087/?view=k-medium) · [Native Kumbhalgarh](http://127.0.0.1:4087/?view=k-match)
+
+## Phase 05.7A archive
+
+The owner accepted 05.6C as the working standalone exterior and authorized [isolated regional integration](../../artifacts/rajasthan-world/code-first-phase-05-7a/PROGRESS.md). The technically verified result was visually rejected. The original scale sweep, terrain contact and both entrances are archived for comparison.
 
 ```sh
 python3 artifacts/rajasthan-world/code-first-phase-05-7a/run-guarded.py preview
