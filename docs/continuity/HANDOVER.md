@@ -1,6 +1,16 @@
-# Phase 05.6C handover
+# Phase 05.7A handover
 
-The owner accepted the Phase 05.6B structure. The [isolated Phase 05.6C refinement](../../artifacts/rajasthan-world/code-first-phase-05-6c/PROGRESS.md) links the matched photographic PBR evidence and structural integrity checks. The material and standalone visual decisions are pending.
+The owner accepted 05.6C as the working standalone exterior and authorized [isolated regional integration](../../artifacts/rajasthan-world/code-first-phase-05-7a/PROGRESS.md). Inspect the scale sweep, terrain contact, woodland and both entrances before approving any continuation.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-7a/run-guarded.py preview
+```
+
+[Regional map](http://127.0.0.1:4086/) · [Scale study](http://127.0.0.1:4086/?view=scale-study) · [Kumbhalgarh](http://127.0.0.1:4086/?view=k-elevated) · [Ram Pol](http://127.0.0.1:4086/?view=k-ram-pol)
+
+## Phase 05.6C archive
+
+The owner accepted the Phase 05.6B structure and the Phase 05.6C exterior as the working standalone baseline. The [isolated Phase 05.6C refinement](../../artifacts/rajasthan-world/code-first-phase-05-6c/PROGRESS.md) retains the photographic PBR evidence and structural integrity checks.
 
 ```sh
 python3 artifacts/rajasthan-world/code-first-phase-05-6c/run-guarded.py preview
