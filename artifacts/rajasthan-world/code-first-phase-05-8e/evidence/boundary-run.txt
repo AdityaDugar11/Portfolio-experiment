@@ -1,0 +1,6 @@
+Before | RAM available 7092/15337 MiB | NVIDIA VRAM 1803 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-boundary.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+boundary expanded-orbit-fog-off 356 1280047 
+boundary expanded-orbit-fog-on 356 1280047 
+After | RAM available 6984/15337 MiB | NVIDIA VRAM 1848 MiB | scope peak 563.9 MiB
+Peak/min summary | Min RAM 6372 MiB | Peak VRAM 2217 MiB | Scope peak 563.9 MiB

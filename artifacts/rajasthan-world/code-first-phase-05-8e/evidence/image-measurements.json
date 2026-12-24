@@ -1,0 +1,490 @@
+{
+  "matchedPairs": {
+    "baseline-A-hero": {
+      "maeRgb": 0.0,
+      "maxChannelDifference": 0,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "baseline-A-suraj": {
+      "maeRgb": 0.0,
+      "maxChannelDifference": 0,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "baseline-A-masonry": {
+      "maeRgb": 0.0,
+      "maxChannelDifference": 0,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "raw-batched-hero": {
+      "maeRgb": 0.00051,
+      "maxChannelDifference": 23,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "raw-batched-masonry": {
+      "maeRgb": 2e-05,
+      "maxChannelDifference": 8,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "raw-batched-suraj": {
+      "maeRgb": 7e-05,
+      "maxChannelDifference": 31,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "detail-full-current": {
+      "maeRgb": 0.02791,
+      "maxChannelDifference": 105,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "masonry-albedo-normal": {
+      "maeRgb": 1.63291,
+      "maxChannelDifference": 91,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "masonry-albedo-roughness": {
+      "maeRgb": 0.94261,
+      "maxChannelDifference": 6,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "masonry-albedo-ao": {
+      "maeRgb": 1.3195,
+      "maxChannelDifference": 16,
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    "masonry-albedo-pbr": {
+      "maeRgb": 2.12782,
+      "maxChannelDifference": 95,
+      "size": [
+        1600,
+        1000
+      ]
+    }
+  },
+  "fixedRoiSamples": {
+    "A": {
+      "hero": {
+        "meanRGB": [
+          191.62,
+          155.4,
+          100.31
+        ],
+        "lumaStd": 14.32,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          202.87,
+          164.04,
+          99.56
+        ],
+        "lumaStd": 4.43,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          199.33,
+          177.5,
+          137.64
+        ],
+        "lumaStd": 15.38,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "B": {
+      "hero": {
+        "meanRGB": [
+          182.48,
+          145.24,
+          91.58
+        ],
+        "lumaStd": 12.35,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          192.32,
+          151.61,
+          88.02
+        ],
+        "lumaStd": 4.57,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          189.35,
+          165.98,
+          124.84
+        ],
+        "lumaStd": 15.76,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "C": {
+      "hero": {
+        "meanRGB": [
+          189.65,
+          149.11,
+          89.03
+        ],
+        "lumaStd": 15.69,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          202.87,
+          164.02,
+          99.52
+        ],
+        "lumaStd": 4.43,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          199.32,
+          177.47,
+          137.58
+        ],
+        "lumaStd": 15.4,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "Dh": {
+      "hero": {
+        "meanRGB": [
+          181.62,
+          143.33,
+          87.67
+        ],
+        "lumaStd": 17.66,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          195.04,
+          153.2,
+          86.72
+        ],
+        "lumaStd": 4.41,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          190.69,
+          166.28,
+          121.93
+        ],
+        "lumaStd": 19.96,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "Ds": {
+      "hero": {
+        "meanRGB": [
+          176.06,
+          139.28,
+          88.03
+        ],
+        "lumaStd": 12.06,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          185.69,
+          145.01,
+          83.76
+        ],
+        "lumaStd": 4.82,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          183.79,
+          160.67,
+          121.72
+        ],
+        "lumaStd": 12.8,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "D": {
+      "hero": {
+        "meanRGB": [
+          161.8,
+          123.81,
+          73.98
+        ],
+        "lumaStd": 14.77,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          173.1,
+          129.98,
+          68.96
+        ],
+        "lumaStd": 4.61,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          170.69,
+          145.07,
+          102.48
+        ],
+        "lumaStd": 16.72,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "E": {
+      "hero": {
+        "meanRGB": [
+          172.71,
+          134.95,
+          82.95
+        ],
+        "lumaStd": 14.21,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          183.87,
+          141.82,
+          79.18
+        ],
+        "lumaStd": 4.72,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          181.24,
+          156.8,
+          115.14
+        ],
+        "lumaStd": 15.71,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "N": {
+      "hero": {
+        "meanRGB": [
+          174.66,
+          131.76,
+          72.31
+        ],
+        "lumaStd": 13.45,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          187.9,
+          137.35,
+          66.63
+        ],
+        "lumaStd": 4.98,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          186.22,
+          154.15,
+          105.81
+        ],
+        "lumaStd": 15.75,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    },
+    "F": {
+      "hero": {
+        "meanRGB": [
+          151.47,
+          109.12,
+          56.08
+        ],
+        "lumaStd": 14.58,
+        "roi": [
+          1150,
+          594,
+          1350,
+          618
+        ]
+      },
+      "masonry": {
+        "meanRGB": [
+          166.63,
+          123.32,
+          63.66
+        ],
+        "lumaStd": 4.56,
+        "roi": [
+          612,
+          220,
+          830,
+          350
+        ]
+      },
+      "suraj": {
+        "meanRGB": [
+          164.35,
+          138.1,
+          95.1
+        ],
+        "lumaStd": 17.63,
+        "roi": [
+          420,
+          278,
+          610,
+          386
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Page 02 — Interactive Rajasthan terrain map
 
-[Phase 05.8D](../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md) is the standalone Sculta-based Amber exterior review candidate. Its four mapped courts, two outer approaches, Ganesh Pol, Maota and hillside were validated in the isolated hardware preview. Owner visual review and the Chapter 04 entrance decision are open.
+Phase 05.8D was visually rejected by the owner. [Phase 05.8E](../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) is the standalone material and lighting study awaiting owner approval. Amber integration and the Chapter 04 entrance remain open decisions.
 
 ## Current owner direction · 3 December 2026
 

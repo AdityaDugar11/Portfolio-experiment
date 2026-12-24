@@ -1,0 +1,28 @@
+Before | RAM available 6661/15337 MiB | NVIDIA VRAM 1975 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-refine.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+refine hero-A-baseline 307 1238371 
+refine hero-H-baseline 307 1238371 
+refine hero-K-baseline 307 1238371 
+refine hero-K-calibrated 307 1238371 
+refine hero-KH-calibrated 307 1238371 
+refine hero-Km-calibrated 307 1238371 
+refine masonry-A-baseline 41 985177 
+refine masonry-H-baseline 41 985177 
+refine masonry-K-baseline 41 985177 
+refine masonry-K-calibrated 41 985177 
+refine masonry-KH-calibrated 41 985177 
+refine masonry-Km-calibrated 41 985177 
+refine suraj-A-baseline 84 676740 
+refine suraj-H-baseline 84 676740 
+refine suraj-K-baseline 84 676740 
+refine suraj-K-calibrated 84 676740 
+refine suraj-KH-calibrated 84 676740 
+refine suraj-Km-calibrated 84 676740 
+refine lab-A-baseline 28 336 
+refine lab-H-baseline 28 336 
+refine lab-K-baseline 28 336 
+refine lab-K-calibrated 28 336 
+refine lab-KH-calibrated 28 336 
+refine lab-Km-calibrated 28 336 
+After | RAM available 6776/15337 MiB | NVIDIA VRAM 1992 MiB | scope peak 696.7 MiB
+Peak/min summary | Min RAM 6056 MiB | Peak VRAM 2382 MiB | Scope peak 696.7 MiB

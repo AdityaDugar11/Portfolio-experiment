@@ -1,0 +1,22 @@
+Before | RAM available 6554/15337 MiB | NVIDIA VRAM 1977 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-water.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+water hero-baseline 337 1275055 
+water hero-reflection 337 1275055 
+water hero-base 337 1275055 
+water hero-balanced 337 1275055 
+water hero-fresnel 337 1275055 1.354016
+water lake-baseline 356 1280047 
+water lake-reflection 356 1280047 
+water lake-base 356 1280047 
+water lake-balanced 356 1280047 
+water lake-fresnel 356 1280047 
+water lake-edge-baseline 340 1266279 
+water lake-edge-reflection 340 1266279 
+water lake-edge-base 340 1266279 
+water lake-edge-balanced 340 1266279 
+water lake-edge-fresnel 340 1266279 
+water terrain-edge-on 356 1280047 
+water terrain-edge-off 356 1280047 
+water terrain-edge-profile 356 1280047 
+After | RAM available 6615/15337 MiB | NVIDIA VRAM 1993 MiB | scope peak 646.7 MiB
+Peak/min summary | Min RAM 6018 MiB | Peak VRAM 2377 MiB | Scope peak 646.7 MiB

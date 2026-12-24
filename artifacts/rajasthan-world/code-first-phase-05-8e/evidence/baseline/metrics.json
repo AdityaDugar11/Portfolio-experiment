@@ -1,0 +1,2122 @@
+{
+  "mode": "baseline",
+  "chrome": "158.0.8127.88",
+  "frames": {
+    "hero": {
+      "stage": "photo",
+      "raw": false,
+      "view": "hero",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": false,
+      "drawCalls": 307,
+      "triangles": 1238371,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        276,
+        146,
+        -150.00000000000003
+      ],
+      "target": [
+        23,
+        47,
+        -13
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 47,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      },
+      "gpu": {
+        "samples": 18,
+        "median": 1.277904,
+        "p95": 1.812096,
+        "values": [
+          1.493952,
+          1.234784,
+          1.293376,
+          1.812096,
+          1.427584,
+          1.5464,
+          1.224832,
+          1.200768,
+          1.40544,
+          1.262432,
+          1.514848,
+          1.343936,
+          1.170528,
+          1.17104,
+          1.24832,
+          1.37376,
+          1.132224,
+          1.243392
+        ]
+      }
+    },
+    "rear": {
+      "stage": "photo",
+      "raw": false,
+      "view": "rear",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 290,
+      "triangles": 1221087,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -125,
+        118,
+        180
+      ],
+      "target": [
+        -10,
+        67,
+        84
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 46,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "approach": {
+      "stage": "photo",
+      "raw": false,
+      "view": "approach",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 194,
+      "triangles": 1151261,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        149.99999999999997,
+        29.00000000000001,
+        -113.00000000000001
+      ],
+      "target": [
+        27.999999999999996,
+        35,
+        -88
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 44,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "masonry": {
+      "stage": "photo",
+      "raw": false,
+      "view": "masonry",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 41,
+      "triangles": 985177,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        50.99999999999999,
+        71,
+        40
+      ],
+      "target": [
+        35.99999999999999,
+        71,
+        39
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 28,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "mansingh": {
+      "stage": "photo",
+      "raw": false,
+      "view": "mansingh",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 165,
+      "triangles": 1108239,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        114,
+        106,
+        142
+      ],
+      "target": [
+        -1,
+        68,
+        94
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 45,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "jharokha": {
+      "stage": "photo",
+      "raw": false,
+      "view": "jharokha",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 76,
+      "triangles": 1010731,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        45,
+        79,
+        28.000000000000004
+      ],
+      "target": [
+        37,
+        76,
+        25.000000000000004
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 35,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "suraj": {
+      "stage": "photo",
+      "raw": false,
+      "view": "suraj",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 84,
+      "triangles": 676740,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        57,
+        53,
+        -107
+      ],
+      "target": [
+        31.000000000000004,
+        51.2,
+        -98
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 49,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "chand": {
+      "stage": "photo",
+      "raw": false,
+      "view": "chand",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": true,
+      "drawCalls": 215,
+      "triangles": 1151595,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -63.00000000000001,
+        54,
+        -140
+      ],
+      "target": [
+        -40,
+        50.5,
+        -122
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 49,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "neutral": {
+      "stage": "photo",
+      "raw": false,
+      "view": "hero",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": false,
+      "drawCalls": 307,
+      "triangles": 1238371,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        276,
+        146,
+        -150.00000000000003
+      ],
+      "target": [
+        23,
+        47,
+        -13
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 47,
+        "profile": "neutral",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d9dfe3"
+        },
+        "sun": {
+          "intensity": 2.42,
+          "color": "#fff7ed",
+          "position": [
+            190,
+            194,
+            -140
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.82,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    },
+    "cinematic": {
+      "stage": "photo",
+      "raw": false,
+      "view": "hero",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 1363,
+      "meshDefinitions": 125,
+      "placementCount": 1355,
+      "placedTriangles": 163950,
+      "meshTriangles": 64074,
+      "packed": 175,
+      "instancedBatches": 27,
+      "nearDetailsVisible": false,
+      "drawCalls": 307,
+      "triangles": 1238371,
+      "residentTextures": 17,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 2062.5,
+        "postDraw": 2064.9000000001397
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.46530755083784925,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.2515234340987078,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        276,
+        146,
+        -150.00000000000003
+      ],
+      "target": [
+        23,
+        47,
+        -13
+      ],
+      "estimatedSourceTextures": [
+        {
+          "name": "plaster",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "ashlar",
+          "width": 2048,
+          "height": 2048,
+          "bytes": 67108864
+        },
+        {
+          "name": "paving",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "wood",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        },
+        {
+          "name": "rock",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 16777216
+        }
+      ],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 6032608
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+          "bytes": 201556
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+          "bytes": 131074
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+          "bytes": 92990
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+          "bytes": 432644
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+          "bytes": 826718
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+          "bytes": 141096
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+          "bytes": 45890
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+          "bytes": 254328
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+          "bytes": 340046
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+          "bytes": 119334
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+          "bytes": 7870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+          "bytes": 30622
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+          "bytes": 308870
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+          "bytes": 475972
+        },
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+          "bytes": 60930
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      },
+      "state": {
+        "fov": 47,
+        "profile": "cinematic",
+        "tone": "ACESFilmic",
+        "exposure": 1.03,
+        "fog": {
+          "density": 0.00122,
+          "color": "#d6e3e5"
+        },
+        "sun": {
+          "intensity": 3.16,
+          "color": "#ffe0b0",
+          "position": [
+            291,
+            150,
+            146
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ]
+        },
+        "hemi": {
+          "intensity": 1.84,
+          "sky": "#f2f3ff",
+          "ground": "#a78c68"
+        },
+        "diffuseGains": {
+          "base": 1.48,
+          "roof": 1.82,
+          "paving": 2.15,
+          "wood": 1.45,
+          "otherSelected": 1.2
+        },
+        "material": "PBR",
+        "lod": "185m cutoff"
+      }
+    }
+  },
+  "checks": {}
+}

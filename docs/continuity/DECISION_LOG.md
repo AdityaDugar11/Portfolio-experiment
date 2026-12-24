@@ -1,6 +1,6 @@
 # Decision log
 
-The owner authorized [Phase 05.8D standalone Amber reconstruction](../../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md). Phase 05.8C remains a technical proof. The 05.8D candidate awaits owner visual review, and the Chapter 04 entrance and regional integration remain separate decisions.
+The owner visually rejected Phase 05.8D and authorized [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) as a standalone controlled study. Approval of the material and lighting foundation is required before further architecture; entrance and regional integration remain separate decisions.
 
 ## 23 December 2026
 

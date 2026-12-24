@@ -1,0 +1,65 @@
+{
+  "control": {
+    "files": [
+      "baseline/hero.png",
+      "verify/A-final-control.png"
+    ],
+    "MAE": 0.0
+  },
+  "rawHero": {
+    "files": [
+      "verify/recommended.png",
+      "verify/raw-hero.png"
+    ],
+    "MAE": 0.000511875
+  },
+  "rawMasonry": {
+    "files": [
+      "verify/batched-masonry.png",
+      "verify/raw-masonry.png"
+    ],
+    "MAE": 1.854166666666667e-05
+  },
+  "rawSuraj": {
+    "files": [
+      "verify/batched-suraj.png",
+      "verify/raw-suraj.png"
+    ],
+    "MAE": 6.958333333333334e-05
+  },
+  "lod": {
+    "files": [
+      "verify/lod-current.png",
+      "verify/lod-full.png"
+    ],
+    "MAE": 0.02791270833333333
+  },
+  "masonry-normal": {
+    "files": [
+      "verify/masonry-albedo.png",
+      "verify/masonry-normal.png"
+    ],
+    "MAE": 1.63291125
+  },
+  "masonry-roughness": {
+    "files": [
+      "verify/masonry-albedo.png",
+      "verify/masonry-roughness.png"
+    ],
+    "MAE": 0.94261125
+  },
+  "masonry-ao": {
+    "files": [
+      "verify/masonry-albedo.png",
+      "verify/masonry-ao.png"
+    ],
+    "MAE": 1.3194985416666667
+  },
+  "masonry-pbr": {
+    "files": [
+      "verify/masonry-albedo.png",
+      "verify/masonry-pbr.png"
+    ],
+    "MAE": 2.1278175
+  }
+}

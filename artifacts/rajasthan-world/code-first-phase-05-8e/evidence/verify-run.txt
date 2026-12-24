@@ -1,0 +1,53 @@
+Before | RAM available 7045/15337 MiB | NVIDIA VRAM 1739 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-verify.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+verify A-final-control 313 1238371 1.318096
+verify hero-calibrated 313 1238371 1.197632
+verify hero-neutral 313 1238371 
+verify rear-calibrated 292 1219183 
+verify approach-calibrated 196 1151261 
+verify masonry-calibrated 41 985177 
+verify mansingh-calibrated 167 1108103 
+verify jharokha-calibrated 76 1009371 
+verify suraj-calibrated 85 676740 
+verify suraj-neutral 85 676740 
+verify suraj-eye-calibrated 79 665118 
+verify suraj-eye-baseline 79 665118 
+verify suraj-court-calibrated 54 984753 
+verify suraj-court-baseline 54 984753 
+verify chand-calibrated 219 1150915 
+verify chand-eye-calibrated 97 1017805 
+verify chand-eye-baseline 97 1017805 
+verify lab-calibrated 28 336 
+verify lab-baseline 28 336 
+verify lab-neutral 28 336 
+verify lake-calibrated 332 1243363 
+verify lake-baseline 332 1243363 
+verify lake-neutral 332 1243363 
+verify lab-albedo 28 336 
+verify masonry-albedo 41 985177 
+verify lab-normal 28 336 
+verify masonry-normal 41 985177 
+verify lab-roughness 28 336 
+verify masonry-roughness 41 985177 
+verify lab-ao 28 336 
+verify masonry-ao 41 985177 
+verify lab-pbr 28 336 
+verify masonry-pbr 41 985177 
+verify lod-current 313 1238371 1.155776
+verify lod-full 343 1275055 1.185024
+verify water-baseline 362 1280047 
+verify water-reflection 362 1280047 
+verify water-base 362 1280047 
+verify water-balanced 362 1280047 
+verify water-fresnel 362 1280047 
+verify recommended 343 1275055 1.203792
+verify batched-masonry 41 985177 
+verify batched-suraj 85 676740 
+verify context-restored 343 1275055 
+verify raw-hero 2593 1270463 3.7307360000000003
+verify raw-masonry 132 969151 
+verify raw-suraj 315 651726 
+verify mobile 339 1260003 0.999536
+verify mobile-reset 339 1260003 
+After | RAM available 7018/15337 MiB | NVIDIA VRAM 1811 MiB | scope peak 664.1 MiB
+Peak/min summary | Min RAM 6409 MiB | Peak VRAM 2195 MiB | Scope peak 664.1 MiB

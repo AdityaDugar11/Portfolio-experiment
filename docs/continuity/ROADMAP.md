@@ -1,6 +1,6 @@
 # Roadmap and approval dependencies
 
-[Phase 05.8D](../../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md) is the current standalone Amber exterior review. Keep the Jaigarh canon and defer the active marker migration, Amber regional integration, and further forts until their separate review decisions.
+Phase 05.8D is visually rejected. [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) is the current standalone material review. Keep the Jaigarh canon and defer marker migration, Amber regional integration, and further forts until separate review decisions.
 
 1. Junagarh R2 is the accepted workable exterior baseline at `9b3e26b`.
 2. Mehrangarh 05.4A through 05.4C remain historical comparison scenes. The owner accepted the committed 05.4D standalone exterior as the workable integration source. The exclusion of background houses carries forward.

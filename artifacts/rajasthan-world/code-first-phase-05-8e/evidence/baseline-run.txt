@@ -1,0 +1,14 @@
+Before | RAM available 6780/15337 MiB | NVIDIA VRAM 1935 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-baseline.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+baseline hero 307 1238371 1.277904
+baseline rear 290 1221087 
+baseline approach 194 1151261 
+baseline masonry 41 985177 
+baseline mansingh 165 1108239 
+baseline jharokha 76 1010731 
+baseline suraj 84 676740 
+baseline chand 215 1151595 
+baseline neutral 307 1238371 
+baseline cinematic 307 1238371 
+After | RAM available 6722/15337 MiB | NVIDIA VRAM 1966 MiB | scope peak 578.9 MiB
+Peak/min summary | Min RAM 6165 MiB | Peak VRAM 2343 MiB | Scope peak 578.9 MiB

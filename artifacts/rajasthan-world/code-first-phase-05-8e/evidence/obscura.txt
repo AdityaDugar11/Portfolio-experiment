@@ -1,0 +1,8 @@
+Fetching http://127.0.0.1:4094/...
+2026-12-24T09:48:27.693746Z ERROR obscura::console: THREE.WebGLRenderer: Error creating WebGL context.
+2026-12-24T09:48:27.695256Z ERROR obscura::console: Error: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:4094/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=1b68d825:36334:19)
+    at previewReady (http://127.0.0.1:4094/preview.ts:159:18)
+    at http://127.0.0.1:4094/preview.ts:671:1
+Page loaded: http://127.0.0.1:4094/ - "Amber material calibration"
+{"state":"error","webgl2":false}

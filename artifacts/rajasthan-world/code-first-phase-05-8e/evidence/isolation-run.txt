@@ -1,0 +1,33 @@
+Before | RAM available 6574/15337 MiB | NVIDIA VRAM 1937 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e-isolation.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+isolation hero-A 307 1238371 1.191776
+isolation hero-B 307 1238371 
+isolation hero-C 307 1238371 
+isolation hero-Dh 307 1238371 
+isolation hero-Ds 307 1238371 
+isolation hero-D 307 1238371 
+isolation hero-E 307 1238371 
+isolation hero-N 307 1238371 
+isolation hero-F 307 1238371 1.2621440000000002
+isolation masonry-A 41 985177 
+isolation masonry-B 41 985177 
+isolation masonry-C 41 985177 
+isolation masonry-Dh 41 985177 
+isolation masonry-Ds 41 985177 
+isolation masonry-D 41 985177 
+isolation masonry-E 41 985177 
+isolation masonry-N 41 985177 
+isolation masonry-F 41 985177 
+isolation suraj-A 84 676740 
+isolation suraj-B 84 676740 
+isolation suraj-C 84 676740 
+isolation suraj-Dh 84 676740 
+isolation suraj-Ds 84 676740 
+isolation suraj-D 84 676740 
+isolation suraj-E 84 676740 
+isolation suraj-N 84 676740 
+isolation suraj-F 84 676740 
+isolation lab-A 28 336 
+isolation lab-F 28 336 
+After | RAM available 6705/15337 MiB | NVIDIA VRAM 1985 MiB | scope peak 689.2 MiB
+Peak/min summary | Min RAM 5964 MiB | Peak VRAM 2387 MiB | Scope peak 689.2 MiB

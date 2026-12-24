@@ -1,6 +1,6 @@
 # Current state
 
-The owner authorized [Phase 05.8D](../../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md) to reconstruct the standalone Amber exterior. The reference-based massing, detailed geometry and photographic preview were retained separately. The owner review gate is the standalone candidate.
+The owner visually rejected Phase 05.8D at the committed baseline. [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) isolates light, material, LOD and water quality, with the existing geometry protected. Material foundation review is pending.
 
 The owner accepted the committed Junagarh 05.3D-R2 exterior at `9b3e26b` as the workable baseline. R2 restores course and fine-cut sandstone detail in the 05.3D preview while retaining the R1 entrance restoration from 05.3C. Its comparison and inspection evidence remain available in the [Junagarh verification record](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md).
 
