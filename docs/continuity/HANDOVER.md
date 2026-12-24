@@ -1,5 +1,7 @@
 # Native Sculta and Suraj Pol handover
 
+Review [Amber 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) via the guarded standalone preview on port 4097, including the marked gate, two independent door poses and the matched hero comparison. Owner visual approval is required before the proposed environment phase.
+
 Review [Amber 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) via the guarded preview on port 4095 and matched 05.8E comparisons. The material foundation is unapproved. Await owner approval before Phase 05.8F.
 
 Phase 05.8D is visually rejected. Review [Amber 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) using `python3 artifacts/rajasthan-world/code-first-phase-05-8e/run-guarded.py preview` on port 4094, starting with the material fixture and matched comparisons. Await owner approval before reconstructing architecture.

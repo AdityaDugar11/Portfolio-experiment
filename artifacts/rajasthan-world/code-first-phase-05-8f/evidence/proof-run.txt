@@ -1,0 +1,31 @@
+Before | RAM available 6803/15337 MiB | NVIDIA VRAM 2045 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f-proof.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+proof hero-before 343 1275055 1.58088
+proof marked-before 126 1067879 
+proof marked-top-before 84 1031325 
+proof ramp-eye-before 80 666214 
+proof ramp-drone-before 153 1085851 
+proof suraj-facade-before 78 662894 
+proof suraj-eye-before 79 665118 
+proof suraj-court-before 54 984753 
+proof proof-facade-before 145 1063311 
+proof section-before 110 1048941 
+proof hero-proof 453 1292087 1.606544
+proof marked-proof 180 1078641 
+proof marked-top-proof 143 1048995 
+proof ramp-eye-proof 135 674730 
+proof ramp-drone-proof 208 1096749 
+proof suraj-facade-proof 130 669898 
+proof suraj-eye-proof 130 671986 
+proof suraj-court-proof 108 993133 
+proof proof-facade-proof 199 1071815 
+proof section-proof 162 1055945 
+proof marked-clay 116 312347 
+proof suraj-facade-clay 128 314554 
+proof proof-facade-clay 143 323679 
+proof section-clay 121 313247 
+proof suraj-door-closed 133 679044 
+proof suraj-eye-closed 130 671986 
+proof suraj-court-closed 108 993133 
+After | RAM available 6488/15337 MiB | NVIDIA VRAM 2093 MiB | scope peak 692.0 MiB
+Peak/min summary | Min RAM 5779 MiB | Peak VRAM 2518 MiB | Scope peak 692.0 MiB

@@ -1,0 +1,28 @@
+Before | RAM available 6242/15337 MiB | NVIDIA VRAM 2081 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f-motion.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+motion 000 295 1315017 
+motion 001 295 1315017 
+motion 002 295 1317991 
+motion 003 296 1318003 
+motion 004 299 1318511 
+motion 005 302 1321259 
+motion 006 305 1325159 
+motion 007 309 1327311 
+motion 008 310 1327499 
+motion 009 315 1332091 
+motion 010 318 1338943 
+motion 011 317 1338707 
+motion 012 319 1339931 
+motion 013 319 1340747 
+motion 014 319 1340747 
+motion 015 322 1341375 
+motion 016 322 1341375 
+motion 017 322 1341375 
+motion 018 322 1341375 
+motion 019 321 1340831 
+motion 020 320 1340695 
+motion 021 320 1340695 
+motion 022 320 1340695 
+motion 023 321 1340719 
+After | RAM available 6466/15337 MiB | NVIDIA VRAM 2071 MiB | scope peak 621.1 MiB
+Peak/min summary | Min RAM 5814 MiB | Peak VRAM 2520 MiB | Scope peak 621.1 MiB

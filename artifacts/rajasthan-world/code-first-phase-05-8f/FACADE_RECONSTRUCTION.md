@@ -1,0 +1,7 @@
+# Façade reconstruction
+
+After the isolated connected proof was rendered, the visibly effective construction changes were used for selected palace ranges. The east Jaleb service belt has four deeper boolean-cut recesses, stone surrounds, supported hoods and a horizontal coping. Three lake-facing ranges (Sattais Kacheri, Jas upper range and Man Singh east range) increase the depth of actual wall apertures, add individually framed stone surrounds, sills and low roof parapets. The Man Singh southern mass receives nine genuinely cut rear apertures in place of the shallow rear arcade overlay. Selected existing pavilion domes are rebuilt with profiled curved crowns and finials. The original mapped footprints, court sequence, mass heights and existing roof pavilion locations constrain the estimates.
+
+The reconstruction creates visible side walls, contact shading, material transitions and a richer roof outline. Broad palace silhouettes and several long flat walls remain approximate. Exact setbacks, façade counts and roof profiles are not measured surveys. Some new cornices and recess surrounds are interpretive, requiring further reference matching; the full-fort artistic target remains unmet.
+
+[Adjacent proof façade](evidence/matched-proof-facade.jpg) · [Man Singh](evidence/matched-mansingh.jpg) · [Rear](evidence/matched-rear.jpg) · [Lake-facing](evidence/matched-lake.jpg) · [Chhatri](evidence/matched-chhatri.jpg) · [Jharokha](evidence/matched-jharokha.jpg).

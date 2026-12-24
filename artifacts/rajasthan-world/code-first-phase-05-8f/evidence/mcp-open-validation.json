@@ -1,0 +1,69 @@
+{
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK checkpoint 'amber-f-open-validation' saved (parts=0, rev=r6)"
+      }
+    ],
+    "isError": false
+  },
+  "summary": "OK [384.59ms] parts=449",
+  "queries": [
+    "query: clearance(bhairav_pol, _bhairav_clear): CLEAR min_dist=0.4469 closest_a=[52.312,76.033,42.303] closest_b=[51.868,76.010,42.250]",
+    "query: section(bhairav_pol, z=39.000): loops=2 area=22.5600 perim=28.6000 xy=[42.842,75.300]..[54.678,80.700] size=[11.835,5.401]"
+  ],
+  "lintTotal": 677,
+  "markedDoorWarnings": [
+    "lint[WARN|PART_INTERSECTION]: bhairav_east_pier_foundation<->bhairav_pol: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: bhairav_pol<->bhairav_pol_arch_surround: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: bhairav_pol<->bhairav_pol_cornice: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: bhairav_pol<->bhairav_west_foundation_return: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: bhairav_pol<->bhairav_west_return_coping: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: bhairav_pol_cornice<->bhairav_pol_parapet: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_cross_member_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_cross_member_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_cross_member_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_hinge_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_hinge_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_hinge_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_strap_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_strap_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_door_open_0_strap_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_0<->chand_pol: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_cross_member_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_cross_member_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_cross_member_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_strap_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_strap_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_door_open_0_strap_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_1<->chand_pol: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_cross_member_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_cross_member_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_cross_member_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_strap_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_strap_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_door_open_0_strap_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_2<->chand_pol: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_cross_member_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_cross_member_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_cross_member_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_strap_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_strap_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_door_open_0_strap_2: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_3<->chand_pol: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_4<->chand_door_open_0_cross_member_0: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_4<->chand_door_open_0_cross_member_1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "lint[WARN|PART_INTERSECTION]: chand_door_open_0_board_4<->chand_door_open_0_cross_member_2: parts volumetrically interpenetrate (add clearance or boolean-union)"
+  ],
+  "markedDoorWarningCount": 314,
+  "rollback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'amber-f-open-validation'\nOK [0.00ms] parts=0\nsync: rev=r8 render=r5(stale) export=none"
+      }
+    ],
+    "isError": false
+  }
+}

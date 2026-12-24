@@ -1,0 +1,59 @@
+{
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK checkpoint 'amber-f-final-fitting' saved (parts=0, rev=r10)"
+      }
+    ],
+    "isError": false
+  },
+  "summary": "OK [351.97ms] parts=449",
+  "queries": [
+    "query: clearance(bhairav_pol, _bhairav_clear): CLEAR min_dist=0.4469 closest_a=[52.312,76.033,42.303] closest_b=[51.868,76.010,42.250]",
+    "query: section(bhairav_pol, z=39.000): loops=2 area=22.5600 perim=28.6000 xy=[42.842,75.300]..[54.678,80.700] size=[11.835,5.401]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_0): CLEAR min_dist=0.2595 closest_a=[34.405,95.644,50.267] closest_b=[34.146,95.653,50.265]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_1): CLEAR min_dist=0.3401 closest_a=[33.861,95.310,45.080] closest_b=[33.861,95.650,45.080]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_2): CLEAR min_dist=0.3500 closest_a=[33.576,95.310,51.281] closest_b=[33.576,95.660,51.281]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_3): CLEAR min_dist=0.3599 closest_a=[33.291,95.310,51.535] closest_b=[33.291,95.670,51.535]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_4): CLEAR min_dist=0.3699 closest_a=[33.007,95.310,51.741] closest_b=[33.007,95.680,51.741]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_5): CLEAR min_dist=0.3798 closest_a=[32.722,95.310,51.910] closest_b=[32.722,95.690,51.910]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_6): CLEAR min_dist=0.3897 closest_a=[32.438,95.310,52.053] closest_b=[32.438,95.700,52.053]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_7): CLEAR min_dist=0.3214 closest_a=[31.878,95.879,52.600] closest_b=[31.878,95.879,52.279]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_0): CLEAR min_dist=0.2595 closest_a=[34.405,100.356,50.267] closest_b=[34.146,100.347,50.265]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_1): CLEAR min_dist=0.3401 closest_a=[33.861,100.690,45.080] closest_b=[33.861,100.350,45.080]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_2): CLEAR min_dist=0.3500 closest_a=[33.576,100.690,51.281] closest_b=[33.576,100.340,51.281]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_3): CLEAR min_dist=0.3599 closest_a=[33.291,100.690,51.535] closest_b=[33.291,100.330,51.535]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_4): CLEAR min_dist=0.3699 closest_a=[33.007,100.690,51.741] closest_b=[33.007,100.320,51.741]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_5): CLEAR min_dist=0.3798 closest_a=[32.722,100.690,51.910] closest_b=[32.722,100.310,51.910]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_6): CLEAR min_dist=0.3897 closest_a=[32.438,100.690,52.053] closest_b=[32.438,100.300,52.053]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_7): CLEAR min_dist=0.3214 closest_a=[31.878,100.121,52.600] closest_b=[31.878,100.121,52.279]",
+    "query: clearance(chand_pol, chand_door_open_0_board_0): CLEAR min_dist=0.2546 closest_a=[-40.300,124.580,49.103] closest_b=[-40.046,124.571,49.100]",
+    "query: clearance(chand_pol, chand_door_open_0_board_1): CLEAR min_dist=0.3410 closest_a=[-39.733,124.910,49.618] closest_b=[-39.733,124.569,49.618]",
+    "query: clearance(chand_pol, chand_door_open_0_board_2): CLEAR min_dist=0.3519 closest_a=[-39.421,124.910,49.886] closest_b=[-39.421,124.558,49.886]",
+    "query: clearance(chand_pol, chand_door_open_0_board_3): CLEAR min_dist=0.3628 closest_a=[-39.109,124.910,50.081] closest_b=[-39.109,124.547,50.081]",
+    "query: clearance(chand_pol, chand_door_open_0_board_4): CLEAR min_dist=0.3737 closest_a=[-38.797,124.910,50.239] closest_b=[-38.797,124.536,50.239]",
+    "query: clearance(chand_pol, chand_door_open_0_board_5): CLEAR min_dist=0.3846 closest_a=[-38.485,124.910,50.367] closest_b=[-38.485,124.525,50.367]",
+    "query: clearance(chand_pol, chand_door_open_0_board_6): CLEAR min_dist=0.3955 closest_a=[-38.173,124.910,50.477] closest_b=[-38.173,124.514,50.477]",
+    "query: clearance(chand_pol, chand_door_open_0_board_7): CLEAR min_dist=0.3260 closest_a=[-37.558,124.333,50.975] closest_b=[-37.558,124.333,50.649]",
+    "query: clearance(chand_pol, chand_door_open_2_board_0): CLEAR min_dist=0.2546 closest_a=[-40.300,119.420,49.103] closest_b=[-40.046,119.429,49.100]",
+    "query: clearance(chand_pol, chand_door_open_2_board_1): CLEAR min_dist=0.3410 closest_a=[-39.733,119.090,49.618] closest_b=[-39.733,119.431,49.618]",
+    "query: clearance(chand_pol, chand_door_open_2_board_2): CLEAR min_dist=0.3519 closest_a=[-39.421,119.090,49.886] closest_b=[-39.421,119.442,49.886]",
+    "query: clearance(chand_pol, chand_door_open_2_board_3): CLEAR min_dist=0.3628 closest_a=[-39.109,119.090,50.081] closest_b=[-39.109,119.453,50.081]",
+    "query: clearance(chand_pol, chand_door_open_2_board_4): CLEAR min_dist=0.3737 closest_a=[-38.797,119.090,50.239] closest_b=[-38.797,119.464,50.239]",
+    "query: clearance(chand_pol, chand_door_open_2_board_5): CLEAR min_dist=0.3846 closest_a=[-38.485,119.090,50.367] closest_b=[-38.485,119.475,50.367]",
+    "query: clearance(chand_pol, chand_door_open_2_board_6): CLEAR min_dist=0.3955 closest_a=[-38.173,119.090,50.477] closest_b=[-38.173,119.486,50.477]",
+    "query: clearance(chand_pol, chand_door_open_2_board_7): CLEAR min_dist=0.3260 closest_a=[-37.558,119.667,50.975] closest_b=[-37.558,119.667,50.649]"
+  ],
+  "lintTotal": 633,
+  "doorToCoreWarnings": [],
+  "rollback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'amber-f-final-fitting'\nOK [0.00ms] parts=0\nsync: rev=r12 render=r9(stale) export=none"
+      }
+    ],
+    "isError": false
+  }
+}

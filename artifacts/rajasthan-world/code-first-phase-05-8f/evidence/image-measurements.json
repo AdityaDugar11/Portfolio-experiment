@@ -1,0 +1,45 @@
+{
+  "hero": 32.09565979166667,
+  "marked": 29.086149375,
+  "marked-top": 20.12256208333333,
+  "ramp-eye": 28.827651875,
+  "ramp-drone": 18.87121375,
+  "suraj-facade": 9.7003775,
+  "suraj-eye": 23.376235833333336,
+  "suraj-court": 2.4607329166666663,
+  "proof-facade": 15.736949375,
+  "section": 30.696451249999996,
+  "chand": 3.3615141666666664,
+  "chand-eye": 5.086008958333333,
+  "chand-court": 6.240908958333333,
+  "chand-junction": 2.374016041666667,
+  "chand-section": 20.729318958333334,
+  "rear": 20.819186875,
+  "lake": 30.14349333333333,
+  "mansingh": 28.981334791666665,
+  "jharokha": 12.773658124999999,
+  "chhatri": 12.878710208333333,
+  "masonry": 9.307523125,
+  "aerial": 38.42363854166667,
+  "layers-hero": {
+    "macro": 0.3740727083333333,
+    "medium": 0.227111875,
+    "micro": 0.007530416666666667,
+    "combined": 0.50079375
+  },
+  "layers-suraj-facade": {
+    "macro": 2.63704125,
+    "medium": 1.0588718750000001,
+    "micro": 0.3515441666666667,
+    "combined": 2.855948125
+  },
+  "layers-masonry": {
+    "macro": 2.206248125,
+    "medium": 0.8770895833333334,
+    "micro": 0.4560525,
+    "combined": 2.3922604166666663
+  },
+  "baseline-vs-historical": 0.0,
+  "raw-hero-vs-batched": 0.0005,
+  "restoration": 0.0
+}

@@ -1,0 +1,79 @@
+{
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK checkpoint 'amber-f-vault' saved (parts=0, rev=r8)"
+      }
+    ],
+    "isError": false
+  },
+  "summary": "OK [232.01ms] parts=449",
+  "queries": [
+    "query: clearance(bhairav_pol, _bhairav_clear): CLEAR min_dist=0.4469 closest_a=[52.312,76.033,42.303] closest_b=[51.868,76.010,42.250]",
+    "query: section(bhairav_pol, z=39.000): loops=2 area=22.5600 perim=28.6000 xy=[42.842,75.300]..[54.678,80.700] size=[11.835,5.401]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_0): CLEAR min_dist=0.2619 closest_a=[34.405,95.646,50.282] closest_b=[34.143,95.655,50.280]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_1): CLEAR min_dist=0.3400 closest_a=[33.862,95.310,45.080] closest_b=[33.862,95.650,45.080]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_2): CLEAR min_dist=0.3498 closest_a=[33.581,95.310,51.276] closest_b=[33.581,95.660,51.276]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_3): CLEAR min_dist=0.3597 closest_a=[33.299,95.310,51.529] closest_b=[33.299,95.670,51.529]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_4): CLEAR min_dist=0.3695 closest_a=[33.018,95.310,51.734] closest_b=[33.018,95.679,51.734]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_5): CLEAR min_dist=0.3793 closest_a=[32.737,95.310,51.902] closest_b=[32.737,95.689,51.902]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_6): CLEAR min_dist=0.3891 closest_a=[32.456,95.310,52.045] closest_b=[32.456,95.699,52.045]",
+    "query: clearance(suraj_pol, suraj_door_open_0_board_7): CLEAR min_dist=0.3324 closest_a=[31.909,95.878,52.600] closest_b=[31.909,95.878,52.268]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_0): CLEAR min_dist=0.2619 closest_a=[34.405,100.354,50.282] closest_b=[34.143,100.345,50.280]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_1): CLEAR min_dist=0.3400 closest_a=[33.862,100.690,45.080] closest_b=[33.862,100.350,45.080]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_2): CLEAR min_dist=0.3498 closest_a=[33.581,100.690,51.276] closest_b=[33.581,100.340,51.276]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_3): CLEAR min_dist=0.3597 closest_a=[33.299,100.690,51.529] closest_b=[33.299,100.330,51.529]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_4): CLEAR min_dist=0.3695 closest_a=[33.018,100.690,51.734] closest_b=[33.018,100.321,51.734]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_5): CLEAR min_dist=0.3793 closest_a=[32.737,100.690,51.902] closest_b=[32.737,100.311,51.902]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_6): CLEAR min_dist=0.3891 closest_a=[32.456,100.690,52.045] closest_b=[32.456,100.301,52.045]",
+    "query: clearance(suraj_pol, suraj_door_open_2_board_7): CLEAR min_dist=0.3324 closest_a=[31.909,100.122,52.600] closest_b=[31.909,100.122,52.268]",
+    "query: clearance(chand_pol, chand_door_open_0_board_0): CLEAR min_dist=0.2571 closest_a=[-40.300,124.577,49.113] closest_b=[-40.043,124.568,49.111]",
+    "query: clearance(chand_pol, chand_door_open_0_board_1): CLEAR min_dist=0.3410 closest_a=[-39.734,124.910,49.617] closest_b=[-39.734,124.569,49.617]",
+    "query: clearance(chand_pol, chand_door_open_0_board_2): CLEAR min_dist=0.3518 closest_a=[-39.426,124.910,49.882] closest_b=[-39.426,124.558,49.882]",
+    "query: clearance(chand_pol, chand_door_open_0_board_3): CLEAR min_dist=0.3625 closest_a=[-39.117,124.910,50.076] closest_b=[-39.117,124.547,50.076]",
+    "query: clearance(chand_pol, chand_door_open_0_board_4): CLEAR min_dist=0.3733 closest_a=[-38.808,124.910,50.234] closest_b=[-38.808,124.537,50.234]",
+    "query: clearance(chand_pol, chand_door_open_0_board_5): CLEAR min_dist=0.3841 closest_a=[-38.500,124.910,50.362] closest_b=[-38.500,124.526,50.362]",
+    "query: clearance(chand_pol, chand_door_open_0_board_6): CLEAR min_dist=0.3949 closest_a=[-38.191,124.910,50.471] closest_b=[-38.191,124.515,50.471]",
+    "query: clearance(chand_pol, chand_door_open_0_board_7): CLEAR min_dist=0.3337 closest_a=[-37.589,124.334,50.975] closest_b=[-37.589,124.334,50.641]",
+    "query: clearance(chand_pol, chand_door_open_2_board_0): CLEAR min_dist=0.2571 closest_a=[-40.300,119.423,49.113] closest_b=[-40.043,119.432,49.111]",
+    "query: clearance(chand_pol, chand_door_open_2_board_1): CLEAR min_dist=0.3410 closest_a=[-39.734,119.090,49.617] closest_b=[-39.734,119.431,49.617]",
+    "query: clearance(chand_pol, chand_door_open_2_board_2): CLEAR min_dist=0.3518 closest_a=[-39.426,119.090,49.882] closest_b=[-39.426,119.442,49.882]",
+    "query: clearance(chand_pol, chand_door_open_2_board_3): CLEAR min_dist=0.3625 closest_a=[-39.117,119.090,50.076] closest_b=[-39.117,119.453,50.076]",
+    "query: clearance(chand_pol, chand_door_open_2_board_4): CLEAR min_dist=0.3733 closest_a=[-38.808,119.090,50.234] closest_b=[-38.808,119.463,50.234]",
+    "query: clearance(chand_pol, chand_door_open_2_board_5): CLEAR min_dist=0.3841 closest_a=[-38.500,119.090,50.362] closest_b=[-38.500,119.474,50.362]",
+    "query: clearance(chand_pol, chand_door_open_2_board_6): CLEAR min_dist=0.3949 closest_a=[-38.191,119.090,50.471] closest_b=[-38.191,119.485,50.471]",
+    "query: clearance(chand_pol, chand_door_open_2_board_7): CLEAR min_dist=0.3337 closest_a=[-37.589,119.666,50.975] closest_b=[-37.589,119.666,50.641]"
+  ],
+  "lintTotal": 633,
+  "doorToCoreWarnings": [],
+  "exports": [
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "OK rendered 512x512 quad [section] preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/evidence/suraj-native-section.png' [2.80ms]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "OK rendered 512x512 quad [section] preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/evidence/chand-native-section.png' [1.83ms]"
+        }
+      ],
+      "isError": false
+    }
+  ],
+  "rollback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'amber-f-vault'\nOK [0.00ms] parts=0\nsync: rev=r10 render=r9(stale) export=none"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "head": "eb7ffd5ec1638d2cf75910d65b030a0af1913a35",
+  "tracked_changes": [
+    "docs/PAGE_02_WORLD_SPEC.md",
+    "docs/continuity/CURRENT_STATE.md",
+    "docs/continuity/DECISION_LOG.md",
+    "docs/continuity/HANDOVER.md",
+    "docs/continuity/ROADMAP.md"
+  ],
+  "git_diff_check": "passed",
+  "unchanged_hashes": {
+    "artifacts/rajasthan-world/code-first-phase-05-8d/assets/detail.glb": {
+      "sha256": "26638f5b4d292a3bfcae1b8fa4b280d21f71e7beb30014987d3cd4d8d01b9041",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8d/assets/detail.sculta": {
+      "sha256": "fdb1cbca4dd1f85d0edc8dabacc8e7a6a8ca18de514a9453840b7cf5cc312979",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8d/assets/amber-relief.json": {
+      "sha256": "9993309d75d4c7b3e6df1d161e97e4bd0fb480911a46b40bd8b1e530865d7d5c",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8d/terrain.ts": {
+      "sha256": "baaa211df3d30bd4a507dc278da97c67be3244ca6793bf8a8ff8da787c4ef310",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8d/site.json": {
+      "sha256": "d2b8f395a8353bc1dd27766658dca9dc3948bdf7a8cf6ad911a2fa829667bd98",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8e-1/preview.ts": {
+      "sha256": "364d301c14090cc66d0e62ae1e04cc865ff591c5db3c62aa0b1040e26f43cd98",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-8e-1/evidence/verify/hero-combined.png": {
+      "sha256": "7a2884b4e2c2e37d0c5b854e871aa6453029b2299ea514c713ef547b077c6c0d",
+      "matches_head": true
+    },
+    "docs/STORY_CONTENT.md": {
+      "sha256": "70289daaef623b7063108373a517cf6412ae3681d35524e8c6fb6bd0564c3dcf",
+      "matches_head": true
+    },
+    "docs/MASTER_CREATIVE_BRIEF.md": {
+      "sha256": "b8c251e7cf7f9c71b0d9519a66022e6a106e1e3495d1dbb316fced012e6cae0f",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-color.webp": {
+      "sha256": "522d35ad132c1f7743f9d261dd73ac63c52f7559225d38d0c3e7b948ad2c1705",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-normal.webp": {
+      "sha256": "877ceb22a4c36819e37f5a5f91c88006cd6470eb4e5a3420c00b8e9782de61a4",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-arm.webp": {
+      "sha256": "dac77d3ce82156b9abdc6c6b477e63721db79c077b62a35d8f67ba9cfb1009ad",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp": {
+      "sha256": "1ac3bd31a525b6a2fec7f13814925f96adfcd67c9bcec1ec0145d2dcb63f8dcd",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp": {
+      "sha256": "d2a57d225d33554973c2eb78f42dd3f48fa66b3a9ad431f300ed3f1c30d07975",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp": {
+      "sha256": "e912f1a6cde4eb57d976cd85bb00f2b5d897aed5280ba78f89c16fecb4de2302",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp": {
+      "sha256": "d2762cf5e02bff5cb77809424524b2e4724a7ad77d1e1cdf4139fcfc466d7a20",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp": {
+      "sha256": "5f81a4dd14380b8e8113210794e92ff91485ca258401f588f245eb8a434bf847",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp": {
+      "sha256": "e3aa7a439846bf7b8cce4fa9f69b37cd46f4d942d63996a4c229751f0bb8a523",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp": {
+      "sha256": "9e67cf2a9e94bee5aa344883cdc2888aa34ec9d0e489a86f3bec1a3f9d263972",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp": {
+      "sha256": "c265daff2daf01af6039d783579086f40b8aac9c3371176f2302dded32f0d27a",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp": {
+      "sha256": "8cfa9346b4c326daf5c28132fb75b34b8352257a783e8ede53bec2b1283bffec",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp": {
+      "sha256": "da060c509196ba09edce4a786460314104c0754d3c740f8f07ab656317864f5e",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp": {
+      "sha256": "e7ce76957c577adf29fc452072b37734f81541001a27d302e42df36617ae767b",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp": {
+      "sha256": "a686e7608e37116dfcb1185f1e86a881771289948a5fa5bc4762929cfe42f96a",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp": {
+      "sha256": "1e38748bc3af32d4cb651510cd000107fa7bf8c9f90f169f342f583da08288be",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp": {
+      "sha256": "a44f8015969f1c0f44503f5d6e67783bbf6662b0bf3dfc0d0944667cb53fe76c",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp": {
+      "sha256": "cd88ff80cb0e06718dac08731f8370deefe02881e15e756e2478a47476dfaf08",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-color.webp": {
+      "sha256": "bad3c67c5db70c44cb64a0fea0364063f19b8526a55cdc025a7a05ab7edd8048",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-normal.webp": {
+      "sha256": "468caf9d307156dab46ac2775c10359c0b13059fb4f4e478aee4a54df6e0fdd7",
+      "matches_head": true
+    },
+    "artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-arm.webp": {
+      "sha256": "5a9410579c41d16ff30be234f77c210b9228bcf45c78118a290493fb0d2aab69",
+      "matches_head": true
+    }
+  },
+  "additional_prior_hashes": {
+    "/home/adityadugar/Documents/sculta/target/release/sculta": {
+      "sha256": "5ec832a5210a8537f93089641aec9a37d15cfafbe44f8ef9c2c6fdb984f6d0af",
+      "matches_prior": true
+    },
+    "/home/adityadugar/Documents/sculta/target/release/sculta-mcp": {
+      "sha256": "2616a47b9edbca993fafca89565263f92f4b17544814e3d6e019b7363bae0741",
+      "matches_prior": true
+    },
+    "/home/adityadugar/Downloads/Rajasthan/Golden Majesty of Amber Fort.png": {
+      "sha256": "61688a38675f096cc046f4afd5ba6aa5f4af6d21dfdd2e5f5cbc54eb0bf8373d",
+      "matches_prior": true
+    }
+  },
+  "sculta_status": ""
+}

@@ -1,0 +1,49 @@
+Before | RAM available 6760/15337 MiB | NVIDIA VRAM 2038 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f-proof.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+proof hero-before 343 1275055 1.684832
+proof marked-before 126 1067879 
+proof marked-top-before 84 1031325 
+proof ramp-eye-before 80 666214 
+proof ramp-drone-before 153 1085851 
+proof suraj-facade-before 78 662894 
+proof suraj-eye-before 79 665118 
+proof suraj-court-before 54 984753 
+proof proof-facade-before 145 1063311 
+proof section-before 110 1048941 
+proof hero-proof 449 1287127 2.072272
+proof marked-proof 179 1076297 
+proof marked-top-proof 141 1045531 
+proof ramp-eye-proof 133 672250 
+proof ramp-drone-proof 206 1094269 
+proof suraj-facade-proof 130 668642 
+proof suraj-eye-proof 131 670866 
+proof suraj-court-proof 107 990789 
+proof proof-facade-proof 197 1069335 
+proof section-proof 162 1054689 
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: TypeError: Cannot read properties of undefined (reading 'color')
+
+'error' !== 'ready'
+
+    at makePage (file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/browser.mjs:35:10)
+    at async file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/browser.mjs:76:16 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'error',
+  expected: 'ready',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.7.0
+After | RAM available 6420/15337 MiB | NVIDIA VRAM 2104 MiB | scope peak 758.2 MiB
+Peak/min summary | Min RAM 5843 MiB | Peak VRAM 2464 MiB | Scope peak 758.2 MiB
+Traceback (most recent call last):
+  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/run-guarded.py", line 29, in <module>
+    GUARD["run"](PREFIX+"-"+option+".scope",*PROFILES[option])
+  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-2/junagarh/run-guarded.py", line 180, in run
+    raise RuntimeError(f'{unit} exited with code {child.returncode}')
+RuntimeError: living-signal-rajasthan-058f-proof.scope exited with code 1

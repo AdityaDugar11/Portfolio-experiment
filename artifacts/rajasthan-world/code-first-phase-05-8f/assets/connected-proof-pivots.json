@@ -1,0 +1,24 @@
+[
+  {
+    "gate": "suraj",
+    "leaf": -1,
+    "sculta_metres": [
+      34.150000000000006,
+      95.72,
+      45
+    ],
+    "axis": "Z",
+    "open_degrees": 88
+  },
+  {
+    "gate": "suraj",
+    "leaf": 1,
+    "sculta_metres": [
+      34.150000000000006,
+      100.28,
+      45
+    ],
+    "axis": "Z",
+    "open_degrees": -88
+  }
+]

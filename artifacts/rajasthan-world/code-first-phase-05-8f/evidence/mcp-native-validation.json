@@ -1,0 +1,102 @@
+{
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK checkpoint 'amber-f-final' saved (parts=0, rev=r4)"
+      }
+    ],
+    "isError": false
+  },
+  "evaluation": {
+    "first": "OK [417.78ms] parts=565",
+    "queries": [
+      "query: clearance(bhairav_pol, _bhairav_clear): CLEAR min_dist=0.4469 closest_a=[52.312,76.033,42.303] closest_b=[51.868,76.010,42.250]",
+      "query: section(bhairav_pol, z=39.000): loops=2 area=22.5600 perim=28.6000 xy=[42.842,75.300]..[54.678,80.700] size=[11.835,5.401]"
+    ],
+    "selected": [
+      "- bhairav_pol: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=321.411 bbox=[42.84,75.30,36.90]..[54.68,80.70,46.55] size=[11.84,5.40,9.65]",
+      "- bhairav_west_foundation_return: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=240.315 bbox=[40.65,75.50,30.80]..[44.65,80.80,43.55] size=[4.00,5.30,12.75]",
+      "- chand_pol: V=428 F=852 WT=ok NM=0 B=0 g=0 vol=1176.558 bbox=[-44.14,113.26,44.42]..[-36.06,130.74,54.62] size=[8.08,17.48,10.20]",
+      "- jas_upper_lake_range: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=4985.421 bbox=[15.00,-42.00,71.46]..[37.00,-13.00,79.50] size=[22.00,29.00,8.04]",
+      "- mansingh_south_mass: V=1486 F=2968 WT=ok NM=0 B=0 g=0 vol=17186.059 bbox=[-41.00,-134.00,64.00]..[25.00,-118.00,80.60] size=[66.00,16.00,16.60]",
+      "- suraj_pol: V=1199 F=2394 WT=ok NM=0 B=0 g=0 vol=944.429 bbox=[30.38,91.26,45.00]..[38.03,104.74,56.82] size=[7.65,13.48,11.82]"
+    ],
+    "lintCount": 1017,
+    "isError": false
+  },
+  "inspection": [
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- bhairav_pol: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=321.411 bbox=[42.84,75.30,36.90]..[54.68,80.70,46.55] size=[11.84,5.40,9.65]\n  tags: back(37) bottom(4) front(37) left(2) right(2) side(68) top(2)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(bhairav_pol): size=[11.835,5.401,9.650] center=[48.760,78.000,41.725] sym=none wall_min=2.350 wall_p01=2.350 wall_med=4.800\n  planes(16) (top 6 of 16):\n    +y @ y=77.741 area=66.961 center=[48.634,80.397,42.769] span=[11.584,0.607,9.650]\n    -y @ y=72.941 area=66.961 center=[48.886,75.603,42.769] span=[11.584,0.607,9.650]\n    +z @ z=46.550 area=55.680 center=[48.760,78.000,46.550] span=[11.835,5.401,0.000]\n    +x @ x=58.575 area=46.320 center=[54.552,78.304,41.725] span=[0.251,4.793,9.650]\n    -x @ x=46.975 area=46.320 center=[42.968,77.696,41.725] span=[0.251,4.793,9.650]\n    +x @ x=49.325 area=25.680 center=[45.315,77.819,39.575] span=[0.251,4.793,5.350]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- bhairav_west_foundation_return: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=240.315 bbox=[40.65,75.50,30.80]..[44.65,80.80,43.55] size=[4.00,5.30,12.75]\n  tags: bottom(1) side(4) top(1)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(bhairav_west_foundation_return): size=[4.000,5.300,12.750] center=[42.650,78.150,37.175] sym=Z wall_min=3.728 wall_p01=3.729 wall_med=5.108\n  planes(6):\n    -x @ x=34.117 area=67.818 center=[40.875,78.150,37.175] span=[0.450,5.300,12.750]\n    +x @ x=46.660 area=61.860 center=[44.585,78.025,37.175] span=[0.130,4.850,12.750]\n    -y @ y=74.460 area=51.016 center=[42.650,75.550,37.175] span=[4.000,0.100,12.750]\n    oblique @ n=[0.10,0.99,0.00] d=84.564 area=43.833 center=[42.810,80.625,37.175] span=[3.420,0.350,12.750]\n    -z @ z=30.800 area=18.848 center=[42.730,78.088,30.800] span=[4.000,5.300,0.000]\n    +z @ z=43.550 area=18.848 center=[42.730,78.088,43.550] span=[4.000,5.300,0.000]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- suraj_pol: V=1199 F=2394 WT=ok NM=0 B=0 g=0 vol=944.429 bbox=[30.38,91.26,45.00]..[38.03,104.74,56.82] size=[7.65,13.48,11.82]\n  tags: back(446) bottom(208) front(185) left(2) right(2) side(1186) top(365)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(suraj_pol): size=[7.650,13.480,11.820] center=[34.200,98.000,50.910] sym=Y wall_min=0.720 wall_p01=0.841 wall_med=6.700\n  planes(16) (top 6 of 16):\n    +x @ x=38.025 area=113.546 center=[38.025,98.000,51.727] span=[0.000,13.480,11.820]\n    -x @ x=30.375 area=105.986 center=[30.375,98.000,51.621] span=[0.000,13.480,11.820]\n    +z @ z=56.820 area=103.122 center=[34.200,98.000,56.820] span=[7.650,13.480,0.000]\n    +y @ y=104.740 area=90.423 center=[34.200,104.740,50.910] span=[7.650,0.000,11.820]\n    -y @ y=91.260 area=90.423 center=[34.200,91.260,50.910] span=[7.650,0.000,11.820]\n    +y @ y=95.620 area=33.500 center=[33.725,95.620,47.500] span=[6.700,0.000,5.000]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- chand_pol: V=428 F=852 WT=ok NM=0 B=0 g=0 vol=1176.558 bbox=[-44.14,113.26,44.42]..[-36.06,130.74,54.62] size=[8.08,17.48,10.20]\n  tags: back(111) bottom(142) front(111) left(2) right(2) side(416) top(68)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(chand_pol): size=[8.080,17.480,10.200] center=[-40.100,122.000,49.520] sym=Y wall_min=1.821 wall_p01=1.830 wall_med=7.130\n  planes(16) (top 6 of 16):\n    +z @ z=54.620 area=141.238 center=[-40.100,122.000,54.620] span=[8.080,17.480,0.000]\n    +x @ x=-36.060 area=140.781 center=[-36.060,122.000,49.870] span=[0.000,17.480,10.200]\n    -x @ x=-44.140 area=134.914 center=[-44.140,122.000,49.951] span=[0.000,17.480,10.200]\n    +y @ y=130.740 area=82.416 center=[-40.100,130.740,49.520] span=[8.080,0.000,10.200]\n    -y @ y=113.260 area=82.416 center=[-40.100,113.260,49.520] span=[8.080,0.000,10.200]\n    -z @ z=44.420 area=49.231 center=[-40.072,127.692,44.420] span=[8.080,6.140,0.000]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- jas_upper_lake_range: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=4985.421 bbox=[15.00,-42.00,71.46]..[37.00,-13.00,79.50] size=[22.00,29.00,8.04]\n  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(jas_upper_lake_range): size=[22.000,29.000,8.040] center=[26.000,-27.500,75.480] sym=Y wall_min=0.480 wall_p01=0.875 wall_med=20.080\n  planes(16) (top 6 of 16):\n    +z @ z=79.500 area=638.000 center=[26.000,-27.500,79.500] span=[22.000,29.000,0.000]\n    -z @ z=71.460 area=638.000 center=[26.000,-27.500,71.460] span=[22.000,29.000,0.000]\n    -x @ x=15.000 area=233.160 center=[15.000,-27.500,75.480] span=[0.000,29.000,8.040]\n    +y @ y=-13.000 area=176.880 center=[26.000,-13.000,75.480] span=[22.000,0.000,8.040]\n    -y @ y=-42.000 area=176.880 center=[26.000,-42.000,75.480] span=[22.000,0.000,8.040]\n    +x @ x=37.000 area=158.108 center=[37.000,-27.500,76.085] span=[0.000,29.000,8.040]"
+        }
+      ],
+      "isError": false
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "- mansingh_south_mass: V=1486 F=2968 WT=ok NM=0 B=0 g=0 vol=17186.059 bbox=[-41.00,-134.00,64.00]..[25.00,-118.00,80.60] size=[66.00,16.00,16.60]\n  tags: back(347) bottom(695) front(450) left(2) right(2) side(1470) top(2)\nsync: rev=r5 render=r3(stale) export=none\nfeatures(mansingh_south_mass): size=[66.000,16.000,16.600] center=[-8.000,-126.000,72.300] sym=none wall_min=0.480 wall_p01=1.728 wall_med=15.180\n  planes(16) (top 6 of 16):\n    -y @ y=-134.000 area=1066.523 center=[-8.047,-134.000,72.220] span=[66.000,0.000,16.600]\n    +z @ z=80.600 area=1056.000 center=[-8.000,-126.000,80.600] span=[66.000,16.000,0.000]\n    -z @ z=64.000 area=1056.000 center=[-8.000,-126.000,64.000] span=[66.000,16.000,0.000]\n    +y @ y=-118.000 area=738.702 center=[-8.000,-118.000,73.697] span=[66.000,0.000,16.600]\n    +x @ x=25.000 area=265.600 center=[25.000,-126.000,72.300] span=[0.000,16.000,16.600]\n    -x @ x=-41.000 area=265.600 center=[-41.000,-126.000,72.300] span=[0.000,16.000,16.600]"
+        }
+      ],
+      "isError": false
+    }
+  ],
+  "export": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rendered 512x512 quad [section] preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f/evidence/marked-native-final-section.png' [2.02ms]"
+      }
+    ],
+    "isError": false
+  },
+  "rollback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'amber-f-final'\nOK [0.00ms] parts=0\nsync: rev=r6 render=r5(stale) export=none"
+      }
+    ],
+    "isError": false
+  }
+}

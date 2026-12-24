@@ -1,5 +1,7 @@
 # Current state
 
+[Phase 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) delivers an isolated native Sculta architectural review in response to the owner’s marked entrance and visual feedback. The result improves entrance articulation and material placement but remains below the artistic visual target. Owner approval is pending.
+
 The owner requested further texture and surface realism after 05.8E. [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) refines the standalone material system at multiple distances with existing geometry protected. Visual approval is pending; 05.8D remains rejected.
 
 The owner visually rejected Phase 05.8D at the committed baseline. [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) isolates light, material, LOD and water quality, with the existing geometry protected. Material foundation review is pending.

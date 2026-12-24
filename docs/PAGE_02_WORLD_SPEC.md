@@ -1,5 +1,7 @@
 # Page 02 — Interactive Rajasthan terrain map
 
+[Phase 05.8F](../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) is the current standalone architectural review. The marked approach proxy has been identified and reconstructed, both outer gateways and selected palace ranges are refined, and the owner visual decision remains pending. 05.8D was rejected; 05.8E and 05.8E.1 remain unapproved. Chapter 04 entrance selection and regional integration remain pending.
+
 [Phase 05.8E.1](../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) is the isolated multi-scale Amber material refinement study. 05.8D was visually rejected; 05.8E improved lighting but the owner requested further material realism. The material foundation remains unapproved. Amber integration and the Chapter 04 entrance decision remain pending.
 
 Phase 05.8D was visually rejected by the owner. [Phase 05.8E](../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) is the standalone material and lighting study awaiting owner approval. Amber integration and the Chapter 04 entrance remain open decisions.
