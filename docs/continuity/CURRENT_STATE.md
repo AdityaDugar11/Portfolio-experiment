@@ -1,5 +1,7 @@
 # Current state
 
+The owner requested further texture and surface realism after 05.8E. [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) refines the standalone material system at multiple distances with existing geometry protected. Visual approval is pending; 05.8D remains rejected.
+
 The owner visually rejected Phase 05.8D at the committed baseline. [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) isolates light, material, LOD and water quality, with the existing geometry protected. Material foundation review is pending.
 
 The owner accepted the committed Junagarh 05.3D-R2 exterior at `9b3e26b` as the workable baseline. R2 restores course and fine-cut sandstone detail in the 05.3D preview while retaining the R1 entrance restoration from 05.3C. Its comparison and inspection evidence remain available in the [Junagarh verification record](../../artifacts/rajasthan-world/code-first-phase-05-3d/VERIFICATION.md).

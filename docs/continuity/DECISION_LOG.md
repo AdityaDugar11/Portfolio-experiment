@@ -1,5 +1,7 @@
 # Decision log
 
+The owner authorized [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) following the 05.8D visual rejection and 05.8E calibration review. The material foundation requires explicit visual approval before architecture work, entrance selection or integration.
+
 The owner visually rejected Phase 05.8D and authorized [Phase 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) as a standalone controlled study. Approval of the material and lighting foundation is required before further architecture; entrance and regional integration remain separate decisions.
 
 ## 23 December 2026

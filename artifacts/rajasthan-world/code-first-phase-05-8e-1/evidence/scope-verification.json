@@ -1,0 +1,27 @@
+{
+  "head": "5739e02f7518ef2fdaae6eaa5358e35fd958f612",
+  "tracked_changes": [
+    "docs/PAGE_02_WORLD_SPEC.md",
+    "docs/continuity/CURRENT_STATE.md",
+    "docs/continuity/DECISION_LOG.md",
+    "docs/continuity/HANDOVER.md",
+    "docs/continuity/ROADMAP.md"
+  ],
+  "untracked_phase": "artifacts/rajasthan-world/code-first-phase-05-8e-1",
+  "git_diff_check": "passed",
+  "additional_hashes": {
+    "/home/adityadugar/Documents/sculta/target/release/sculta": {
+      "match": true,
+      "sha256": "5ec832a5210a8537f93089641aec9a37d15cfafbe44f8ef9c2c6fdb984f6d0af"
+    },
+    "/home/adityadugar/Documents/sculta/target/release/sculta-mcp": {
+      "match": true,
+      "sha256": "2616a47b9edbca993fafca89565263f92f4b17544814e3d6e019b7363bae0741"
+    },
+    "/home/adityadugar/Downloads/Rajasthan/Golden Majesty of Amber Fort.png": {
+      "match": true,
+      "sha256": "61688a38675f096cc046f4afd5ba6aa5f4af6d21dfdd2e5f5cbc54eb0bf8373d"
+    }
+  },
+  "sculta_status": ""
+}

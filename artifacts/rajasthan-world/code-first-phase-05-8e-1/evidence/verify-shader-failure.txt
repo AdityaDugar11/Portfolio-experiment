@@ -1,0 +1,1285 @@
+Before | RAM available 7381/15337 MiB | NVIDIA VRAM 2280 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058e1-verify.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: \n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1615: 'roughnessFactor' : undeclared identifier\n" +
++     "ERROR: 0:1615: 'assign' : l-value required (can't modify a const)\n" +
++     "ERROR: 0:1698: 'roughnessFactor' : undeclared identifier\n" +
++     '\n' +
++     '  1610: \t#endif\n' +
++     '  1611: #endif\n' +
++     '  1612: #ifdef USE_ALPHAHASH\n' +
++     '  1613: \tif ( diffuseColor.a < getAlphaHashThreshold( vPosition ) ) discard;\n' +
++     '  1614: #endif\n' +
++     '> 1615: \tfloat rockR=texture2D(roughnessMap,vRoughnessMapUv).g; roughnessFactor=mix(texture2D(soilRough,groundUv).g,rockR,stone);\n' +
++     '  1616: float metalnessFactor = metalness;\n' +
++     '  1617: #ifdef USE_METALNESSMAP\n' +
++     '  1618: \tvec4 texelMetalness = texture2D( metalnessMap, vMetalnessMapUv );\n' +
++     '  1619: \tmetalnessFactor *= texelMetalness.b;\n' +
++     '  1620: #endif\n' +
++     '  1621: float faceDirection = gl_FrontFacing ? 1.0 : - 1.0; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: \n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1515: 'roughnessFactor' : undeclared identifier\n" +
++     "ERROR: 0:1515: 'assign' : l-value required (can't modify a const)\n" +
++     "ERROR: 0:1598: 'roughnessFactor' : undeclared identifier\n" +
++     '\n' +
++     '  1510: \t#endif\n' +
++     '  1511: #endif\n' +
++     '  1512: #ifdef USE_ALPHAHASH\n' +
++     '  1513: \tif ( diffuseColor.a < getAlphaHashThreshold( vPosition ) ) discard;\n' +
++     '  1514: #endif\n' +
++     '> 1515: \tfloat rockR=texture2D(roughnessMap,vRoughnessMapUv).g; roughnessFactor=mix(texture2D(soilRough,groundUv).g,rockR,stone);\n' +
++     '  1516: float metalnessFactor = metalness;\n' +
++     '  1517: #ifdef USE_METALNESSMAP\n' +
++     '  1518: \tvec4 texelMetalness = texture2D( metalnessMap, vMetalnessMapUv );\n' +
++     '  1519: \tmetalnessFactor *= texelMetalness.b;\n' +
++     '  1520: #endif\n' +
++     '  1521: float faceDirection = gl_FrontFacing ? 1.0 : - 1.0; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: cream\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
++     '  1495:        -runoff*0.1700-baseDirt*0.1800;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: cream\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
++     '  1495:        -runoff*0.1700-baseDirt*0.1800;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: dressed\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.1200;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
++     '  1495:        -runoff*0.1000-baseDirt*0.1200;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: dressed\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.1200;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
++     '  1495:        -runoff*0.1000-baseDirt*0.1200;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: ochre\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0800;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.2800+(patch-.5)*0.1540\n' +
++     '  1495:        -runoff*0.2300-baseDirt*0.2400;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: paving\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.5500;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.2000+(patch-.5)*0.1100\n' +
++     '  1495:        -runoff*0.0400-baseDirt*0.2400;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: base\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1491: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1491: 'patch' : syntax error\n" +
++     '\n' +
++     '  1486: #endif\n' +
++     '  1487:       diffuseColor.rgb *= 1.1800;\n' +
++     '  1488:       \n' +
++     '  1489:      vec3 p=vMaterialWorld;\n' +
++     '  1490:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1491:      float patch=filteredNoise(p/1.85);\n' +
++     '  1492:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1493:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1494:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1495:      float weather=1.+(broad-.5)*0.3000+(patch-.5)*0.1650\n' +
++     '  1496:        -runoff*0.1900-baseDirt*0.3000;\n' +
++     '  1497:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: red\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.1500+(patch-.5)*0.0825\n' +
++     '  1495:        -runoff*0.0700-baseDirt*0.1000;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: roof\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.5800;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.2400+(patch-.5)*0.1320\n' +
++     '  1495:        -runoff*0.0400-baseDirt*0.3200;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: fresco\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.1300+(patch-.5)*0.0715\n' +
++     '  1495:        -runoff*0.0800-baseDirt*0.1000;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: green_inlay\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1490: 'patch' : syntax error\n" +
++     '\n' +
++     '  1485: #endif\n' +
++     '  1486:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1487:       \n' +
++     '  1488:      vec3 p=vMaterialWorld;\n' +
++     '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1490:      float patch=filteredNoise(p/1.85);\n' +
++     '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1494:      float weather=1.+(broad-.5)*0.1000+(patch-.5)*0.0550\n' +
++     '  1495:        -runoff*0.0300-baseDirt*0.0500;\n' +
++     '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: wood\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1489: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1489: 'patch' : syntax error\n" +
++     '\n' +
++     '  1484: #endif\n' +
++     '  1485:       diffuseColor.rgb *= 1.6000;\n' +
++     '  1486:       \n' +
++     '  1487:      vec3 p=vMaterialWorld;\n' +
++     '  1488:      float broad=filteredNoise(p/vec3(.4,2.2,.4));\n' +
++     '> 1489:      float patch=filteredNoise(p/1.85);\n' +
++     '  1490:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1491:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1492:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1493:      float weather=1.+(broad-.5)*0.2100+(patch-.5)*0.1155\n' +
++     '  1494:        -runoff*0.1000-baseDirt*0.1300;\n' +
++     '  1495:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: cream\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
++     '  1595:        -runoff*0.1700-baseDirt*0.1800;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: cream\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
++     '  1595:        -runoff*0.1700-baseDirt*0.1800;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: dressed\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.1200;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
++     '  1595:        -runoff*0.1000-baseDirt*0.1200;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: dressed\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.1200;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
++     '  1595:        -runoff*0.1000-baseDirt*0.1200;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: ochre\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0800;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.2800+(patch-.5)*0.1540\n' +
++     '  1595:        -runoff*0.2300-baseDirt*0.2400;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: paving\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.5500;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.2000+(patch-.5)*0.1100\n' +
++     '  1595:        -runoff*0.0400-baseDirt*0.2400;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: base\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1591: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1591: 'patch' : syntax error\n" +
++     '\n' +
++     '  1586: #endif\n' +
++     '  1587:       diffuseColor.rgb *= 1.1800;\n' +
++     '  1588:       \n' +
++     '  1589:      vec3 p=vMaterialWorld;\n' +
++     '  1590:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1591:      float patch=filteredNoise(p/1.85);\n' +
++     '  1592:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1593:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1594:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1595:      float weather=1.+(broad-.5)*0.3000+(patch-.5)*0.1650\n' +
++     '  1596:        -runoff*0.1900-baseDirt*0.3000;\n' +
++     '  1597:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: red\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.1500+(patch-.5)*0.0825\n' +
++     '  1595:        -runoff*0.0700-baseDirt*0.1000;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: roof\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.5800;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.2400+(patch-.5)*0.1320\n' +
++     '  1595:        -runoff*0.0400-baseDirt*0.3200;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: fresco\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.1300+(patch-.5)*0.0715\n' +
++     '  1595:        -runoff*0.0800-baseDirt*0.1000;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: green_inlay\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1590: 'patch' : syntax error\n" +
++     '\n' +
++     '  1585: #endif\n' +
++     '  1586:       diffuseColor.rgb *= 1.0000;\n' +
++     '  1587:       \n' +
++     '  1588:      vec3 p=vMaterialWorld;\n' +
++     '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
++     '> 1590:      float patch=filteredNoise(p/1.85);\n' +
++     '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1594:      float weather=1.+(broad-.5)*0.1000+(patch-.5)*0.0550\n' +
++     '  1595:        -runoff*0.0300-baseDirt*0.0500;\n' +
++     '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
++   'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
++     '\n' +
++     'Material Name: wood\n' +
++     'Material Type: MeshStandardMaterial\n' +
++     '\n' +
++     'Program Info Log: Fragment shader is not compiled.\n' +
++     '\n' +
++     'FRAGMENT\n' +
++     '\n' +
++     "ERROR: 0:1589: 'patch' : Illegal use of reserved word\n" +
++     "ERROR: 0:1589: 'patch' : syntax error\n" +
++     '\n' +
++     '  1584: #endif\n' +
++     '  1585:       diffuseColor.rgb *= 1.6000;\n' +
++     '  1586:       \n' +
++     '  1587:      vec3 p=vMaterialWorld;\n' +
++     '  1588:      float broad=filteredNoise(p/vec3(.4,2.2,.4));\n' +
++     '> 1589:      float patch=filteredNoise(p/1.85);\n' +
++     '  1590:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
++     '  1591:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
++     '  1592:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
++     '  1593:      float weather=1.+(broad-.5)*0.2100+(patch-.5)*0.1155\n' +
++     '  1594:        -runoff*0.1000-baseDirt*0.1300;\n' +
++     '  1595:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]'
++ ]
+- []
+
+    at capture (file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8e-1/browser.mjs:57:10)
+    at async file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8e-1/browser.mjs:71:11 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: \n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1615: 'roughnessFactor' : undeclared identifier\n" +
+      "ERROR: 0:1615: 'assign' : l-value required (can't modify a const)\n" +
+      "ERROR: 0:1698: 'roughnessFactor' : undeclared identifier\n" +
+      '\n' +
+      '  1610: \t#endif\n' +
+      '  1611: #endif\n' +
+      '  1612: #ifdef USE_ALPHAHASH\n' +
+      '  1613: \tif ( diffuseColor.a < getAlphaHashThreshold( vPosition ) ) discard;\n' +
+      '  1614: #endif\n' +
+      '> 1615: \tfloat rockR=texture2D(roughnessMap,vRoughnessMapUv).g; roughnessFactor=mix(texture2D(soilRough,groundUv).g,rockR,stone);\n' +
+      '  1616: float metalnessFactor = metalness;\n' +
+      '  1617: #ifdef USE_METALNESSMAP\n' +
+      '  1618: \tvec4 texelMetalness = texture2D( metalnessMap, vMetalnessMapUv );\n' +
+      '  1619: \tmetalnessFactor *= texelMetalness.b;\n' +
+      '  1620: #endif\n' +
+      '  1621: float faceDirection = gl_FrontFacing ? 1.0 : - 1.0; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: \n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1515: 'roughnessFactor' : undeclared identifier\n" +
+      "ERROR: 0:1515: 'assign' : l-value required (can't modify a const)\n" +
+      "ERROR: 0:1598: 'roughnessFactor' : undeclared identifier\n" +
+      '\n' +
+      '  1510: \t#endif\n' +
+      '  1511: #endif\n' +
+      '  1512: #ifdef USE_ALPHAHASH\n' +
+      '  1513: \tif ( diffuseColor.a < getAlphaHashThreshold( vPosition ) ) discard;\n' +
+      '  1514: #endif\n' +
+      '> 1515: \tfloat rockR=texture2D(roughnessMap,vRoughnessMapUv).g; roughnessFactor=mix(texture2D(soilRough,groundUv).g,rockR,stone);\n' +
+      '  1516: float metalnessFactor = metalness;\n' +
+      '  1517: #ifdef USE_METALNESSMAP\n' +
+      '  1518: \tvec4 texelMetalness = texture2D( metalnessMap, vMetalnessMapUv );\n' +
+      '  1519: \tmetalnessFactor *= texelMetalness.b;\n' +
+      '  1520: #endif\n' +
+      '  1521: float faceDirection = gl_FrontFacing ? 1.0 : - 1.0; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: cream\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
+      '  1495:        -runoff*0.1700-baseDirt*0.1800;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: cream\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
+      '  1495:        -runoff*0.1700-baseDirt*0.1800;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: dressed\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.1200;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
+      '  1495:        -runoff*0.1000-baseDirt*0.1200;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: dressed\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.1200;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
+      '  1495:        -runoff*0.1000-baseDirt*0.1200;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: ochre\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0800;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.2800+(patch-.5)*0.1540\n' +
+      '  1495:        -runoff*0.2300-baseDirt*0.2400;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: paving\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.5500;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.2000+(patch-.5)*0.1100\n' +
+      '  1495:        -runoff*0.0400-baseDirt*0.2400;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: base\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1491: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1491: 'patch' : syntax error\n" +
+      '\n' +
+      '  1486: #endif\n' +
+      '  1487:       diffuseColor.rgb *= 1.1800;\n' +
+      '  1488:       \n' +
+      '  1489:      vec3 p=vMaterialWorld;\n' +
+      '  1490:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1491:      float patch=filteredNoise(p/1.85);\n' +
+      '  1492:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1493:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1494:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1495:      float weather=1.+(broad-.5)*0.3000+(patch-.5)*0.1650\n' +
+      '  1496:        -runoff*0.1900-baseDirt*0.3000;\n' +
+      '  1497:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: red\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.1500+(patch-.5)*0.0825\n' +
+      '  1495:        -runoff*0.0700-baseDirt*0.1000;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: roof\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.5800;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.2400+(patch-.5)*0.1320\n' +
+      '  1495:        -runoff*0.0400-baseDirt*0.3200;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: fresco\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.1300+(patch-.5)*0.0715\n' +
+      '  1495:        -runoff*0.0800-baseDirt*0.1000;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: green_inlay\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1490: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1490: 'patch' : syntax error\n" +
+      '\n' +
+      '  1485: #endif\n' +
+      '  1486:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1487:       \n' +
+      '  1488:      vec3 p=vMaterialWorld;\n' +
+      '  1489:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1490:      float patch=filteredNoise(p/1.85);\n' +
+      '  1491:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1492:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1493:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1494:      float weather=1.+(broad-.5)*0.1000+(patch-.5)*0.0550\n' +
+      '  1495:        -runoff*0.0300-baseDirt*0.0500;\n' +
+      '  1496:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: wood\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1489: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1489: 'patch' : syntax error\n" +
+      '\n' +
+      '  1484: #endif\n' +
+      '  1485:       diffuseColor.rgb *= 1.6000;\n' +
+      '  1486:       \n' +
+      '  1487:      vec3 p=vMaterialWorld;\n' +
+      '  1488:      float broad=filteredNoise(p/vec3(.4,2.2,.4));\n' +
+      '> 1489:      float patch=filteredNoise(p/1.85);\n' +
+      '  1490:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1491:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1492:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1493:      float weather=1.+(broad-.5)*0.2100+(patch-.5)*0.1155\n' +
+      '  1494:        -runoff*0.1000-baseDirt*0.1300;\n' +
+      '  1495:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: cream\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
+      '  1595:        -runoff*0.1700-baseDirt*0.1800;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: cream\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.2200+(patch-.5)*0.1210\n' +
+      '  1595:        -runoff*0.1700-baseDirt*0.1800;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: dressed\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.1200;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
+      '  1595:        -runoff*0.1000-baseDirt*0.1200;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: dressed\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.1200;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.1700+(patch-.5)*0.0935\n' +
+      '  1595:        -runoff*0.1000-baseDirt*0.1200;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: ochre\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0800;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.2800+(patch-.5)*0.1540\n' +
+      '  1595:        -runoff*0.2300-baseDirt*0.2400;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: paving\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.5500;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.2000+(patch-.5)*0.1100\n' +
+      '  1595:        -runoff*0.0400-baseDirt*0.2400;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: base\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1591: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1591: 'patch' : syntax error\n" +
+      '\n' +
+      '  1586: #endif\n' +
+      '  1587:       diffuseColor.rgb *= 1.1800;\n' +
+      '  1588:       \n' +
+      '  1589:      vec3 p=vMaterialWorld;\n' +
+      '  1590:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1591:      float patch=filteredNoise(p/1.85);\n' +
+      '  1592:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1593:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1594:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1595:      float weather=1.+(broad-.5)*0.3000+(patch-.5)*0.1650\n' +
+      '  1596:        -runoff*0.1900-baseDirt*0.3000;\n' +
+      '  1597:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: red\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.1500+(patch-.5)*0.0825\n' +
+      '  1595:        -runoff*0.0700-baseDirt*0.1000;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: roof\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.5800;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.2400+(patch-.5)*0.1320\n' +
+      '  1595:        -runoff*0.0400-baseDirt*0.3200;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: fresco\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.1300+(patch-.5)*0.0715\n' +
+      '  1595:        -runoff*0.0800-baseDirt*0.1000;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: green_inlay\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1590: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1590: 'patch' : syntax error\n" +
+      '\n' +
+      '  1585: #endif\n' +
+      '  1586:       diffuseColor.rgb *= 1.0000;\n' +
+      '  1587:       \n' +
+      '  1588:      vec3 p=vMaterialWorld;\n' +
+      '  1589:      float broad=filteredNoise(p/vec3(5.1,4.4,5.1));\n' +
+      '> 1590:      float patch=filteredNoise(p/1.85);\n' +
+      '  1591:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1592:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1593:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1594:      float weather=1.+(broad-.5)*0.1000+(patch-.5)*0.0550\n' +
+      '  1595:        -runoff*0.0300-baseDirt*0.0500;\n' +
+      '  1596:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]',
+    'THREE.WebGLProgram: Shader Error 1282 - VALIDATE_STATUS false\n' +
+      '\n' +
+      'Material Name: wood\n' +
+      'Material Type: MeshStandardMaterial\n' +
+      '\n' +
+      'Program Info Log: Fragment shader is not compiled.\n' +
+      '\n' +
+      'FRAGMENT\n' +
+      '\n' +
+      "ERROR: 0:1589: 'patch' : Illegal use of reserved word\n" +
+      "ERROR: 0:1589: 'patch' : syntax error\n" +
+      '\n' +
+      '  1584: #endif\n' +
+      '  1585:       diffuseColor.rgb *= 1.6000;\n' +
+      '  1586:       \n' +
+      '  1587:      vec3 p=vMaterialWorld;\n' +
+      '  1588:      float broad=filteredNoise(p/vec3(.4,2.2,.4));\n' +
+      '> 1589:      float patch=filteredNoise(p/1.85);\n' +
+      '  1590:      float streak=filteredNoise(p/vec3(.65,5.4,.65));\n' +
+      '  1591:      float baseDirt=(1.-smoothstep(.06,.85,vPartBase))*smoothstep(.37,.77,patch);\n' +
+      '  1592:      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);\n' +
+      '  1593:      float weather=1.+(broad-.5)*0.2100+(patch-.5)*0.1155\n' +
+      '  1594:        -runoff*0.1000-baseDirt*0.1300;\n' +
+      '  1595:      diffuseColor.rgb *= weather; [http://127.0.0.1:4095/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=e51cbaa9]'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.7.0
+After | RAM available 7137/15337 MiB | NVIDIA VRAM 2369 MiB | scope peak 732.4 MiB
+Peak/min summary | Min RAM 6605 MiB | Peak VRAM 2643 MiB | Scope peak 732.4 MiB
+Traceback (most recent call last):
+  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8e-1/run-guarded.py", line 31, in <module>
+    GUARD["run"](PREFIX+"-"+option+".scope",*PROFILES[option])
+  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-2/junagarh/run-guarded.py", line 180, in run
+    raise RuntimeError(f'{unit} exited with code {child.returncode}')
+RuntimeError: living-signal-rajasthan-058e1-verify.scope exited with code 1

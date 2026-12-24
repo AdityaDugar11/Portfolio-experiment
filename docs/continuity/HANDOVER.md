@@ -1,5 +1,7 @@
 # Native Sculta and Suraj Pol handover
 
+Review [Amber 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) via the guarded preview on port 4095 and matched 05.8E comparisons. The material foundation is unapproved. Await owner approval before Phase 05.8F.
+
 Phase 05.8D is visually rejected. Review [Amber 05.8E](../../artifacts/rajasthan-world/code-first-phase-05-8e/PROGRESS.md) using `python3 artifacts/rajasthan-world/code-first-phase-05-8e/run-guarded.py preview` on port 4094, starting with the material fixture and matched comparisons. Await owner approval before reconstructing architecture.
 
 The owner visually accepted [Kumbhalgarh 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md). The 208× working presentation remains provisional and the Chapter 03 entrance remains open. The owner visually rejected [Amber 05.8A](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) after its technical verification.
