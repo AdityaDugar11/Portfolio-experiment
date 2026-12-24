@@ -1,0 +1,492 @@
+{
+  "chrome": "158.0.8127.88",
+  "frames": {
+    "hero": {
+      "stage": "detail",
+      "raw": false,
+      "view": "hero",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 115,
+      "triangles": 339571,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1463.0999999996275,
+        "postDraw": 1464.699999999255
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        331,
+        149,
+        -168.00000000000003
+      ],
+      "target": [
+        37,
+        41,
+        -13
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "aerial": {
+      "stage": "detail",
+      "raw": false,
+      "view": "aerial",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 109,
+      "triangles": 339271,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 846.5,
+        "postDraw": 847.4000000003725
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        87.00000000000006,
+        366,
+        -38.000000000000014
+      ],
+      "target": [
+        4,
+        49,
+        -12
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "left": {
+      "stage": "detail",
+      "raw": false,
+      "view": "left",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 108,
+      "triangles": 339103,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 850.7000000011176,
+        "postDraw": 851.7000000011176
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        205.99999999999997,
+        115.99999999999997,
+        227.99999999999997
+      ],
+      "target": [
+        10,
+        50,
+        44
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "rear": {
+      "stage": "detail",
+      "raw": false,
+      "view": "rear",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 108,
+      "triangles": 338907,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 991.5999999996275,
+        "postDraw": 993
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -125,
+        118,
+        180
+      ],
+      "target": [
+        -10,
+        67,
+        84
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "jaleb": {
+      "stage": "detail",
+      "raw": false,
+      "view": "jaleb",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 99,
+      "triangles": 336707,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 875.4000000003725,
+        "postDraw": 876.4000000003725
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -17.000000000000007,
+        78,
+        -155
+      ],
+      "target": [
+        -4,
+        50,
+        -104
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "suraj-court": {
+      "stage": "detail",
+      "raw": false,
+      "view": "suraj-court",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 27,
+      "triangles": 264695,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 799.3000000007451,
+        "postDraw": 799.8000000007451
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        9.000000000000004,
+        56,
+        -91.00000000000001
+      ],
+      "target": [
+        32,
+        51,
+        -98.00000000000001
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "chand": {
+      "stage": "detail",
+      "raw": false,
+      "view": "chand",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 103,
+      "triangles": 336013,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 952.1000000014901,
+        "postDraw": 953.2000000011176
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -63.00000000000001,
+        54,
+        -140
+      ],
+      "target": [
+        -40,
+        50.5,
+        -122
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "ganesh": {
+      "stage": "detail",
+      "raw": false,
+      "view": "ganesh",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 56,
+      "triangles": 288983,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1110.0999999996275,
+        "postDraw": 1111.4000000003725
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        0.050000000000003555,
+        65,
+        -27
+      ],
+      "target": [
+        0,
+        60,
+        -1
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    },
+    "junction": {
+      "stage": "detail",
+      "raw": false,
+      "view": "junction",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 856,
+      "meshDefinitions": 102,
+      "placementCount": 848,
+      "placedTriangles": 99204,
+      "meshTriangles": 40340,
+      "packed": 116,
+      "drawCalls": 73,
+      "triangles": 324593,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 890.6000000014901,
+        "postDraw": 891.3000000007451
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        54.00000000000001,
+        65,
+        -118.00000000000001
+      ],
+      "target": [
+        35.00000000000001,
+        50,
+        -102.00000000000001
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/detail.glb",
+          "bytes": 3799724
+        }
+      ]
+    }
+  },
+  "checks": {}
+}

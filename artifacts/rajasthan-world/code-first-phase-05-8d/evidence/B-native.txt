@@ -1,0 +1,1083 @@
+OK [318.70ms] parts=534 insts=314
+- aram_bagh_axis: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.317 bbox=[-12.43,-47.75,59.53]..[-11.38,-12.65,59.62] size=[1.05,35.10,0.09]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_bed_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-23.10,-47.25,59.24]..[-12.90,-31.35,59.53] size=[10.20,15.90,0.29]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_bed_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-23.10,-29.05,59.24]..[-12.90,-13.15,59.53] size=[10.20,15.90,0.29]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_bed_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-11.00,-47.25,59.24]..[-0.80,-31.35,59.53] size=[10.20,15.90,0.29]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_bed_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-11.00,-29.05,59.24]..[-0.80,-13.15,59.53] size=[10.20,15.90,0.29]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_lipped_basin: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=218.500 bbox=[-24.30,-49.10,59.02]..[0.70,-11.10,59.25] size=[25.00,38.00,0.23]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- aram_bagh_water_channel: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.760 bbox=[-22.90,-30.70,59.53]..[-0.90,-29.70,59.61] size=[22.00,1.00,0.08]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- audience_east_gate: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=343.808 bbox=[32.30,48.00,46.00]..[41.30,53.00,56.00] size=[9.00,5.00,10.00]
+  tags: back(37) bottom(4) front(37) left(2) right(2) side(68) top(2)
+- audience_east_gate_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=11.045 bbox=[31.93,47.66,56.16]..[41.67,53.34,56.36] size=[9.74,5.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- audience_east_gate_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.338 bbox=[32.09,47.79,55.84]..[41.51,53.21,56.16] size=[9.42,5.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bhairav_pol: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=228.583 bbox=[43.30,71.55,37.70]..[54.10,75.65,45.50] size=[10.80,4.10,7.80]
+  tags: back(37) bottom(4) front(37) left(2) right(2) side(68) top(2)
+- bhairav_pol_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=11.009 bbox=[42.93,71.21,45.66]..[54.47,75.98,45.86] size=[11.54,4.77,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- bhairav_pol_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.229 bbox=[43.09,71.34,45.34]..[54.31,75.86,45.66] size=[11.22,4.52,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- chand_pol: V=148 F=292 WT=ok NM=0 B=0 g=0 vol=1189.440 bbox=[-44.14,113.26,44.42]..[-36.06,130.74,54.62] size=[8.08,17.48,10.20]
+  tags: back(37) bottom(76) front(37) left(2) right(2) side(136) top(2)
+- chand_pol_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=31.885 bbox=[-44.48,112.89,54.78]..[-35.73,131.11,54.98] size=[8.75,18.22,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- chand_pol_front_ledge: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.135 bbox=[-44.91,113.61,52.22]..[-43.79,130.39,52.44] size=[1.12,16.78,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- chand_pol_octagon_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=29.926 bbox=[-41.02,113.36,44.24]..[-38.78,115.60,54.77] size=[2.24,2.24,10.53]
+  tags: bottom(1) side(8) top(1)
+- chand_pol_octagon_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=29.926 bbox=[-41.02,128.40,44.24]..[-38.78,130.64,54.77] size=[2.24,2.24,10.53]
+  tags: bottom(1) side(8) top(1)
+- chand_pol_outer_arch: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=2.306 bbox=[-44.37,118.60,44.52]..[-43.95,125.40,51.39] size=[0.41,6.80,6.87]
+  tags: bottom(68) side(140) top(68)
+- chand_pol_reveal: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=1.581 bbox=[-44.06,118.98,44.52]..[-43.68,125.02,51.14] size=[0.38,6.04,6.62]
+  tags: bottom(68) side(140) top(68)
+- chand_pol_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=48.688 bbox=[-44.35,113.05,54.46]..[-35.85,130.95,54.78] size=[8.50,17.90,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- chand_route: V=28 F=26 WT=ok NM=0 B=0 g=0 vol=121.017 bbox=[-104.04,118.31,33.88]..[-24.75,157.68,45.12] size=[79.29,39.37,11.24]
+  tags: back(6) front(6) rim(14)
+- chand_route_coping_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.564 bbox=[-104.12,148.26,33.72]..[-81.21,157.92,39.02] size=[22.91,9.67,5.30]
+  tags: bottom(1) side(4) top(1)
+- chand_route_coping_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.239 bbox=[-81.35,153.10,37.72]..[-57.63,157.94,42.52] size=[23.72,4.84,4.80]
+  tags: bottom(1) side(4) top(1)
+- chand_route_coping_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=12.561 bbox=[-57.89,138.22,41.22]..[-46.47,153.51,44.42] size=[11.42,15.28,3.20]
+  tags: bottom(1) side(4) top(1)
+- diwan_i_aam_chajja_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=96.638 bbox=[1.30,26.05,61.80]..[27.90,43.35,62.01] size=[26.60,17.30,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- diwan_i_aam_chajja_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=98.304 bbox=[1.21,25.96,61.98]..[27.99,43.44,62.19] size=[26.78,17.48,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- diwan_i_aam_chajja_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=100.547 bbox=[1.09,25.84,62.22]..[28.11,43.56,62.43] size=[27.02,17.72,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- diwan_i_aam_hip: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=262.325 bbox=[2.05,26.54,62.32]..[27.15,42.87,62.96] size=[25.10,16.33,0.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- diwan_i_aam_plinth: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=250.971 bbox=[1.65,26.20,53.80]..[27.55,43.20,54.37] size=[25.90,17.00,0.57]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_east_range: V=428 F=852 WT=ok NM=0 B=0 g=0 vol=3469.682 bbox=[9.56,-4.00,54.00]..[34.00,7.00,67.20] size=[24.44,11.00,13.20]
+  tags: back(2) bottom(200) front(224) left(2) right(2) side(420) top(2)
+- ganesh_east_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=58.770 bbox=[9.19,-4.34,67.36]..[34.37,7.34,67.56] size=[25.18,11.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_east_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=90.848 bbox=[9.35,-4.21,67.04]..[34.21,7.21,67.36] size=[24.86,11.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol: V=150 F=296 WT=ok NM=0 B=0 g=0 vol=1277.393 bbox=[-9.57,-2.35,54.00]..[9.57,3.75,65.75] size=[19.15,6.10,11.75]
+  tags: back(39) bottom(76) front(39) left(2) right(2) side(136) top(2)
+- ganesh_pol_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=26.931 bbox=[-9.95,-2.69,65.91]..[9.95,4.09,66.11] size=[19.89,6.77,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_crest: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=13.326 bbox=[-2.40,-1.15,65.97]..[2.40,3.65,67.53] size=[4.80,4.80,1.56]
+  tags: cap(56) profile(196)
+- ganesh_pol_dado_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.359 bbox=[-7.36,3.95,54.94]..[-4.51,4.09,55.84] size=[2.85,0.14,0.90]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_dado_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.359 bbox=[4.51,3.95,54.94]..[7.36,4.09,55.84] size=[2.85,0.14,0.90]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_flank_0: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=8.824 bbox=[-7.95,-0.90,65.99]..[-3.93,3.12,67.46] size=[4.02,4.02,1.47]
+  tags: cap(56) profile(196)
+- ganesh_pol_flank_1: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=8.824 bbox=[3.93,-0.90,65.99]..[7.95,3.12,67.46] size=[4.02,4.02,1.47]
+  tags: cap(56) profile(196)
+- ganesh_pol_inset_0: V=148 F=300 WT=ok NM=0 B=0 g=2 vol=5.965 bbox=[-7.64,3.62,55.06]..[-4.24,3.98,61.46] size=[3.40,0.36,6.40]
+  tags: back(76) bottom(2) front(76) left(2) right(2) side(140) top(2)
+- ganesh_pol_inset_0_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.853 bbox=[-8.01,3.28,61.62]..[-3.87,4.32,61.82] size=[4.14,1.03,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_inset_0_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.953 bbox=[-7.85,3.41,61.30]..[-4.03,4.19,61.62] size=[3.82,0.78,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_inset_1: V=148 F=300 WT=ok NM=0 B=0 g=2 vol=5.965 bbox=[4.24,3.62,55.06]..[7.64,3.98,61.46] size=[3.40,0.36,6.40]
+  tags: back(76) bottom(2) front(76) left(2) right(2) side(140) top(2)
+- ganesh_pol_inset_1_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.853 bbox=[3.87,3.28,61.62]..[8.01,4.32,61.82] size=[4.14,1.03,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_inset_1_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.953 bbox=[4.03,3.41,61.30]..[7.85,4.19,61.62] size=[3.82,0.78,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_jali_facade: V=312 F=624 WT=ok NM=0 B=0 g=1 vol=19.562 bbox=[-9.59,3.57,61.67]..[9.59,3.95,65.31] size=[19.18,0.38,3.64]
+  tags: back(157) bottom(2) front(157) left(2) right(2) side(302) top(2)
+- ganesh_pol_jali_facade_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.183 bbox=[-9.96,3.23,65.47]..[9.96,4.29,65.67] size=[19.92,1.05,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_jali_facade_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.018 bbox=[-9.80,3.36,65.15]..[9.80,4.16,65.47] size=[19.60,0.80,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_pol_outer_arch: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=3.048 bbox=[-2.80,3.56,54.10]..[2.80,3.98,59.59] size=[5.60,0.41,5.49]
+  tags: bottom(68) side(140) top(68)
+- ganesh_pol_reveal: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=1.147 bbox=[-2.17,3.29,54.10]..[2.17,3.67,59.09] size=[4.34,0.38,4.99]
+  tags: bottom(68) side(140) top(68)
+- ganesh_pol_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=40.831 bbox=[-9.79,-2.56,65.59]..[9.79,3.96,65.91] size=[19.57,6.52,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_route: V=20 F=18 WT=ok NM=0 B=0 g=0 vol=38.682 bbox=[-3.42,-17.40,53.88]..[2.45,15.00,59.12] size=[5.87,32.40,5.24]
+  tags: back(4) front(4) rim(10)
+- ganesh_west_range: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=4628.252 bbox=[-44.00,-5.00,54.00]..[-9.56,6.00,66.50] size=[34.44,11.00,12.50]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- ganesh_west_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=82.110 bbox=[-44.37,-5.34,66.66]..[-9.19,6.34,66.86] size=[35.18,11.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- ganesh_west_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=127.392 bbox=[-44.21,-5.21,66.34]..[-9.35,6.21,66.66] size=[34.86,11.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_court_paving: V=18 F=11 WT=ok NM=0 B=0 g=0 vol=3235.320 bbox=[-50.00,51.00,44.67]..[43.00,165.00,45.00] size=[93.00,114.00,0.33]
+  tags: bottom(1) side(9) top(1)
+- jaleb_east_north: V=569 F=1134 WT=ok NM=0 B=0 g=0 vol=4745.368 bbox=[29.00,104.72,45.00]..[40.00,150.80,54.60] size=[11.00,46.08,9.60]
+  tags: back(2) bottom(266) front(300) left(2) right(2) side(560) top(2)
+- jaleb_east_north_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=109.278 bbox=[28.66,104.35,54.76]..[40.34,151.17,54.96] size=[11.67,46.82,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_east_north_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=169.930 bbox=[28.79,104.51,54.44]..[40.21,151.01,54.76] size=[11.42,46.50,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_east_south: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=3463.809 bbox=[30.00,59.00,45.00]..[41.00,91.28,55.00] size=[11.00,32.28,10.00]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- jaleb_east_south_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=77.069 bbox=[29.66,58.63,55.16]..[41.34,91.65,55.36] size=[11.67,33.02,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_east_south_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=119.499 bbox=[29.79,58.79,54.84]..[41.21,91.49,55.16] size=[11.42,32.70,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_museum: V=289 F=574 WT=ok NM=0 B=0 g=0 vol=1600.751 bbox=[-47.00,65.00,57.25]..[-37.00,94.00,62.90] size=[10.00,29.00,5.65]
+  tags: back(2) bottom(134) front(152) left(2) right(2) side(280) top(2)
+- jaleb_museum_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=63.465 bbox=[-47.34,64.63,63.06]..[-36.66,94.37,63.26] size=[10.67,29.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_museum_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=98.098 bbox=[-47.21,64.79,62.74]..[-36.79,94.21,63.06] size=[10.42,29.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_north_record: V=288 F=572 WT=ok NM=0 B=0 g=0 vol=4276.276 bbox=[-42.00,143.00,45.00]..[-25.00,160.00,60.00] size=[17.00,17.00,15.00]
+  tags: back(2) bottom(134) front(150) left(2) right(2) side(280) top(2)
+- jaleb_north_record_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=62.693 bbox=[-42.34,142.63,60.16]..[-24.66,160.37,60.36] size=[17.67,17.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_north_record_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=97.106 bbox=[-42.21,142.79,59.84]..[-24.79,160.21,60.16] size=[17.42,17.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_north_stable: V=921 F=1838 WT=ok NM=0 B=0 g=0 vol=5676.705 bbox=[-38.00,151.00,45.00]..[36.00,160.00,53.80] size=[74.00,9.00,8.80]
+  tags: back(2) bottom(431) front(489) left(2) right(2) side(910) top(2)
+- jaleb_north_stable_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=144.547 bbox=[-38.37,150.66,53.96]..[36.37,160.34,54.16] size=[74.74,9.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_north_stable_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=224.332 bbox=[-38.21,150.79,53.64]..[36.21,160.21,53.96] size=[74.42,9.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt: V=429 F=854 WT=ok NM=0 B=0 g=0 vol=1795.904 bbox=[39.15,103.90,31.60]..[42.45,148.10,44.90] size=[3.30,44.20,13.30]
+  tags: back(2) bottom(200) front(226) left(2) right(2) side(420) top(2)
+- jaleb_northeast_skirt_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=35.682 bbox=[38.81,103.53,45.06]..[42.78,148.47,45.26] size=[3.97,44.94,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,104.00,31.92]..[43.05,104.60,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,111.23,31.92]..[43.05,111.83,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,118.47,31.92]..[43.05,119.07,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,125.70,31.92]..[43.05,126.30,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,132.93,31.92]..[43.05,133.53,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,140.17,31.92]..[43.05,140.77,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.859 bbox=[42.30,147.40,31.92]..[43.05,148.00,44.94] size=[0.75,0.60,13.02]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_northeast_skirt_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=53.116 bbox=[38.94,103.69,44.74]..[42.66,148.31,45.06] size=[3.72,44.62,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_0_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.443 bbox=[29.33,145.33,54.60]..[32.67,148.67,54.82] size=[3.33,3.33,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_0_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.882 bbox=[29.59,145.59,57.00]..[32.41,148.41,57.32] size=[2.82,2.82,0.32]
+  tags: bottom(1) side(20) top(1)
+- jaleb_pavilion_0_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.594 bbox=[28.86,144.90,56.92]..[33.14,149.10,57.12] size=[4.27,4.20,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_0_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.003 bbox=[29.02,145.02,56.60]..[32.98,148.98,56.92] size=[3.95,3.95,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_0_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[29.45,145.45,57.28]..[32.55,148.55,58.89] size=[3.10,3.10,1.61]
+  tags: cap(56) profile(196)
+- jaleb_pavilion_1_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.288 bbox=[-38.61,152.39,59.90]..[-35.39,155.61,60.12] size=[3.22,3.23,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_1_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.763 bbox=[-38.37,152.63,62.30]..[-35.63,155.37,62.62] size=[2.73,2.73,0.32]
+  tags: bottom(1) side(20) top(1)
+- jaleb_pavilion_1_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.403 bbox=[-39.08,151.96,62.22]..[-34.92,156.04,62.42] size=[4.16,4.09,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_1_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.719 bbox=[-38.92,152.08,61.90]..[-35.08,155.92,62.22] size=[3.84,3.84,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_1_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=5.187 bbox=[-38.50,152.50,62.58]..[-35.50,155.50,64.13] size=[3.00,3.00,1.55]
+  tags: cap(56) profile(196)
+- jaleb_pavilion_2_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.198 bbox=[34.42,63.42,55.00]..[37.58,66.58,55.22] size=[3.16,3.16,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_2_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.693 bbox=[34.66,63.66,57.40]..[37.34,66.34,57.72] size=[2.68,2.68,0.32]
+  tags: bottom(1) side(20) top(1)
+- jaleb_pavilion_2_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.291 bbox=[33.95,62.99,57.32]..[38.05,67.01,57.52] size=[4.09,4.02,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_2_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.552 bbox=[34.11,63.11,57.00]..[37.89,66.89,57.32] size=[3.77,3.77,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_pavilion_2_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=4.882 bbox=[34.53,63.53,57.68]..[37.47,66.47,59.20] size=[2.94,2.94,1.52]
+  tags: cap(56) profile(196)
+- jaleb_retaining_base: V=18 F=11 WT=ok NM=0 B=0 g=0 vol=192844.680 bbox=[-50.00,51.00,25.00]..[43.00,165.00,44.67] size=[93.00,114.00,19.67]
+  tags: bottom(1) side(9) top(1)
+- jaleb_southeast_skirt: V=358 F=712 WT=ok NM=0 B=0 g=0 vol=1036.499 bbox=[39.45,60.50,31.80]..[42.45,91.50,43.90] size=[3.00,31.00,12.10]
+  tags: back(2) bottom(167) front(187) left(2) right(2) side(350) top(2)
+- jaleb_southeast_skirt_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=23.297 bbox=[39.12,60.13,44.06]..[42.79,91.87,44.26] size=[3.67,31.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,60.60,32.12]..[43.05,61.20,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,66.64,32.12]..[43.05,67.24,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,72.68,32.12]..[43.05,73.28,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,78.72,32.12]..[43.05,79.32,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,84.76,32.12]..[43.05,85.36,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.319 bbox=[42.30,90.80,32.12]..[43.05,91.40,43.94] size=[0.75,0.60,11.82]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_southeast_skirt_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=34.386 bbox=[39.24,60.29,43.74]..[42.66,91.71,44.06] size=[3.42,31.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower: V=638 F=1272 WT=ok NM=0 B=0 g=0 vol=9051.509 bbox=[-48.00,63.00,45.00]..[-33.00,113.32,57.20] size=[15.00,50.32,12.20]
+  tags: back(2) bottom(299) front(335) left(2) right(2) side(630) top(2)
+- jaleb_west_lower_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=160.022 bbox=[-48.34,62.63,57.36]..[-32.66,113.69,57.56] size=[15.67,51.06,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=250.371 bbox=[-48.21,62.79,57.04]..[-32.79,113.53,57.36] size=[15.42,50.74,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=1154.825 bbox=[-49.23,63.75,32.00]..[-47.18,114.25,44.70] size=[2.05,50.50,12.70]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- jaleb_west_lower_walk_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=27.875 bbox=[-49.56,63.38,44.86]..[-46.84,114.62,45.06] size=[2.72,51.24,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-73.42,87.45,32.32]..[-72.67,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-66.33,87.45,32.32]..[-65.58,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-59.23,87.45,32.32]..[-58.48,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-52.12,87.45,32.32]..[-51.38,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-45.02,87.45,32.32]..[-44.27,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-37.92,87.45,32.32]..[-37.17,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-30.82,87.45,32.32]..[-30.07,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_pilaster_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.589 bbox=[-23.73,87.45,32.32]..[-22.98,88.05,44.74] size=[0.75,0.60,12.42]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_lower_walk_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=40.247 bbox=[-49.44,63.54,44.54]..[-46.97,114.46,44.86] size=[2.47,50.92,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_upper: V=218 F=432 WT=ok NM=0 B=0 g=0 vol=1725.440 bbox=[-47.00,130.67,45.00]..[-33.00,144.00,54.40] size=[14.00,13.33,9.40]
+  tags: back(2) bottom(101) front(113) left(2) right(2) side(210) top(2)
+- jaleb_west_upper_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=41.281 bbox=[-47.34,130.30,54.56]..[-32.66,144.37,54.76] size=[14.67,14.07,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jaleb_west_upper_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=63.448 bbox=[-47.21,130.46,54.24]..[-32.79,144.21,54.56] size=[14.42,13.75,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jas_upper_lake_range: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=5067.978 bbox=[15.00,-42.00,71.46]..[37.00,-13.00,79.50] size=[22.00,29.00,8.04]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- jas_upper_lake_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=134.841 bbox=[14.66,-42.37,79.66]..[37.34,-12.63,79.86] size=[22.67,29.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- jas_upper_lake_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=211.071 bbox=[14.79,-42.21,79.34]..[37.21,-12.79,79.66] size=[22.42,29.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kacheri_east_gallery: V=638 F=1272 WT=ok NM=0 B=0 g=0 vol=4538.414 bbox=[28.80,15.00,54.00]..[42.50,49.50,63.80] size=[13.70,34.50,9.80]
+  tags: back(2) bottom(299) front(335) left(2) right(2) side(630) top(2)
+- kacheri_east_gallery_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=101.280 bbox=[28.46,14.63,63.96]..[42.84,49.87,64.16] size=[14.37,35.24,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kacheri_east_gallery_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=157.783 bbox=[28.59,14.79,63.64]..[42.71,49.71,63.96] size=[14.12,34.92,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kacheri_east_skirt: V=568 F=1132 WT=ok NM=0 B=0 g=0 vol=8963.895 bbox=[28.00,13.00,38.00]..[43.00,51.00,54.00] size=[15.00,38.00,16.00]
+  tags: back(2) bottom(266) front(298) left(2) right(2) side(560) top(2)
+- kacheri_east_skirt_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=121.411 bbox=[27.66,12.63,54.16]..[43.34,51.37,54.36] size=[15.67,38.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kacheri_east_skirt_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=189.580 bbox=[27.79,12.79,53.84]..[43.21,51.21,54.16] size=[15.42,38.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[206.70,-46.30,3.64]..[211.30,-41.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[206.70,-27.30,3.64]..[211.30,-22.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_0_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[206.70,-8.30,3.64]..[211.30,-3.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_0_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[206.70,10.70,3.64]..[211.30,15.30,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[223.30,-46.30,3.64]..[227.90,-41.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[223.30,-27.30,3.64]..[227.90,-22.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_1_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[223.30,-8.30,3.64]..[227.90,-3.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_1_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[223.30,10.70,3.64]..[227.90,15.30,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_2_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[241.70,-46.30,3.64]..[246.30,-41.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_2_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[241.70,-27.30,3.64]..[246.30,-22.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_2_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[241.70,-8.30,3.64]..[246.30,-3.70,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_bed_center_2_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.007 bbox=[241.70,10.70,3.64]..[246.30,15.30,3.83] size=[4.60,4.60,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_kyari_bed_0_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[202.50,-51.10,3.40]..[215.50,-36.90,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_0_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[202.50,-32.10,3.40]..[215.50,-17.90,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_0_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[202.50,-13.10,3.40]..[215.50,1.10,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_0_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[202.50,5.90,3.40]..[215.50,20.10,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_1_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=41.455 bbox=[219.40,-51.10,3.40]..[231.80,-36.90,3.65] size=[12.40,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_1_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=41.455 bbox=[219.40,-32.10,3.40]..[231.80,-17.90,3.65] size=[12.40,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_1_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=41.455 bbox=[219.40,-13.10,3.40]..[231.80,1.10,3.65] size=[12.40,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_1_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=41.455 bbox=[219.40,5.90,3.40]..[231.80,20.10,3.65] size=[12.40,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_2_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[237.50,-51.10,3.40]..[250.50,-36.90,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_2_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[237.50,-32.10,3.40]..[250.50,-17.90,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_2_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[237.50,-13.10,3.40]..[250.50,1.10,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_bed_2_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=43.300 bbox=[237.50,5.90,3.40]..[250.50,20.10,3.65] size=[13.00,14.20,0.25]
+  tags: bottom(1) side(8) top(1)
+- kesar_kyari_north_bridge: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=88.320 bbox=[249.70,18.00,2.53]..[254.30,38.00,3.49] size=[4.60,20.00,0.96]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_kyari_parterre: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1757.700 bbox=[197.00,-56.30,3.06]..[259.00,24.70,3.41] size=[62.00,81.00,0.35]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_kyari_platform: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=34917.021 bbox=[193.70,-89.20,-2.30]..[263.80,25.50,3.10] size=[70.10,114.70,5.40]
+  tags: bottom(1) side(8) top(1)
+- kesar_terminal_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.044 bbox=[251.14,18.14,3.41]..[254.86,21.86,3.63] size=[3.72,3.72,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_terminal_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=2.345 bbox=[251.43,18.43,5.81]..[254.57,21.57,6.13] size=[3.15,3.15,0.32]
+  tags: bottom(1) side(20) top(1)
+- kesar_terminal_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.323 bbox=[250.66,17.69,5.73]..[255.34,22.31,5.93] size=[4.68,4.61,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_terminal_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=6.095 bbox=[250.82,17.82,5.41]..[255.18,22.18,5.73] size=[4.36,4.36,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- kesar_terminal_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=7.958 bbox=[251.27,18.27,6.09]..[254.73,21.73,7.88] size=[3.46,3.46,1.79]
+  tags: cap(56) profile(196)
+- mansingh_corner_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=769.106 bbox=[25.45,-119.55,56.00]..[32.55,-112.45,80.90] size=[7.10,7.10,24.90]
+  tags: bottom(1) side(8) top(1)
+- mansingh_corner_1: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=870.139 bbox=[29.30,-80.70,56.00]..[36.70,-73.30,80.45] size=[7.40,7.40,24.45]
+  tags: bottom(1) side(12) top(1)
+- mansingh_corner_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=351.432 bbox=[-40.63,-132.63,60.00]..[-35.37,-127.37,80.73] size=[5.26,5.26,20.73]
+  tags: bottom(1) side(8) top(1)
+- mansingh_corner_3: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=274.350 bbox=[-42.48,-79.48,61.00]..[-37.52,-74.52,79.20] size=[4.96,4.96,18.20]
+  tags: bottom(1) side(8) top(1)
+- mansingh_corner_band_0: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=18.159 bbox=[25.77,-119.23,80.45]..[32.23,-112.77,81.03] size=[6.46,6.46,0.58]
+  tags: bottom(1) side(12) top(1)
+- mansingh_corner_band_1: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=19.726 bbox=[29.63,-80.37,80.00]..[36.37,-73.63,80.58] size=[6.73,6.73,0.58]
+  tags: bottom(1) side(12) top(1)
+- mansingh_corner_band_2: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=9.967 bbox=[-40.39,-132.39,80.28]..[-35.61,-127.61,80.86] size=[4.79,4.79,0.58]
+  tags: bottom(1) side(12) top(1)
+- mansingh_corner_band_3: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=8.862 bbox=[-42.26,-79.26,78.75]..[-37.74,-74.74,79.33] size=[4.51,4.51,0.58]
+  tags: bottom(1) side(12) top(1)
+- mansingh_east_massive_retainer: V=428 F=852 WT=ok NM=0 B=0 g=0 vol=4308.936 bbox=[31.20,-117.70,40.30]..[35.00,-67.10,64.30] size=[3.80,50.60,24.00]
+  tags: back(2) bottom(200) front(224) left(2) right(2) side(420) top(2)
+- mansingh_east_massive_retainer_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=45.898 bbox=[30.86,-118.07,64.46]..[35.34,-66.73,64.66] size=[4.47,51.34,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-117.60,40.62]..[35.60,-117.00,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-109.30,40.62]..[35.60,-108.70,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-101.00,40.62]..[35.60,-100.40,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-92.70,40.62]..[35.60,-92.10,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-84.40,40.62]..[35.60,-83.80,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-76.10,40.62]..[35.60,-75.50,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.674 bbox=[34.85,-67.80,40.62]..[35.60,-67.20,64.34] size=[0.75,0.60,23.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_massive_retainer_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=68.897 bbox=[30.99,-117.91,64.14]..[35.21,-66.89,64.46] size=[4.22,51.02,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_range: V=638 F=1272 WT=ok NM=0 B=0 g=0 vol=14461.509 bbox=[17.00,-118.00,64.00]..[34.00,-65.00,80.30] size=[17.00,53.00,16.30]
+  tags: back(2) bottom(299) front(335) left(2) right(2) side(630) top(2)
+- mansingh_east_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=189.917 bbox=[16.66,-118.37,80.46]..[34.34,-64.63,80.66] size=[17.67,53.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_east_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=297.784 bbox=[16.79,-118.21,80.14]..[34.21,-64.79,80.46] size=[17.42,53.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[33.86,-113.78,77.30]..[35.20,-110.22,77.58] size=[1.35,3.55,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-113.54,74.30]..[35.22,-113.12,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_0_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-112.65,74.30]..[35.22,-112.23,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_0_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-111.77,74.30]..[35.22,-111.35,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_0_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-110.88,74.30]..[35.22,-110.46,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_0_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.261 bbox=[33.85,-113.95,77.10]..[35.39,-110.05,77.31] size=[1.54,3.90,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-113.41,75.40]..[35.14,-113.24,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-112.53,75.40]..[35.14,-112.36,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-111.64,75.40]..[35.14,-111.47,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-110.76,75.40]..[35.14,-110.59,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.267 bbox=[35.10,-113.70,75.34]..[35.24,-110.30,75.90] size=[0.14,3.40,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_0_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.248 bbox=[33.88,-113.70,75.10]..[35.24,-110.30,75.37] size=[1.36,3.40,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[33.86,-101.78,77.30]..[35.20,-98.22,77.58] size=[1.35,3.55,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-101.54,74.30]..[35.22,-101.12,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_1_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-100.65,74.30]..[35.22,-100.23,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_1_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-99.77,74.30]..[35.22,-99.35,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_1_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-98.88,74.30]..[35.22,-98.46,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_1_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.261 bbox=[33.85,-101.95,77.10]..[35.39,-98.05,77.31] size=[1.54,3.90,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-101.41,75.40]..[35.14,-101.24,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-100.53,75.40]..[35.14,-100.36,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-99.64,75.40]..[35.14,-99.47,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-98.76,75.40]..[35.14,-98.59,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.267 bbox=[35.10,-101.70,75.34]..[35.24,-98.30,75.90] size=[0.14,3.40,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_1_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.248 bbox=[33.88,-101.70,75.10]..[35.24,-98.30,75.37] size=[1.36,3.40,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[33.86,-90.78,77.30]..[35.20,-87.22,77.58] size=[1.35,3.55,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-90.54,74.30]..[35.22,-90.12,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_2_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-89.65,74.30]..[35.22,-89.23,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_2_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-88.77,74.30]..[35.22,-88.35,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_2_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-87.88,74.30]..[35.22,-87.46,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_2_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.261 bbox=[33.85,-90.95,77.10]..[35.39,-87.05,77.31] size=[1.54,3.90,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-90.41,75.40]..[35.14,-90.24,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-89.53,75.40]..[35.14,-89.36,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-88.64,75.40]..[35.14,-88.47,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-87.76,75.40]..[35.14,-87.59,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.267 bbox=[35.10,-90.70,75.34]..[35.24,-87.30,75.90] size=[0.14,3.40,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_2_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.248 bbox=[33.88,-90.70,75.10]..[35.24,-87.30,75.37] size=[1.36,3.40,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[33.86,-74.78,77.30]..[35.20,-71.22,77.58] size=[1.35,3.55,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-74.54,74.30]..[35.22,-74.12,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_3_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-73.65,74.30]..[35.22,-73.23,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_3_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-72.77,74.30]..[35.22,-72.35,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_3_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[33.81,-71.88,74.30]..[35.22,-71.46,75.16] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- mansingh_lakeside_balcony_3_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.261 bbox=[33.85,-74.95,77.10]..[35.39,-71.05,77.31] size=[1.54,3.90,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-74.41,75.40]..[35.14,-74.24,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-73.53,75.40]..[35.14,-73.36,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-72.64,75.40]..[35.14,-72.47,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[34.95,-71.76,75.40]..[35.14,-71.59,77.04] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.267 bbox=[35.10,-74.70,75.34]..[35.24,-71.30,75.90] size=[0.14,3.40,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_lakeside_balcony_3_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.248 bbox=[33.88,-74.70,75.10]..[35.24,-71.30,75.37] size=[1.36,3.40,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_panel_base_line: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=48.153 bbox=[33.55,-119.00,64.10]..[35.25,-67.50,64.65] size=[1.70,51.50,0.55]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_0_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.311 bbox=[26.79,-118.21,81.02]..[31.21,-113.79,81.24] size=[4.43,4.43,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_0_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=3.321 bbox=[27.13,-117.87,83.42]..[30.87,-114.13,83.74] size=[3.75,3.75,0.32]
+  tags: bottom(1) side(20) top(1)
+- mansingh_roof_0_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.831 bbox=[26.28,-118.68,83.34]..[31.72,-113.32,83.54] size=[5.43,5.36,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_0_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=8.371 bbox=[26.44,-118.56,83.02]..[31.56,-113.44,83.34] size=[5.11,5.11,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_0_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=13.417 bbox=[26.94,-118.06,83.70]..[31.06,-113.94,85.83] size=[4.12,4.12,2.13]
+  tags: cap(56) profile(196)
+- mansingh_roof_1_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.683 bbox=[30.69,-79.31,80.57]..[35.31,-74.69,80.79] size=[4.61,4.61,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_1_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=3.608 bbox=[31.05,-78.95,82.97]..[34.95,-75.05,83.29] size=[3.91,3.91,0.32]
+  tags: bottom(1) side(20) top(1)
+- mansingh_roof_1_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=6.267 bbox=[30.18,-79.78,82.89]..[35.82,-74.22,83.09] size=[5.63,5.56,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_1_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.033 bbox=[30.34,-79.66,82.57]..[35.66,-74.34,82.89] size=[5.31,5.31,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_1_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=15.190 bbox=[30.85,-79.15,83.25]..[35.15,-74.85,85.47] size=[4.29,4.29,2.22]
+  tags: cap(56) profile(196)
+- mansingh_roof_2_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.366 bbox=[-39.64,-131.64,80.85]..[-36.36,-128.36,81.07] size=[3.28,3.28,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_2_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.823 bbox=[-39.39,-131.39,83.25]..[-36.61,-128.61,83.57] size=[2.78,2.78,0.32]
+  tags: bottom(1) side(20) top(1)
+- mansingh_roof_2_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.499 bbox=[-40.11,-132.07,83.17]..[-35.89,-127.93,83.37] size=[4.22,4.15,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_2_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.862 bbox=[-39.95,-131.95,82.85]..[-36.05,-128.05,83.17] size=[3.90,3.90,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_2_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=5.455 bbox=[-39.53,-131.53,83.53]..[-36.47,-128.47,85.11] size=[3.05,3.05,1.58]
+  tags: cap(56) profile(196)
+- mansingh_roof_3_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.104 bbox=[-41.55,-78.55,79.32]..[-38.45,-75.45,79.54] size=[3.09,3.09,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_3_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.621 bbox=[-41.31,-78.31,81.72]..[-38.69,-75.69,82.04] size=[2.62,2.62,0.32]
+  tags: bottom(1) side(20) top(1)
+- mansingh_roof_3_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.175 bbox=[-42.01,-78.97,81.64]..[-37.99,-75.03,81.84] size=[4.02,3.95,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_3_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.380 bbox=[-41.85,-78.85,81.32]..[-38.15,-75.15,81.64] size=[3.70,3.70,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_roof_3_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=4.574 bbox=[-41.44,-78.44,82.00]..[-38.56,-75.56,83.49] size=[2.88,2.88,1.49]
+  tags: cap(56) profile(196)
+- mansingh_roof_rhythm: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=28.050 bbox=[33.90,-118.00,73.00]..[35.00,-67.00,73.50] size=[1.10,51.00,0.50]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall: V=429 F=854 WT=ok NM=0 B=0 g=0 vol=2570.969 bbox=[-30.00,-133.90,48.50]..[20.00,-129.70,61.50] size=[50.00,4.20,13.00]
+  tags: back(2) bottom(200) front(226) left(2) right(2) side(420) top(2)
+- mansingh_south_knee_wall_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=49.421 bbox=[-30.37,-134.24,61.66]..[20.37,-129.37,61.86] size=[50.74,4.87,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[-29.90,-134.50,48.82]..[-29.30,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[-21.70,-134.50,48.82]..[-21.10,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[-13.50,-134.50,48.82]..[-12.90,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[-5.30,-134.50,48.82]..[-4.70,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[2.90,-134.50,48.82]..[3.50,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[11.10,-134.50,48.82]..[11.70,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=5.724 bbox=[19.30,-134.50,48.82]..[19.90,-133.75,61.54] size=[0.60,0.75,12.72]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_knee_wall_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=74.541 bbox=[-30.21,-134.11,61.34]..[20.21,-129.49,61.66] size=[50.42,4.62,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_mass: V=850 F=1696 WT=ok NM=0 B=0 g=0 vol=17236.944 bbox=[-41.00,-134.00,64.00]..[25.00,-118.00,80.60] size=[66.00,16.00,16.60]
+  tags: back(2) bottom(398) front(450) left(2) right(2) side(840) top(2)
+- mansingh_south_mass_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=222.511 bbox=[-41.37,-134.34,80.76]..[25.37,-117.66,80.96] size=[66.74,16.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_south_mass_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=348.997 bbox=[-41.21,-134.21,80.44]..[25.21,-117.79,80.76] size=[66.42,16.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_west_range: V=568 F=1132 WT=ok NM=0 B=0 g=0 vol=14879.312 bbox=[-44.00,-123.00,64.00]..[-25.00,-69.00,78.70] size=[19.00,54.00,14.70]
+  tags: back(2) bottom(266) front(298) left(2) right(2) side(560) top(2)
+- mansingh_west_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=215.347 bbox=[-44.34,-123.37,78.86]..[-24.66,-68.63,79.06] size=[19.67,54.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- mansingh_west_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=338.188 bbox=[-44.21,-123.21,78.54]..[-24.79,-68.79,78.86] size=[19.42,54.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- north_spur: V=28 F=26 WT=ok NM=0 B=0 g=0 vol=1340.114 bbox=[-189.31,147.79,6.76]..[-41.93,198.02,42.98] size=[147.38,50.22,36.22]
+  tags: back(6) front(6) rim(14)
+- north_spur_turn_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[-74.34,163.66,25.51]..[-69.66,168.34,30.86] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- north_spur_turn_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[-125.34,178.66,6.78]..[-120.66,183.34,12.13] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- north_west_return: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1227.875 bbox=[-53.40,147.30,37.70]..[-40.60,162.10,48.15] size=[12.80,14.79,10.45]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_court_paving: V=22 F=40 WT=ok NM=0 B=0 g=0 vol=1779.340 bbox=[-46.00,-66.00,58.67]..[41.00,2.00,59.00] size=[87.00,68.00,0.33]
+  tags: bottom(9) front(2) left(2) right(2) side(16) top(9)
+- private_east_buttressed_range: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=2495.492 bbox=[38.80,-52.90,36.00]..[41.60,-7.90,57.80] size=[2.80,45.00,21.80]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- private_east_buttressed_range_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=31.744 bbox=[38.47,-53.27,57.96]..[41.94,-7.53,58.16] size=[3.47,45.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-52.80,36.32]..[42.20,-52.20,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-46.49,36.32]..[42.20,-45.89,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-40.17,36.32]..[42.20,-39.57,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-33.86,36.32]..[42.20,-33.26,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-27.54,36.32]..[42.20,-26.94,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-21.23,36.32]..[42.20,-20.63,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-14.91,36.32]..[42.20,-14.31,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_pilaster_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=9.684 bbox=[41.45,-8.60,36.32]..[42.20,-8.00,57.84] size=[0.75,0.60,21.52]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_east_buttressed_range_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=46.801 bbox=[38.59,-53.11,57.64]..[41.81,-7.69,57.96] size=[3.22,45.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.455 bbox=[36.86,-18.32,76.40]..[38.20,-14.47,76.68] size=[1.35,3.85,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-18.05,73.40]..[38.22,-17.63,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_0_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-17.09,73.40]..[38.22,-16.67,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_0_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-16.13,73.40]..[38.22,-15.71,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_0_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-15.17,73.40]..[38.22,-14.75,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_0_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.358 bbox=[36.85,-18.50,76.20]..[38.39,-14.30,76.41] size=[1.54,4.20,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-17.93,74.50]..[38.14,-17.76,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-16.97,74.50]..[38.14,-16.80,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-16.00,74.50]..[38.14,-15.83,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-15.04,74.50]..[38.14,-14.87,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.290 bbox=[38.10,-18.25,74.44]..[38.24,-14.55,75.00] size=[0.14,3.70,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_0_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.359 bbox=[36.88,-18.25,74.20]..[38.24,-14.55,74.47] size=[1.36,3.70,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.455 bbox=[36.86,-27.32,76.40]..[38.20,-23.47,76.68] size=[1.35,3.85,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-27.05,73.40]..[38.22,-26.63,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_1_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-26.09,73.40]..[38.22,-25.67,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_1_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-25.13,73.40]..[38.22,-24.71,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_1_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-24.17,73.40]..[38.22,-23.75,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_1_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.358 bbox=[36.85,-27.50,76.20]..[38.39,-23.30,76.41] size=[1.54,4.20,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-26.93,74.50]..[38.14,-26.76,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-25.97,74.50]..[38.14,-25.80,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-25.00,74.50]..[38.14,-24.83,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-24.04,74.50]..[38.14,-23.87,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.290 bbox=[38.10,-27.25,74.44]..[38.24,-23.55,75.00] size=[0.14,3.70,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_1_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.359 bbox=[36.88,-27.25,74.20]..[38.24,-23.55,74.47] size=[1.36,3.70,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.455 bbox=[36.86,-36.12,76.40]..[38.20,-32.28,76.68] size=[1.35,3.85,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-35.85,73.40]..[38.22,-35.43,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_2_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-34.89,73.40]..[38.22,-34.47,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_2_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-33.93,73.40]..[38.22,-33.51,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_2_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-32.97,73.40]..[38.22,-32.55,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_2_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.358 bbox=[36.85,-36.30,76.20]..[38.39,-32.10,76.41] size=[1.54,4.20,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-35.73,74.50]..[38.14,-35.56,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-34.77,74.50]..[38.14,-34.60,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-33.80,74.50]..[38.14,-33.63,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-32.84,74.50]..[38.14,-32.67,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.290 bbox=[38.10,-36.05,74.44]..[38.24,-32.35,75.00] size=[0.14,3.70,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_2_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.359 bbox=[36.88,-36.05,74.20]..[38.24,-32.35,74.47] size=[1.36,3.70,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.455 bbox=[36.86,-44.92,76.40]..[38.20,-41.08,76.68] size=[1.35,3.85,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-44.65,73.40]..[38.22,-44.23,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_3_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-43.69,73.40]..[38.22,-43.27,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_3_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-42.73,73.40]..[38.22,-42.31,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_3_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[36.81,-41.77,73.40]..[38.22,-41.35,74.26] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- private_lakeside_balcony_3_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.358 bbox=[36.85,-45.10,76.20]..[38.39,-40.90,76.41] size=[1.54,4.20,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-44.53,74.50]..[38.14,-44.36,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-43.57,74.50]..[38.14,-43.40,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-42.60,74.50]..[38.14,-42.43,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[37.95,-41.64,74.50]..[38.14,-41.47,76.14] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.290 bbox=[38.10,-44.85,74.44]..[38.24,-41.15,75.00] size=[0.14,3.70,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_lakeside_balcony_3_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.359 bbox=[36.88,-44.85,74.20]..[38.24,-41.15,74.47] size=[1.36,3.70,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_retaining_base: V=22 F=40 WT=ok NM=0 B=0 g=0 vol=156021.636 bbox=[-46.00,-66.00,30.00]..[41.00,2.00,58.67] size=[87.00,68.00,28.67]
+  tags: bottom(7) front(2) left(2) right(2) side(18) top(9)
+- private_roof_pavilion_0_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.080 bbox=[32.46,-16.54,79.70]..[35.54,-13.46,79.92] size=[3.07,3.07,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_0_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.602 bbox=[32.70,-16.30,82.10]..[35.30,-13.70,82.42] size=[2.60,2.60,0.32]
+  tags: bottom(1) side(20) top(1)
+- private_roof_pavilion_0_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.145 bbox=[32.00,-16.97,82.02]..[36.00,-13.03,82.22] size=[4.00,3.93,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_0_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.335 bbox=[32.16,-16.84,81.70]..[35.84,-13.16,82.02] size=[3.68,3.68,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_0_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=4.495 bbox=[32.57,-16.43,82.38]..[35.43,-13.57,83.86] size=[2.86,2.86,1.48]
+  tags: cap(56) profile(196)
+- private_roof_pavilion_1_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.381 bbox=[32.36,-43.64,79.70]..[35.64,-40.36,79.92] size=[3.29,3.29,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_1_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.834 bbox=[32.61,-43.39,82.10]..[35.39,-40.61,82.42] size=[2.78,2.78,0.32]
+  tags: bottom(1) side(20) top(1)
+- private_roof_pavilion_1_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.517 bbox=[31.89,-44.08,82.02]..[36.11,-39.92,82.22] size=[4.23,4.16,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_1_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.888 bbox=[32.05,-43.95,81.70]..[35.95,-40.05,82.02] size=[3.91,3.91,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_1_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=5.505 bbox=[32.47,-43.53,82.38]..[35.53,-40.47,83.96] size=[3.06,3.06,1.58]
+  tags: cap(56) profile(196)
+- private_roof_pavilion_2_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.853 bbox=[-40.45,-51.45,69.70]..[-37.55,-48.55,69.92] size=[2.90,2.90,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_2_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=1.428 bbox=[-40.23,-51.23,72.10]..[-37.77,-48.77,72.42] size=[2.46,2.46,0.32]
+  tags: bottom(1) side(20) top(1)
+- private_roof_pavilion_2_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.862 bbox=[-40.91,-51.87,72.02]..[-37.09,-48.13,72.22] size=[3.82,3.75,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_2_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=3.916 bbox=[-40.75,-51.75,71.70]..[-37.25,-48.25,72.02] size=[3.50,3.50,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_roof_pavilion_2_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=3.782 bbox=[-40.35,-51.35,72.38]..[-37.65,-48.65,73.78] size=[2.70,2.70,1.40]
+  tags: cap(56) profile(196)
+- private_south_apartments: V=358 F=712 WT=ok NM=0 B=0 g=0 vol=2994.972 bbox=[-41.00,-61.00,59.00]..[-18.00,-48.00,69.20] size=[23.00,13.00,10.20]
+  tags: back(2) bottom(167) front(187) left(2) right(2) side(350) top(2)
+- private_south_apartments_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=64.905 bbox=[-41.37,-61.34,69.36]..[-17.63,-47.66,69.56] size=[23.74,13.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_south_apartments_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=100.575 bbox=[-41.21,-61.21,69.04]..[-17.79,-47.79,69.36] size=[23.42,13.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_terrace_east_belt: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=34.997 bbox=[40.22,-50.50,57.30]..[41.38,-7.40,58.00] size=[1.16,43.10,0.70]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_terrace_return: V=429 F=854 WT=ok NM=0 B=0 g=0 vol=3683.393 bbox=[0.00,-59.00,59.00]..[39.00,-49.00,68.70] size=[39.00,10.00,9.70]
+  tags: back(2) bottom(200) front(226) left(2) right(2) side(420) top(2)
+- private_terrace_return_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=84.805 bbox=[-0.37,-59.34,68.86]..[39.37,-48.66,69.06] size=[39.74,10.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- private_terrace_return_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=131.442 bbox=[-0.21,-59.21,68.54]..[39.21,-48.79,68.86] size=[39.42,10.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_court_paving: V=28 F=52 WT=ok NM=0 B=0 g=0 vol=1879.084 bbox=[-54.00,-6.00,53.67]..[43.00,63.00,54.00] size=[97.00,69.00,0.33]
+  tags: back(2) bottom(12) front(2) left(2) right(2) side(20) top(12)
+- public_east_projecting_0_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.436 bbox=[42.36,16.10,61.20]..[43.70,19.90,61.48] size=[1.35,3.80,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,16.37,58.20]..[43.72,16.79,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_0_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,17.32,58.20]..[43.72,17.74,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_0_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,18.26,58.20]..[43.72,18.68,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_0_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,19.21,58.20]..[43.72,19.63,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_0_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[42.35,15.93,61.00]..[43.89,20.07,61.21] size=[1.54,4.15,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,16.49,59.30]..[43.64,16.66,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,17.44,59.30]..[43.64,17.61,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,18.39,59.30]..[43.64,18.56,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,19.34,59.30]..[43.64,19.51,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.286 bbox=[43.60,16.18,59.24]..[43.74,19.82,59.80] size=[0.14,3.65,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_0_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.340 bbox=[42.38,16.18,59.00]..[43.74,19.82,59.27] size=[1.36,3.65,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.436 bbox=[42.36,32.10,61.20]..[43.70,35.90,61.48] size=[1.35,3.80,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,32.37,58.20]..[43.72,32.79,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_1_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,33.32,58.20]..[43.72,33.74,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_1_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,34.26,58.20]..[43.72,34.68,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_1_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,35.21,58.20]..[43.72,35.63,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_1_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[42.35,31.93,61.00]..[43.89,36.08,61.21] size=[1.54,4.15,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,32.49,59.30]..[43.64,32.66,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,33.44,59.30]..[43.64,33.61,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,34.39,59.30]..[43.64,34.56,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,35.34,59.30]..[43.64,35.51,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.286 bbox=[43.60,32.17,59.24]..[43.74,35.83,59.80] size=[0.14,3.65,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_1_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.340 bbox=[42.38,32.17,59.00]..[43.74,35.83,59.27] size=[1.36,3.65,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.436 bbox=[42.36,45.10,61.20]..[43.70,48.90,61.48] size=[1.35,3.80,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,45.37,58.20]..[43.72,45.79,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_2_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,46.32,58.20]..[43.72,46.74,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_2_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,47.26,58.20]..[43.72,47.68,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_2_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[42.31,48.21,58.20]..[43.72,48.63,59.06] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- public_east_projecting_2_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.342 bbox=[42.35,44.92,61.00]..[43.89,49.08,61.21] size=[1.54,4.15,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,45.49,59.30]..[43.64,45.66,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,46.44,59.30]..[43.64,46.61,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,47.39,59.30]..[43.64,47.56,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[43.45,48.34,59.30]..[43.64,48.51,60.94] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.286 bbox=[43.60,45.17,59.24]..[43.74,48.83,59.80] size=[0.14,3.65,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_east_projecting_2_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.340 bbox=[42.38,45.17,59.00]..[43.74,48.83,59.27] size=[1.36,3.65,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia: V=568 F=1132 WT=ok NM=0 B=0 g=0 vol=905.365 bbox=[42.85,15.40,36.20]..[44.75,48.60,52.80] size=[1.90,33.20,16.60]
+  tags: back(2) bottom(266) front(298) left(2) right(2) side(560) top(2)
+- public_lower_east_loggia_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=17.445 bbox=[42.51,15.03,52.96]..[45.09,48.97,53.16] size=[2.57,33.94,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,15.50,36.52]..[45.35,16.10,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,19.55,36.52]..[45.35,20.15,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,23.60,36.52]..[45.35,24.20,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,27.65,36.52]..[45.35,28.25,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,31.70,36.52]..[45.35,32.30,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,35.75,36.52]..[45.35,36.35,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,39.80,36.52]..[45.35,40.40,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_7: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,43.85,36.52]..[45.35,44.45,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_pilaster_8: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.344 bbox=[44.60,47.90,36.52]..[45.35,48.50,52.84] size=[0.75,0.60,16.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_lower_east_loggia_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=24.959 bbox=[42.64,15.19,52.64]..[44.96,48.81,52.96] size=[2.32,33.62,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_retaining_base: V=30 F=56 WT=ok NM=0 B=0 g=0 vol=153626.975 bbox=[-54.00,-6.00,27.00]..[43.00,63.00,53.67] size=[97.00,69.00,26.67]
+  tags: back(2) bottom(12) front(2) left(2) right(2) side(24) top(12)
+- public_roof_lantern: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=14.878 bbox=[31.20,15.80,63.80]..[35.60,20.20,65.87] size=[4.40,4.40,2.07]
+  tags: cap(56) profile(196)
+- public_upper_terrace_coping: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=52.416 bbox=[43.02,16.00,53.00]..[44.19,48.00,54.40] size=[1.17,32.00,1.40]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_west_loggia: V=568 F=1132 WT=ok NM=0 B=0 g=0 vol=6805.860 bbox=[-54.00,4.00,54.00]..[-40.00,49.00,65.00] size=[14.00,45.00,11.00]
+  tags: back(2) bottom(266) front(298) left(2) right(2) side(560) top(2)
+- public_west_loggia_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=134.201 bbox=[-54.34,3.63,65.16]..[-39.66,49.37,65.36] size=[14.67,45.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- public_west_loggia_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=209.586 bbox=[-54.21,3.79,64.84]..[-39.79,49.21,65.16] size=[14.42,45.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- rear_route: V=16 F=14 WT=ok NM=0 B=0 g=0 vol=31.595 bbox=[-15.00,-80.42,58.88]..[-8.04,-47.80,64.12] size=[6.95,32.62,5.24]
+  tags: back(3) front(3) rim(8)
+- residential_court_paving: V=24 F=44 WT=ok NM=0 B=0 g=0 vol=1877.193 bbox=[-48.00,-139.00,63.67]..[36.00,-62.00,64.00] size=[84.00,77.00,0.33]
+  tags: bottom(10) front(2) left(2) right(2) side(18) top(10)
+- residential_retaining_base: V=24 F=44 WT=ok NM=0 B=0 g=0 vol=180657.826 bbox=[-48.00,-139.00,32.00]..[36.00,-62.00,63.67] size=[84.00,77.00,31.67]
+  tags: bottom(8) front(2) left(2) right(2) side(20) top(10)
+- sheesh_lower: V=568 F=1132 WT=ok NM=0 B=0 g=0 vol=13611.401 bbox=[3.50,-48.00,59.00]..[35.00,-12.00,71.10] size=[31.50,36.00,12.10]
+  tags: back(2) bottom(266) front(298) left(2) right(2) side(560) top(2)
+- sheesh_lower_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=236.385 bbox=[3.16,-48.37,71.26]..[35.34,-11.63,71.46] size=[32.17,36.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sheesh_lower_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=372.008 bbox=[3.29,-48.21,70.94]..[35.21,-11.79,71.26] size=[31.92,36.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- shila_canopy: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=24.269 bbox=[-39.40,56.80,57.30]..[-34.40,61.80,59.92] size=[5.00,5.00,2.62]
+  tags: cap(56) profile(196)
+- shila_lantern: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=30.520 bbox=[-39.70,56.57,56.30]..[-34.10,62.02,57.30] size=[5.60,5.45,1.00]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- shila_mata_outer: V=288 F=572 WT=ok NM=0 B=0 g=0 vol=2334.665 bbox=[-44.00,52.00,45.00]..[-30.00,67.00,56.30] size=[14.00,15.00,11.30]
+  tags: back(2) bottom(134) front(150) left(2) right(2) side(280) top(2)
+- shila_mata_outer_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=46.181 bbox=[-44.34,51.63,56.46]..[-29.66,67.37,56.66] size=[14.67,15.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- shila_mata_outer_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=71.154 bbox=[-44.21,51.79,56.14]..[-29.79,67.21,56.46] size=[14.42,15.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- singh_pol: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=270.451 bbox=[-29.10,48.85,45.00]..[-18.90,53.15,53.20] size=[10.20,4.30,8.20]
+  tags: back(37) bottom(4) front(37) left(2) right(2) side(68) top(2)
+- singh_pol_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10.874 bbox=[-29.47,48.52,53.36]..[-18.53,53.48,53.56] size=[10.94,4.97,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- singh_pol_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.040 bbox=[-29.31,48.64,53.04]..[-18.69,53.36,53.36] size=[10.62,4.72,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- singh_route: V=24 F=22 WT=ok NM=0 B=0 g=0 vol=47.052 bbox=[-26.40,32.50,44.88]..[-12.13,70.00,54.12] size=[14.27,37.50,9.24]
+  tags: back(5) front(5) rim(12)
+- south_spur: V=28 F=26 WT=ok NM=0 B=0 g=0 vol=1296.173 bbox=[30.77,-208.06,21.02]..[147.98,-113.91,59.42] size=[117.21,94.15,38.40]
+  tags: back(6) front(6) rim(14)
+- south_spur_turn_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[58.66,-153.34,36.41]..[63.34,-148.66,41.76] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- south_spur_turn_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[100.66,-171.34,27.83]..[105.34,-166.66,33.18] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- sukh_court_balcony_0_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.089 bbox=[-25.14,-17.04,67.60]..[-23.79,-14.16,67.88] size=[1.35,2.88,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-16.87,64.60]..[-23.78,-16.45,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_0_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-16.16,64.60]..[-23.78,-15.74,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_0_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-15.46,64.60]..[-23.78,-15.04,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_0_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-14.75,64.60]..[-23.78,-14.33,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_0_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.045 bbox=[-25.15,-17.21,67.40]..[-23.61,-13.98,67.61] size=[1.54,3.23,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-16.75,65.70]..[-23.86,-16.58,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-16.04,65.70]..[-23.86,-15.87,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-15.33,65.70]..[-23.86,-15.16,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-14.62,65.70]..[-23.86,-14.45,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.214 bbox=[-23.90,-16.96,65.64]..[-23.76,-14.23,66.20] size=[0.14,2.73,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_0_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.002 bbox=[-25.12,-16.96,65.40]..[-23.76,-14.23,65.67] size=[1.36,2.73,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.089 bbox=[-25.14,-27.64,67.60]..[-23.79,-24.76,67.88] size=[1.35,2.88,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-27.47,64.60]..[-23.78,-27.05,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_1_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-26.76,64.60]..[-23.78,-26.34,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_1_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-26.06,64.60]..[-23.78,-25.64,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_1_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-25.35,64.60]..[-23.78,-24.93,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_1_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.045 bbox=[-25.15,-27.81,67.40]..[-23.61,-24.59,67.61] size=[1.54,3.23,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-27.35,65.70]..[-23.86,-27.18,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-26.64,65.70]..[-23.86,-26.47,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-25.93,65.70]..[-23.86,-25.76,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-25.22,65.70]..[-23.86,-25.05,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.214 bbox=[-23.90,-27.56,65.64]..[-23.76,-24.84,66.20] size=[0.14,2.73,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_1_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.002 bbox=[-25.12,-27.56,65.40]..[-23.76,-24.84,65.67] size=[1.36,2.73,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.089 bbox=[-25.14,-38.94,67.60]..[-23.79,-36.06,67.88] size=[1.35,2.88,0.28]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_corbel_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-38.77,64.60]..[-23.78,-38.35,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_2_corbel_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-38.06,64.60]..[-23.78,-37.64,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_2_corbel_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-37.36,64.60]..[-23.78,-36.94,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_2_corbel_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.264 bbox=[-25.19,-36.65,64.60]..[-23.78,-36.23,65.46] size=[1.41,0.42,0.86]
+  tags: bottom(1) loft(4) top(1)
+- sukh_court_balcony_2_eave: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.045 bbox=[-25.15,-39.12,67.40]..[-23.61,-35.88,67.61] size=[1.54,3.23,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_pier_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-38.65,65.70]..[-23.86,-38.48,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_pier_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-37.94,65.70]..[-23.86,-37.77,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_pier_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-37.23,65.70]..[-23.86,-37.06,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_pier_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.053 bbox=[-24.04,-36.52,65.70]..[-23.86,-36.35,67.34] size=[0.19,0.17,1.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_screen_rail: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.214 bbox=[-23.90,-38.87,65.64]..[-23.76,-36.13,66.20] size=[0.14,2.73,0.56]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_court_balcony_2_sill: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.002 bbox=[-25.12,-38.87,65.40]..[-23.76,-36.13,65.67] size=[1.36,2.73,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_niwas: V=429 F=854 WT=ok NM=0 B=0 g=0 vol=7687.035 bbox=[-43.00,-46.00,59.00]..[-25.00,-9.00,70.70] size=[18.00,37.00,11.70]
+  tags: back(2) bottom(200) front(226) left(2) right(2) side(420) top(2)
+- sukh_niwas_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=140.921 bbox=[-43.34,-46.37,70.86]..[-24.66,-8.63,71.06] size=[18.67,37.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- sukh_niwas_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=220.568 bbox=[-43.21,-46.21,70.54]..[-24.79,-8.79,70.86] size=[18.42,37.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol: V=148 F=292 WT=ok NM=0 B=0 g=0 vol=967.472 bbox=[30.38,91.26,45.00]..[38.03,104.74,56.82] size=[7.65,13.48,11.82]
+  tags: back(37) bottom(76) front(37) left(2) right(2) side(136) top(2)
+- suraj_pol_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=23.662 bbox=[30.04,90.89,56.98]..[38.36,105.11,57.18] size=[8.32,14.22,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_0_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.121 bbox=[33.07,93.61,57.06]..[35.33,95.87,57.28] size=[2.26,2.26,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_0_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=0.864 bbox=[33.24,93.78,59.46]..[35.16,95.70,59.78] size=[1.91,1.91,0.32]
+  tags: bottom(1) side(20) top(1)
+- suraj_pol_chhatri_0_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.921 bbox=[32.63,93.21,59.38]..[35.77,96.27,59.58] size=[3.13,3.06,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_0_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.534 bbox=[32.79,93.33,59.06]..[35.61,96.15,59.38] size=[2.81,2.81,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_0_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=1.779 bbox=[33.15,93.69,59.74]..[35.25,95.79,60.83] size=[2.10,2.10,1.09]
+  tags: cap(56) profile(196)
+- suraj_pol_chhatri_1_base: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.121 bbox=[33.07,100.13,57.06]..[35.33,102.39,57.28] size=[2.26,2.26,0.22]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_1_drum: V=40 F=22 WT=ok NM=0 B=0 g=0 vol=0.864 bbox=[33.24,100.30,59.46]..[35.16,102.22,59.78] size=[1.91,1.91,0.32]
+  tags: bottom(1) side(20) top(1)
+- suraj_pol_chhatri_1_eave_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1.921 bbox=[32.63,99.73,59.38]..[35.77,102.79,59.58] size=[3.13,3.06,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_1_eave_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2.534 bbox=[32.79,99.85,59.06]..[35.61,102.67,59.38] size=[2.81,2.81,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_chhatri_1_hood: V=226 F=252 WT=ok NM=0 B=0 g=0 vol=1.779 bbox=[33.15,100.21,59.74]..[35.25,102.31,60.83] size=[2.10,2.10,1.09]
+  tags: cap(56) profile(196)
+- suraj_pol_court_balcony_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.491 bbox=[28.94,91.85,51.35]..[30.59,93.09,51.59] size=[1.65,1.24,0.24]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_court_balcony_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.491 bbox=[28.94,102.91,51.35]..[30.59,104.15,51.59] size=[1.65,1.24,0.24]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_court_corbel_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.300 bbox=[29.02,91.78,50.35]..[30.59,92.14,51.37] size=[1.58,0.36,1.02]
+  tags: bottom(1) loft(4) top(1)
+- suraj_pol_court_corbel_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.300 bbox=[29.02,92.80,50.35]..[30.59,93.16,51.37] size=[1.58,0.36,1.02]
+  tags: bottom(1) loft(4) top(1)
+- suraj_pol_court_corbel_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.300 bbox=[29.02,102.84,50.35]..[30.59,103.20,51.37] size=[1.58,0.36,1.02]
+  tags: bottom(1) loft(4) top(1)
+- suraj_pol_court_corbel_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.300 bbox=[29.02,103.86,50.35]..[30.59,104.22,51.37] size=[1.58,0.36,1.02]
+  tags: bottom(1) loft(4) top(1)
+- suraj_pol_court_hood_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.472 bbox=[28.98,91.73,53.90]..[30.66,93.21,54.09] size=[1.68,1.48,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_court_hood_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=0.472 bbox=[28.98,102.79,53.90]..[30.66,104.27,54.09] size=[1.68,1.48,0.19]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_court_pier_0_0: V=20 F=12 WT=ok NM=0 B=0 g=0 vol=0.063 bbox=[29.18,91.87,51.55]..[29.39,92.06,53.94] size=[0.20,0.19,2.39]
+  tags: bottom(1) side(10) top(1)
+- suraj_pol_court_pier_0_1: V=20 F=12 WT=ok NM=0 B=0 g=0 vol=0.063 bbox=[29.18,92.89,51.55]..[29.39,93.08,53.94] size=[0.20,0.19,2.39]
+  tags: bottom(1) side(10) top(1)
+- suraj_pol_court_pier_1_0: V=20 F=12 WT=ok NM=0 B=0 g=0 vol=0.063 bbox=[29.18,102.92,51.55]..[29.39,103.11,53.94] size=[0.20,0.19,2.39]
+  tags: bottom(1) side(10) top(1)
+- suraj_pol_court_pier_1_1: V=20 F=12 WT=ok NM=0 B=0 g=0 vol=0.063 bbox=[29.18,103.94,51.55]..[29.39,104.13,53.94] size=[0.20,0.19,2.39]
+  tags: bottom(1) side(10) top(1)
+- suraj_pol_gallery_court: V=498 F=1020 WT=ok NM=0 B=0 g=7 vol=26.469 bbox=[30.49,91.47,52.86]..[31.55,104.53,55.40] size=[1.06,13.06,2.54]
+  tags: back(261) bottom(2) front(261) left(2) right(2) side(490) top(2)
+- suraj_pol_gallery_court_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=4.775 bbox=[30.16,91.10,55.56]..[31.89,104.90,55.76] size=[1.73,13.80,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_gallery_court_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=6.384 bbox=[30.28,91.26,55.24]..[31.77,104.74,55.56] size=[1.48,13.48,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_hood: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=6.611 bbox=[28.88,90.53,55.25]..[30.52,105.47,55.52] size=[1.64,14.93,0.27]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_pol_outer_arch: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=2.544 bbox=[37.84,94.82,45.10]..[38.25,101.18,53.02] size=[0.41,6.36,7.92]
+  tags: bottom(68) side(140) top(68)
+- suraj_pol_reveal: V=140 F=276 WT=ok NM=0 B=0 g=0 vol=1.735 bbox=[37.57,95.20,45.10]..[37.95,100.80,52.77] size=[0.38,5.60,7.67]
+  tags: bottom(68) side(140) top(68)
+- suraj_pol_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=35.895 bbox=[30.17,91.05,56.66]..[38.23,104.95,56.98] size=[8.07,13.90,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- suraj_route: V=44 F=42 WT=ok NM=0 B=0 g=0 vol=281.278 bbox=[18.00,66.01,2.68]..[181.50,118.97,45.12] size=[163.50,52.95,42.44]
+  tags: back(10) front(10) rim(22)
+- suraj_route_coping_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=20.585 bbox=[150.44,107.78,2.52]..[180.57,113.30,10.02] size=[30.12,5.51,7.50]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=17.706 bbox=[127.81,99.49,8.72]..[150.62,113.26,17.02] size=[22.81,13.78,8.30]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=16.552 bbox=[112.51,80.37,15.72]..[128.14,99.87,24.02] size=[15.63,19.50,8.30]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_3: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=15.478 bbox=[90.67,73.84,22.72]..[112.78,80.79,31.02] size=[22.12,6.94,8.30]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_4: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=23.919 bbox=[56.23,65.76,29.72]..[90.80,74.35,37.02] size=[34.57,8.58,7.30]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_5: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=7.956 bbox=[46.03,65.79,35.72]..[56.42,72.24,38.72] size=[10.39,6.45,3.00]
+  tags: bottom(1) side(4) top(1)
+- suraj_route_coping_6: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=12.531 bbox=[45.12,72.00,37.42]..[46.43,90.55,43.92] size=[1.30,18.54,6.50]
+  tags: bottom(1) side(4) top(1)
+- west_spur: V=32 F=30 WT=ok NM=0 B=0 g=0 vol=1897.685 bbox=[-222.14,-238.21,49.91]..[-42.10,-113.85,101.37] size=[180.04,124.35,51.46]
+  tags: back(7) front(7) rim(16)
+- west_spur_turn_0: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[-86.34,-135.34,47.70]..[-81.66,-130.66,53.05] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- west_spur_turn_1: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[-134.34,-179.34,57.53]..[-129.66,-174.66,62.88] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- west_spur_turn_2: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=73.013 bbox=[-188.34,-218.34,80.30]..[-183.66,-213.66,85.65] size=[4.68,4.68,5.35]
+  tags: bottom(1) side(8) top(1)
+- zenana_baradari_chajja_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=27.926 bbox=[-7.10,-100.45,69.70]..[5.10,-89.55,69.91] size=[12.20,10.90,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_baradari_chajja_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=28.806 bbox=[-7.19,-100.54,69.88]..[5.19,-89.46,70.09] size=[12.38,11.08,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_baradari_chajja_2: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=30.000 bbox=[-7.31,-100.66,70.12]..[5.31,-89.34,70.33] size=[12.62,11.32,0.21]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_baradari_hip: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=68.001 bbox=[-6.35,-99.97,70.22]..[4.35,-90.03,70.86] size=[10.70,9.93,0.64]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_baradari_plinth: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=69.483 bbox=[-6.75,-100.30,63.80]..[4.75,-89.70,64.37] size=[11.50,10.60,0.57]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_north_east: V=358 F=712 WT=ok NM=0 B=0 g=0 vol=2506.172 bbox=[3.00,-74.00,64.00]..[25.00,-62.00,73.70] size=[22.00,12.00,9.70]
+  tags: back(2) bottom(167) front(187) left(2) right(2) side(350) top(2)
+- zenana_north_east_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=57.623 bbox=[2.63,-74.33,73.86]..[25.37,-61.66,74.06] size=[22.74,12.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_north_east_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=89.106 bbox=[2.79,-74.21,73.54]..[25.21,-61.79,73.86] size=[22.42,12.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_north_return: V=288 F=572 WT=ok NM=0 B=0 g=0 vol=2852.688 bbox=[-36.00,-76.00,64.00]..[-17.00,-62.00,74.90] size=[19.00,14.00,10.90]
+  tags: back(2) bottom(134) front(150) left(2) right(2) side(280) top(2)
+- zenana_north_return_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=57.917 bbox=[-36.37,-76.33,75.06]..[-16.63,-61.66,75.26] size=[19.74,14.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_north_return_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=89.612 bbox=[-36.21,-76.21,74.74]..[-16.79,-61.79,75.06] size=[19.42,14.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_partition_east: V=358 F=712 WT=ok NM=0 B=0 g=0 vol=3391.208 bbox=[6.00,-115.00,64.00]..[17.00,-85.00,74.50] size=[11.00,30.00,10.50]
+  tags: back(2) bottom(167) front(187) left(2) right(2) side(350) top(2)
+- zenana_partition_east_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=71.747 bbox=[5.66,-115.37,74.66]..[17.34,-84.63,74.86] size=[11.67,30.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_partition_east_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=111.167 bbox=[5.79,-115.21,74.34]..[17.21,-84.79,74.66] size=[11.42,30.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_partition_west: V=289 F=574 WT=ok NM=0 B=0 g=0 vol=2540.247 bbox=[-25.00,-108.00,64.00]..[-15.00,-80.00,73.30] size=[10.00,28.00,9.30]
+  tags: back(2) bottom(134) front(152) left(2) right(2) side(280) top(2)
+- zenana_partition_west_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=61.331 bbox=[-25.34,-108.37,73.46]..[-14.66,-79.63,73.66] size=[10.67,28.74,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_partition_west_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=94.764 bbox=[-25.21,-108.21,73.14]..[-14.79,-79.79,73.46] size=[10.42,28.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_southern_court: V=498 F=992 WT=ok NM=0 B=0 g=0 vol=4948.092 bbox=[-25.00,-118.00,64.00]..[18.00,-108.00,75.80] size=[43.00,10.00,11.80]
+  tags: back(2) bottom(233) front(261) left(2) right(2) side(490) top(2)
+- zenana_southern_court_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=93.341 bbox=[-25.37,-118.34,75.96]..[18.37,-107.66,76.16] size=[43.74,10.67,0.20]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+- zenana_southern_court_rim: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=144.780 bbox=[-25.21,-118.21,75.64]..[18.21,-107.79,75.96] size=[43.42,10.42,0.32]
+  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)
+instances: 314 (26 protos: chand_pol_parapet x15 [amber/jaleb], diwan_i_aam_capital x14 [amber/public], diwan_i_aam_post x14 [amber/public], jaleb_pavilion_0_pillars x4 [amber/jaleb], jaleb_pavilion_1_pillars x4 [amber/jaleb], jaleb_pavilion_2_pillars x4 [amber/jaleb], kesar_terminal_pillars x4 [amber/lake_gardens], mansingh_east_parapet x32 [amber/residential], mansingh_roof_0_pillars x8 [amber/residential], mansingh_roof_1_pillars x8 [amber/residential], mansingh_roof_2_pillars x8 [amber/residential], mansingh_roof_3_pillars x8 [amber/residential], mansingh_south_parapet x42 [amber/residential], north_court_merlons x40 [amber/jaleb], outer_east_merlons x25 [amber/jaleb], outer_west_merlons x28 [amber/jaleb], private_roof_pavilion_0_pillars x4 [amber/private], private_roof_pavilion_1_pillars x4 [amber/private], private_roof_pavilion_2_pillars x4 [amber/private], suraj_pol_chhatri_0_pillars x4 [amber/jaleb], suraj_pol_chhatri_1_pillars x4 [amber/jaleb], suraj_pol_jali x5 [amber/jaleb], suraj_pol_parapet x11 [amber/jaleb], west_return_coping x8 [amber/jaleb], zenana_baradari_capital x6 [amber/residential], zenana_baradari_post x6 [amber/residential])
+diff: +aram_bagh_axis (vol=3.317); +aram_bagh_bed_0_0 (vol=47.032); +aram_bagh_bed_0_1 (vol=47.032); +aram_bagh_bed_1_0 (vol=47.032); +aram_bagh_bed_1_1 (vol=47.032); +aram_bagh_lipped_basin (vol=218.500); +aram_bagh_water_channel (vol=1.760); +audience_east_gate (vol=343.808); +audience_east_gate_cap (vol=11.045); +audience_east_gate_rim (vol=16.338); +bhairav_pol (vol=228.583); +bhairav_pol_cap (vol=11.009); +bhairav_pol_rim (vol=16.229); +chand_pol (vol=1189.440); +chand_pol_cap (vol=31.885); +chand_pol_front_ledge (vol=4.135); +chand_pol_octagon_0 (vol=29.926); +chand_pol_octagon_1 (vol=29.926); +chand_pol_outer_arch (vol=2.306); +chand_pol_reveal (vol=1.581); +chand_pol_rim (vol=48.688); +chand_route (vol=121.017); +chand_route_coping_0 (vol=16.564); +chand_route_coping_1 (vol=16.239); +chand_route_coping_2 (vol=12.561); +diwan_i_aam_chajja_0 (vol=96.638); +diwan_i_aam_chajja_1 (vol=98.304); +diwan_i_aam_chajja_2 (vol=100.547); +diwan_i_aam_hip (vol=262.325); +diwan_i_aam_plinth (vol=250.971); +ganesh_east_range (vol=3469.682); +ganesh_east_range_cap (vol=58.770); +ganesh_east_range_rim (vol=90.848); +ganesh_pol (vol=1277.393); +ganesh_pol_cap (vol=26.931); +ganesh_pol_crest (vol=13.326); +ganesh_pol_dado_0 (vol=0.359); +ganesh_pol_dado_1 (vol=0.359); +ganesh_pol_flank_0 (vol=8.824); +ganesh_pol_flank_1 (vol=8.824); +ganesh_pol_inset_0 (vol=5.965); +ganesh_pol_inset_0_cap (vol=0.853); +ganesh_pol_inset_0_rim (vol=0.953); +ganesh_pol_inset_1 (vol=5.965); +ganesh_pol_inset_1_cap (vol=0.853); +ganesh_pol_inset_1_rim (vol=0.953); +ganesh_pol_jali_facade (vol=19.562); +ganesh_pol_jali_facade_cap (vol=4.183); +ganesh_pol_jali_facade_rim (vol=5.018); +ganesh_pol_outer_arch (vol=3.048); +ganesh_pol_reveal (vol=1.147); +ganesh_pol_rim (vol=40.831); +ganesh_route (vol=38.682); +ganesh_west_range (vol=4628.252); +ganesh_west_range_cap (vol=82.110); +ganesh_west_range_rim (vol=127.392); +jaleb_court_paving (vol=3235.320); +jaleb_east_north (vol=4745.368); +jaleb_east_north_cap (vol=109.278); +jaleb_east_north_rim (vol=169.930); +jaleb_east_south (vol=3463.809); +jaleb_east_south_cap (vol=77.069); +jaleb_east_south_rim (vol=119.499); +jaleb_museum (vol=1600.751); +jaleb_museum_cap (vol=63.465); +jaleb_museum_rim (vol=98.098); +jaleb_north_record (vol=4276.276); +jaleb_north_record_cap (vol=62.693); +jaleb_north_record_rim (vol=97.106); +jaleb_north_stable (vol=5676.705); +jaleb_north_stable_cap (vol=144.547); +jaleb_north_stable_rim (vol=224.332); +jaleb_northeast_skirt (vol=1795.904); +jaleb_northeast_skirt_cap (vol=35.682); +jaleb_northeast_skirt_pilaster_0 (vol=5.859); +jaleb_northeast_skirt_pilaster_1 (vol=5.859); +jaleb_northeast_skirt_pilaster_2 (vol=5.859); +jaleb_northeast_skirt_pilaster_3 (vol=5.859); +jaleb_northeast_skirt_pilaster_4 (vol=5.859); +jaleb_northeast_skirt_pilaster_5 (vol=5.859); +jaleb_northeast_skirt_pilaster_6 (vol=5.859); +jaleb_northeast_skirt_rim (vol=53.116); +jaleb_pavilion_0_base (vol=2.443); +jaleb_pavilion_0_drum (vol=1.882); +jaleb_pavilion_0_eave_cap (vol=3.594); +jaleb_pavilion_0_eave_rim (vol=5.003); +jaleb_pavilion_0_hood (vol=5.724); +jaleb_pavilion_1_base (vol=2.288); +jaleb_pavilion_1_drum (vol=1.763); +jaleb_pavilion_1_eave_cap (vol=3.403); +jaleb_pavilion_1_eave_rim (vol=4.719); +jaleb_pavilion_1_hood (vol=5.187); +jaleb_pavilion_2_base (vol=2.198); +jaleb_pavilion_2_drum (vol=1.693); +jaleb_pavilion_2_eave_cap (vol=3.291); +jaleb_pavilion_2_eave_rim (vol=4.552); +jaleb_pavilion_2_hood (vol=4.882); +jaleb_retaining_base (vol=192844.680); +jaleb_southeast_skirt (vol=1036.499); +jaleb_southeast_skirt_cap (vol=23.297); +jaleb_southeast_skirt_pilaster_0 (vol=5.319); +jaleb_southeast_skirt_pilaster_1 (vol=5.319); +jaleb_southeast_skirt_pilaster_2 (vol=5.319); +jaleb_southeast_skirt_pilaster_3 (vol=5.319); +jaleb_southeast_skirt_pilaster_4 (vol=5.319); +jaleb_southeast_skirt_pilaster_5 (vol=5.319); +jaleb_southeast_skirt_rim (vol=34.386); +jaleb_west_lower (vol=9051.509); +jaleb_west_lower_cap (vol=160.022); +jaleb_west_lower_rim (vol=250.371); +jaleb_west_lower_walk (vol=1154.825); +jaleb_west_lower_walk_cap (vol=27.875); +jaleb_west_lower_walk_pilaster_0 (vol=5.589); +jaleb_west_lower_walk_pilaster_1 (vol=5.589); +jaleb_west_lower_walk_pilaster_2 (vol=5.589); +jaleb_west_lower_walk_pilaster_3 (vol=5.589); +jaleb_west_lower_walk_pilaster_4 (vol=5.589); +jaleb_west_lower_walk_pilaster_5 (vol=5.589); +jaleb_west_lower_walk_pilaster_6 (vol=5.589); +jaleb_west_lower_walk_pilaster_7 (vol=5.589); +jaleb_west_lower_walk_rim (vol=40.247); +jaleb_west_upper (vol=1725.440); +jaleb_west_upper_cap (vol=41.281); +jaleb_west_upper_rim (vol=63.448); +jas_upper_lake_range (vol=5067.978); +jas_upper_lake_range_cap (vol=134.841); +jas_upper_lake_range_rim (vol=211.071); +kacheri_east_gallery (vol=4538.414); +kacheri_east_gallery_cap (vol=101.280); +kacheri_east_gallery_rim (vol=157.783); +kacheri_east_skirt (vol=8963.895); +kacheri_east_skirt_cap (vol=121.411); +kacheri_east_skirt_rim (vol=189.580); +kesar_bed_center_0_0 (vol=2.007); +kesar_bed_center_0_1 (vol=2.007); +kesar_bed_center_0_2 (vol=2.007); +kesar_bed_center_0_3 (vol=2.007); +kesar_bed_center_1_0 (vol=2.007); +kesar_bed_center_1_1 (vol=2.007); +kesar_bed_center_1_2 (vol=2.007); +kesar_bed_center_1_3 (vol=2.007); +kesar_bed_center_2_0 (vol=2.007); +kesar_bed_center_2_1 (vol=2.007); +kesar_bed_center_2_2 (vol=2.007); +kesar_bed_center_2_3 (vol=2.007); +kesar_kyari_bed_0_0 (vol=43.300); +kesar_kyari_bed_0_1 (vol=43.300); +kesar_kyari_bed_0_2 (vol=43.300); +kesar_kyari_bed_0_3 (vol=43.300); +kesar_kyari_bed_1_0 (vol=41.455); +kesar_kyari_bed_1_1 (vol=41.455); +kesar_kyari_bed_1_2 (vol=41.455); +kesar_kyari_bed_1_3 (vol=41.455); +kesar_kyari_bed_2_0 (vol=43.300); +kesar_kyari_bed_2_1 (vol=43.300); +kesar_kyari_bed_2_2 (vol=43.300); +kesar_kyari_bed_2_3 (vol=43.300); +kesar_kyari_north_bridge (vol=88.320); +kesar_kyari_parterre (vol=1757.700); +kesar_kyari_platform (vol=34917.021); +kesar_terminal_base (vol=3.044); +kesar_terminal_drum (vol=2.345); +kesar_terminal_eave_cap (vol=4.323); +kesar_terminal_eave_rim (vol=6.095); +kesar_terminal_hood (vol=7.958); +mansingh_corner_0 (vol=769.106); +mansingh_corner_1 (vol=870.139); +mansingh_corner_2 (vol=351.432); +mansingh_corner_3 (vol=274.350); +mansingh_corner_band_0 (vol=18.159); +mansingh_corner_band_1 (vol=19.726); +mansingh_corner_band_2 (vol=9.967); +mansingh_corner_band_3 (vol=8.862); +mansingh_east_massive_retainer (vol=4308.936); +mansingh_east_massive_retainer_cap (vol=45.898); +mansingh_east_massive_retainer_pilaster_0 (vol=10.674); +mansingh_east_massive_retainer_pilaster_1 (vol=10.674); +mansingh_east_massive_retainer_pilaster_2 (vol=10.674); +mansingh_east_massive_retainer_pilaster_3 (vol=10.674); +mansingh_east_massive_retainer_pilaster_4 (vol=10.674); +mansingh_east_massive_retainer_pilaster_5 (vol=10.674); +mansingh_east_massive_retainer_pilaster_6 (vol=10.674); +mansingh_east_massive_retainer_rim (vol=68.897); +mansingh_east_range (vol=14461.509); +mansingh_east_range_cap (vol=189.917); +mansingh_east_range_rim (vol=297.784); +mansingh_lakeside_balcony_0_cap (vol=1.342); +mansingh_lakeside_balcony_0_corbel_0 (vol=0.264); +mansingh_lakeside_balcony_0_corbel_1 (vol=0.264); +mansingh_lakeside_balcony_0_corbel_2 (vol=0.264); +mansingh_lakeside_balcony_0_corbel_3 (vol=0.264); +mansingh_lakeside_balcony_0_eave (vol=1.261); +mansingh_lakeside_balcony_0_pier_0 (vol=0.053); +mansingh_lakeside_balcony_0_pier_1 (vol=0.053); +mansingh_lakeside_balcony_0_pier_2 (vol=0.053); +mansingh_lakeside_balcony_0_pier_3 (vol=0.053); +mansingh_lakeside_balcony_0_screen_rail (vol=0.267); +mansingh_lakeside_balcony_0_sill (vol=1.248); +mansingh_lakeside_balcony_1_cap (vol=1.342); +mansingh_lakeside_balcony_1_corbel_0 (vol=0.264); +mansingh_lakeside_balcony_1_corbel_1 (vol=0.264); +mansingh_lakeside_balcony_1_corbel_2 (vol=0.264); +mansingh_lakeside_balcony_1_corbel_3 (vol=0.264); +mansingh_lakeside_balcony_1_eave (vol=1.261); +mansingh_lakeside_balcony_1_pier_0 (vol=0.053); +mansingh_lakeside_balcony_1_pier_1 (vol=0.053); +mansingh_lakeside_balcony_1_pier_2 (vol=0.053); +mansingh_lakeside_balcony_1_pier_3 (vol=0.053); +mansingh_lakeside_balcony_1_screen_rail (vol=0.267); +mansingh_lakeside_balcony_1_sill (vol=1.248); +mansingh_lakeside_balcony_2_cap (vol=1.342); +mansingh_lakeside_balcony_2_corbel_0 (vol=0.264); +mansingh_lakeside_balcony_2_corbel_1 (vol=0.264); +mansingh_lakeside_balcony_2_corbel_2 (vol=0.264); +mansingh_lakeside_balcony_2_corbel_3 (vol=0.264); +mansingh_lakeside_balcony_2_eave (vol=1.261); +mansingh_lakeside_balcony_2_pier_0 (vol=0.053); +mansingh_lakeside_balcony_2_pier_1 (vol=0.053); +mansingh_lakeside_balcony_2_pier_2 (vol=0.053); +mansingh_lakeside_balcony_2_pier_3 (vol=0.053); +mansingh_lakeside_balcony_2_screen_rail (vol=0.267); +mansingh_lakeside_balcony_2_sill (vol=1.248); +mansingh_lakeside_balcony_3_cap (vol=1.342); +mansingh_lakeside_balcony_3_corbel_0 (vol=0.264); +mansingh_lakeside_balcony_3_corbel_1 (vol=0.264); +mansingh_lakeside_balcony_3_corbel_2 (vol=0.264); +mansingh_lakeside_balcony_3_corbel_3 (vol=0.264); +mansingh_lakeside_balcony_3_eave (vol=1.261); +mansingh_lakeside_balcony_3_pier_0 (vol=0.053); +mansingh_lakeside_balcony_3_pier_1 (vol=0.053); +mansingh_lakeside_balcony_3_pier_2 (vol=0.053); +mansingh_lakeside_balcony_3_pier_3 (vol=0.053); +mansingh_lakeside_balcony_3_screen_rail (vol=0.267); +mansingh_lakeside_balcony_3_sill (vol=1.248); +mansingh_panel_base_line (vol=48.153); +mansingh_roof_0_base (vol=4.311); +mansingh_roof_0_drum (vol=3.321); +mansingh_roof_0_eave_cap (vol=5.831); +mansingh_roof_0_eave_rim (vol=8.371); +mansingh_roof_0_hood (vol=13.417); +mansingh_roof_1_base (vol=4.683); +mansingh_roof_1_drum (vol=3.608); +mansingh_roof_1_eave_cap (vol=6.267); +mansingh_roof_1_eave_rim (vol=9.033); +mansingh_roof_1_hood (vol=15.190); +mansingh_roof_2_base (vol=2.366); +mansingh_roof_2_drum (vol=1.823); +mansingh_roof_2_eave_cap (vol=3.499); +mansingh_roof_2_eave_rim (vol=4.862); +mansingh_roof_2_hood (vol=5.455); +mansingh_roof_3_base (vol=2.104); +mansingh_roof_3_drum (vol=1.621); +mansingh_roof_3_eave_cap (vol=3.175); +mansingh_roof_3_eave_rim (vol=4.380); +mansingh_roof_3_hood (vol=4.574); +mansingh_roof_rhythm (vol=28.050); +mansingh_south_knee_wall (vol=2570.969); +mansingh_south_knee_wall_cap (vol=49.421); +mansingh_south_knee_wall_pilaster_0 (vol=5.724); +mansingh_south_knee_wall_pilaster_1 (vol=5.724); +mansingh_south_knee_wall_pilaster_2 (vol=5.724); +mansingh_south_knee_wall_pilaster_3 (vol=5.724); +mansingh_south_knee_wall_pilaster_4 (vol=5.724); +mansingh_south_knee_wall_pilaster_5 (vol=5.724); +mansingh_south_knee_wall_pilaster_6 (vol=5.724); +mansingh_south_knee_wall_rim (vol=74.541); +mansingh_south_mass (vol=17236.944); +mansingh_south_mass_cap (vol=222.511); +mansingh_south_mass_rim (vol=348.997); +mansingh_west_range (vol=14879.312); +mansingh_west_range_cap (vol=215.347); +mansingh_west_range_rim (vol=338.188); +north_spur (vol=1340.114); +north_spur_turn_0 (vol=73.013); +north_spur_turn_1 (vol=73.013); +north_west_return (vol=1227.875); +private_court_paving (vol=1779.340); +private_east_buttressed_range (vol=2495.492); +private_east_buttressed_range_cap (vol=31.744); +private_east_buttressed_range_pilaster_0 (vol=9.684); +private_east_buttressed_range_pilaster_1 (vol=9.684); +private_east_buttressed_range_pilaster_2 (vol=9.684); +private_east_buttressed_range_pilaster_3 (vol=9.684); +private_east_buttressed_range_pilaster_4 (vol=9.684); +private_east_buttressed_range_pilaster_5 (vol=9.684); +private_east_buttressed_range_pilaster_6 (vol=9.684); +private_east_buttressed_range_pilaster_7 (vol=9.684); +private_east_buttressed_range_rim (vol=46.801); +private_lakeside_balcony_0_cap (vol=1.455); +private_lakeside_balcony_0_corbel_0 (vol=0.264); +private_lakeside_balcony_0_corbel_1 (vol=0.264); +private_lakeside_balcony_0_corbel_2 (vol=0.264); +private_lakeside_balcony_0_corbel_3 (vol=0.264); +private_lakeside_balcony_0_eave (vol=1.358); +private_lakeside_balcony_0_pier_0 (vol=0.053); +private_lakeside_balcony_0_pier_1 (vol=0.053); +private_lakeside_balcony_0_pier_2 (vol=0.053); +private_lakeside_balcony_0_pier_3 (vol=0.053); +private_lakeside_balcony_0_screen_rail (vol=0.290); +private_lakeside_balcony_0_sill (vol=1.359); +private_lakeside_balcony_1_cap (vol=1.455); +private_lakeside_balcony_1_corbel_0 (vol=0.264); +private_lakeside_balcony_1_corbel_1 (vol=0.264); +private_lakeside_balcony_1_corbel_2 (vol=0.264); +private_lakeside_balcony_1_corbel_3 (vol=0.264); +private_lakeside_balcony_1_eave (vol=1.358); +private_lakeside_balcony_1_pier_0 (vol=0.053); +private_lakeside_balcony_1_pier_1 (vol=0.053); +private_lakeside_balcony_1_pier_2 (vol=0.053); +private_lakeside_balcony_1_pier_3 (vol=0.053); +private_lakeside_balcony_1_screen_rail (vol=0.290); +private_lakeside_balcony_1_sill (vol=1.359); +private_lakeside_balcony_2_cap (vol=1.455); +private_lakeside_balcony_2_corbel_0 (vol=0.264); +private_lakeside_balcony_2_corbel_1 (vol=0.264); +private_lakeside_balcony_2_corbel_2 (vol=0.264); +private_lakeside_balcony_2_corbel_3 (vol=0.264); +private_lakeside_balcony_2_eave (vol=1.358); +private_lakeside_balcony_2_pier_0 (vol=0.053); +private_lakeside_balcony_2_pier_1 (vol=0.053); +private_lakeside_balcony_2_pier_2 (vol=0.053); +private_lakeside_balcony_2_pier_3 (vol=0.053); +private_lakeside_balcony_2_screen_rail (vol=0.290); +private_lakeside_balcony_2_sill (vol=1.359); +private_lakeside_balcony_3_cap (vol=1.455); +private_lakeside_balcony_3_corbel_0 (vol=0.264); +private_lakeside_balcony_3_corbel_1 (vol=0.264); +private_lakeside_balcony_3_corbel_2 (vol=0.264); +private_lakeside_balcony_3_corbel_3 (vol=0.264); +private_lakeside_balcony_3_eave (vol=1.358); +private_lakeside_balcony_3_pier_0 (vol=0.053); +private_lakeside_balcony_3_pier_1 (vol=0.053); +private_lakeside_balcony_3_pier_2 (vol=0.053); +private_lakeside_balcony_3_pier_3 (vol=0.053); +private_lakeside_balcony_3_screen_rail (vol=0.290); +private_lakeside_balcony_3_sill (vol=1.359); +private_retaining_base (vol=156021.636); +private_roof_pavilion_0_base (vol=2.080); +private_roof_pavilion_0_drum (vol=1.602); +private_roof_pavilion_0_eave_cap (vol=3.145); +private_roof_pavilion_0_eave_rim (vol=4.335); +private_roof_pavilion_0_hood (vol=4.495); +private_roof_pavilion_1_base (vol=2.381); +private_roof_pavilion_1_drum (vol=1.834); +private_roof_pavilion_1_eave_cap (vol=3.517); +private_roof_pavilion_1_eave_rim (vol=4.888); +private_roof_pavilion_1_hood (vol=5.505); +private_roof_pavilion_2_base (vol=1.853); +private_roof_pavilion_2_drum (vol=1.428); +private_roof_pavilion_2_eave_cap (vol=2.862); +private_roof_pavilion_2_eave_rim (vol=3.916); +private_roof_pavilion_2_hood (vol=3.782); +private_south_apartments (vol=2994.972); +private_south_apartments_cap (vol=64.905); +private_south_apartments_rim (vol=100.575); +private_terrace_east_belt (vol=34.997); +private_terrace_return (vol=3683.393); +private_terrace_return_cap (vol=84.805); +private_terrace_return_rim (vol=131.442); +public_court_paving (vol=1879.084); +public_east_projecting_0_cap (vol=1.436); +public_east_projecting_0_corbel_0 (vol=0.264); +public_east_projecting_0_corbel_1 (vol=0.264); +public_east_projecting_0_corbel_2 (vol=0.264); +public_east_projecting_0_corbel_3 (vol=0.264); +public_east_projecting_0_eave (vol=1.342); +public_east_projecting_0_pier_0 (vol=0.053); +public_east_projecting_0_pier_1 (vol=0.053); +public_east_projecting_0_pier_2 (vol=0.053); +public_east_projecting_0_pier_3 (vol=0.053); +public_east_projecting_0_screen_rail (vol=0.286); +public_east_projecting_0_sill (vol=1.340); +public_east_projecting_1_cap (vol=1.436); +public_east_projecting_1_corbel_0 (vol=0.264); +public_east_projecting_1_corbel_1 (vol=0.264); +public_east_projecting_1_corbel_2 (vol=0.264); +public_east_projecting_1_corbel_3 (vol=0.264); +public_east_projecting_1_eave (vol=1.342); +public_east_projecting_1_pier_0 (vol=0.053); +public_east_projecting_1_pier_1 (vol=0.053); +public_east_projecting_1_pier_2 (vol=0.053); +public_east_projecting_1_pier_3 (vol=0.053); +public_east_projecting_1_screen_rail (vol=0.286); +public_east_projecting_1_sill (vol=1.340); +public_east_projecting_2_cap (vol=1.436); +public_east_projecting_2_corbel_0 (vol=0.264); +public_east_projecting_2_corbel_1 (vol=0.264); +public_east_projecting_2_corbel_2 (vol=0.264); +public_east_projecting_2_corbel_3 (vol=0.264); +public_east_projecting_2_eave (vol=1.342); +public_east_projecting_2_pier_0 (vol=0.053); +public_east_projecting_2_pier_1 (vol=0.053); +public_east_projecting_2_pier_2 (vol=0.053); +public_east_projecting_2_pier_3 (vol=0.053); +public_east_projecting_2_screen_rail (vol=0.286); +public_east_projecting_2_sill (vol=1.340); +public_lower_east_loggia (vol=905.365); +public_lower_east_loggia_cap (vol=17.445); +public_lower_east_loggia_pilaster_0 (vol=7.344); +public_lower_east_loggia_pilaster_1 (vol=7.344); +public_lower_east_loggia_pilaster_2 (vol=7.344); +public_lower_east_loggia_pilaster_3 (vol=7.344); +public_lower_east_loggia_pilaster_4 (vol=7.344); +public_lower_east_loggia_pilaster_5 (vol=7.344); +public_lower_east_loggia_pilaster_6 (vol=7.344); +public_lower_east_loggia_pilaster_7 (vol=7.344); +public_lower_east_loggia_pilaster_8 (vol=7.344); +public_lower_east_loggia_rim (vol=24.959); +public_retaining_base (vol=153626.975); +public_roof_lantern (vol=14.878); +public_upper_terrace_coping (vol=52.416); +public_west_loggia (vol=6805.860); +public_west_loggia_cap (vol=134.201); +public_west_loggia_rim (vol=209.586); +rear_route (vol=31.595); +residential_court_paving (vol=1877.193); +residential_retaining_base (vol=180657.826); +sheesh_lower (vol=13611.401); +sheesh_lower_cap (vol=236.385); +sheesh_lower_rim (vol=372.008); +shila_canopy (vol=24.269); +shila_lantern (vol=30.520); +shila_mata_outer (vol=2334.665); +shila_mata_outer_cap (vol=46.181); +shila_mata_outer_rim (vol=71.154); +singh_pol (vol=270.451); +singh_pol_cap (vol=10.874); +singh_pol_rim (vol=16.040); +singh_route (vol=47.052); +south_spur (vol=1296.173); +south_spur_turn_0 (vol=73.013); +south_spur_turn_1 (vol=73.013); +sukh_court_balcony_0_cap (vol=1.089); +sukh_court_balcony_0_corbel_0 (vol=0.264); +sukh_court_balcony_0_corbel_1 (vol=0.264); +sukh_court_balcony_0_corbel_2 (vol=0.264); +sukh_court_balcony_0_corbel_3 (vol=0.264); +sukh_court_balcony_0_eave (vol=1.045); +sukh_court_balcony_0_pier_0 (vol=0.053); +sukh_court_balcony_0_pier_1 (vol=0.053); +sukh_court_balcony_0_pier_2 (vol=0.053); +sukh_court_balcony_0_pier_3 (vol=0.053); +sukh_court_balcony_0_screen_rail (vol=0.214); +sukh_court_balcony_0_sill (vol=1.002); +sukh_court_balcony_1_cap (vol=1.089); +sukh_court_balcony_1_corbel_0 (vol=0.264); +sukh_court_balcony_1_corbel_1 (vol=0.264); +sukh_court_balcony_1_corbel_2 (vol=0.264); +sukh_court_balcony_1_corbel_3 (vol=0.264); +sukh_court_balcony_1_eave (vol=1.045); +sukh_court_balcony_1_pier_0 (vol=0.053); +sukh_court_balcony_1_pier_1 (vol=0.053); +sukh_court_balcony_1_pier_2 (vol=0.053); +sukh_court_balcony_1_pier_3 (vol=0.053); +sukh_court_balcony_1_screen_rail (vol=0.214); +sukh_court_balcony_1_sill (vol=1.002); +sukh_court_balcony_2_cap (vol=1.089); +sukh_court_balcony_2_corbel_0 (vol=0.264); +sukh_court_balcony_2_corbel_1 (vol=0.264); +sukh_court_balcony_2_corbel_2 (vol=0.264); +sukh_court_balcony_2_corbel_3 (vol=0.264); +sukh_court_balcony_2_eave (vol=1.045); +sukh_court_balcony_2_pier_0 (vol=0.053); +sukh_court_balcony_2_pier_1 (vol=0.053); +sukh_court_balcony_2_pier_2 (vol=0.053); +sukh_court_balcony_2_pier_3 (vol=0.053); +sukh_court_balcony_2_screen_rail (vol=0.214); +sukh_court_balcony_2_sill (vol=1.002); +sukh_niwas (vol=7687.035); +sukh_niwas_cap (vol=140.921); +sukh_niwas_rim (vol=220.568); +suraj_pol (vol=967.472); +suraj_pol_cap (vol=23.662); +suraj_pol_chhatri_0_base (vol=1.121); +suraj_pol_chhatri_0_drum (vol=0.864); +suraj_pol_chhatri_0_eave_cap (vol=1.921); +suraj_pol_chhatri_0_eave_rim (vol=2.534); +suraj_pol_chhatri_0_hood (vol=1.779); +suraj_pol_chhatri_1_base (vol=1.121); +suraj_pol_chhatri_1_drum (vol=0.864); +suraj_pol_chhatri_1_eave_cap (vol=1.921); +suraj_pol_chhatri_1_eave_rim (vol=2.534); +suraj_pol_chhatri_1_hood (vol=1.779); +suraj_pol_court_balcony_0 (vol=0.491); +suraj_pol_court_balcony_1 (vol=0.491); +suraj_pol_court_corbel_0_0 (vol=0.300); +suraj_pol_court_corbel_0_1 (vol=0.300); +suraj_pol_court_corbel_1_0 (vol=0.300); +suraj_pol_court_corbel_1_1 (vol=0.300); +suraj_pol_court_hood_0 (vol=0.472); +suraj_pol_court_hood_1 (vol=0.472); +suraj_pol_court_pier_0_0 (vol=0.063); +suraj_pol_court_pier_0_1 (vol=0.063); +suraj_pol_court_pier_1_0 (vol=0.063); +suraj_pol_court_pier_1_1 (vol=0.063); +suraj_pol_gallery_court (vol=26.469); +suraj_pol_gallery_court_cap (vol=4.775); +suraj_pol_gallery_court_rim (vol=6.384); +suraj_pol_hood (vol=6.611); +suraj_pol_outer_arch (vol=2.544); +suraj_pol_reveal (vol=1.735); +suraj_pol_rim (vol=35.895); +suraj_route (vol=281.278); +suraj_route_coping_0 (vol=20.585); +suraj_route_coping_1 (vol=17.706); +suraj_route_coping_2 (vol=16.552); +suraj_route_coping_3 (vol=15.478); +suraj_route_coping_4 (vol=23.919); +suraj_route_coping_5 (vol=7.956); +suraj_route_coping_6 (vol=12.531); +west_spur (vol=1897.685); +west_spur_turn_0 (vol=73.013); +west_spur_turn_1 (vol=73.013); +west_spur_turn_2 (vol=73.013); +zenana_baradari_chajja_0 (vol=27.926); +zenana_baradari_chajja_1 (vol=28.806); +zenana_baradari_chajja_2 (vol=30.000); +zenana_baradari_hip (vol=68.001); +zenana_baradari_plinth (vol=69.483); +zenana_north_east (vol=2506.172); +zenana_north_east_cap (vol=57.623); +zenana_north_east_rim (vol=89.106); +zenana_north_return (vol=2852.688); +zenana_north_return_cap (vol=57.917); +zenana_north_return_rim (vol=89.612); +zenana_partition_east (vol=3391.208); +zenana_partition_east_cap (vol=71.747); +zenana_partition_east_rim (vol=111.167); +zenana_partition_west (vol=2540.247); +zenana_partition_west_cap (vol=61.331); +zenana_partition_west_rim (vol=94.764); +zenana_southern_court (vol=4948.092); +zenana_southern_court_cap (vol=93.341); +zenana_southern_court_rim (vol=144.780)
+query: clearance(suraj_pol, _suraj_pol_envelope): CLEAR min_dist=0.2000 closest_a=[37.075,95.620,49.825] closest_b=[37.075,95.820,49.825]
+query: section(suraj_pol, z=47.000): loops=2 area=65.9480 perim=48.0400 xy=[30.375,91.260]..[38.025,104.740] size=[7.650,13.480]
+query: clearance(chand_pol, _chand_pol_envelope): CLEAR min_dist=0.2000 closest_a=[-43.190,124.600,48.745] closest_b=[-43.190,124.400,48.745]
+query: section(chand_pol, z=46.420): loops=2 area=98.4624 perim=56.8800 xy=[-44.140,113.260]..[-36.060,130.740] size=[8.080,17.480]
+query: clearance(bhairav_pol, _bhairav_pol_envelope): CLEAR min_dist=0.2000 closest_a=[51.550,75.475,41.425] closest_b=[51.350,75.475,41.425]
+query: section(bhairav_pol, z=39.700): loops=2 area=20.9100 perim=26.6000 xy=[43.300,71.550]..[54.100,75.650] size=[10.800,4.100]
+query: clearance(singh_pol, _singh_pol_envelope): CLEAR min_dist=0.2000 closest_a=[-21.900,52.975,48.475] closest_b=[-22.100,52.975,48.475]
+query: section(singh_pol, z=47.000): loops=2 area=25.8000 perim=29.2000 xy=[-29.100,48.850]..[-18.900,53.150] size=[10.200,4.300]
+query: clearance(ganesh_pol, _ganesh_pol_envelope): CLEAR min_dist=0.2000 closest_a=[1.750,2.800,56.875] closest_b=[1.550,2.800,56.875]
+query: section(ganesh_pol, z=56.000): loops=2 area=94.7050 perim=55.7000 xy=[-9.575,-2.350]..[9.575,3.750] size=[19.150,6.100]
+query: clearance(audience_east_gate, _audience_east_gate_envelope): CLEAR min_dist=0.2000 closest_a=[38.950,52.825,49.475] closest_b=[38.750,52.825,49.475]
+query: section(audience_east_gate, z=48.000): loops=2 area=23.5000 perim=29.4000 xy=[32.300,48.000]..[41.300,53.000] size=[9.000,5.000]

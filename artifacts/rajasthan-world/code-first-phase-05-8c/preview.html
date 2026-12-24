@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suraj Pol gateway study</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #d9d0c2; color: #30261c; font: 14px system-ui, sans-serif; }
+  canvas { display: block; }
+  #status { position: absolute; bottom: 0; margin: 0; padding: 1rem; }
+  body[data-state="ready"] #status { display: none; }
+</style>
+<script type="importmap">
+  {"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}
+</script>
+<body data-state="loading">
+<p id="status" role="status">Loading the gateway…</p>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>

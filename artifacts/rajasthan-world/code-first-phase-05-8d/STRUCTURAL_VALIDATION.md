@@ -1,0 +1,13 @@
+# Structural validation
+
+The Sculta rebuild ran strict mode on all 647 named solids and 708 placed copies. The native re-import of the final GLB reported **WT=ok, NM=0, B=0**. The binary verifier checked finite coordinates, index ranges, unit normals and positive signed winding across all 125 distinct mesh primitives. Named assembly validation checked 20 contact pairs. The main contact component contains 1,319 placed meshes. The other component is the 36-mesh island and bridge assembly at Maota, intentionally separate from the palace model. [Machine checks](evidence/structure.json) · [Native re-import](evidence/native-glb-roundtrip.txt).
+
+The audited wall-to-wall and roof-to-wall joints include the openings, the retaining tiers, the ridge returns, the Diwan-i-Aam roof and the Aram Bagh basin. The native lint report retains intentional embedded trim, plinth, stair, belt and coping intersections, as well as thin-member and aspect-ratio findings. Six near-gap findings remain around secondary members and moving-leaf clearance. The code and inspection views show the actual geometry, including places where the coping and exterior trim meet. No blanket claim of intersection-free masonry follows from the connected contact graph. [Full contact report](evidence/contact-lint.json) · [East junction](evidence/C/junction.jpg) · [West junction](evidence/C/chand-junction.jpg) · [Ridge](evidence/C/ridge.jpg).
+
+| Passage | Construction and clearance |
+| --- | --- |
+| Suraj Pol | 7.65 m deep main wall and 4.76 m nominal arch width. Layered courtyard and road-facing arches. Two open timber leaves remain individually named. 96 centreline pavement rays hit the route and the 1.45 m-high segment probes reported no architectural obstruction. |
+| Chand Pol | 8.08 m deep main wall and 5.20 m nominal arch width. The approach coping was moved after the first route sample detected its interference. The final 50 pavement rays hit the route and the sampled pedestrian-height segment rays were clear. |
+| Ganesh Pol | 6.10 m masonry depth and 3.50 m nominal door width inside a larger ceremonial arch. Bidirectional ray tests verify the arched portal, which is internal to the palace. |
+
+All three cases pass forward/reverse sight rays with a positive wall-hit control. Strict clearance assertions also exercise an envelope inside the gateway cores. The outer approaches are historic-grade representations. Maximum sampled centreline grades are 32.1% and 16.8%, so this check establishes continuity for the modeled walk surfaces and makes no claim about step-free accessible grades. Sections and connected views are available for [Suraj Pol](evidence/suraj_pol-section.png) and [Chand Pol](evidence/chand_pol-section.png).

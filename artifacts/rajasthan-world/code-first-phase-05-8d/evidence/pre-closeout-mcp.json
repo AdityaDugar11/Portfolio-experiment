@@ -1,0 +1,72 @@
+{
+  "checkpoint": {
+    "ms": 6,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK checkpoint 'tls_058d_final' saved (parts=0, rev=r8)"
+      }
+    ],
+    "isError": false
+  },
+  "eval": {
+    "ms": 1330,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK [922.52ms] parts=610 insts=676\n- aram_bagh_axis: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=14.742 bbox=[-12.43,-47.75,59.22]..[-11.38,-12.65,59.62] size=[1.05,35.10,0.40]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_bed_0_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-23.10,-47.25,59.24]..[-12.90,-31.35,59.53] size=[10.20,15.90,0.29]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_bed_0_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-23.10,-29.05,59.24]..[-12.90,-13.15,59.53] size=[10.20,15.90,0.29]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_bed_1_0: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-11.00,-47.25,59.24]..[-0.80,-31.35,59.53] size=[10.20,15.90,0.29]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_bed_1_1: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=47.032 bbox=[-11.00,-29.05,59.24]..[-0.80,-13.15,59.53] size=[10.20,15.90,0.29]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_lipped_basin: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=256.500 bbox=[-24.30,-49.10,58.98]..[0.70,-11.10,59.25] size=[25.00,38.00,0.27]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- aram_bagh_water_channel: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=8.580 bbox=[-22.90,-30.70,59.22]..[-0.90,-29.70,59.61] size=[22.00,1.00,0.39]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- audience_east_gate: V=78 F=152 WT=ok NM=0 B=0 g=0 vol=343.808 bbox=[32.30,48.00,46.00]..[41.30,53.00,56.00] size=[9.00,5.00,10.00]\n  tags: back(37) bottom(4) front(37) left(2) right(2) side(68) top(2)\n- audience_east_gate_cap: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=11.045 bbox=[31.93,47.66,56.16]..[41.67,53.34,56.36] size=[9.\n[Full terminal part listing appears in rebuild-detail.txt]\ncally interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_0<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_0<->zenana_baradari_post_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_1<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_1<->zenana_baradari_post_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_2<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_2<->zenana_baradari_post_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_3<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_3<->zenana_baradari_post_3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_4<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_4<->zenana_baradari_post_4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_5<->zenana_baradari_chajja_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_capital_5<->zenana_baradari_post_5: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_chajja_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_0<->zenana_baradari_post_5: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_1<->zenana_baradari_chajja_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_chajja_2<->zenana_baradari_hip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_baradari_plinth<->zenana_baradari_post_5: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_north_east<->zenana_north_east_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_north_return<->zenana_north_return_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_east<->zenana_partition_east_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_east<->zenana_southern_court: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_east_cap<->zenana_southern_court: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_east_rim<->zenana_southern_court: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_west<->zenana_partition_west_rim: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_west_cap<->zenana_southern_court: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_partition_west_rim<->zenana_southern_court: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: zenana_southern_court<->zenana_southern_court_rim: parts volumetrically interpenetrate (add clearance or boolean-union)"
+      }
+    ],
+    "isError": false
+  },
+  "inspect": {
+    "ms": 7,
+    "content": [
+      {
+        "type": "text",
+        "text": "- ganesh_pol: V=150 F=296 WT=ok NM=0 B=0 g=0 vol=1277.393 bbox=[-9.57,-2.35,54.00]..[9.57,3.75,65.75] size=[19.15,6.10,11.75]\n  tags: back(39) bottom(76) front(39) left(2) right(2) side(136) top(2)\nsync: rev=r9 render=r7(stale) export=r7(stale)\nfeatures(ganesh_pol): size=[19.150,6.100,11.750] center=[0.000,0.700,59.875] sym=X wall_min=5.150 wall_p01=5.150 wall_med=7.825\n  planes(16) (top 6 of 16):\n    -y @ y=-2.350 area=210.073 center=[0.000,-2.350,60.140] span=[19.150,0.000,11.750]\n    +y @ y=3.750 area=205.806 center=[0.000,3.750,60.213] span=[19.150,0.000,11.750]\n    +z @ z=65.750 area=116.815 center=[0.000,0.700,65.750] span=[19.150,6.100,0.000]\n    +x @ x=9.575 area=71.675 center=[9.575,0.700,59.875] span=[0.000,6.100,11.750]\n    -x @ x=-9.575 area=71.675 center=[-9.575,0.700,59.875] span=[0.000,6.100,11.750]\n    -z @ z=54.000 area=47.352 center=[-5.692,0.679,54.000] span=[7.825,6.100,0.000]"
+      }
+    ],
+    "isError": false
+  },
+  "export": {
+    "ms": 126,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK exported multi-node scene '/tmp/tls-05-8d-mcp-final.glb' (5469008 bytes, parts=610)"
+      }
+    ],
+    "isError": false
+  },
+  "suraj_pol": {
+    "ms": 17,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rendered 1400x1400 iso [section] preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8d/evidence/suraj_pol-section.png' [11.55ms]"
+      }
+    ],
+    "isError": false
+  },
+  "chand_pol": {
+    "ms": 19,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rendered 1400x1400 iso [section] preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8d/evidence/chand_pol-section.png' [12.79ms]"
+      }
+    ],
+    "isError": false
+  },
+  "rollback": {
+    "ms": 3,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'tls_058d_final'\nOK [0.00ms] parts=0\nsync: rev=r10 render=r9(stale) export=r9(stale)"
+      }
+    ],
+    "isError": false
+  }
+}

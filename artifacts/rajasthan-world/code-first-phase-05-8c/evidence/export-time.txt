@@ -1,0 +1,1 @@
+elapsed=0.39 peak_rss_KiB=22736 exit=0

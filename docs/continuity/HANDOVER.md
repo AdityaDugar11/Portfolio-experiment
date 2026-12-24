@@ -1,6 +1,20 @@
-# Kumbhalgarh 05.7D and Amber 05.8A handover
+# Native Sculta and Suraj Pol handover
 
-The [Kumbhalgarh correction](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) and [Amber standalone preview](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) passed technical verification and are ready for owner visual review. The Chapter 03 and 04 entrance choices and Kumbhalgarh's final scale remain open.
+[Amber 05.8D](../../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md) is the next standalone visual review. Run `python3 artifacts/rajasthan-world/code-first-phase-05-8d/run-guarded.py preview` and open the loopback viewer on port 4093. Compare the two outer approaches before making a Chapter 04 entrance decision.
+
+The owner visually accepted [Kumbhalgarh 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md). The 208× working presentation remains provisional and the Chapter 03 entrance remains open. The owner visually rejected [Amber 05.8A](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) after its technical verification.
+
+[Amber Phase 05.8B](../../artifacts/rajasthan-world/code-first-phase-05-8b/PROGRESS.md) is the isolated monumental reconstruction. The owner visually rejected 05.8B. [Phase 05.8C](../../artifacts/rajasthan-world/code-first-phase-05-8c/PROGRESS.md) contains the verified native MCP, isolated Suraj Pol gate, clay and photographic browser captures, and the owner review gate. Jaigarh is now canonical for Chapter 09. The active registry migration and optional project skill copy await approval. The Chapter 04 entrance remains open and Amber regional integration requires a separate decision.
+
+```sh
+python3 artifacts/rajasthan-world/code-first-phase-05-8b/run-guarded.py preview
+```
+
+[Amber hero](http://127.0.0.1:4091/?view=hero) · [Wall junction diagnostics](http://127.0.0.1:4091/?view=connectivity) · [Suraj Pol](http://127.0.0.1:4091/?view=suraj-pol)
+
+## December 5 preview checkpoints
+
+[Previously accepted Kumbhalgarh 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) · [Rejected Amber 05.8A](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md)
 
 ```sh
 python3 artifacts/rajasthan-world/code-first-phase-05-7d/run-guarded.py preview
@@ -8,8 +22,6 @@ python3 artifacts/rajasthan-world/code-first-phase-05-8a/run-guarded.py preview
 ```
 
 [Kumbhalgarh regional](http://127.0.0.1:4089/?view=k-medium&scale=208) · [Kumbhalgarh approach](http://127.0.0.1:4089/?view=k-approach) · [Amber hero](http://127.0.0.1:4090/?view=hero) · [Amber Suraj Pol](http://127.0.0.1:4090/?view=suraj-pol)
-
-The next authorized milestone is owner review. Any Amber regional integration requires a new decision.
 
 ## Phase 05.7C archive
 

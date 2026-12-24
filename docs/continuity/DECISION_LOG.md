@@ -1,5 +1,13 @@
 # Decision log
 
+The owner authorized [Phase 05.8D standalone Amber reconstruction](../../artifacts/rajasthan-world/code-first-phase-05-8d/PROGRESS.md). Phase 05.8C remains a technical proof. The 05.8D candidate awaits owner visual review, and the Chapter 04 entrance and regional integration remain separate decisions.
+
+## 23 December 2026
+
+The owner visually accepted [Kumbhalgarh Phase 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) and protected its corrected architecture, consistent materials and existing regional integration. The 208× presentation remains provisional and the Chapter 03 entrance remains open.
+
+The owner visually rejected [Amber Phase 05.8A](../../artifacts/rajasthan-world/code-first-phase-05-8a/PROGRESS.md) after technical verification. The owner cited weak architectural scale, resemblance to the cinematic reference and broken wall connections. They authorized [Phase 05.8B](../../artifacts/rajasthan-world/code-first-phase-05-8b/PROGRESS.md) as an isolated reconstruction. The owner visually rejected 05.8B, citing weak entrance identity, wall overlaps, artificial foundations and materials. They authorized [Phase 05.8C](../../artifacts/rajasthan-world/code-first-phase-05-8c/PROGRESS.md) for native Sculta validation and one Suraj Pol gateway proof. Owner review of the proof is the current gate. Selection of the Chapter 04 entrance and regional integration require separate decisions.
+
 ## 5 December 2026
 
 The owner reviewed Phase 05.7C and reported broken wall and walkway junctions near the gate and differing colour across the atlas and close profiles. They authorized [Phase 05.7D](../../artifacts/rajasthan-world/code-first-phase-05-7d/PROGRESS.md) for the specified defects only. The three junction repairs and unified Kumbhalgarh light profile passed the technical gate, including before-and-after hardware evidence. The 208× scale is provisional. Appearance and the final Chapter 03 entrance await owner review.
@@ -78,5 +86,5 @@ Portrait, precise interior controls, approach and return interruption handling, 
 | 06 | The Work I Choose to Show | Jaisalmer |
 | 07 | Engineering With Others | Gagron |
 | 08 | The Experimental Lab | Ranthambore |
-| 09 | Still Becoming | Taragarh, Bundi |
+| 09 | Still Becoming | Jaigarh Fort, Jaipur |
 | 10 | The Next Connection | Nahargarh, Jaipur |

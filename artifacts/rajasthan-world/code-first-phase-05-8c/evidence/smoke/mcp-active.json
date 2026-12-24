@@ -1,0 +1,47 @@
+{
+  "eval": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "OK [5.22ms] parts=1\n- tls_05_8c_flange: V=328 F=672 WT=ok NM=0 B=0 g=5 vol=2.576 bbox=[-2.00,-1.00,-0.20]..[2.00,1.00,0.20] size=[4.00,2.00,0.40]\n  tags: back(2) bottom(172) front(2) left(2) right(2) side(320) top(172)\ndiff: +tls_05_8c_flange (vol=2.576)\nquery: section(tls_05_8c_flange, z=0.000): loops=6 area=6.4393 perim=21.4096 xy=[-2.000,-1.000]..[2.000,1.000] size=[4.000,2.000]\nquery: features(tls_05_8c_flange): size=[4.000,2.000,0.400] center=[0.000,0.000,0.000] sym=XYZ wall_min=0.253 wall_p01=0.259 wall_med=0.400\n  planes(6):\n    +z @ z=0.200 area=6.439 center=[0.000,0.000,0.200] span=[4.000,2.000,0.000]\n    -z @ z=-0.200 area=6.439 center=[0.000,0.000,-0.200] span=[4.000,2.000,0.000]\n    +y @ y=1.000 area=1.600 center=[0.000,1.000,0.000] span=[4.000,0.000,0.400]\n    -y @ y=-1.000 area=1.600 center=[0.000,-1.000,0.000] span=[4.000,0.000,0.400]\n    +x @ x=2.000 area=0.800 center=[2.000,0.000,0.000] span=[0.000,2.000,0.400]\n    -x @ x=-2.000 area=0.800 center=[-2.000,0.000,0.000] span=[0.000,2.000,0.400]\n  cylinders(5):\n    bore axis=+z r=0.500 d=1.000 h=0.400 center=[0.000,0.000,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[-1.400,-0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[-1.400,0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[1.400,-0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[1.400,0.500,0.000] arc=360deg\nOK exported '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8c/evidence/smoke/mcp-flange.glb' V=328 F=672 WT=ok NM=0 vol=2.576"
+        }
+      ],
+      "isError": false
+    },
+    "toolWallMs": 19
+  },
+  "inspect": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "- tls_05_8c_flange: V=328 F=672 WT=ok NM=0 B=0 g=5 vol=2.576 bbox=[-2.00,-1.00,-0.20]..[2.00,1.00,0.20] size=[4.00,2.00,0.40]\n  tags: back(2) bottom(172) front(2) left(2) right(2) side(320) top(172)\nsync: rev=r1 render=none export=r1(ok)\nfeatures(tls_05_8c_flange): size=[4.000,2.000,0.400] center=[0.000,0.000,0.000] sym=XYZ wall_min=0.253 wall_p01=0.259 wall_med=0.400\n  planes(6):\n    +z @ z=0.200 area=6.439 center=[0.000,0.000,0.200] span=[4.000,2.000,0.000]\n    -z @ z=-0.200 area=6.439 center=[0.000,0.000,-0.200] span=[4.000,2.000,0.000]\n    +y @ y=1.000 area=1.600 center=[0.000,1.000,0.000] span=[4.000,0.000,0.400]\n    -y @ y=-1.000 area=1.600 center=[0.000,-1.000,0.000] span=[4.000,0.000,0.400]\n    +x @ x=2.000 area=0.800 center=[2.000,0.000,0.000] span=[0.000,2.000,0.400]\n    -x @ x=-2.000 area=0.800 center=[-2.000,0.000,0.000] span=[0.000,2.000,0.400]\n  cylinders(5):\n    bore axis=+z r=0.500 d=1.000 h=0.400 center=[0.000,0.000,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[-1.400,-0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[-1.400,0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[1.400,-0.500,0.000] arc=360deg\n    bore axis=+z r=0.250 d=0.500 h=0.400 center=[1.400,0.500,0.000] arc=360deg"
+        }
+      ],
+      "isError": false
+    },
+    "toolWallMs": 8
+  },
+  "export": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "OK rendered 512x512 quad preview '/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8c/evidence/smoke/mcp-flange.png' [2.62ms]"
+        }
+      ],
+      "isError": false
+    },
+    "toolWallMs": 9
+  },
+  "rollback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "OK rolled back to 'tls_05_8c_before'\nOK [0.00ms] parts=0\nsync: rev=r2 render=r1(stale) export=r1(stale)"
+      }
+    ],
+    "isError": false
+  }
+}

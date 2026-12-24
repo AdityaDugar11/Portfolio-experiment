@@ -1,0 +1,32 @@
+Before | RAM available 8507/15337 MiB | NVIDIA VRAM 2479 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058d-verify.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+C hero 307 163950 2399 1.391904
+C approach 194 163950 1767 
+C suraj 84 163950 1308 
+C suraj-court 54 163950 1519 
+C chand 215 163950 1496 
+C jaleb 251 163950 1638 
+C public 106 163950 1429 
+C ganesh 100 163950 1471 
+C private 112 163950 1457 
+C mansingh 165 163950 1721 
+C rear 290 163950 1454 
+C west-outer 292 163950 1488 
+C left 292 163950 1440 
+C right 263 163950 1435 
+C aerial 306 163950 1488 
+C lake 326 163950 1539 
+C ridge 220 163950 1387 
+C chhatri 83 163950 1621 
+C jharokha 76 163950 1484 
+C masonry 41 163950 1665 
+C junction 206 163950 1343 
+C chand-junction 111 163950 1357 
+C section 108 163950 1729 
+C chand-section 42 163950 1677 
+C comparison 265 163950 1330 
+C neutral 307 163950 1564 
+C unbatched 2355 163950 1599 3.384976
+C mobile 303 163950 2143 1.427072
+After | RAM available 8332/15337 MiB | NVIDIA VRAM 2486 MiB | scope peak 592.4 MiB
+Peak/min summary | Min RAM 7806 MiB | Peak VRAM 3025 MiB | Scope peak 592.4 MiB

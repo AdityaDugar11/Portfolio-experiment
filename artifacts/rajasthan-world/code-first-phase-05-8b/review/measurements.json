@@ -1,0 +1,2432 @@
+{
+  "chrome": "158.0.8127.88",
+  "desktop": {
+    "draws": 1,
+    "startupMs": 1990.1000000005588,
+    "loadMs": 26.59999999962747,
+    "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "buffer": [
+      1440,
+      900
+    ],
+    "dpr": 1.0000000298023224,
+    "render": {
+      "frame": 1,
+      "calls": 65,
+      "triangles": 844440,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 66,
+      "textures": 21
+    },
+    "programs": 17,
+    "view": "hero",
+    "eye": [
+      214,
+      170,
+      -164.00000000000003
+    ],
+    "look": [
+      24,
+      61.99999999999999,
+      -50.99999999999999
+    ],
+    "fov": 45,
+    "reduced": false,
+    "channels": [
+      {
+        "name": "rubble",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "dressed",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "trim",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "plaster",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "paving",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "timber",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "iron",
+        "colour": "srgb",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "interior",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "terrain",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "rock",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "garden",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "foliage",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "bark",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "water",
+        "packedAO": false,
+        "metalness": 0.04
+      }
+    ],
+    "resources": 133,
+    "images": [
+      {
+        "name": "wall/color",
+        "width": 2048,
+        "height": 2048,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wall/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wall/arm",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/color",
+        "width": 2048,
+        "height": 2048,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/arm",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "Original Amber painted lime motif",
+        "width": 256,
+        "height": 256,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "Original Amber scrub crown",
+        "width": 256,
+        "height": 256,
+        "colour": "srgb",
+        "anisotropy": 4,
+        "mipmaps": true
+      }
+    ],
+    "gpuMs": {
+      "samples": 18,
+      "median": 1.1761759999999999,
+      "p95": 1.435456
+    },
+    "cpuMs": {
+      "samples": 18,
+      "median": 0.2999999998137355,
+      "p95": 0.599999999627471
+    },
+    "raw": {
+      "gpu": [
+        1.349088,
+        1.178144,
+        1.210784,
+        1.15344,
+        1.121472,
+        1.1792,
+        1.202624,
+        1.186944,
+        1.435456,
+        1.176672,
+        1.078592,
+        1.18368,
+        1.146368,
+        1.17568,
+        1.107424,
+        1.056896,
+        1.16448,
+        1.15488
+      ],
+      "cpu": [
+        0.40000000037252903,
+        0.40000000037252903,
+        0.5,
+        0.2999999998137355,
+        0.2999999998137355,
+        0.39999999944120646,
+        0.2999999998137355,
+        0.20000000018626451,
+        0.599999999627471,
+        0.30000000074505806,
+        0.30000000074505806,
+        0.20000000018626451,
+        0.2999999998137355,
+        0.20000000018626451,
+        0.20000000018626451,
+        0.20000000018626451,
+        0.10000000055879354,
+        0.20000000018626451
+      ]
+    },
+    "estimatedDecodedMiB": 104.66664123535156,
+    "allocation": [
+      {
+        "width": 2048,
+        "height": 2048,
+        "levels": 12,
+        "bytes": 22369620
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "levels": 9,
+        "bytes": 349524
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 2048,
+        "height": 2048,
+        "levels": 12,
+        "bytes": 22369620
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "levels": 9,
+        "bytes": 349524
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      }
+    ],
+    "encodedAssetBytes": 6079057,
+    "assets": [
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+        "encoded": 849
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+        "encoded": 849
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+        "encoded": 859
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-color.webp",
+        "encoded": 1023602
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-arm.webp",
+        "encoded": 227046
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+        "encoded": 432644
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-normal.webp",
+        "encoded": 572764
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+        "encoded": 826718
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+        "encoded": 141096
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+        "encoded": 201556
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+        "encoded": 131074
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+        "encoded": 92990
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+        "encoded": 254328
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+        "encoded": 45890
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+        "encoded": 119334
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+        "encoded": 7870
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+        "encoded": 340046
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+        "encoded": 30622
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+        "encoded": 475972
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+        "encoded": 308870
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-color.webp",
+        "encoded": 522482
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+        "encoded": 60930
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-normal.webp",
+        "encoded": 168018
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-arm.webp",
+        "encoded": 77440
+      }
+    ],
+    "views": {
+      "hero": {
+        "eye": [
+          214,
+          170,
+          -164.00000000000003
+        ],
+        "look": [
+          24,
+          61.99999999999999,
+          -50.99999999999999
+        ],
+        "fov": 45,
+        "render": {
+          "frame": 22,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "matched-058a": {
+        "eye": [
+          176.99999999999997,
+          109,
+          -181.00000000000006
+        ],
+        "look": [
+          15.000000000000002,
+          64,
+          -35
+        ],
+        "fov": 42,
+        "render": {
+          "frame": 23,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "massing": {
+        "eye": [
+          228,
+          238,
+          -154.99999999999997
+        ],
+        "look": [
+          2,
+          64,
+          4
+        ],
+        "fov": 44,
+        "render": {
+          "frame": 24,
+          "calls": 69,
+          "triangles": 846000,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "junction": {
+        "eye": [
+          -113,
+          116,
+          195
+        ],
+        "look": [
+          -49.00000000000001,
+          74,
+          150
+        ],
+        "fov": 51,
+        "render": {
+          "frame": 25,
+          "calls": 70,
+          "triangles": 846120,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "connectivity": {
+        "eye": [
+          274,
+          290,
+          317.00000000000006
+        ],
+        "look": [
+          -33,
+          53,
+          15
+        ],
+        "fov": 53,
+        "render": {
+          "frame": 26,
+          "calls": 92,
+          "triangles": 848304,
+          "points": 0,
+          "lines": 36
+        }
+      },
+      "geology": {
+        "eye": [
+          124,
+          57.99999999999999,
+          88.99999999999999
+        ],
+        "look": [
+          72,
+          41.99999999999999,
+          73.99999999999999
+        ],
+        "fov": 56,
+        "render": {
+          "frame": 27,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "elevated-frontal": {
+        "eye": [
+          292.00000000000006,
+          167,
+          -45.00000000000001
+        ],
+        "look": [
+          14.999999999999998,
+          60.99999999999999,
+          2.9999999999999996
+        ],
+        "fov": 42,
+        "render": {
+          "frame": 28,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "overview": {
+        "eye": [
+          285,
+          258,
+          -287.99999999999994
+        ],
+        "look": [
+          -22,
+          44,
+          0.9999999999999999
+        ],
+        "fov": 47,
+        "render": {
+          "frame": 29,
+          "calls": 70,
+          "triangles": 846120,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "approach": {
+        "eye": [
+          148.0041744668967,
+          58.00000000000001,
+          -152.00202267983656
+        ],
+        "look": [
+          51,
+          58,
+          -105
+        ],
+        "fov": 49,
+        "render": {
+          "frame": 30,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "suraj-pol": {
+        "eye": [
+          91,
+          59,
+          -105
+        ],
+        "look": [
+          54,
+          58,
+          -105
+        ],
+        "fov": 54,
+        "render": {
+          "frame": 31,
+          "calls": 44,
+          "triangles": 789384,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "chand-pol": {
+        "eye": [
+          -87,
+          56,
+          -108
+        ],
+        "look": [
+          -56,
+          54,
+          -107
+        ],
+        "fov": 57,
+        "render": {
+          "frame": 32,
+          "calls": 50,
+          "triangles": 791080,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "jaleb-chowk": {
+        "eye": [
+          27.000000000000007,
+          70,
+          -131.99999999999997
+        ],
+        "look": [
+          -10,
+          55.99999999999999,
+          -81.99999999999999
+        ],
+        "fov": 71,
+        "render": {
+          "frame": 33,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "ganesh-pol": {
+        "eye": [
+          0.9832196795523414,
+          74,
+          -18.54703844659354
+        ],
+        "look": [
+          2,
+          74,
+          14.6
+        ],
+        "fov": 58,
+        "render": {
+          "frame": 34,
+          "calls": 51,
+          "triangles": 809340,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "courtyard": {
+        "eye": [
+          36,
+          115,
+          11.000000000000007
+        ],
+        "look": [
+          -1,
+          75,
+          54.00000000000001
+        ],
+        "fov": 59,
+        "render": {
+          "frame": 35,
+          "calls": 51,
+          "triangles": 809468,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "palace-facade": {
+        "eye": [
+          159,
+          70.00000000000001,
+          10.999999999999998
+        ],
+        "look": [
+          48.00000000000001,
+          63,
+          26
+        ],
+        "fov": 57,
+        "render": {
+          "frame": 36,
+          "calls": 65,
+          "triangles": 844440,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "chhatri-detail": {
+        "eye": [
+          76,
+          91,
+          20.000000000000004
+        ],
+        "look": [
+          60.00000000000001,
+          87,
+          15.000000000000002
+        ],
+        "fov": 42,
+        "render": {
+          "frame": 37,
+          "calls": 58,
+          "triangles": 813724,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "jharokha-detail": {
+        "eye": [
+          70,
+          76,
+          56
+        ],
+        "look": [
+          57.00000000000001,
+          72,
+          55
+        ],
+        "fov": 41,
+        "render": {
+          "frame": 38,
+          "calls": 51,
+          "triangles": 809468,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "masonry": {
+        "eye": [
+          66.53896954754205,
+          53.99999999999999,
+          -101.39101717420762
+        ],
+        "look": [
+          60,
+          53.99999999999999,
+          -101.49999999999999
+        ],
+        "fov": 49,
+        "render": {
+          "frame": 39,
+          "calls": 34,
+          "triangles": 752646,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "hillside-lake": {
+        "eye": [
+          360,
+          178.00000000000003,
+          210
+        ],
+        "look": [
+          96.99999999999999,
+          28,
+          19.999999999999996
+        ],
+        "fov": 52,
+        "render": {
+          "frame": 40,
+          "calls": 70,
+          "triangles": 846120,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "defensive-walls": {
+        "eye": [
+          -53.99999999999999,
+          174.99999999999997,
+          323
+        ],
+        "look": [
+          -104,
+          46.99999999999999,
+          107
+        ],
+        "fov": 54,
+        "render": {
+          "frame": 41,
+          "calls": 66,
+          "triangles": 844560,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "rear-overview": {
+        "eye": [
+          -201,
+          134,
+          220
+        ],
+        "look": [
+          -5,
+          60.99999999999999,
+          50
+        ],
+        "fov": 53,
+        "render": {
+          "frame": 42,
+          "calls": 70,
+          "triangles": 846120,
+          "points": 0,
+          "lines": 0
+        }
+      }
+    }
+  },
+  "mobile": {
+    "draws": 1,
+    "startupMs": 1882.5,
+    "loadMs": 21.40000000037253,
+    "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "buffer": [
+      557,
+      1132
+    ],
+    "dpr": 1.35,
+    "render": {
+      "frame": 1,
+      "calls": 44,
+      "triangles": 789384,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 65,
+      "textures": 20
+    },
+    "programs": 15,
+    "view": "mobile",
+    "eye": [
+      151,
+      82,
+      -137
+    ],
+    "look": [
+      56,
+      58,
+      -105
+    ],
+    "fov": 67,
+    "reduced": true,
+    "channels": [
+      {
+        "name": "rubble",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "dressed",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "trim",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "plaster",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "paving",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": true,
+        "metalness": 0
+      },
+      {
+        "name": "timber",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "iron",
+        "colour": "srgb",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "interior",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "terrain",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "rock",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "garden",
+        "colour": "srgb",
+        "normal": "",
+        "roughness": "",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "foliage",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "bark",
+        "packedAO": false,
+        "metalness": 0
+      },
+      {
+        "name": "water",
+        "packedAO": false,
+        "metalness": 0.04
+      }
+    ],
+    "resources": 133,
+    "images": [
+      {
+        "name": "wall/color",
+        "width": 2048,
+        "height": 2048,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wall/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wall/arm",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/color",
+        "width": 2048,
+        "height": 2048,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "ashlar/arm",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "plaster/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "paving/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "wood/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/normal",
+        "width": 1024,
+        "height": 1024,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "rock/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/color",
+        "width": 1024,
+        "height": 1024,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/normal",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "soil/arm",
+        "width": 512,
+        "height": 512,
+        "colour": "",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "Original Amber painted lime motif",
+        "width": 256,
+        "height": 256,
+        "colour": "srgb",
+        "anisotropy": 8,
+        "mipmaps": true
+      },
+      {
+        "name": "Original Amber scrub crown",
+        "width": 256,
+        "height": 256,
+        "colour": "srgb",
+        "anisotropy": 4,
+        "mipmaps": true
+      }
+    ],
+    "viewport": {
+      "width": 412,
+      "height": 839
+    },
+    "gpuMs": {
+      "samples": 18,
+      "median": 0.603424,
+      "p95": 1.040896
+    },
+    "cpuMs": {
+      "samples": 18,
+      "median": 0.20000000018626451,
+      "p95": 0.5
+    },
+    "raw": {
+      "gpu": [
+        0.686912,
+        0.841184,
+        0.604576,
+        0.599104,
+        0.60128,
+        0.765312,
+        0.585984,
+        0.584384,
+        0.58048,
+        0.62752,
+        0.593312,
+        0.58336,
+        0.569248,
+        0.612768,
+        0.613184,
+        0.602272,
+        1.040896,
+        0.643168
+      ],
+      "cpu": [
+        0.5,
+        0.39999999944120646,
+        0.2999999998137355,
+        0.20000000018626451,
+        0.20000000018626451,
+        0.39999999944120646,
+        0.39999999944120646,
+        0.2999999998137355,
+        0.20000000018626451,
+        0.2999999998137355,
+        0.30000000074505806,
+        0.19999999925494194,
+        0.20000000018626451,
+        0.20000000018626451,
+        0.19999999925494194,
+        0.20000000018626451,
+        0.20000000018626451,
+        0.20000000018626451
+      ]
+    },
+    "estimatedDecodedMiB": 104.33330917358398,
+    "allocation": [
+      {
+        "width": 2048,
+        "height": 2048,
+        "levels": 12,
+        "bytes": 22369620
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "levels": 9,
+        "bytes": 349524
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 2048,
+        "height": 2048,
+        "levels": 12,
+        "bytes": 22369620
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 5592404
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 1398100
+      }
+    ],
+    "encodedAssetBytes": 6079057,
+    "assets": [
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+        "encoded": 849
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+        "encoded": 849
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+        "encoded": 854
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+        "encoded": 859
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+        "encoded": 837
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+        "encoded": 843
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+        "encoded": 848
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-arm.webp",
+        "encoded": 227046
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-normal.webp",
+        "encoded": 432644
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-normal.webp",
+        "encoded": 572764
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wall-color.webp",
+        "encoded": 1023602
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-color.webp",
+        "encoded": 826718
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/ashlar-arm.webp",
+        "encoded": 141096
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-color.webp",
+        "encoded": 201556
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-normal.webp",
+        "encoded": 131074
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/plaster-arm.webp",
+        "encoded": 92990
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-color.webp",
+        "encoded": 254328
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-normal.webp",
+        "encoded": 340046
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/paving-arm.webp",
+        "encoded": 45890
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-color.webp",
+        "encoded": 119334
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-normal.webp",
+        "encoded": 7870
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/wood-arm.webp",
+        "encoded": 30622
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-color.webp",
+        "encoded": 308870
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-normal.webp",
+        "encoded": 475972
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/rock-arm.webp",
+        "encoded": 60930
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-color.webp",
+        "encoded": 522482
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-normal.webp",
+        "encoded": 168018
+      },
+      {
+        "path": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-6c/textures/soil-arm.webp",
+        "encoded": 77440
+      }
+    ]
+  },
+  "checks": {
+    "desktop": {
+      "idle": true,
+      "orbit": true,
+      "reset": true
+    },
+    "mobile": {
+      "touchOrbit": true,
+      "touchReset": true,
+      "contextLost": true,
+      "contextRestored": true,
+      "resourcesDisposed": true
+    }
+  },
+  "method": {
+    "gpu": "EXT_disjoint_timer_query_webgl2 elapsed GPU time. 18 submitted measurements after 2 warmup draws; disjoint results discarded.",
+    "cpu": "Wall-clock scene preparation and render submission. No compositing, input latency, or FPS inference.",
+    "assets": "Browser Resource Timing encoded image and binary asset response sizes. GPU texture estimate from observed WebGL2 texStorage2D allocations, excluding framebuffer attachments. Driver or decoder overhead is outside this estimate."
+  },
+  "structure": {
+    "box": [
+      [
+        -299.7367858886719,
+        5.1064863204956055,
+        -214.73680114746094
+      ],
+      [
+        224.7576141357422,
+        103.42840576171875,
+        230.73680114746094
+      ]
+    ],
+    "bad": [],
+    "triangles": 207392,
+    "groups": [
+      "Terrace plinths and floor decks",
+      "Jaleb Chowk, east Suraj Pol and west Chand Pol",
+      "Double Singh Pol and stair between courts",
+      "Diwan-i-Aam and public court verandas",
+      "Ganesh Pol, screened upper storey and arcaded wings",
+      "Sheesh Mahal east range and chhatri roof",
+      "Sukh Niwas screened veranda and private garden",
+      "Man Singh Mahal and southern Zenana",
+      "Layered Maota elevation, battered plinths and projecting towers",
+      "Maota ascent and Chand Pol approach",
+      "Connected contour walls, palace returns and watchtowers"
+    ],
+    "courts": [
+      {
+        "name": "Jaleb Chowk",
+        "x": -1,
+        "z": -103,
+        "w": 112,
+        "d": 86,
+        "y": 49
+      },
+      {
+        "name": "Diwan-i-Aam",
+        "x": 2,
+        "z": -23,
+        "w": 106,
+        "d": 74,
+        "y": 61.5
+      },
+      {
+        "name": "Private audience court",
+        "x": 0,
+        "z": 56,
+        "w": 104,
+        "d": 82,
+        "y": 69
+      },
+      {
+        "name": "Man Singh Mahal and Zenana",
+        "x": -3,
+        "z": 122,
+        "w": 100,
+        "d": 58,
+        "y": 77
+      }
+    ],
+    "road": [
+      [
+        223,
+        -155,
+        6.6
+      ],
+      [
+        187,
+        -140,
+        9.8
+      ],
+      [
+        165,
+        -127,
+        14.4
+      ],
+      [
+        148,
+        -143,
+        20.6
+      ],
+      [
+        127,
+        -163,
+        28.2
+      ],
+      [
+        101,
+        -164,
+        33.8
+      ],
+      [
+        89,
+        -142,
+        38.4
+      ],
+      [
+        98,
+        -125,
+        42.3
+      ],
+      [
+        95,
+        -105,
+        44.3
+      ],
+      [
+        63,
+        -105,
+        49.04
+      ],
+      [
+        47,
+        -105,
+        49.04
+      ]
+    ],
+    "grade": [
+      48.419999999999995,
+      -2.0500000000000003
+    ],
+    "bases": [
+      {
+        "center": [
+          -1,
+          -103
+        ],
+        "top": 48.6,
+        "foot": 41.080436210694174,
+        "ground": 43.48043621069417,
+        "burial": 2.3999999999999986
+      },
+      {
+        "center": [
+          2,
+          -23
+        ],
+        "top": 61.1,
+        "foot": 54.45896292694474,
+        "ground": 56.85896292694474,
+        "burial": 2.3999999999999986
+      },
+      {
+        "center": [
+          0,
+          56
+        ],
+        "top": 68.6,
+        "foot": 62.65507938173959,
+        "ground": 65.05507938173959,
+        "burial": 2.3999999999999986
+      },
+      {
+        "center": [
+          -3,
+          122
+        ],
+        "top": 76.6,
+        "foot": 68.6360908728239,
+        "ground": 71.0360908728239,
+        "burial": 2.4000000000000057
+      }
+    ],
+    "connections": {
+      "edges": [
+        {
+          "from": "westPalace",
+          "to": "ridgeEast",
+          "length": 56.95701026102718,
+          "footMargin": 1.0900000000000034,
+          "walkwayClearance": 4.784974133894536,
+          "start": 81.1,
+          "end": 61.46932746770864,
+          "points": [
+            [
+              -52,
+              145
+            ],
+            [
+              -106,
+              153
+            ]
+          ],
+          "samples": 32
+        },
+        {
+          "from": "ridgeEast",
+          "to": "ridgeWest",
+          "length": 127.77581824656136,
+          "footMargin": 1.0900000000000034,
+          "walkwayClearance": 4.791132651142313,
+          "start": 61.46932746770864,
+          "end": 78.26287788624782,
+          "points": [
+            [
+              -106,
+              153
+            ],
+            [
+              -206,
+              226
+            ]
+          ],
+          "samples": 70
+        },
+        {
+          "from": "ridgeWest",
+          "to": "ridgeTerminus",
+          "length": 104.62892783439233,
+          "footMargin": 1.0900000000000034,
+          "walkwayClearance": 4.085850884121157,
+          "start": 78.26287788624782,
+          "end": 76.92188550245312,
+          "points": [
+            [
+              -206,
+              226
+            ],
+            [
+              -295,
+              181
+            ]
+          ],
+          "samples": 58
+        },
+        {
+          "from": "northPalace",
+          "to": "northRidge",
+          "length": 95.96745184046588,
+          "footMargin": 1.0900000000000034,
+          "walkwayClearance": 4.683954644241197,
+          "start": 53.8,
+          "end": 50.076040743957705,
+          "points": [
+            [
+              -55,
+              -144
+            ],
+            [
+              -133,
+              -190
+            ]
+          ],
+          "samples": 53
+        },
+        {
+          "from": "northRidge",
+          "to": "northTerminus",
+          "length": 90.86631156790874,
+          "footMargin": 1.0900000000000034,
+          "walkwayClearance": 3.4701301546547327,
+          "start": 50.076040743957705,
+          "end": 75.00169386382618,
+          "points": [
+            [
+              -133,
+              -190
+            ],
+            [
+              -221,
+              -210
+            ]
+          ],
+          "samples": 51
+        },
+        {
+          "from": "eastPalace",
+          "to": "lakeTurn",
+          "length": 62.84543608213645,
+          "footMargin": 1.0899999999999999,
+          "walkwayClearance": 3.7340467242980964,
+          "start": 80.2,
+          "end": 32.65828671529442,
+          "points": [
+            [
+              54,
+              141
+            ],
+            [
+              97,
+              110
+            ]
+          ],
+          "samples": 36
+        },
+        {
+          "from": "lakeTurn",
+          "to": "lakeSaddle",
+          "length": 96.18789951084948,
+          "footMargin": 1.0899999999999999,
+          "walkwayClearance": 4.039510535265286,
+          "start": 32.65828671529442,
+          "end": 21.413796286806907,
+          "points": [
+            [
+              97,
+              110
+            ],
+            [
+              128,
+              23
+            ]
+          ],
+          "samples": 54
+        },
+        {
+          "from": "lakeSaddle",
+          "to": "roadSouth",
+          "length": 132.0149918732577,
+          "footMargin": 1.0899999999999999,
+          "walkwayClearance": 2.6998599280286584,
+          "start": 21.413796286806907,
+          "end": 45.5,
+          "points": [
+            [
+              128,
+              23
+            ],
+            [
+              95,
+              -99.5
+            ]
+          ],
+          "samples": 72
+        },
+        {
+          "from": "roadNorth",
+          "to": "northEast",
+          "length": 69.45728032797747,
+          "footMargin": 1.0899999999999999,
+          "walkwayClearance": 2.2632314120007138,
+          "start": 45.5,
+          "end": 54.5,
+          "points": [
+            [
+              95,
+              -110.5
+            ],
+            [
+              52,
+              -142
+            ]
+          ],
+          "samples": 40
+        }
+      ],
+      "nodes": [
+        {
+          "id": "westPalace",
+          "deck": 81.1,
+          "point": [
+            -52,
+            145
+          ],
+          "kind": "palace return"
+        },
+        {
+          "id": "ridgeEast",
+          "deck": 61.46932746770864,
+          "point": [
+            -106,
+            153
+          ],
+          "kind": "bastion"
+        },
+        {
+          "id": "ridgeWest",
+          "deck": 78.26287788624782,
+          "point": [
+            -206,
+            226
+          ],
+          "kind": "bastion"
+        },
+        {
+          "id": "ridgeTerminus",
+          "deck": 76.92188550245312,
+          "point": [
+            -295,
+            181
+          ],
+          "kind": "roofed watchtower"
+        },
+        {
+          "id": "northPalace",
+          "deck": 53.8,
+          "point": [
+            -55,
+            -144
+          ],
+          "kind": "palace return"
+        },
+        {
+          "id": "northRidge",
+          "deck": 50.076040743957705,
+          "point": [
+            -133,
+            -190
+          ],
+          "kind": "bastion"
+        },
+        {
+          "id": "northTerminus",
+          "deck": 75.00169386382618,
+          "point": [
+            -221,
+            -210
+          ],
+          "kind": "roofed watchtower"
+        },
+        {
+          "id": "eastPalace",
+          "deck": 80.2,
+          "point": [
+            54,
+            141
+          ],
+          "kind": "palace return"
+        },
+        {
+          "id": "lakeTurn",
+          "deck": 32.65828671529442,
+          "point": [
+            97,
+            110
+          ],
+          "kind": "bastion"
+        },
+        {
+          "id": "lakeSaddle",
+          "deck": 21.413796286806907,
+          "point": [
+            128,
+            23
+          ],
+          "kind": "bastion"
+        },
+        {
+          "id": "roadSouth",
+          "deck": 45.5,
+          "point": [
+            95,
+            -99.5
+          ],
+          "kind": "approach parapet"
+        },
+        {
+          "id": "roadNorth",
+          "deck": 45.5,
+          "point": [
+            95,
+            -110.5
+          ],
+          "kind": "approach parapet"
+        },
+        {
+          "id": "northEast",
+          "deck": 54.5,
+          "point": [
+            52,
+            -142
+          ],
+          "kind": "palace return"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "westPalace",
+          "kind": "palace return",
+          "deck": 81.1,
+          "top": 81.0999984741211
+        },
+        {
+          "id": "ridgeEast",
+          "kind": "bastion",
+          "deck": 61.46932746770864,
+          "top": 61.46932601928711
+        },
+        {
+          "id": "ridgeWest",
+          "kind": "bastion",
+          "deck": 78.26287788624782,
+          "top": 78.26287841796875
+        },
+        {
+          "id": "ridgeTerminus",
+          "kind": "roofed watchtower",
+          "deck": 76.92188550245312,
+          "top": 77.21188354492188
+        },
+        {
+          "id": "northPalace",
+          "kind": "palace return",
+          "deck": 53.8,
+          "top": 53.79999923706055
+        },
+        {
+          "id": "northRidge",
+          "kind": "bastion",
+          "deck": 50.076040743957705,
+          "top": 50.07604217529297
+        },
+        {
+          "id": "northTerminus",
+          "kind": "roofed watchtower",
+          "deck": 75.00169386382618,
+          "top": 75.29169464111328
+        },
+        {
+          "id": "eastPalace",
+          "kind": "palace return",
+          "deck": 80.2,
+          "top": 80.19999694824219
+        },
+        {
+          "id": "lakeTurn",
+          "kind": "bastion",
+          "deck": 32.65828671529442,
+          "top": 32.658287048339844
+        },
+        {
+          "id": "lakeSaddle",
+          "kind": "bastion",
+          "deck": 21.413796286806907,
+          "top": 21.413795471191406
+        },
+        {
+          "id": "roadSouth",
+          "kind": "approach parapet",
+          "deck": 45.5,
+          "top": 46.23500061035156
+        },
+        {
+          "id": "roadNorth",
+          "kind": "approach parapet",
+          "deck": 45.5,
+          "top": 46.23500061035156
+        },
+        {
+          "id": "northEast",
+          "kind": "palace return",
+          "deck": 54.5,
+          "top": 54.5
+        }
+      ],
+      "openings": [
+        {
+          "name": "Suraj Pol",
+          "obstructions": []
+        },
+        {
+          "name": "Chand Pol",
+          "obstructions": []
+        },
+        {
+          "name": "First Singh Pol",
+          "obstructions": []
+        },
+        {
+          "name": "Upper Singh Pol",
+          "obstructions": []
+        },
+        {
+          "name": "Ganesh Pol",
+          "obstructions": []
+        }
+      ],
+      "landings": [
+        {
+          "name": "singh",
+          "planned": 61.54,
+          "measured": 61.540000915527344
+        },
+        {
+          "name": "ganesh",
+          "planned": 69.04,
+          "measured": 69.04000091552734
+        },
+        {
+          "name": "zenana",
+          "planned": 77.04,
+          "measured": 77.04000091552734
+        },
+        {
+          "name": "suraj",
+          "planned": 49.04,
+          "measured": 49.040000915527344
+        },
+        {
+          "name": "chand",
+          "planned": 49.04,
+          "measured": 49.040000915527344
+        }
+      ]
+    },
+    "anchor": {
+      "chapter": 4,
+      "fort": "Amber Fort",
+      "latitude": 26.9859,
+      "longitude": 75.8507,
+      "source": "https://www.wikidata.org/wiki/Q456817",
+      "statement": "Q456817$D3CE59BB-0E9C-4B5A-9CD8-F6D4F14C6205",
+      "title": "WHAT DRAWS MY ATTENTION",
+      "elevation_dsm_m": 459.42,
+      "blender_xyz_km": [
+        183.49841,
+        55.11041,
+        1.47014
+      ],
+      "foundation_xyz_km": [
+        183.49841,
+        13.5667,
+        -55.11041
+      ]
+    },
+    "trees": 8032,
+    "outcrops": 9
+  },
+  "guardedHardwareRun": {
+    "peakScopeMiB": 550.6,
+    "minimumAvailableHostMiB": 7676,
+    "peakMachineNvidiaMiB": 2309
+  },
+  "protection": {
+    "matchedPaths": 1602,
+    "manifestSha256": "8051ad495a5ab592113176e7ead0732129fdcbcbff38aabf3807ae67b5719d06"
+  },
+  "archivedAmber058aHero": {
+    "startupMs": 2228.2999999970198,
+    "render": {
+      "frame": 1,
+      "calls": 54,
+      "triangles": 1084596,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 55,
+      "textures": 23
+    },
+    "gpuMs": {
+      "samples": 18,
+      "median": 1.147824,
+      "p95": 1.606112
+    },
+    "encodedAssetBytes": 6079057,
+    "estimatedDecodedMiB": 112.33330535888672
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "chrome": "158.0.8127.88",
+  "frames": {
+    "hero": {
+      "stage": "clay",
+      "raw": false,
+      "view": "hero",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 249,
+      "meshDefinitions": 35,
+      "placementCount": 241,
+      "placedTriangles": 10276,
+      "meshTriangles": 2284,
+      "packed": 78,
+      "drawCalls": 77,
+      "triangles": 251187,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1207.4000000003725,
+        "postDraw": 1208.4000000003725
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        331,
+        149,
+        -168.00000000000003
+      ],
+      "target": [
+        37,
+        41,
+        -13
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/clay.glb",
+          "bytes": 258896
+        }
+      ]
+    },
+    "aerial": {
+      "stage": "clay",
+      "raw": false,
+      "view": "aerial",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 249,
+      "meshDefinitions": 35,
+      "placementCount": 241,
+      "placedTriangles": 10276,
+      "meshTriangles": 2284,
+      "packed": 78,
+      "drawCalls": 75,
+      "triangles": 251047,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 967.3000000007451,
+        "postDraw": 968
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        87.00000000000006,
+        366,
+        -38.000000000000014
+      ],
+      "target": [
+        4,
+        49,
+        -12
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/clay.glb",
+          "bytes": 258896
+        }
+      ]
+    },
+    "left": {
+      "stage": "clay",
+      "raw": false,
+      "view": "left",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 249,
+      "meshDefinitions": 35,
+      "placementCount": 241,
+      "placedTriangles": 10276,
+      "meshTriangles": 2284,
+      "packed": 78,
+      "drawCalls": 74,
+      "triangles": 250879,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 679.4000000003725,
+        "postDraw": 680.2000000011176
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        205.99999999999997,
+        115.99999999999997,
+        227.99999999999997
+      ],
+      "target": [
+        10,
+        50,
+        44
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/clay.glb",
+          "bytes": 258896
+        }
+      ]
+    },
+    "rear": {
+      "stage": "clay",
+      "raw": false,
+      "view": "rear",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 249,
+      "meshDefinitions": 35,
+      "placementCount": 241,
+      "placedTriangles": 10276,
+      "meshTriangles": 2284,
+      "packed": 78,
+      "drawCalls": 79,
+      "triangles": 251687,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 855.0999999996275,
+        "postDraw": 856.5
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -125,
+        118,
+        180
+      ],
+      "target": [
+        -10,
+        67,
+        84
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/clay.glb",
+          "bytes": 258896
+        }
+      ]
+    },
+    "jaleb": {
+      "stage": "clay",
+      "raw": false,
+      "view": "jaleb",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 249,
+      "meshDefinitions": 35,
+      "placementCount": 241,
+      "placedTriangles": 10276,
+      "meshTriangles": 2284,
+      "packed": 78,
+      "drawCalls": 71,
+      "triangles": 250475,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 951.7999999988824,
+        "postDraw": 952.5999999996275
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1
+        }
+      },
+      "restored": 0,
+      "camera": [
+        -17.000000000000007,
+        78,
+        -155
+      ],
+      "target": [
+        -4,
+        50,
+        -104
+      ],
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/clay.glb",
+          "bytes": 258896
+        }
+      ]
+    }
+  },
+  "checks": {}
+}

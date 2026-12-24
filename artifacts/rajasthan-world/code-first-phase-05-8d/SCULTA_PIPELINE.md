@@ -1,0 +1,7 @@
+# Native Sculta pipeline
+
+Sculta `0.4.8-dev` at `5029d2597ae1c1408bc4baa1cb691758af8f5464` uses the existing enabled local stdio MCP server at `/home/adityadugar/Documents/sculta/target/release/sculta-mcp`. The existing native CLI at the adjacent `sculta` path runs guarded repeatable exports. The checked-out setup and Sculta skill were consulted. The project-local skill copy still awaits authorization.
+
+The geometry workflow used active Codex `tx` checkpoints, strict `eval` on the full palace scripts, targeted `inspect` on portals, and `export` on multi-node scenes and single-part diagnostic sections. Transactions rolled back to zero parts after the tests. The retained [clay trace](evidence/A-mcp.json), [detail trace](evidence/verified-mcp.json), and [native side-by-side hashes](evidence/mcp-hashes.txt) record the tool paths and final assets. For reproducibility, [model.py](model.py) emits the editable detailed Sculta source and reads [site.json](site.json). The original [clay source](assets/clay.sculta) is preserved. The [detail source](assets/detail.sculta) retains named courts, portals, roofs, colonnades, wall returns and static open timber leaves.
+
+Sculta builds solids in metre-scale Z-up. GLB writes the standard Y-up basis. Loopback Three.js r174 loads the native GLBs and handles material textures, terrain, visual hierarchy and review interaction. The model generation tools and source assets remain outside the deployed site.
