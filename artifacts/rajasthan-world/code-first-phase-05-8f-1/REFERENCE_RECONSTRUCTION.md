@@ -1,0 +1,9 @@
+# Reference controls
+
+Native coordinates are metres east, north, up over the local Maota datum (approximate elevation 424 m). Three uses east, up, minus north. [Plan and source credits](../code-first-phase-05-8d/REFERENCE_RESEARCH.md) · [gate inventories](../code-first-phase-05-8f/ARCHITECTURAL_REFERENCE_STUDY.md) · [local outlines](../code-first-phase-05-8d/assets/osm-outlines.json).
+
+**Documented.** The [conservation plan](https://whc.unesco.org/document/218301#page=40) separates Suraj and Chand by 0.61 m vertically. [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/amber-palace.html) identifies both Jaleb entries. The [state museum](https://museumsrajasthan.rajasthan.gov.in/monument/amber-palace-on-hill/page/about) places Singh Pol before the audience court. [Dhama plate VII](https://ignca.gov.in/Asi_data/22858.pdf#page=43) and the [painting inventory](https://ignca.gov.in/Asi_data/88670.pdf#page=197) show Ganesh as a two-level decorated inner gateway with lateral niches. Chainwit's lake view and Shlok Modi's Jaigarh view govern relative tiers, sparse roof pavilions, projecting end bays, battered base and the lower enceinte. The same sources do not establish the name or exact footprint of the lower ramp arch. Searches for Bhairav and Bhairon did not tie either name reliably to this bend. Legacy identifiers are for comparison only.
+
+**Estimated.** Keep the mapped court sequence and offset entrances. Levels 45, 54, 59, 64 are local reconstruction datums. Individual wing extents, slopes, pier pitches, roof setbacks, gate-chamber depths and fittings are estimates within this envelope. The lower wall circuit is a reconstruction hypothesis. No survey or archaeological accuracy claimed.
+
+**Artistic.** The private owner image sets contrast, visual detail and warmth. It supplies no geometry, maps or public imagery. The photographic views have different lenses and are qualitative controls.

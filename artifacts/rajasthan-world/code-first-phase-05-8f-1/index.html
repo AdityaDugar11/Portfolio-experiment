@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber • 05.8F.1</title>
+<style>
+  body{margin:0;background:#d6e3e5;color:#271f15;font:13px system-ui,sans-serif;overflow:hidden}
+  canvas{display:block;touch-action:none}
+  header{position:absolute;z-index:1;top:0;left:0;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;background:#fff9ed;padding:.55rem .75rem;max-width:calc(100vw - 1.5rem);border-radius:0 0 .45rem 0}
+  label{display:flex;align-items:center;gap:.35rem}select,button{font:inherit;color:inherit;border:1px solid #a18e74;background:#fffbf4;padding:.38rem;border-radius:.18rem;max-width:13rem}
+  body[data-review] header{display:none}#status{position:absolute;bottom:0;margin:0;padding:.6rem;background:#fff9ed}body[data-state=ready] #status{display:none}
+</style>
+<body data-state="loading">
+<header><a href="?model=before">05.8F control</a><a href="?">05.8F.1 open</a><a href="?doors=closed&view=suraj-door">Closed</a><a href="?stage=clay&view=suraj-facade">Clay</a>
+  <label>View <select id="view"></select></label>
+  <label>Lighting <select id="light"></select></label>
+  <label>Fog <select id="fog"><option value="profile">As profile</option><option value="on">On</option><option value="off">Off</option></select></label>
+  <label>Surfaces <select id="surface"><option value="baseline">05.8D</option><option value="calibrated">05.8E</option><option value="combined">Combined</option><option value="base">Same palette, layers off</option><option value="macro">Macro only</option><option value="medium">Medium only</option><option value="micro">Micro only</option></select></label>
+  <label>Channels <select id="channel"><option value="pbr">Combined PBR</option><option value="albedo">Albedo only</option><option value="normal">+ Normal</option><option value="roughness">+ Roughness</option><option value="ao">+ AO</option></select></label>
+  <label>Detail <select id="details"><option value="current">185 m rule</option><option value="full">Full</option></select></label>
+  <label>Water <select id="water"><option value="baseline">05.8D</option><option value="reflection">Reflection test</option><option value="base">Base colour test</option><option value="balanced">Combined test</option><option value="fresnel">Angle-dependent test</option></select></label>
+  <button id="baseline" type="button">05.8E control</button><button id="batch" type="button">Switch raw / batched</button><button id="reset" type="button">Reset orbit</button>
+</header>
+<p id="status" role="status">Loading committed Amber geometry…</p>
+<script type="module" src="./preview.ts"></script>
+</body></html>

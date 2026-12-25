@@ -1,0 +1,46 @@
+[
+  {
+    "gate": "suraj",
+    "leaf": -1,
+    "sculta_metres": [
+      34.150000000000006,
+      95.72,
+      45
+    ],
+    "axis": "Z",
+    "open_degrees": 88
+  },
+  {
+    "gate": "suraj",
+    "leaf": 1,
+    "sculta_metres": [
+      34.150000000000006,
+      100.28,
+      45
+    ],
+    "axis": "Z",
+    "open_degrees": -88
+  },
+  {
+    "gate": "chand",
+    "leaf": -1,
+    "sculta_metres": [
+      -40.050000000000004,
+      124.5,
+      44.42
+    ],
+    "axis": "Z",
+    "open_degrees": 88
+  },
+  {
+    "gate": "chand",
+    "leaf": 1,
+    "sculta_metres": [
+      -40.050000000000004,
+      119.5,
+      44.42
+    ],
+    "axis": "Z",
+    "open_degrees": -88
+  }
+]
