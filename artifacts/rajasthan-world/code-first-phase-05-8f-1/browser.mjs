@@ -69,7 +69,7 @@ try{
     for(const before of [true,false]){
       const session=await makePage(false,'&stage=clay'+(before?'&model=before':''));
       try{
-        for(const view of ['hero','maota','rear','west','aerial','plan','marked','ganesh','suraj-facade','chand','mansingh','jaleb','private','overview']){
+        for(const view of ['hero','maota','rear','west','aerial','plan','marked','ganesh','suraj-facade','chand','mansingh','jaleb','private','overview','jharokha','chhatri','junction','defence']){
           await set(session,{view,profile:'Kn',details:'full'});
           await capture(session,view+(before?'-before':'-proof'));
         }

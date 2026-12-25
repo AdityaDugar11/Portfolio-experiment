@@ -1,32 +1,28 @@
-Before | RAM available 7899/15337 MiB | NVIDIA VRAM 1547 MiB | scope peak 0.0 MiB
+Before | RAM available 7837/15337 MiB | NVIDIA VRAM 1600 MiB | scope peak 0.0 MiB
 Verified living-signal-rajasthan-058f1-clay.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
 clay hero-before 181 440307 
-clay maota-before 171 434915 
+clay maota-before 172 435459 
 clay rear-before 165 420027 
 clay west-before 176 427875 
 clay aerial-before 178 435855 
 clay plan-before 183 435967 
 clay marked-before 64 322513 
-clay ganesh-before 83 346155 
+clay ganesh-before 85 349147 
 clay suraj-facade-before 75 325648 
 clay chand-before 157 412681 
 clay mansingh-before 108 364375 
 clay jaleb-before 155 422267 
 clay private-before 67 333687 
 clay overview-before 177 434715 
-clay hero-proof 387 784513 
-clay maota-proof 377 779121 
-clay rear-proof 371 763761 
-clay west-proof 382 772081 
-clay aerial-proof 384 780061 
-clay plan-proof 389 780173 
-clay marked-proof 150 463799 
-clay ganesh-proof 184 545917 
-clay suraj-facade-proof 166 457592 
-clay chand-proof 305 692163 
-clay mansingh-proof 245 612633 
-clay jaleb-proof 329 734729 
-clay private-proof 137 477033 
-clay overview-proof 383 778921 
-After | RAM available 7629/15337 MiB | NVIDIA VRAM 1659 MiB | scope peak 741.1 MiB
-Peak/min summary | Min RAM 7205 MiB | Peak VRAM 1950 MiB | Scope peak 741.1 MiB
+clay jharokha-before 48 289143 
+clay chhatri-before 72 317889 
+clay junction-before 105 391871 
+clay defence-before 107 348247 
+clay hero-proof 397 792801 
+clay maota-proof 388 787953 
+clay rear-proof 381 772049 
+clay west-proof 392 780369 
+clay aerial-proof 394 788349 
+clay plan-proof 399 788461 
+clay marked-proof 153 467839 
+clay ganesh-proof 189 553493 
