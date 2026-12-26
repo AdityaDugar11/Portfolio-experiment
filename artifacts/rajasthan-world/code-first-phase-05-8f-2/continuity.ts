@@ -60,8 +60,12 @@ export function approaches(source:T.Group,hills:T.Mesh){
           const z=bed.point.y;
           if(prev!==undefined)maxRise=Math.max(maxRise,Math.abs(prev-z));
           prev=z;
-          const ground=ray.intersectObject(hills,false)[0];
-          if(ground&&ground.point.y>z+.02)terrain++;
+          // Same diagonal as the 2.5 m DEM mesh, including the revised littoral.
+          const u=(a.x+360)/2.5,v=(570-a.z)/2.5,j0=Math.floor(v),i0=Math.floor(u);
+          const k=j0*329+i0,p=hills.geometry.getAttribute('position'),s=u-i0,r=v-j0;
+          const height=s+r<=1?p.getY(k)*(1-s-r)+p.getY(k+1)*s+p.getY(k+329)*r:
+            p.getY(k+330)*(s+r-1)+p.getY(k+329)*(1-s)+p.getY(k+1)*(1-r);
+          if(height>z+.02)terrain++;
           const probe=new T.Raycaster(bed.point.clone().addScaledVector(up,.035),up,0,2.065);
           for(const hit of probe.intersectObjects(local,false)){
             hits.set(hit.object.name,(hits.get(hit.object.name)??0)+1);highest=Math.max(highest,hit.distance);

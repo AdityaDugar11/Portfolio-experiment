@@ -1,0 +1,18 @@
+Before | RAM available 6819/15337 MiB | NVIDIA VRAM 3012 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f2-clay.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+clay towerjoin-before 164 610178
+clay upstream-before 113 466202
+clay returns-before 228 725219
+clay through-before 149 561392
+clay ramp-drone-before 126 492400
+clay abutment-before 202 701828
+clay ridgewall-before 20 300938
+clay towerjoin-proof 162 586066
+clay upstream-proof 118 467090
+clay returns-proof 235 725546
+clay through-proof 153 548868
+clay ramp-drone-proof 130 485660
+clay abutment-proof 213 682184
+clay ridgewall-proof 22 291370
+After | RAM available 6560/15337 MiB | NVIDIA VRAM 3103 MiB | scope peak 707.3 MiB
+Peak/min summary | Min RAM 5873 MiB | Peak VRAM 3393 MiB | Scope peak 707.3 MiB

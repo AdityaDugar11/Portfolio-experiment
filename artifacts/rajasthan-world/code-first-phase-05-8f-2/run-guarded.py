@@ -17,6 +17,7 @@ PROFILES={
     "motion":(1250,1700,175,["node",str(HERE/"browser.mjs"),"motion"]),
     "waves":(1250,1700,175,["node",str(HERE/"browser.mjs"),"waves"]),
     "final":(1250,1700,180,["node",str(HERE/"browser.mjs"),"final"]),
+    "live":(1250,1700,80,["node",str(HERE/"browser.mjs"),"live"]),
     "proof":(1250,1700,145,["node",str(HERE/"browser.mjs"),"proof"]),
     "model":(750,1250,65,["bash",str(HERE/"rebuild.sh")]),
     "verify":(1250,1700,170,["node",str(HERE/"browser.mjs"),"verify"]),
@@ -26,7 +27,7 @@ if __name__=="__main__":
     if option=="stop":
         raise SystemExit(GUARD["stop"](PREFIX+"-preview.scope"))
     if option not in PROFILES:
-        raise SystemExit("Usage: run-guarded.py {preview|model|clay|build|typecheck|final|verify|motion|stop}")
+        raise SystemExit("Usage: run-guarded.py {preview|model|clay|build|typecheck|final|verify|motion|waves|live|stop}")
     with (Path("/tmp")/(PREFIX+"-"+option+".lock")).open("w") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         GUARD["run"](PREFIX+"-"+option+".scope",*PROFILES[option])

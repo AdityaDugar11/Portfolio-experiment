@@ -1,5 +1,13 @@
 # Decision log
 
+## 05.8F.2 · 26 December 2026
+
+The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
+
+Preserve the four-court sequence, gateway location and palace architecture. The unnamed lower bend, ridge terminals and shore landing remain estimates. The Maota boundary uses the mapped outline and local cut, with estimated optical depth. [Structural decisions](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/WALL_CONTINUITY.md) · [water model](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/WATER_SHADER.md). The geometry and visual assessment remain separate from the technical checks.
+
+## Earlier review history
+
 ## 05.8F.1 · 26 December 2026
 
 The owner rejected 05.8F visually and authorized [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) for corrective reconstruction only. Retain the four-court ascent, mapped offsets and differing outer thresholds. Use the conservation plan, historical plates and credited lake and ridge photographs for form. Use the private image for artistic direction only. The lower road crossing has no verified historical name. Reconstruct its guard and retaining circuit as an estimate. [Evidence and limits](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/REFERENCE_RECONSTRUCTION.md).

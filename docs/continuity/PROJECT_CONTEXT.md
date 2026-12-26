@@ -1,5 +1,13 @@
 # Project context
 
+## 05.8F.2 · 26 December 2026
+
+The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
+
+The latest standalone correction is limited to defensive continuity, the two approaches and Maota rendering. The regional relief and all previous phases are protected. The garden, sparse landscape, wet margin and ridge cap remain review limitations. Chapter 09 remains Jaigarh in place of Taragarh. The active registry was not migrated. No production or chapter changes are authorized by these tests.
+
+## Earlier review history
+
 ## 05.8F.1 · 26 December 2026
 
 The owner rejected Amber 05.8F visually. [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) remains an isolated, unapproved architectural study. Mapped courts and archival evidence govern the layout. The artistic target stays private. The lower gate identity, most dimensions and finish patterns remain interpretive. Chapter 09 is Jaigarh Fort, replacing Taragarh. No active registry change, production integration, freeze or 05.8G authorization follows from this review.

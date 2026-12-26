@@ -21,7 +21,7 @@ const evidence=new URL('evidence/',import.meta.url);
 const out=new URL(['motion','waves','proof'].includes(mode)?'../private-review/'+mode+'/':mode+'/',evidence);
 await mkdir(out,{recursive:true});
 const options={port:4099};
-const baseParams='?review=1&view=hero';
+const baseParams=mode==='live'?'?view=low':'?review=1&view=hero';
 const settle=page=>page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
 async function makePage(mobile=false,params=''){
   const page=await browser.newPage(mobile?{...devices['Pixel 7'],deviceScaleFactor:1,reducedMotion:'reduce'}:viewport);
@@ -58,10 +58,27 @@ const set=async (session,config)=>{
   await settle(session.page);
 };
 try{
-  if(mode==='proof'){
+  if(mode==='live'){
+    const session=await makePage(),{page}=session;
+    await capture(session,'running');
+    await page.waitForFunction(t=>window.amberReview.info().waterInfo.time>t+.68,result.frames.running.waterInfo.time);
+    await capture(session,'running-next');
+    assert.equal(result.frames.running.waterInfo.passes,result.frames['running-next'].waterInfo.passes);
+    await page.emulateMedia({reducedMotion:'reduce'});
+    await set(session,{view:'towerjoin'});
+    await capture(session,'joint');
+    await page.waitForTimeout(350);
+    await capture(session,'joint-repeat');
+    await set(session,{view:'low'});
+    await capture(session,'still');
+    await page.waitForTimeout(400);
+    await capture(session,'still-repeat');
+    assert.equal(result.frames.still.waterInfo.time,result.frames['still-repeat'].waterInfo.time);
+    await page.close();
+  }else if(mode==='proof'){
     const session=await makePage();
     result.checks.paths=await session.page.evaluate(()=>window.amberReview.paths());
-    for(const view of ['panorama','low','overhead','waterline','grazing','kesar','margin','returns','towerjoin','upstream','landingwall','ridgewall','through','ramp-eye','hero']){
+    for(const view of ['chand','chand-eye','panorama','low','overhead','waterline','grazing','kesar','margin','returns','towerjoin','upstream','landingwall','ridgewall','through','ramp-eye','hero']){
       await set(session,{view});await capture(session,view);
     }
     await session.page.close();
@@ -209,8 +226,7 @@ try{
       result.checks.mobileTouch={starting,rotated,resetCamera};
       await capture(mobile,'mobile-reset');
       await set(mobile,{view:'maota'});await capture(mobile,'mobile-maota');
-      result.checks.paths=await session.page.evaluate(()=>window.amberReview.paths());
-    for(const view of ['panorama','low','kesar']){await set(mobile,{view});await capture(mobile,'mobile-'+view,true);}
+      for(const view of ['panorama','low','kesar']){await set(mobile,{view});await capture(mobile,'mobile-'+view,true);}
     }finally{await mobile.page.close()}
   }
 }finally{

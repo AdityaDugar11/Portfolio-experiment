@@ -1,5 +1,13 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.2 · 26 December 2026
+
+The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
+
+Launch with `python3 /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/run-guarded.py preview` and open [the loopback viewer](http://127.0.0.1:4099/). The server was stopped. The working tree started clean at d011f47. Independent commits 51008a0 and b41edb3 appeared on local and remote main. The full result includes later working changes. [Inventory](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/evidence/changed-files.txt) · [unresolved warnings](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/STRUCTURAL_LINT_RESOLUTION.md). Preserve outstanding changes and stop for review.
+
+## Earlier review history
+
 ## 05.8F.1 · 26 December 2026
 
 The owner rejected 05.8F. Review [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) using `python3 /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-1/run-guarded.py preview` and [the local viewer](http://127.0.0.1:4098/). The server was stopped after testing. The local-only comparison is in the phase directory under `private-review/comparison.jpg`. Keep this sheet private.

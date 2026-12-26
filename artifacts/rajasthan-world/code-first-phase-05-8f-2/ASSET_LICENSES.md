@@ -1,0 +1,7 @@
+# Assets and deployment rights
+
+Incremental cost ₹0. The new paths, procedural slope field, shaders, diagnostic geometry, captures and silent recordings are project work. No paid tooling, AI credits, external image maps, downloaded models, music or additional packages were used. Native Sculta runs offline. No Sculta executable ships.
+
+The [prior rights inventory](../code-first-phase-05-8f-1/ASSET_LICENSES.md), [texture sources](../code-first-phase-05-8e-1/TEXTURE_PROVENANCE.md) and [geographic credits](../code-first-phase-05-8d/ASSET_LICENSES.md) remain applicable. The existing Poly Haven maps derive from Old Sandstone 02, White Stucco 02, Stone Pavers, Fine Grained Wood, Rock Face 03, Rabdentse Ruins Wall and the inherited Brown Mud Dry diagnostic set. [CC0 1.0](https://polyhaven.com/license) permits portfolio reuse and modification. Sources were read in place.
+
+The [outline extract](../code-first-phase-05-8d/assets/osm-outlines.json) is © OpenStreetMap contributors under [ODbL 1.0](https://www.openstreetmap.org/copyright). Retain attribution and applicable database obligations in any future public use. Terrain Tiles via Mapzen and AWS use USGS SRTM and GMTED2010. Prior photographic controls serve as references only. No historical photo or owner screenshot is packaged as a texture or included in a comparison panel. Owner screenshots remain outside the repository. The local preview returned 403 for private working frames. There is no authorization for deployment.

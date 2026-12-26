@@ -1,0 +1,252 @@
+{
+  "final": {
+    "count": 73,
+    "matched": 28,
+    "pairs": [
+      "hero",
+      "maota",
+      "panorama",
+      "perimeter",
+      "towerjoin",
+      "upstream",
+      "marked",
+      "bend",
+      "ramp-eye",
+      "ramp-drone",
+      "abutment",
+      "returns",
+      "rear",
+      "through",
+      "landingwall",
+      "ridgewall",
+      "lake",
+      "low",
+      "overhead",
+      "waterline",
+      "margin",
+      "kesar",
+      "grazing",
+      "chand",
+      "suraj-eye",
+      "low-neutral",
+      "overhead-neutral",
+      "towerjoin-neutral"
+    ]
+  },
+  "clay": {
+    "count": 14,
+    "matched": 7,
+    "pairs": [
+      "towerjoin",
+      "upstream",
+      "returns",
+      "through",
+      "ramp-drone",
+      "abutment",
+      "ridgewall"
+    ]
+  },
+  "verify": {
+    "count": 40,
+    "matched": 0,
+    "pairs": []
+  },
+  "live": {
+    "count": 6,
+    "matched": 0,
+    "pairs": []
+  },
+  "MAE": {
+    "archived": 0.0,
+    "restored": 0.0,
+    "raw": 0.000381,
+    "stationary": 1.837123,
+    "live": 1.69608,
+    "reduced": 0.0,
+    "joint": 0.0
+  },
+  "motion": {
+    "minDelta": 8.349824074074075,
+    "maxDelta": 14.048425925925926,
+    "medianDelta": 10.360555555555555
+  },
+  "waves": {
+    "minDelta": 0.9072962962962963,
+    "maxDelta": 1.1267129629629629,
+    "medianDelta": 1.0170462962962963
+  },
+  "original": {
+    "count": 2950,
+    "absent": 65,
+    "suspended": 234,
+    "buried": 159
+  },
+  "corrected": {
+    "count": 2950,
+    "absent": 0,
+    "suspended": 0,
+    "buried": 0
+  },
+  "hero-before": {
+    "drawCalls": 538,
+    "triangles": 2058975,
+    "placedTriangles": 553858,
+    "residentTextures": 21,
+    "samples": 18,
+    "median": 2.500672,
+    "p95": 2.804448
+  },
+  "hero-proof": {
+    "drawCalls": 554,
+    "triangles": 2013214,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 2,
+      "width": 640,
+      "height": 480,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 3.139952,
+    "p95": 7.248672
+  },
+  "low-before": {
+    "drawCalls": 542,
+    "triangles": 2055511,
+    "placedTriangles": 553858,
+    "residentTextures": 21,
+    "samples": 18,
+    "median": 3.0628,
+    "p95": 3.79104
+  },
+  "low-proof": {
+    "drawCalls": 564,
+    "triangles": 2014950,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 51,
+      "width": 640,
+      "height": 480,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 3.827696,
+    "p95": 4.16112
+  },
+  "low-adaptive": {
+    "drawCalls": 564,
+    "triangles": 2014950,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 24,
+      "width": 320,
+      "height": 240,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 2.851712,
+    "p95": 4.167008
+  },
+  "low-off": {
+    "drawCalls": 282,
+    "triangles": 1127470,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 84,
+      "width": 640,
+      "height": 480,
+      "time": 2
+    },
+    "samples": 18,
+    "median": 1.8524,
+    "p95": 3.777952
+  },
+  "hero-adaptive": {
+    "drawCalls": 554,
+    "triangles": 2013214,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 2,
+      "width": 320,
+      "height": 240,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 2.6036960000000002,
+    "p95": 3.730592
+  },
+  "hero-off": {
+    "drawCalls": 277,
+    "triangles": 1126758,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 84,
+      "width": 640,
+      "height": 480,
+      "time": 2
+    },
+    "samples": 18,
+    "median": 1.90152,
+    "p95": 2.275392
+  },
+  "panorama-before": {
+    "drawCalls": 544,
+    "triangles": 2059863,
+    "placedTriangles": 553858,
+    "residentTextures": 21,
+    "samples": 18,
+    "median": 2.876496,
+    "p95": 3.269056
+  },
+  "panorama-proof": {
+    "drawCalls": 570,
+    "triangles": 2015446,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 24,
+      "width": 640,
+      "height": 480,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 3.578416,
+    "p95": 9.781344
+  },
+  "panorama-adaptive": {
+    "drawCalls": 570,
+    "triangles": 2015446,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 46,
+      "width": 320,
+      "height": 240,
+      "time": 0
+    },
+    "samples": 18,
+    "median": 3.230048,
+    "p95": 6.837376
+  },
+  "panorama-off": {
+    "drawCalls": 285,
+    "triangles": 1127718,
+    "placedTriangles": 530966,
+    "residentTextures": 22,
+    "waterInfo": {
+      "passes": 84,
+      "width": 640,
+      "height": 480,
+      "time": 2
+    },
+    "samples": 18,
+    "median": 1.7085759999999999,
+    "p95": 5.79744
+  }
+}

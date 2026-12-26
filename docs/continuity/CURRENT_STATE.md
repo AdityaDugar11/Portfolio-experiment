@@ -1,5 +1,13 @@
 # Current state
 
+## 05.8F.2 · 26 December 2026
+
+The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
+
+Shared retaining runs, approach bedding, a local court cut and a terrain-derived lake edge are in place. Hardware Chrome, 143 native bearings, 2,950 wall samples and 2,595 approach probes passed. The new lint selection still reports 66 interpreted construction overlaps and one unresolved slender cap. [Verification](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/VERIFICATION.md) · [Git state](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/evidence/repository.txt). No freeze or environmental phase.
+
+## Earlier review history
+
 ## 05.8F.1 · 26 December 2026
 
 The owner visually rejected 05.8F. [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) is an isolated corrective build awaiting visual approval. The lake ranges, gate connections, interior gateway and defensive return changed. Scoped TypeScript, isolated build, repeat exports, 43 matched finished pairs, 18 clay pairs, hardware WebGL 2, emulated touch and recovery checks passed. All 2,986 protected hashes matched. See [verification](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/VERIFICATION.md). Repetition, bare return walls, boxy roofs and 60 unresolved selection lint warnings remain. No freeze, regional integration or 05.8G.

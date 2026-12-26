@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+mkdir -p private-review assets evidence
 ../../../node_modules/.bin/esbuild sample.ts --bundle --platform=node --outfile=private-review/grid.cjs
 timeout 25 node private-review/grid.cjs
 python model.py

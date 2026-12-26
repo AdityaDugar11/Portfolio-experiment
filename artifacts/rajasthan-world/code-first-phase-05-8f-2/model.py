@@ -31,7 +31,7 @@ def stations(p,step):
     yield p[-1]
 parts=[]; paths={}; seats=[]
 def seat(a,b):seats.append((a,b))
-def course(name,path,w,crenels=True,group='jaleb',end=0):
+def course(name,path,w,crenels=True,group='jaleb'):
     paths[name]=dict(width=w,stations=path)
     lower=[min(-3.5,min(ground(x+dx*w*.58,y+dy*w*.58) for dx,dy in [(0,0),(1,0),(-1,0),(0,1),(0,-1)])-z-3.1) for x,y,z in path]
     zeros=[0]*len(path)
@@ -63,6 +63,10 @@ def drum(key,x,y,z,r):
 # Use the existing F.1 alignment data without rerunning its authoring program.
 tree=ast.parse((old.parent/'model.py').read_text())
 runs={a[0]:a[1:3] for node in tree.body if isinstance(node,ast.Expr) and isinstance(node.value,ast.Call) and getattr(node.value.func,'id','')=='curtain' for a in [[ast.literal_eval(e) for e in node.value.args[:3]]]}
+# Retaining toes finish just below their terrace datum. At these runs the
+# rendered hillside used to swallow the coping, even on the centre line.
+for k,h in [('south_toe',64.12),('apartment_toe',64.12),('private_toe',58.7)]:
+    runs[k][0][:]=[(x,y,max(z,h)) for x,y,z in runs[k][0]]
 runs['north_apron'][0][:1]=[(-44.9,131.4,46),(-47,134,46),(-47,142,46)]
 runs['west_apron'][0].append((-44.8,112.6,46))
 runs['north_lake'][0][-1]=(37.5,105.6,46)
@@ -99,8 +103,12 @@ for gate,last in [('suraj',7),('chand',3)]:
     rows=gridFor(key)
     # Tuck the final edge under the level court finish. Preserve outer sill levels.
     if gate=='chand':
-        rows[4:7,:,2]=44.855
-        rows[7,:,2]=44.855
+        rows[4:7,:,2]=44.30
+        rows[7,:,2]=44.87
+        lane=rows[2:].copy()
+        lane[:,:,:2]=lane[:,:,:2]*.978+lane.mean(axis=1)[:,None,:2]*.022
+        throat=points([*lane[:,0,:2],*lane[::-1,1,:2]])
+        cut=' | cut(extrude2d('+throat+',40.5,45.6))'
     else:
         rows[8:,:,2]=44.855
     dense=[]
@@ -113,8 +121,8 @@ for gate,last in [('suraj',7),('chand',3)]:
         edge=rows[:last+1,side].tolist()
         k=gate+'_edge'+str(side)
         # The right side terminates into the existing uphill guard circuit.
-        if side and gate=='suraj':edge=edge[:5]+[[61.3,73.28,34.94],[56.7,72.36,35.99],[55.64,73.06,36.47],[55.62,76.22,37.54]]
-        if side and gate=='chand':edge.extend([[-48.9,128.6,44.1],[-44.9,128.4,44.83]])
+        if side and gate=='suraj':edge=edge[:5]+[[61.3,73.28,34.94],[55.74,71.99,36.0],[52.17,73.95,37.7],[53.61,76.43,38.26]]
+        if side and gate=='chand':edge.extend([[-52.03,127.2,43.96],[-50.32,121.01,44.3],[-46.8,119.55,44.3]])
         vertical(k,edge,.54,[-5.2]*len(edge),[.83]*len(edge),'base')
         vertical(k+'_coping',edge,.65,[.81]*len(edge),[1.02]*len(edge),'dressed')
         seat(k,k+'_coping');seat(k,key)
@@ -144,7 +152,9 @@ drum('descent_heel',110.1,88.15,24.82,1.38)
 seat('descent_retaining','descent_heel')
 seat('bhairav_pol','bend_guard_buttress');seat('bhairav_pol','bhairav_west_foundation_return')
 seat('north_apron_retaining','jaleb_retaining_base')
-seat('suraj_edge1','bend_guard_buttress')
+for a,b in [('south_toe','apartment_toe'),('apartment_toe','west_garden_guard'),('west_garden_guard','west_apron'),('south_toe','private_toe'),('private_toe','audience_link'),('forecourt_link','south_lake')]:
+    seat(a+'_retaining',b+'_retaining')
+seat('suraj_edge1','bend_shoe1')
 def keep(line):
     key=line.split(' = ')[0].removeprefix('inst(').lstrip('_')
     return not (key.startswith(tuple(k+'_' for k in runs)) or key.startswith(tuple(ridge)) or key.startswith(('suraj_route','chand_route')) or line.startswith('assert') and 'seat ' in line and '_retaining' in line)
@@ -159,6 +169,9 @@ for pivot in json.loads((old/"hinge-pivots.json").read_text()):
 checks=[f'assert clearance({a},{b})<.001, "bearing {a} {b}"' for a,b in seats]
 for pose in ['proof','closed']:
     data=[l for l in (old/(pose+'.sculta')).read_text().splitlines() if keep(l)]
+    # Shorten only the outward end of the northern lip, clear of the turning lane.
+    data=[line.replace('box(4.15,6.24,0.19) | move(-45.98','box(3.69,6.24,0.19) | move(-45.75') if line.startswith('moon_lip1 =') else line for line in data]
+    data=[line.replace(' | mat(',cut+' | mat(',1) if line.startswith(('jaleb_retaining_base =','jaleb_court_paving =')) else line for line in data]
     (out/(pose+'.sculta')).write_text('\n'.join(data+parts+checks+(sweeps if pose=='closed' else []))+'\n')
 shutil.copyfile(old/'hinge-pivots.json',out/'hinge-pivots.json')
 (out/'paths.json').write_text(json.dumps(paths,indent=1)+'\n')

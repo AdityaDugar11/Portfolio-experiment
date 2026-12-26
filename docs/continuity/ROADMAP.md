@@ -1,5 +1,13 @@
 # Roadmap and approval dependencies
 
+## 05.8F.2 · 26 December 2026
+
+The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
+
+Review [walls](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/evidence/walls.jpg), [surface motion](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/evidence/water-motion.mp4), the [full orbit](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/evidence/orbit.mp4) and GPU tail cost. No approval for a freeze, Phase 05.8G, Amber integration, Chapter 04 entry or new fortress work. Jaigarh registry migration remains separate.
+
+## Earlier review history
+
 ## 05.8F.1 · 26 December 2026
 
 Owner review of [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) is the stopping point after visual rejection of 05.8F. Review the [clay pairs](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/clay-comparison.jpg), [all sides](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/orbit.mp4), [marked junction](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/marked-gateway.jpg) and residual structural warnings first. Approval is pending. No freeze, 05.8G, integration, interior narrative, entry animation or other fort work has started. Jaigarh registry changes remain separate.

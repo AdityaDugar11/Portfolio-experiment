@@ -338,7 +338,7 @@ export const previewReady=async()=>{
       if(attribute!=='position'&&attribute!=='normal')g.deleteAttribute(attribute);
     }
     project(g,repeatedLocal?(spec?.scale??2.2):(spec?.scale??2.7));
-    if(!prior&&/(?:_retaining|_edge[01]|_parapet|_walk)$/.test(obj.name)&&/^(?:north_apron|west_apron|north_lake|south_lake|south_toe|bend_rampart|descent|ascent_cheek|north_spur|north_lower_enclosure|south_spur|west_spur|suraj_edge|chand_edge)/.test(obj.name)){
+    if(!prior&&/(?:_retaining|_edge[01]|_parapet|_walk)$/.test(obj.name)&&/^(?:north_apron|west_apron|north_lake|south_lake|south_toe|bend_rampart|descent|ascent_cheek|north_spur|private_toe|west_garden_guard|apartment_toe|audience_link|forecourt_link|north_lower_enclosure|south_spur|west_spur|suraj_edge|chand_edge)/.test(obj.name)){
       rails[obj.name]=courses(g,spec?.scale??2.7);
     }
     if(repeatedLocal){
@@ -427,16 +427,16 @@ export const previewReady=async()=>{
   }
   lab.rotation.y=Math.PI/2;lab.visible=false;scene.add(lab);
   const waterMat=(env.water as T.Mesh).material as T.ShaderMaterial;
-  const lakeInView=visibleLake(env.water);
   const originalWaterShader=waterMat.fragmentShader;
   const atlas=photo?shelter(renderer,architecture,mobile):undefined;
   atlas?.refresh();
   const basin=prior?undefined:bank(hills.geometry,env.water);
+  const lakeInView=visibleLake(env.water);
   const shore=basin?.map??(photo?shoreline():undefined);
   const lake=photo&&basin?optics(env.water as import('three/addons/objects/Reflector.js').Reflector,basin.map,mobile||query.get('quality')==='mobile'):undefined;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   let timer=0;
-  if(shore)waterMat.uniforms.shoreBand={value:shore};
+  if(shore&&photo)waterMat.uniforms.shoreBand={value:shore};
   // Keep originals only long enough to test the unbatched portal meshes.
   const rayClear=(name:string,from:Vec,to:Vec)=>{
     const named=source.scene.getObjectByName(name);
@@ -706,6 +706,7 @@ export const previewReady=async()=>{
   function contextRestored(){
     lost=false;
     restored++;lake?.invalidate();
+    vendor=gl.getExtension('WEBGL_debug_renderer_info');ext=gl.getExtension('EXT_disjoint_timer_query_webgl2');
     atlas?.refresh();
     state.state='ready';
     renderer.shadowMap.needsUpdate=true;
@@ -731,8 +732,8 @@ export const previewReady=async()=>{
   draw();
   state.state='ready';
 
-  const ext=gl.getExtension('EXT_disjoint_timer_query_webgl2');
-  const vendor=gl.getExtension('WEBGL_debug_renderer_info');
+  let ext=gl.getExtension('EXT_disjoint_timer_query_webgl2');
+  let vendor=gl.getExtension('WEBGL_debug_renderer_info');
   const review={
     info:()=>({
       stage,raw,before:prior,closed,bank:basin?.audit,waterInfo:lake?.info(),lakeVisible:env.water.visible,shelterSize:atlas?.texture.image.width,shorelineEnabled:!!shore,

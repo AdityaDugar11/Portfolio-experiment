@@ -1,27 +1,21 @@
-Before | RAM available 7553/15337 MiB | NVIDIA VRAM 2063 MiB | scope peak 0.0 MiB
+Before | RAM available 7060/15337 MiB | NVIDIA VRAM 2130 MiB | scope peak 0.0 MiB
 Verified living-signal-rajasthan-058f2-proof.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
-node:internal/modules/run_main:107
-    triggerUncaughtException(
-    ^
-
-page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4099/?review=1&view=hero
-Call log:
-[2m  - navigating to "http://127.0.0.1:4099/?review=1&view=hero", waiting until "domcontentloaded"[22m
-
-    at makePage (/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/browser.mjs:32:14)
-    at async file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/browser.mjs:62:19 {
-  log: [
-    '  - navigating to "http://127.0.0.1:4099/?review=1&view=hero", waiting until "domcontentloaded"'
-  ],
-  name: 'Error'
-}
-
-Node.js v26.7.0
-After | RAM available 7596/15337 MiB | NVIDIA VRAM 2081 MiB | scope peak 210.6 MiB
-Peak/min summary | Min RAM 7385 MiB | Peak VRAM 2081 MiB | Scope peak 210.6 MiB
-Traceback (most recent call last):
-  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/run-guarded.py", line 32, in <module>
-    GUARD["run"](PREFIX+"-"+option+".scope",*PROFILES[option])
-  File "/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-2/junagarh/run-guarded.py", line 180, in run
-    raise RuntimeError(f'{unit} exited with code {child.returncode}')
-RuntimeError: living-signal-rajasthan-058f2-proof.scope exited with code 1
+proof chand 325 1658348
+proof chand-eye 127 1174536
+proof panorama 570 2015446
+proof low 564 2014950
+proof overhead 219 1411454
+proof waterline 562 2014470
+proof grazing 497 1972566
+proof kesar 24 958626
+proof margin 450 1891900
+proof returns 492 1954120
+proof towerjoin 163 941306
+proof upstream 120 822434
+proof landingwall 494 1938562
+proof ridgewall 24 646714
+proof through 155 904212
+proof ramp-eye 117 814406
+proof hero 554 2013214
+After | RAM available 6705/15337 MiB | NVIDIA VRAM 2045 MiB | scope peak 719.2 MiB
+Peak/min summary | Min RAM 5931 MiB | Peak VRAM 2609 MiB | Scope peak 719.2 MiB

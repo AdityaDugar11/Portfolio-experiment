@@ -1,0 +1,77 @@
+Before | RAM available 7284/15337 MiB | NVIDIA VRAM 1836 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f2-final.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+final hero-before 538 2058975 2.500672
+final maota-before 260 1144902 1.8886880000000001
+final panorama-before 544 2059863 2.876496
+final perimeter-before 531 2046131
+final towerjoin-before 166 965522
+final upstream-before 115 821546
+final marked-before 101 818366
+final bend-before 107 806902
+final ramp-eye-before 110 819318
+final ramp-drone-before 128 847744
+final abutment-before 204 1057172
+final returns-before 477 1961029
+final rear-before 455 1909931
+final through-before 151 916736
+final landingwall-before 470 1963807
+final ridgewall-before 22 656282
+final lake-before 544 2059863
+final low-before 542 2055511 3.0628
+final overhead-before 214 1405823
+final waterline-before 540 2055031
+final margin-before 435 1918761
+final kesar-before 20 954891
+final grazing-before 490 2001651
+final chand-before 311 1675671
+final suraj-eye-before 110 839074
+final low-neutral-before 542 2055511
+final overhead-neutral-before 214 1405823
+final towerjoin-neutral-before 166 965522
+final hero-proof 554 2013214 3.139952
+final maota-proof 266 1124978 1.938704
+final panorama-proof 570 2015446 3.578416
+final perimeter-proof 544 2011566
+final towerjoin-proof 164 941410
+final upstream-proof 120 822434
+final marked-proof 105 814218
+final bend-proof 113 807814
+final ramp-eye-proof 117 814406
+final ramp-drone-proof 132 841004
+final abutment-proof 215 1037528
+final returns-proof 492 1954120
+final rear-proof 459 1903164
+final through-proof 155 904212
+final landingwall-proof 494 1938562
+final ridgewall-proof 24 646714
+final lake-proof 567 2015198
+final low-proof 564 2014950 3.827696
+final overhead-proof 219 1411454
+final waterline-proof 562 2014470
+final margin-proof 450 1891900
+final kesar-proof 24 958626
+final grazing-proof 497 1972566
+final chand-proof 325 1658348
+final suraj-eye-proof 119 834342
+final low-neutral-proof 564 2014950
+final overhead-neutral-proof 219 1411454
+final towerjoin-neutral-proof 164 941410
+final shore 219 1411454
+final depth 219 1411454
+final reflected 219 1411454
+final stationary 564 2014950
+final stationary-2s 283 1128888
+final hero-off 277 1126758 1.90152
+final low-off 282 1127470 1.8524
+final panorama-off 285 1127718 1.7085759999999999
+final hero-adaptive 554 2013214 2.6036960000000002
+final low-adaptive 564 2014950 2.851712
+final panorama-adaptive 570 2015446 3.230048
+final suraj-door-closed 116 848838
+final suraj-eye-closed 119 834342
+final suraj-court-closed 83 1090004
+final chand-door-closed 141 1201376
+final chand-eye-closed 127 1174536
+final chand-court-closed 47 667640
+After | RAM available 6598/15337 MiB | NVIDIA VRAM 2379 MiB | scope peak 842.5 MiB
+Peak/min summary | Min RAM 5705 MiB | Peak VRAM 3135 MiB | Scope peak 842.5 MiB

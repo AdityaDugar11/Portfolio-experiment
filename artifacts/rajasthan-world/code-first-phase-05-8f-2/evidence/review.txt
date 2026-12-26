@@ -1,0 +1,1 @@
+{'archived': 0.0, 'restored': 0.0, 'raw': 0.000381, 'stationary': 1.837123, 'live': 1.69608, 'reduced': 0.0, 'joint': 0.0} {'count': 2950, 'absent': 0, 'suspended': 0, 'buried': 0} {'count': 2950, 'absent': 65, 'suspended': 234, 'buried': 159} {'minDelta': 0.9072962962962963, 'maxDelta': 1.1267129629629629, 'medianDelta': 1.0170462962962963}
