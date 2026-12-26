@@ -1,0 +1,66 @@
+Before | RAM available 5018/15337 MiB | NVIDIA VRAM 2453 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-final.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+final hero-before 583 2165086 3.005584
+final panorama-before 614 2200454 2.8971999999999998
+final kyari-before 69 1275942 1.4532319999999999
+final reference-before 73 1282422
+final parterres-before 64 1662058
+final gardenPlan-before 97 1345586
+final oblique-before 76 1279858
+final perimeterClose-before 69 1666902
+final corner-before 71 1667278
+final beds-before 56 1643386 1.7137440000000002
+final access-before 62 1658938
+final mirror-before 64 1662058 1.669248
+final cutaway-before 115 303611
+final bedrock-before 28 653940
+final flower-before 269 2141252
+final plaster-before 56 1643386
+final rail-before 58 1654138
+final tree-before 41 1619658
+final path-before 278 2084216
+final steps-before 62 1660378
+final baseColor-before 56 1643386
+final normals-before 56 1643386
+final finish-before 56 1643386
+final occlusion-before 62 1660378
+final sunMask-before 62 1660378
+final kyariNeutral-before 69 1275942
+final plasterNeutral-before 56 1643386
+final flowerNeutral-before 269 2141252
+final reflected-before 64 1662058
+final mobile-before 73 1144198 0.932096
+final mobileDetail-before 56 1649338 1.1661920000000001
+final hero-proof 587 2206134 2.775824
+final panorama-proof 638 2340318 2.75096
+final kyari-proof 93 1318122 1.626144
+final reference-proof 97 1324602
+final parterres-proof 88 1343394
+final gardenPlan-proof 121 1387766
+final oblique-proof 100 1322038
+final perimeterClose-proof 93 1351550
+final corner-proof 95 1351926
+final beds-proof 73 1275250 2.022144
+final access-proof 83 1324066
+final mirror-proof 88 1343394 1.711152
+final cutaway-proof 116 364798
+final bedrock-proof 29 711996
+final flower-proof 285 1774228
+final plaster-proof 74 1275858
+final rail-proof 78 1296594
+final tree-proof 47 1159610
+final path-proof 294 1725736
+final steps-proof 86 1339026
+final baseColor-proof 74 1275858
+final normals-proof 74 1275858
+final finish-proof 74 1275858
+final occlusion-proof 86 1339026
+final sunMask-proof 86 1339026
+final kyariNeutral-proof 93 1318122
+final plasterNeutral-proof 74 1275858
+final flowerNeutral-proof 285 1774228
+final reflected-proof 88 1343394
+final mobile-proof 97 1284062 1.2999839999999998
+final mobileDetail-proof 78 1302210 1.2750080000000001
+After | RAM available 5308/15337 MiB | NVIDIA VRAM 2493 MiB | scope peak 920.7 MiB
+Peak/min summary | Min RAM 4276 MiB | Peak VRAM 3103 MiB | Scope peak 920.7 MiB

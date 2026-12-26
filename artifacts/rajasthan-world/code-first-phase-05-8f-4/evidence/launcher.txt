@@ -1,0 +1,45 @@
+status 05.8F.4 preview stopped. Port 4101 free.
+preview Port 4101 occupied by an unverified listener. No action taken. Guard free
+stop Port 4101 occupied by an unverified listener. No action taken. Guard free
+model Resource lock held by unverified PID 427111 (/run/user/1000/living-signal-rajasthan-058f4-heavy.lock). Wait for completion or check status.
+build Resource lock held by unverified PID 427111 (/run/user/1000/living-signal-rajasthan-058f4-heavy.lock). Wait for completion or check status.
+verify Resource lock held by unverified PID 427111 (/run/user/1000/living-signal-rajasthan-058f4-heavy.lock). Wait for completion or check status.
+preview Resource lock held by unverified PID 427111 (/run/user/1000/living-signal-rajasthan-058f4-preview.lock). Wait for completion or check status.
+Before | RAM available 5145/15337 MiB | NVIDIA VRAM 2357 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-preview.scope: MemoryHigh=384 MiB, MemoryMax=512 MiB.
+
+  VITE v6.4.5  ready in 97 ms
+
+  ➜  Local:   http://127.0.0.1:4101/
+status 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427147)
+preview 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427147)
+Stopping living-signal-rajasthan-058f4-preview.scope. Stop requested.
+After | RAM available 5155/15337 MiB | NVIDIA VRAM 2354 MiB | scope peak 110.6 MiB
+Peak/min summary | Min RAM 5033 MiB | Peak VRAM 2358 MiB | Scope peak 110.6 MiB
+stop 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427147)
+Stopped 05.8F.4 preview. Port and lock released.
+status 05.8F.4 preview stopped. Port 4101 free.
+Before | RAM available 5156/15337 MiB | NVIDIA VRAM 2354 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-preview.scope: MemoryHigh=384 MiB, MemoryMax=512 MiB.
+
+  VITE v6.4.5  ready in 80 ms
+
+  ➜  Local:   http://127.0.0.1:4101/
+status 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427242)
+preview 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427242)
+Stopping living-signal-rajasthan-058f4-preview.scope. Stop requested.
+After | RAM available 5181/15337 MiB | NVIDIA VRAM 2352 MiB | scope peak 112.0 MiB
+Peak/min summary | Min RAM 5084 MiB | Peak VRAM 2354 MiB | Scope peak 112.0 MiB
+status 05.8F.4 preview stopped. Port 4101 free.
+Before | RAM available 5197/15337 MiB | NVIDIA VRAM 2352 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-preview.scope: MemoryHigh=384 MiB, MemoryMax=512 MiB.
+
+  VITE v6.4.5  ready in 84 ms
+
+  ➜  Local:   http://127.0.0.1:4101/
+status 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427296)
+preview 05.8F.4 preview already running at http://127.0.0.1:4101/ (preview guard PID 427296)
+Stopping living-signal-rajasthan-058f4-preview.scope. Stop requested.
+After | RAM available 5209/15337 MiB | NVIDIA VRAM 2352 MiB | scope peak 110.1 MiB
+Peak/min summary | Min RAM 5137 MiB | Peak VRAM 2352 MiB | Scope peak 110.1 MiB
+status 05.8F.4 preview stopped. Port 4101 free.

@@ -1,0 +1,12 @@
+# Eight technical pillars
+
+| Pillar and disposition | Inherited implementation and current change | Visual and runtime consequence | Evidence |
+|---|---|---|---|
+| Procedural modeling · active | [model.py](model.py) preserves three terraces and bearing geometry. Profiles, tread noses and border heights changed. | More legible edges and fretwork. Garden solids grew to 120,588 triangles. | [Native inspection](evidence/mcp.json), [clay](evidence/clay.jpg) |
+| PBR Materials · active | [garden.ts](garden.ts) extends existing scan maps with site-space lime, moisture, wear and joints. | Pale masonry and jointed paths. Additional field samples and a mipmapped R8 texture. | [Channels](evidence/channels.jpg), [material audit](MATERIALS_AND_PBR.md) |
+| Instancing · active | [preview.ts](preview.ts) retains compatible architecture batches. [planting.ts](planting.ts) tiles the cutout tiers, tapered branches and sprays. | Lower repetition with higher foliage overdraw. Raw versus batched garden draws 4,277 versus 93. | [Measured comparison](PERFORMANCE.md) |
+| Shadow Mapping · active | [preview.ts](preview.ts) keeps one PCFSoft sun. Updated bounds and bias plus local [height sampling](garden.ts). | Finer direct contact and shaded corners. One extra static target and twelve height samples on garden solids. | [Visibility](evidence/channels.jpg), [orbit](evidence/orbit.mp4) |
+| Water Shader · preserved and active | [Maota optics](../code-first-phase-05-8f-2/lake.ts) and [quay](../code-first-phase-05-8f-3/garden.ts) are reused. Only reflected objects and moisture treatment changed. | Same freshwater response. Garden refresh delta about 0.467 ms. | [Water checks](WATER_CONTACT_VALIDATION.md) |
+| Emissive Lightning · intentionally inactive | [Standard materials](preview.ts) retain default black emissive lighting. No daylight emitter or luminous feature added. | No false glow or added pass. | [Daylight views](evidence/lighting.jpg) |
+| Particle Systems · intentionally inactive | [Preview scene](preview.ts) contained no garden particle simulation. No other scene was edited. | No floating dust or added draw and update cost. | [Inspection](evidence/inspection.mp4) |
+| Bloom & color grading · tone mapping active, bloom disabled | [K and Kn](../code-first-phase-05-8f-1/profiles.ts) retain one ACES display path. [Renderer](preview.ts) changes material inputs and exposes ungraded diagnostic channels. | Restrained highlights and material separation. No bloom buffer or post-processing pass. | [Neutral and cinematic](evidence/lighting.jpg) |

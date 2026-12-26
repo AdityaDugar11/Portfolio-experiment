@@ -1,0 +1,10 @@
+Before | RAM available 5025/15337 MiB | NVIDIA VRAM 2465 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-live.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+live running 45 793110
+live running-next 45 793110
+live joint 95 1351926
+live joint-repeat 95 1351926
+live still 88 1343394
+live still-repeat 88 1343394
+After | RAM available 4985/15337 MiB | NVIDIA VRAM 2490 MiB | scope peak 796.4 MiB
+Peak/min summary | Min RAM 4158 MiB | Peak VRAM 3056 MiB | Scope peak 796.4 MiB

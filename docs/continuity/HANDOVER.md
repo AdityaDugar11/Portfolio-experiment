@@ -1,5 +1,9 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.4 · 26 December 2026
+
+Use the [05.8F.4 guarded command](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PROGRESS.md) for [4101](http://127.0.0.1:4101/). Verification stopped that preview and left the existing 05.8F.3 server on 4100. Review the [garden](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/overview.jpg), [inspection](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/inspection.mp4), [waterline](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/waterline.mp4) and private three-column comparison in the owner’s Documents folder. [Performance](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PERFORMANCE.md) includes the tail-latency tradeoff.
+
 ## 05.8F.3 · 26 December 2026
 
 Open [the garden](http://127.0.0.1:4100/) with the [guarded launch instructions](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/PROGRESS.md). Review the [orbit](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/evidence/orbit.mp4), [sections](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/evidence/sections.svg) and the private three-row photograph comparison kept outside Git. The [05.8F.2 control](http://127.0.0.1:4100/?model=before&view=kyari) uses the same camera and optics baseline.

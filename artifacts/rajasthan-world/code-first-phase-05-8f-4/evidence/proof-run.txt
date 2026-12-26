@@ -1,0 +1,18 @@
+Before | RAM available 5050/15337 MiB | NVIDIA VRAM 2490 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-proof.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+proof existing 69 1275942
+proof kyari 93 1318122
+proof flower 285 1774228
+proof tree 47 1159610
+proof plaster 74 1275858
+proof rail 78 1296594
+proof path 294 1725736
+proof steps 86 1339026
+proof oblique 100 1322038
+proof corner 95 1351926
+proof gardenPlan 121 1387766
+proof mirror 88 1343394
+proof beds 73 1275250
+proof light 86 1339026
+After | RAM available 5068/15337 MiB | NVIDIA VRAM 2506 MiB | scope peak 780.7 MiB
+Peak/min summary | Min RAM 4225 MiB | Peak VRAM 3051 MiB | Scope peak 780.7 MiB

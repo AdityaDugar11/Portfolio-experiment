@@ -1,5 +1,9 @@
 # Current state
 
+## 05.8F.4 · 26 December 2026
+
+[Amber 05.8F.4](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PROGRESS.md) is the current isolated Kesar Kyari study. Guarded verification passed with [open lint findings](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/VERIFICATION.md). Owner visual review is pending. Amber remains unfrozen.
+
 ## 05.8F.3 · 26 December 2026
 
 [Amber 05.8F.3](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/PROGRESS.md) is the isolated Kesar Kyari reconstruction for owner visual review. The garden now bears on the modeled bed. [Technical checks](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/VERIFICATION.md) are separate from approval.

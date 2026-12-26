@@ -1,0 +1,69 @@
+{
+  "final": {
+    "count": 62,
+    "matched": 31,
+    "pairs": [
+      "hero",
+      "panorama",
+      "kyari",
+      "reference",
+      "parterres",
+      "gardenPlan",
+      "oblique",
+      "perimeterClose",
+      "corner",
+      "beds",
+      "access",
+      "mirror",
+      "cutaway",
+      "bedrock",
+      "flower",
+      "plaster",
+      "rail",
+      "tree",
+      "path",
+      "steps",
+      "baseColor",
+      "normals",
+      "finish",
+      "occlusion",
+      "sunMask",
+      "kyariNeutral",
+      "plasterNeutral",
+      "flowerNeutral",
+      "reflected",
+      "mobile",
+      "mobileDetail"
+    ]
+  },
+  "clay": {
+    "count": 4,
+    "matched": 2,
+    "pairs": [
+      "kyari",
+      "oblique"
+    ]
+  },
+  "verify": {
+    "count": 18,
+    "matched": 0,
+    "pairs": []
+  },
+  "live": {
+    "count": 6,
+    "matched": 0,
+    "pairs": []
+  },
+  "MAE": {
+    "archived": 0.0,
+    "restored": 0.0,
+    "raw": 0.003643,
+    "still": 0.0,
+    "joint": 0.0,
+    "moving": 3.275873,
+    "server4100": 0.0
+  },
+  "orbitMaxStep": 6.520015640683213,
+  "inspectionMaxStep": 0.27750003127826844,
+  "waterlineMaxStep": 0.4555203257080475
+}

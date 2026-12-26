@@ -1,0 +1,11 @@
+# Historic lime, stone and earth
+
+[Channel views](evidence/channels.jpg) · [Neutral and cinematic](evidence/lighting.jpg) · [Material code](garden.ts) · [Renderer](preview.ts)
+
+The private west elevation and retaining-wall views show a predominantly intact pale warm coat with narrow runoff below ledges, fine local losses and a grey mineral foot. Base colour comes from existing CC0 surface maps and a seeded 512² single-channel field. Site positions include instance transforms. A low-frequency wash, vertically stretched runoff, local roughness and irregular tide masks use the same coordinates across merged sections. The masonry revealed through sparse spalls uses a nominal 340 × 95 mm bond. It is a visual interpretation. No directional shadows enter albedo.
+
+World periods in metres are 3.8 for outer plaster, 3.4 for court plaster, 2.5 for the toe, 2.6 for lime edging, 2.65 for paving, 1.5 for fretwork, 1.45 for soil and 2.2 for the basin floor. On upward stone surfaces the staggered 1.08 × 0.68 m slabs have derivative-filtered 10 mm joints with dust and per-slab colour. Dry plaster roughness starts at 0.81–0.96, loses up to 0.35 at the wet toe and blends 19% mapped roughness. Garden metalness is zero.
+
+Maps use sRGB for colour and leaf artwork, linear data for normal, ARM, mineral, height and contact fields. All scan channels share UV0, flipY, mipmaps and 6× anisotropy. Tangent-space normal scales are positive on both axes. Projected winding and physical scale are tested for each batch. The relief field uses an overhead camera with north at the top. Contact uses the same footprint with canvas Y inverted. Only the combined view uses the scene tone curve. Diagnostic overrides show garden base colour, signed view normal remapped to 0–1, roughness, indirect occlusion and direct visibility, with display transfer and no fog or tone mapping on the diagnostic solids. Surroundings and plant materials retain their usual shading.
+
+The [capture data](evidence/final/metrics.json) includes textures, materialAudit, oldUV and newUV. These checks establish consistency with the asset convention. No measured site reflectance, calibrated photographic exposure or botanical scan was available.

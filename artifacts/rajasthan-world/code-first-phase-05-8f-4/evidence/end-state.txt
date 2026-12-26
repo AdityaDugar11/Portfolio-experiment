@@ -1,0 +1,20 @@
+05.8F.4 preview stopped. Port 4101 free.
+LISTEN 0      511    127.0.0.1:4100 0.0.0.0:* users:(("node-MainThread",pid=295856,fd=22))
+/tmp/living-signal-rajasthan-058f3-preview.lock 9467 adityadugar
+295852 python3         FLOCK WRITE     9467 /tmp/living-signal-rajasthan-058f3-preview.lock
+  UNIT                                        LOAD   ACTIVE SUB     DESCRIPTION
+  living-signal-rajasthan-058f3-preview.scope loaded active running [systemd-run] /home/adityadugar/miniconda3/bin/python3 /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-2/junagarh/run-guarded.py _scope living-signal-rajasthan-058f3-preview.scope 384 512 /home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.bin/vite --config /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-3/vite.config.mts
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed. Pass --all to see loaded but inactive units, too.
+To show all installed unit files use 'systemctl list-unit-files'.
+adityad+  295852    3753 S          52:27 python3 run-guarded.py preview
+adityad+  295856  295852 Ssl        52:27 node /home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.bin/vite --config /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-3/vite.config.mts
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber • 05.8F.3</title>
+<style>
+  body{margin:0;background:#d6e3e5;color:#271f15;font:13px system-ui,sans-serif;overflow:hidden}

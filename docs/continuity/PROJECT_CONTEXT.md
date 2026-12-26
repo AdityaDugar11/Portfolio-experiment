@@ -1,5 +1,9 @@
 # Project context
 
+## 05.8F.4 · 26 December 2026
+
+[Kesar Kyari](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/REALISM_REFINEMENT.md) retains the three terraces, foundation, lake and palace. Lime finishes, rail profiles, planting and contact shading changed. The substructure and bed remain estimates. The surrounding landscape still limits realism.
+
 ## 05.8F.3 · 26 December 2026
 
 The standalone [garden study](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/GARDEN_RECONSTRUCTION.md) keeps the mapped island ring, 05.8F.2 fort and lake calibration. Underwater construction, bridge dimensions and planting are estimates. Earlier records below are historical where superseded.

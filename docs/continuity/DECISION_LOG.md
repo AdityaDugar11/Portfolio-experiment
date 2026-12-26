@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.8F.4 · 26 December 2026
+
+The owner acknowledged the 05.8F.3 reconstruction and withheld approval over the miniature appearance. The [corrective pass](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/VISUAL_DIAGNOSIS.md) addresses only garden realism and [launcher reliability](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PREVIEW_RELIABILITY.md). A healthy earlier preview held its own lock. No historical launcher was changed.
+
 ## 05.8F.3 · 26 December 2026
 
 The owner accepted the direction of the palace, defensive continuity and Maota water improvements in 05.8F.2, withholding final Amber approval over Kesar Kyari. Only the garden and immediate lake contact were reopened. [Evidence and estimates](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/KESAR_KYARI_REFERENCES.md).

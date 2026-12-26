@@ -1,0 +1,22 @@
+Before | RAM available 5279/15337 MiB | NVIDIA VRAM 2446 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f4-model.scope: MemoryHigh=750 MiB, MemoryMax=1250 MiB.
+
+  private-review/grid.cjs  898.3kb
+
+⚡ Done in 70ms
+elapsed=0.01 peak_rss_kib=10380 exit=0
+elapsed=0.04 peak_rss_kib=21504 exit=0
+elapsed=2.78 peak_rss_kib=223280 exit=0
+elapsed=3.62 peak_rss_kib=221664 exit=0
+After | RAM available 5283/15337 MiB | NVIDIA VRAM 2529 MiB | scope peak 301.6 MiB
+Peak/min summary | Min RAM 5055 MiB | Peak VRAM 2533 MiB | Scope peak 301.6 MiB
+assets/beds.json: OK
+assets/closed.glb: OK
+assets/closed.sculta: OK
+assets/garden.glb: OK
+assets/garden.sculta: OK
+assets/proof.glb: OK
+assets/proof.sculta: OK
+assets/sections.json: OK
+assets/structure.glb: OK
+assets/structure.sculta: OK
