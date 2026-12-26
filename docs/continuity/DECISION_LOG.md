@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.8F.6 · 26 December 2026
+
+Owner rejected F.5 as the runtime foundation. F.4 Amber remains approved. The persistent F.6 renderer and Kumbhalgarh lighting trial are review candidates only. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).
+
 ## 05.8F.5 · 26 December 2026
 
 The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.

@@ -1,0 +1,12 @@
+# Eight technical pillars
+
+| Pillar | Current evidence and F.6 intervention | Requirement at each fort review |
+|---|---|---|
+| Procedural modeling | Original batches and Amber GLB retained. Offline vertex clustering produces two derivatives. Miter and slope problems persist. M and K terrain now runs on a worker. | Pin structural landmarks and audit contacts before simplifying. Evaluate offline generation against measured payload and main-thread stalls. |
+| PBR Materials | Standard materials use sRGB albedo and linear data maps. Original normal, roughness, AO and predominantly dielectric responses remain source-specific. The lightweight meshes use vertex color, roughness 0.92 and default zero metalness. Detail channel changes remain visible. | Verify J sand frequency and sandstone grain, M masonry and rock contact, K rubble and plaster response. Compare channels under a common key before changing scans. |
+| Instancing | Detailed batches / instances are 21 / 2644, 2 / 1280, 7 / 20390 and 163 / 33299. Lightweight architecture and terrain share one indexed mesh per site per tier. Full Amber still submits 297 calls at rest. | Preserve independently movable parts. Consider spatial batches for distant walls and foliage with measured culling bounds. |
+| Shadow Mapping | Cached PCF soft maps, local frusta and per-site biases. Regional derivatives lack equivalent local contact shadows. Forced updates add 0.080–0.336 ms median detail GPU difference. | Fit bounds to contact geometry and check bias on thin copings. Recheck 1024 mobile and 2048 desktop profiles before reducing resolution. |
+| Water Shader | F.4 Fresnel lake and bank retained. Reflection invalidation costs about 3.44 ms additional median GPU in this trial. No underwater mode. | Preserve approved high profile. Test adaptive reflection resolution separately with matched garden, shoreline and sky. |
+| Emissive Lightning | Interpreted as emissive lighting. No new daytime emission or extra pass. | Keep inactive unless a documented architectural source requires it. |
+| Particle Systems | No added particles or simulation. Existing vegetation is instanced geometry. | Defer atmospheric effects. Require a bounded count and a measured benefit before adoption. |
+| Bloom & color grading | ACES 0.98 for regional, J and K, Neutral 1.07 for M, approved ACES 1.03 for Amber. No bloom pass. K light direction changes front illumination substantially. | Compare neutral patches and daylight profiles. Require owner review of K brightness, preserve Amber and avoid blanket exposure changes. |

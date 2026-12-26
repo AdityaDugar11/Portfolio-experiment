@@ -1,0 +1,13 @@
+# Repository recovery · 26 December 2026
+
+The initial working tree was clean on main. The origin URL was https://github.com/AdityaDugar11/Portfolio-experiment. A bounded git fetch origin completed successfully. HEAD, main and origin/main resolved to 6535f2a562ca2eaab8d5cadbe4738345282e72e5. No branch switch, reset, clean, merge, commit, push or deployment occurred.
+
+Reviewed AGENTS.md, README, the project documents and visual references, all five continuity records, F.5 reports, implementation, captures and benchmark data. The latest owner instruction supersedes previous pending-review entries. Amber F.4 is approved. F.5 is incomplete and rejected as the runtime foundation. The ten-chapter plan and protected registry remain unchanged. This isolated exercise grants no approval for production integration.
+
+The existing 4102 supervisor identified itself as F.5. Its selector creates an iframe per click, loads the detail module and creates another renderer, camera, lights, materials, local geometry and textures. The iframe is removed even when selecting the same site again. The only arrival movement happens after the child is ready. The map uses four WebP images, and changing distance hides scenery or details. See [the old selector](../code-first-phase-05-8f-5/main.jsx), [viewer](../code-first-phase-05-8f-5/detail.js) and [fresh baseline](evidence/baseline.json).
+
+The [pre-change SHA-256 list](evidence/protected.sha256) includes every tracked file except the five authorized continuity records. The [scope check](evidence/protected-check.txt) covers this list. Untracked historical outputs and private files are outside that hash population. Only the new directory and five continuity files enter the [Git inventory](evidence/changed-files.txt). Generated dist is ignored and can be rebuilt.
+
+## Rights and dependencies
+
+No purchases or new external assets. Geometry derivatives are project work from existing assemblies. Retain © OpenStreetMap contributors and ODbL obligations, Natural Earth, Copernicus DEM and the inherited terrain credits. See the project records for [Junagarh references](../code-first-phase-05-2/junagarh/REFERENCES.md), [material inventory](../research/junagarh/materials/inventory.json), [Mehrangarh CC0 sources and original bakes](../code-first-phase-05-4d/REFERENCES.md), [individual Kumbhalgarh texture credits](../code-first-phase-05-6c/ASSET_LICENSES.md) and [Amber rights and terrain sources](../code-first-phase-05-8f-4/ASSET_LICENSES.md). Owner imagery is private and was not copied into the preview. No external license expansion or public-release clearance is implied.

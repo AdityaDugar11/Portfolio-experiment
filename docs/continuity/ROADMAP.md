@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.8F.6 · 26 December 2026
+
+Stop at incomplete F.6 review. Proposed F.7 Junagarh, F.8 Mehrangarh, F.9 Kumbhalgarh, F.10 combined review and 05.8G integration remain unstarted. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).
+
 ## 05.8F.5 · 26 December 2026
 
 The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.

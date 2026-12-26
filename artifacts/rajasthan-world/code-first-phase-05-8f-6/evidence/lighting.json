@@ -1,0 +1,70 @@
+{
+  "baseline-3": 70.33006802721088,
+  "baseline-5": 70.33006802721088,
+  "light-legacy": 68.77006802721088,
+  "light-direction": 81.5447619047619,
+  "light-native": 101.83619047619048,
+  "light-corrected": 114.60027210884354,
+  "cold-2": 114.60027210884354,
+  "warm-2": 114.60027210884354,
+  "reduced-2-3": {
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reduced-2-5": {
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reduced-2-7": {
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum": [
+      0,
+      0,
+      0
+    ]
+  },
+  "restored": {
+    "meanAbsoluteRGB": [
+      0.0665120065120065,
+      0.058323158323158326,
+      0.03703296703296703
+    ],
+    "maximum": [
+      40,
+      41,
+      43
+    ]
+  },
+  "amber": {
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum": [
+      0,
+      0,
+      0
+    ]
+  }
+}
