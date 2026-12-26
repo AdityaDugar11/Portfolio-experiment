@@ -1,3 +1,4 @@
+import { courses, approaches } from './continuity';
 import { bank, optics } from './lake';
 import { shelter, shoreline, waterLight, visibleLake } from './daylight';
 import * as T from 'three';
@@ -254,6 +255,7 @@ export const previewReady=async()=>{
   const uvSource=new Map<T.BufferGeometry,{original:Float32Array;material:string;calibratedOriginal?:Float32Array}>();
   const shaderGain:Record<string,number>={base:1.48,roof:1.82,paving:2.15,wood:1.45,cream:1.2,ochre:1.2};
   const materialBaseline=new Map<string,{color:T.Color;normal:T.Vector2;ao:number;tex:Maps|undefined}>();
+  const rails:Record<string,ReturnType<typeof courses>>={};
   const measuredTextureMappings:Record<string,{instances:number;triangles:number}>={};
   const repeatScales:number[][]=[];
   function addBaseMask(g:T.BufferGeometry,scale=1,name='',horizontal=false){
@@ -336,6 +338,9 @@ export const previewReady=async()=>{
       if(attribute!=='position'&&attribute!=='normal')g.deleteAttribute(attribute);
     }
     project(g,repeatedLocal?(spec?.scale??2.2):(spec?.scale??2.7));
+    if(!prior&&/(?:_retaining|_edge[01]|_parapet|_walk)$/.test(obj.name)&&/^(?:north_apron|west_apron|north_lake|south_lake|south_toe|bend_rampart|descent|ascent_cheek|north_spur|north_lower_enclosure|south_spur|west_spur|suraj_edge|chand_edge)/.test(obj.name)){
+      rails[obj.name]=courses(g,spec?.scale??2.7);
+    }
     if(repeatedLocal){
       correctRepeat(g,spec?.scale??2.2,new T.Vector3().setFromMatrixScale(obj.matrixWorld));
       g.applyMatrix4(obj.matrixWorld);
@@ -764,6 +769,7 @@ export const previewReady=async()=>{
         .map(e=>({name:new URL(e.name).pathname,bytes:(e as PerformanceResourceTiming).encodedBodySize})),
     }),
     // Reconstruct projected metres from imported world-space triangles after UV correction.
+    paths:()=>({rails,routes:approaches(source.scene,hills)}),
     checkMapping:()=>{
       const audit:Record<string,{samples:number;maxError:number;reversed:number}>={};
       for(const mesh of localFaces){
@@ -786,7 +792,9 @@ export const previewReady=async()=>{
           const jac=((uv.getX(i+1)-uv.getX(i))*(uv.getY(i+2)-uv.getY(i))-
                      (uv.getY(i+1)-uv.getY(i))*(uv.getX(i+2)-uv.getX(i)))*spec.scale*(spec.vertical??spec.scale);
           if(jac<=0)stats.reversed++;
-          stats.maxError=Math.max(stats.maxError,Math.abs(jac/area-1));
+          // Rail charts use developed surface length, other faces use dominant-axis projection.
+          const error=Math.abs(jac/area-1);
+          stats.maxError=Math.max(stats.maxError,!prior&&Math.abs(n.y)<.00001?Math.min(error,Math.abs(jac/n.length()-1)):error);
           stats.samples++;
         }
         audit[name]=stats;

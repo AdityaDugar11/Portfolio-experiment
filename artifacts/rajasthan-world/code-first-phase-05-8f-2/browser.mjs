@@ -60,6 +60,7 @@ const set=async (session,config)=>{
 try{
   if(mode==='proof'){
     const session=await makePage();
+    result.checks.paths=await session.page.evaluate(()=>window.amberReview.paths());
     for(const view of ['panorama','low','overhead','waterline','grazing','kesar','margin','returns','towerjoin','upstream','landingwall','ridgewall','through','ramp-eye','hero']){
       await set(session,{view});await capture(session,view);
     }
@@ -86,6 +87,7 @@ try{
           await set(session,{view,profile:'Kn'});await capture(session,view+'-neutral-'+(before?'before':'proof'));
         }
         if(!before){
+          result.checks.paths=await session.page.evaluate(()=>window.amberReview.paths());
           result.checks.mapping=await session.page.evaluate(()=>window.amberReview.checkMapping());
           for(const water of ['shore','depth','reflected']){
             await set(session,{water,view:'overhead',profile:'K'});await capture(session,water);
@@ -207,7 +209,8 @@ try{
       result.checks.mobileTouch={starting,rotated,resetCamera};
       await capture(mobile,'mobile-reset');
       await set(mobile,{view:'maota'});await capture(mobile,'mobile-maota');
-      for(const view of ['panorama','low','kesar']){await set(mobile,{view});await capture(mobile,'mobile-'+view,true);}
+      result.checks.paths=await session.page.evaluate(()=>window.amberReview.paths());
+    for(const view of ['panorama','low','kesar']){await set(mobile,{view});await capture(mobile,'mobile-'+view,true);}
     }finally{await mobile.page.close()}
   }
 }finally{
