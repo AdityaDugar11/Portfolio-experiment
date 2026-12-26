@@ -1,0 +1,3 @@
+# Runtime Architecture
+
+Proposed contract includes canonical anchor and explicit native-to-regional transform, versioned asset manifests, independently owned shared resources, cancellable loading, bounded cache, deterministic disposal, screen-space hysteresis and context restoration. Keep one active exterior and interior. The prototype uses separate WebGL contexts and tears down the prior detail frame. On lake approaches, constrain camera position against the lake surface and terrain, with authored above-water rails. Validate the entire camera path and interpolation, including reverse scroll. No underwater simulation.

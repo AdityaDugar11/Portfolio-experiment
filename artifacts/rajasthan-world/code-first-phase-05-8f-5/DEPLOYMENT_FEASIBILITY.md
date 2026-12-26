@@ -1,0 +1,3 @@
+# Deployment Feasibility
+
+Existing production build excludes public/preview/rajasthan-world and local build measured 8.2 MiB. The tracked checkout totals 3,319,942,103 bytes, not the deployable output. Official Vercel docs accessed 26 December 2026 list Hobby 100 MB CLI source upload, 100 GB Fast Data Transfer, 10 GB Fast Origin Transfer, 1 million CDN requests and 100 deployments per day. See https://vercel.com/docs/limits and https://vercel.com/docs/plans/hobby . Whether Git deployments and current account usage permit this project remains unverified. Vercel Hobby personal non-commercial terms require checking against actual use. No ten-fort transfer projection is defensible before per-fort network measurements. No deployment was made.

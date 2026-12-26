@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.8F.5 · 26 December 2026
+
+The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.
+
 ## 05.8F.4 · 26 December 2026
 
 Await the owner’s [05.8F.4 review](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PROGRESS.md). No Amber freeze, 05.8G, regional integration, another fort, Chapter 04 interiors or entrance animation. Jaigarh remains canonical for Chapter 09. Registry migration stays deferred.

@@ -1,5 +1,9 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.5 · 26 December 2026
+
+The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.
+
 ## 05.8F.4 · 26 December 2026
 
 Use the [05.8F.4 guarded command](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PROGRESS.md) for [4101](http://127.0.0.1:4101/). Verification stopped that preview and left the existing 05.8F.3 server on 4100. Review the [garden](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/overview.jpg), [inspection](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/inspection.mp4), [waterline](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/evidence/waterline.mp4) and private three-column comparison in the owner’s Documents folder. [Performance](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PERFORMANCE.md) includes the tail-latency tradeoff.

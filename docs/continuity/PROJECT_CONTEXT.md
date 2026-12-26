@@ -1,5 +1,9 @@
 # Project context
 
+## 05.8F.5 · 26 December 2026
+
+The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.
+
 ## 05.8F.4 · 26 December 2026
 
 [Kesar Kyari](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/REALISM_REFINEMENT.md) retains the three terraces, foundation, lake and palace. Lime finishes, rail profiles, planting and contact shading changed. The substructure and bed remain estimates. The surrounding landscape still limits realism.

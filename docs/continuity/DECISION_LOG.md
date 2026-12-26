@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.8F.5 · 26 December 2026
+
+The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.
+
 ## 05.8F.4 · 26 December 2026
 
 The owner acknowledged the 05.8F.3 reconstruction and withheld approval over the miniature appearance. The [corrective pass](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/VISUAL_DIAGNOSIS.md) addresses only garden realism and [launcher reliability](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PREVIEW_RELIABILITY.md). A healthy earlier preview held its own lock. No historical launcher was changed.

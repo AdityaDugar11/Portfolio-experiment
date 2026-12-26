@@ -1,0 +1,15 @@
+2026-12-26T18:49:04+05:30
+origin	https://github.com/AdityaDugar11/Portfolio-experiment (fetch)
+origin	https://github.com/AdityaDugar11/Portfolio-experiment (push)
+  backup/map-phase-02-before-fix 27e4573 refactor: update terrain surface grading and camera lighting in rajasthan world preview
+* main                           520c35b [origin/main] feat: add initial Rajasthan world phase 5 project files and assets
+520c35b6da8c61493b8be8950965bb3d64a1d050
+520c35b6da8c61493b8be8950965bb3d64a1d050
+520c35b6da8c61493b8be8950965bb3d64a1d050
+0	0
+520c35b6da8c61493b8be8950965bb3d64a1d050 feat: add initial Rajasthan world phase 5 project files and assets
+e2574b7c144681178ec0faf6b5be528377009704 feat: initialize Rajasthan world project with 3D assets, documentation, and build artifacts
+de27af1a6f87a08b4adfcb3f4be691b8a2579312 feat: add documentation, continuity models, and visual evidence for phase 5 updates
+b41edb3834763a8f814a24d2ae0908652b95035d feat: add continuity validation and path sampling for procedural site rails and approaches
+51008a04e6310f5af7a487574b7812777a2918e6 feat: add Rajasthan world 3D assets, model definitions, and preview scripts
+Tracked bytes 3319942103

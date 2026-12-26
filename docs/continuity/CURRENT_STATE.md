@@ -1,5 +1,9 @@
 # Current state
 
+## 05.8F.5 · 26 December 2026
+
+The owner visually approved Amber Phase 05.8F.4. Phase 05.8F.5 is incomplete and awaits technical and owner review. See [the progress report](../../artifacts/rajasthan-world/code-first-phase-05-8f-5/PROGRESS.md). The earlier pending-review entries below are historical. No Amber regional integration or further fort refinement is authorized by this record.
+
 ## 05.8F.4 · 26 December 2026
 
 [Amber 05.8F.4](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/PROGRESS.md) is the current isolated Kesar Kyari study. Guarded verification passed with [open lint findings](../../artifacts/rajasthan-world/code-first-phase-05-8f-4/VERIFICATION.md). Owner visual review is pending. Amber remains unfrozen.

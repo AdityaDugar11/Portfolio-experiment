@@ -1,0 +1,621 @@
+{
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "viewport": [
+    1280,
+    800,
+    1.0000000298023224,
+    1280,
+    800
+  ],
+  "eye": [
+    260,
+    139.39999999999998,
+    320
+  ],
+  "fov": 36.4,
+  "shadow": 2048,
+  "exposure": 0.98,
+  "tone": 4,
+  "memory": {
+    "geometries": 90,
+    "textures": 23
+  },
+  "programs": 23,
+  "scene": {
+    "meshes": 104,
+    "geometries": 104,
+    "materials": 15,
+    "casters": 91,
+    "batches": 7,
+    "instances": 20390,
+    "unique": 761088,
+    "placed": 1577938,
+    "geometryBytes": 40019844,
+    "textureBytes": 117790052,
+    "textures": [
+      {
+        "w": 2048,
+        "h": 2048,
+        "name": "wall/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 22369622
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wall/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wall/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "aoMap",
+          "roughnessMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 2048,
+        "h": 2048,
+        "name": "ashlar/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 22369622
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "ashlar/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "ashlar/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "roughnessMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "plaster/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "plaster/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "plaster/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "paving/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "paving/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "paving/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "aoMap",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wood/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "wood/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "wood/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "rock/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "rock/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "rock/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "soil/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "resource",
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "soil/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "soil/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "resource",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 256,
+        "h": 256,
+        "name": "",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 349526
+      }
+    ],
+    "channels": [
+      "map",
+      "aoMap",
+      "normalMap",
+      "roughnessMap"
+    ]
+  },
+  "architecture": {
+    "meshes": 95,
+    "geometries": 95,
+    "materials": 10,
+    "casters": 91,
+    "batches": 0,
+    "instances": 0,
+    "unique": 343880,
+    "placed": 343880,
+    "geometryBytes": 24227752,
+    "textureBytes": 104857612,
+    "textures": [
+      {
+        "w": 2048,
+        "h": 2048,
+        "name": "wall/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 22369622
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wall/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "aoMap",
+          "roughnessMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wall/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "paving/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "paving/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "aoMap",
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "paving/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 2048,
+        "h": 2048,
+        "name": "ashlar/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 22369622
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "ashlar/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "ashlar/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "roughnessMap"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "wood/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "wood/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "wood/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "plaster/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "plaster/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "plaster/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 1024,
+        "h": 1024,
+        "name": "soil/color",
+        "format": 1023,
+        "type": 1009,
+        "space": "srgb",
+        "mips": true,
+        "slots": [
+          "map"
+        ],
+        "bytes": 5592406
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "soil/normal",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "normalMap"
+        ],
+        "bytes": 1398102
+      },
+      {
+        "w": 512,
+        "h": 512,
+        "name": "soil/arm",
+        "format": 1023,
+        "type": 1009,
+        "space": "",
+        "mips": true,
+        "slots": [
+          "roughnessMap"
+        ],
+        "bytes": 1398102
+      }
+    ],
+    "channels": [
+      "map",
+      "aoMap",
+      "normalMap",
+      "roughnessMap"
+    ]
+  },
+  "level": 0,
+  "profile": "desktop",
+  "baseDistance": 241.83878927913943,
+  "target": [
+    118,
+    88.39999999999999,
+    130.99999999999997
+  ],
+  "compileMs": 110.39999999850988,
+  "firstDraw": 784.6000000014901,
+  "ready": 3601.199999999255
+}

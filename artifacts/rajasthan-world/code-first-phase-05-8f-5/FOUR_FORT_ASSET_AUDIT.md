@@ -1,0 +1,3 @@
+# Four Fort Asset Audit
+
+Junagarh 05.3D R2 accepted, TypeScript procedural batches and instances. Mehrangarh 05.4D accepted, TypeScript procedural batches and instances. Kumbhalgarh 05.6C native and 05.7D regional accepted, TypeScript geometry, photo textures and instances. Amber 05.8F.4 owner approved, Sculta authoring exports GLB (proof.glb 14,598,976 bytes), Three.js runtime batching, instances, procedural materials and Reflector. No Blender, Rust, Sculta or Hyperframes runtime needed. Detailed measured scene inventory and material channels are in evidence/fort-0.json through fort-3.json. Those include environments and should not be interpreted as isolated fort asset costs. Actual transfer and independent per-pass costs remain unmeasured.

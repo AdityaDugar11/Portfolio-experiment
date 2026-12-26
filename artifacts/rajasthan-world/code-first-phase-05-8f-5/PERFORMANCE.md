@@ -1,0 +1,3 @@
+# Performance
+
+Hardware Chrome WebGL2 RTX 5060, 1280×800 DPR 1, desktop profile, fixed hero cameras, eight warmup and 30 recorded frames. Median CPU submission milliseconds Junagarh 0.2, Mehrangarh 0.2, Kumbhalgarh 0.2, Amber 1.2. Total Three.js submitted calls 31, 36, 86, 299 and triangles 369935, 766068, 1568144, 1237808 respectively. These counts include scene environment and any nested passes. Median requestAnimationFrame interval was 4.2 ms on this display, which is not a production FPS guarantee. Raw samples and GPU queries are in evidence/results.json. Texture and geometry estimates in JSON are calculated, not measured GPU memory. Cold/warm transfer, p95/p99 analysis, independent shadow and reflection timing, and Page 01 measurements are incomplete.
