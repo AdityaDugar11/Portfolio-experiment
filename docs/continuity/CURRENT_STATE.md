@@ -1,5 +1,9 @@
 # Current state
 
+## 05.8F.3 · 26 December 2026
+
+[Amber 05.8F.3](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/PROGRESS.md) is the isolated Kesar Kyari reconstruction for owner visual review. The garden now bears on the modeled bed. [Technical checks](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/VERIFICATION.md) are separate from approval.
+
 ## 05.8F.2 · 26 December 2026
 
 The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.

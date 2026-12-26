@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.8F.3 · 26 December 2026
+
+The owner accepted the direction of the palace, defensive continuity and Maota water improvements in 05.8F.2, withholding final Amber approval over Kesar Kyari. Only the garden and immediate lake contact were reopened. [Evidence and estimates](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/KESAR_KYARI_REFERENCES.md).
+
 ## 05.8F.2 · 26 December 2026
 
 The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.

@@ -1,0 +1,2641 @@
+{
+  "mode": "clay",
+  "chrome": "158.0.8127.88",
+  "frames": {
+    "kyari-before": {
+      "stage": "clay",
+      "raw": false,
+      "before": true,
+      "closed": false,
+      "bank": {
+        "loops": [
+          1410
+        ],
+        "changed": 18010,
+        "wet": 14417,
+        "area": 83651.7217262011,
+        "expected": 83651.72185203244,
+        "invalid": 0,
+        "points": 1418,
+        "triangles": 1418,
+        "maxDeparture": 3.193347474902953,
+        "islandVertices": 8
+      },
+      "lakeVisible": true,
+      "shorelineEnabled": true,
+      "bufferBytes": 37219632,
+      "markedBounds": {
+        "bhairav_pol": {
+          "min": [
+            42.842342376708984,
+            36.900001525878906,
+            -80.70025634765625
+          ],
+          "max": [
+            54.67765808105469,
+            46.54999923706055,
+            -75.29974365234375
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bhairav_west_foundation_return": {
+          "min": [
+            40.650001525878906,
+            30.799999237060547,
+            -80.80000305175781
+          ],
+          "max": [
+            44.650001525878906,
+            43.54999923706055,
+            -75.5
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_pol": {
+          "min": [
+            30.375,
+            45,
+            -104.73999786376952
+          ],
+          "max": [
+            38.025001525878906,
+            56.81999969482422,
+            -91.26000213623048
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_route": {
+          "min": [
+            18,
+            2.6822731494903564,
+            -118.96519470214844
+          ],
+          "max": [
+            181.50067138671875,
+            44.974998474121094,
+            -66.0129165649414
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "markedCrossing": {
+        "0": [],
+        "-2.5": [],
+        "2.5": []
+      },
+      "doorProbe": {
+        "suraj": [
+          [],
+          []
+        ],
+        "chand": [
+          [],
+          []
+        ]
+      },
+      "darkTerrain": false,
+      "view": "kyari",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 4143,
+      "meshDefinitions": 421,
+      "placementCount": 4135,
+      "placedTriangles": 530966,
+      "meshTriangles": 148554,
+      "packed": 282,
+      "instancedBatches": 101,
+      "nearDetailsVisible": true,
+      "drawCalls": 13,
+      "triangles": 247562,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1871.8999999985099,
+        "postDraw": 1874.6000000014901
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.478422156796789,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.12882315565227032,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        114.00000000000004,
+        73,
+        -3.999999999999986
+      ],
+      "target": [
+        229.00000000000003,
+        4.400000000000001,
+        26.000000000000004
+      ],
+      "state": {
+        "view": "kyari",
+        "profile": "Kn",
+        "surface": "combined",
+        "fog": {
+          "density": 0.00045,
+          "color": "d9dfe3"
+        },
+        "channel": "pbr",
+        "details": "full",
+        "water": "fresnel",
+        "fov": 39,
+        "aspect": 1.6,
+        "dpr": 1.0000000298023224,
+        "exposure": 1.03,
+        "tone": 4,
+        "sun": {
+          "position": [
+            190,
+            194,
+            -140
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ],
+          "color": "fff7ed",
+          "intensity": 2.42,
+          "shadow": {
+            "left": -242,
+            "right": 242,
+            "top": 237,
+            "bottom": -237,
+            "mapSize": [
+              2048,
+              2048
+            ],
+            "normalBias": 0.26
+          }
+        },
+        "hemi": {
+          "intensity": 1.38,
+          "sky": "f2f3ff",
+          "ground": "a78c68"
+        }
+      },
+      "materialAudit": [
+        {
+          "name": "ochre",
+          "tint": "bab29f",
+          "normal": [
+            0.29,
+            0.29
+          ],
+          "metalness": 0,
+          "period": 2.5,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1167,
+            "triangles": 210290
+          }
+        },
+        {
+          "name": "base",
+          "tint": "bab29f",
+          "normal": [
+            0.47,
+            0.47
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.64,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 59,
+            "triangles": 6976
+          }
+        },
+        {
+          "name": "dressed",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1772,
+            "triangles": 101636
+          }
+        },
+        {
+          "name": "cream",
+          "tint": "bab29f",
+          "normal": [
+            0.18,
+            0.18
+          ],
+          "metalness": 0,
+          "period": 2.1,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 860,
+            "triangles": 201386
+          }
+        },
+        {
+          "name": "wood",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 0.76,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 44,
+            "triangles": 752
+          }
+        },
+        {
+          "name": "iron",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.78,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 2400
+          }
+        },
+        {
+          "name": "roof",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 43,
+            "triangles": 516
+          }
+        },
+        {
+          "name": "paving",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "period": 2.6,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 23,
+            "triangles": 2296
+          }
+        },
+        {
+          "name": "red",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "period": 1.65,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 1192
+          }
+        },
+        {
+          "name": "garden",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 16,
+            "triangles": 384
+          }
+        },
+        {
+          "name": "green_inlay",
+          "tint": "bab29f",
+          "normal": [
+            0.12,
+            0.12
+          ],
+          "metalness": 0,
+          "period": 1.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 6,
+            "triangles": 1024
+          }
+        },
+        {
+          "name": "fresco",
+          "tint": "bab29f",
+          "normal": [
+            0.14,
+            0.14
+          ],
+          "metalness": 0,
+          "period": 1.7,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 2114
+          }
+        },
+        {
+          "name": "rock",
+          "tint": "bab29f",
+          "normal": [
+            0.62,
+            0.62
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.34,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": null
+        }
+      ],
+      "textures": [],
+      "uvAudit": {
+        "geometries": 310,
+        "repeatScaleMin": 0.009197751095386128,
+        "repeatScaleMax": 1.000000097339841,
+        "allFinite": true
+      },
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/assets/proof.glb",
+          "bytes": 13821360
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      }
+    },
+    "oblique-before": {
+      "stage": "clay",
+      "raw": false,
+      "before": true,
+      "closed": false,
+      "bank": {
+        "loops": [
+          1410
+        ],
+        "changed": 18010,
+        "wet": 14417,
+        "area": 83651.7217262011,
+        "expected": 83651.72185203244,
+        "invalid": 0,
+        "points": 1418,
+        "triangles": 1418,
+        "maxDeparture": 3.193347474902953,
+        "islandVertices": 8
+      },
+      "lakeVisible": true,
+      "shorelineEnabled": true,
+      "bufferBytes": 37219632,
+      "markedBounds": {
+        "bhairav_pol": {
+          "min": [
+            42.842342376708984,
+            36.900001525878906,
+            -80.70025634765625
+          ],
+          "max": [
+            54.67765808105469,
+            46.54999923706055,
+            -75.29974365234375
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bhairav_west_foundation_return": {
+          "min": [
+            40.650001525878906,
+            30.799999237060547,
+            -80.80000305175781
+          ],
+          "max": [
+            44.650001525878906,
+            43.54999923706055,
+            -75.5
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_pol": {
+          "min": [
+            30.375,
+            45,
+            -104.73999786376952
+          ],
+          "max": [
+            38.025001525878906,
+            56.81999969482422,
+            -91.26000213623048
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_route": {
+          "min": [
+            18,
+            2.6822731494903564,
+            -118.96519470214844
+          ],
+          "max": [
+            181.50067138671875,
+            44.974998474121094,
+            -66.0129165649414
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "markedCrossing": {
+        "0": [],
+        "-2.5": [],
+        "2.5": []
+      },
+      "doorProbe": {
+        "suraj": [
+          [],
+          []
+        ],
+        "chand": [
+          [],
+          []
+        ]
+      },
+      "darkTerrain": false,
+      "view": "oblique",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 4143,
+      "meshDefinitions": 421,
+      "placementCount": 4135,
+      "placedTriangles": 530966,
+      "meshTriangles": 148554,
+      "packed": 282,
+      "instancedBatches": 101,
+      "nearDetailsVisible": true,
+      "drawCalls": 15,
+      "triangles": 247938,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1871.8999999985099,
+        "postDraw": 1874.6000000014901
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.478422156796789,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.12882315565227032,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        138,
+        22.000000000000007,
+        -49.00000000000002
+      ],
+      "target": [
+        226,
+        4,
+        12
+      ],
+      "state": {
+        "view": "oblique",
+        "profile": "Kn",
+        "surface": "combined",
+        "fog": {
+          "density": 0.00045,
+          "color": "d9dfe3"
+        },
+        "channel": "pbr",
+        "details": "full",
+        "water": "fresnel",
+        "fov": 40,
+        "aspect": 1.6,
+        "dpr": 1.0000000298023224,
+        "exposure": 1.03,
+        "tone": 4,
+        "sun": {
+          "position": [
+            190,
+            194,
+            -140
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ],
+          "color": "fff7ed",
+          "intensity": 2.42,
+          "shadow": {
+            "left": -242,
+            "right": 242,
+            "top": 237,
+            "bottom": -237,
+            "mapSize": [
+              2048,
+              2048
+            ],
+            "normalBias": 0.26
+          }
+        },
+        "hemi": {
+          "intensity": 1.38,
+          "sky": "f2f3ff",
+          "ground": "a78c68"
+        }
+      },
+      "materialAudit": [
+        {
+          "name": "ochre",
+          "tint": "bab29f",
+          "normal": [
+            0.29,
+            0.29
+          ],
+          "metalness": 0,
+          "period": 2.5,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1167,
+            "triangles": 210290
+          }
+        },
+        {
+          "name": "base",
+          "tint": "bab29f",
+          "normal": [
+            0.47,
+            0.47
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.64,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 59,
+            "triangles": 6976
+          }
+        },
+        {
+          "name": "dressed",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1772,
+            "triangles": 101636
+          }
+        },
+        {
+          "name": "cream",
+          "tint": "bab29f",
+          "normal": [
+            0.18,
+            0.18
+          ],
+          "metalness": 0,
+          "period": 2.1,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 860,
+            "triangles": 201386
+          }
+        },
+        {
+          "name": "wood",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 0.76,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 44,
+            "triangles": 752
+          }
+        },
+        {
+          "name": "iron",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.78,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 2400
+          }
+        },
+        {
+          "name": "roof",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 43,
+            "triangles": 516
+          }
+        },
+        {
+          "name": "paving",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "period": 2.6,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 23,
+            "triangles": 2296
+          }
+        },
+        {
+          "name": "red",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "period": 1.65,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 1192
+          }
+        },
+        {
+          "name": "garden",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 16,
+            "triangles": 384
+          }
+        },
+        {
+          "name": "green_inlay",
+          "tint": "bab29f",
+          "normal": [
+            0.12,
+            0.12
+          ],
+          "metalness": 0,
+          "period": 1.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 6,
+            "triangles": 1024
+          }
+        },
+        {
+          "name": "fresco",
+          "tint": "bab29f",
+          "normal": [
+            0.14,
+            0.14
+          ],
+          "metalness": 0,
+          "period": 1.7,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 2114
+          }
+        },
+        {
+          "name": "rock",
+          "tint": "bab29f",
+          "normal": [
+            0.62,
+            0.62
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.34,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": null
+        }
+      ],
+      "textures": [],
+      "uvAudit": {
+        "geometries": 310,
+        "repeatScaleMin": 0.009197751095386128,
+        "repeatScaleMax": 1.000000097339841,
+        "allFinite": true
+      },
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-2/assets/proof.glb",
+          "bytes": 13821360
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      }
+    },
+    "kyari-proof": {
+      "shrubs": 3258,
+      "stage": "clay",
+      "raw": false,
+      "before": false,
+      "closed": false,
+      "bank": {
+        "loops": [
+          1410
+        ],
+        "changed": 18010,
+        "wet": 14417,
+        "area": 83651.7217262011,
+        "expected": 83651.72185203244,
+        "invalid": 0,
+        "points": 1418,
+        "triangles": 1418,
+        "maxDeparture": 3.193347474902953,
+        "islandVertices": 8
+      },
+      "lakeVisible": true,
+      "shorelineEnabled": true,
+      "bufferBytes": 37832912,
+      "markedBounds": {
+        "bhairav_pol": {
+          "min": [
+            42.842342376708984,
+            36.900001525878906,
+            -80.70025634765625
+          ],
+          "max": [
+            54.67765808105469,
+            46.54999923706055,
+            -75.29974365234375
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bhairav_west_foundation_return": {
+          "min": [
+            40.650001525878906,
+            30.799999237060547,
+            -80.80000305175781
+          ],
+          "max": [
+            44.650001525878906,
+            43.54999923706055,
+            -75.5
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_pol": {
+          "min": [
+            30.375,
+            45,
+            -104.73999786376952
+          ],
+          "max": [
+            38.025001525878906,
+            56.81999969482422,
+            -91.26000213623048
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_route": {
+          "min": [
+            18,
+            2.6822731494903564,
+            -118.96519470214844
+          ],
+          "max": [
+            181.50067138671875,
+            44.974998474121094,
+            -66.0129165649414
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "markedCrossing": {
+        "0": [],
+        "-2.5": [],
+        "2.5": []
+      },
+      "doorProbe": {
+        "suraj": [
+          [],
+          []
+        ],
+        "chand": [
+          [],
+          []
+        ]
+      },
+      "darkTerrain": false,
+      "view": "kyari",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 6121,
+      "meshDefinitions": 474,
+      "placementCount": 6113,
+      "placedTriangles": 588926,
+      "meshTriangles": 152402,
+      "packed": 301,
+      "instancedBatches": 120,
+      "nearDetailsVisible": true,
+      "drawCalls": 35,
+      "triangles": 406286,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1865.8999999985099,
+        "postDraw": 1869.1000000014901
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.478422156796789,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.12882315565227032,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        114.00000000000004,
+        73,
+        -3.999999999999986
+      ],
+      "target": [
+        229.00000000000003,
+        4.400000000000001,
+        26.000000000000004
+      ],
+      "state": {
+        "view": "kyari",
+        "profile": "Kn",
+        "surface": "combined",
+        "fog": {
+          "density": 0.00045,
+          "color": "d9dfe3"
+        },
+        "channel": "pbr",
+        "details": "full",
+        "water": "fresnel",
+        "fov": 39,
+        "aspect": 1.6,
+        "dpr": 1.0000000298023224,
+        "exposure": 1.03,
+        "tone": 4,
+        "sun": {
+          "position": [
+            190,
+            194,
+            -140
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ],
+          "color": "fff7ed",
+          "intensity": 2.42,
+          "shadow": {
+            "left": -242,
+            "right": 242,
+            "top": 237,
+            "bottom": -237,
+            "mapSize": [
+              2048,
+              2048
+            ],
+            "normalBias": 0.26
+          }
+        },
+        "hemi": {
+          "intensity": 1.38,
+          "sky": "f2f3ff",
+          "ground": "a78c68"
+        }
+      },
+      "materialAudit": [
+        {
+          "name": "ochre",
+          "tint": "bab29f",
+          "normal": [
+            0.29,
+            0.29
+          ],
+          "metalness": 0,
+          "period": 2.5,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1167,
+            "triangles": 210290
+          }
+        },
+        {
+          "name": "base",
+          "tint": "bab29f",
+          "normal": [
+            0.47,
+            0.47
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.64,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 58,
+            "triangles": 6948
+          }
+        },
+        {
+          "name": "dressed",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1765,
+            "triangles": 101052
+          }
+        },
+        {
+          "name": "cream",
+          "tint": "bab29f",
+          "normal": [
+            0.18,
+            0.18
+          ],
+          "metalness": 0,
+          "period": 2.1,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 844,
+            "triangles": 200762
+          }
+        },
+        {
+          "name": "wood",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 0.76,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 44,
+            "triangles": 752
+          }
+        },
+        {
+          "name": "iron",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.78,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 2400
+          }
+        },
+        {
+          "name": "roof",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 43,
+            "triangles": 516
+          }
+        },
+        {
+          "name": "paving",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "period": 2.6,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 23,
+            "triangles": 2296
+          }
+        },
+        {
+          "name": "red",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "period": 1.65,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 1192
+          }
+        },
+        {
+          "name": "garden",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 4,
+            "triangles": 48
+          }
+        },
+        {
+          "name": "green_inlay",
+          "tint": "bab29f",
+          "normal": [
+            0.12,
+            0.12
+          ],
+          "metalness": 0,
+          "period": 1.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 6,
+            "triangles": 1024
+          }
+        },
+        {
+          "name": "fresco",
+          "tint": "bab29f",
+          "normal": [
+            0.14,
+            0.14
+          ],
+          "metalness": 0,
+          "period": 1.7,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 2114
+          }
+        },
+        {
+          "name": "court",
+          "tint": "bab29f",
+          "normal": [
+            0.39,
+            0.39
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 106,
+            "triangles": 2956
+          }
+        },
+        {
+          "name": "lime",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 322,
+            "triangles": 26312
+          }
+        },
+        {
+          "name": "pool",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 380
+          }
+        },
+        {
+          "name": "path",
+          "tint": "bab29f",
+          "normal": [
+            0.46,
+            0.46
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 22,
+            "triangles": 576
+          }
+        },
+        {
+          "name": "jali",
+          "tint": "bab29f",
+          "normal": [
+            0.28,
+            0.28
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1543,
+            "triangles": 28912
+          }
+        },
+        {
+          "name": "quay",
+          "tint": "bab29f",
+          "normal": [
+            0.51,
+            0.51
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 3,
+            "triangles": 160
+          }
+        },
+        {
+          "name": "toe",
+          "tint": "bab29f",
+          "normal": [
+            0.76,
+            0.76
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 3,
+            "triangles": 68
+          }
+        },
+        {
+          "name": "earth",
+          "tint": "bab29f",
+          "normal": [
+            0.72,
+            0.72
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 14,
+            "triangles": 168
+          }
+        },
+        {
+          "name": "rock",
+          "tint": "bab29f",
+          "normal": [
+            0.62,
+            0.62
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.34,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": null
+        }
+      ],
+      "textures": [],
+      "uvAudit": {
+        "geometries": 329,
+        "repeatScaleMin": 0.009197751095386128,
+        "repeatScaleMax": 9.818181991577148,
+        "allFinite": true
+      },
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/proof.glb",
+          "bytes": 14463376
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      }
+    },
+    "oblique-proof": {
+      "shrubs": 3258,
+      "stage": "clay",
+      "raw": false,
+      "before": false,
+      "closed": false,
+      "bank": {
+        "loops": [
+          1410
+        ],
+        "changed": 18010,
+        "wet": 14417,
+        "area": 83651.7217262011,
+        "expected": 83651.72185203244,
+        "invalid": 0,
+        "points": 1418,
+        "triangles": 1418,
+        "maxDeparture": 3.193347474902953,
+        "islandVertices": 8
+      },
+      "lakeVisible": true,
+      "shorelineEnabled": true,
+      "bufferBytes": 37832912,
+      "markedBounds": {
+        "bhairav_pol": {
+          "min": [
+            42.842342376708984,
+            36.900001525878906,
+            -80.70025634765625
+          ],
+          "max": [
+            54.67765808105469,
+            46.54999923706055,
+            -75.29974365234375
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "bhairav_west_foundation_return": {
+          "min": [
+            40.650001525878906,
+            30.799999237060547,
+            -80.80000305175781
+          ],
+          "max": [
+            44.650001525878906,
+            43.54999923706055,
+            -75.5
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_pol": {
+          "min": [
+            30.375,
+            45,
+            -104.73999786376952
+          ],
+          "max": [
+            38.025001525878906,
+            56.81999969482422,
+            -91.26000213623048
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "suraj_route": {
+          "min": [
+            18,
+            2.6822731494903564,
+            -118.96519470214844
+          ],
+          "max": [
+            181.50067138671875,
+            44.974998474121094,
+            -66.0129165649414
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "markedCrossing": {
+        "0": [],
+        "-2.5": [],
+        "2.5": []
+      },
+      "doorProbe": {
+        "suraj": [
+          [],
+          []
+        ],
+        "chand": [
+          [],
+          []
+        ]
+      },
+      "darkTerrain": false,
+      "view": "oblique",
+      "three": "174",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+      "nodes": 6121,
+      "meshDefinitions": 474,
+      "placementCount": 6113,
+      "placedTriangles": 588926,
+      "meshTriangles": 152402,
+      "packed": 301,
+      "instancedBatches": 120,
+      "nearDetailsVisible": true,
+      "drawCalls": 37,
+      "triangles": 406662,
+      "residentTextures": 1,
+      "terrainTriangles": 241408,
+      "first": {
+        "submitted": 1865.8999999985099,
+        "postDraw": 1869.1000000014901
+      },
+      "portal": {
+        "suraj": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "chand": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        },
+        "ganesh": {
+          "forward": 0,
+          "above": 1,
+          "reverse": 0
+        }
+      },
+      "routeAudit": {
+        "suraj": {
+          "samples": 96,
+          "hits": 96,
+          "maxStepError": 0.478422156796789,
+          "maxGrade": 0.3205079825469411,
+          "blockers": []
+        },
+        "chand": {
+          "samples": 50,
+          "hits": 50,
+          "maxStepError": 0.12882315565227032,
+          "maxGrade": 0.1682812647646685,
+          "blockers": []
+        }
+      },
+      "restored": 0,
+      "camera": [
+        138,
+        22.000000000000007,
+        -49.00000000000002
+      ],
+      "target": [
+        226,
+        4,
+        12
+      ],
+      "state": {
+        "view": "oblique",
+        "profile": "Kn",
+        "surface": "combined",
+        "fog": {
+          "density": 0.00045,
+          "color": "d9dfe3"
+        },
+        "channel": "pbr",
+        "details": "full",
+        "water": "fresnel",
+        "fov": 40,
+        "aspect": 1.6,
+        "dpr": 1.0000000298023224,
+        "exposure": 1.03,
+        "tone": 4,
+        "sun": {
+          "position": [
+            190,
+            194,
+            -140
+          ],
+          "target": [
+            0,
+            34,
+            0
+          ],
+          "color": "fff7ed",
+          "intensity": 2.42,
+          "shadow": {
+            "left": -242,
+            "right": 242,
+            "top": 237,
+            "bottom": -237,
+            "mapSize": [
+              2048,
+              2048
+            ],
+            "normalBias": 0.26
+          }
+        },
+        "hemi": {
+          "intensity": 1.38,
+          "sky": "f2f3ff",
+          "ground": "a78c68"
+        }
+      },
+      "materialAudit": [
+        {
+          "name": "ochre",
+          "tint": "bab29f",
+          "normal": [
+            0.29,
+            0.29
+          ],
+          "metalness": 0,
+          "period": 2.5,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1167,
+            "triangles": 210290
+          }
+        },
+        {
+          "name": "base",
+          "tint": "bab29f",
+          "normal": [
+            0.47,
+            0.47
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.64,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 58,
+            "triangles": 6948
+          }
+        },
+        {
+          "name": "dressed",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1765,
+            "triangles": 101052
+          }
+        },
+        {
+          "name": "cream",
+          "tint": "bab29f",
+          "normal": [
+            0.18,
+            0.18
+          ],
+          "metalness": 0,
+          "period": 2.1,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 844,
+            "triangles": 200762
+          }
+        },
+        {
+          "name": "wood",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 0.76,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 44,
+            "triangles": 752
+          }
+        },
+        {
+          "name": "iron",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.78,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 2400
+          }
+        },
+        {
+          "name": "roof",
+          "tint": "bab29f",
+          "normal": [
+            0.32,
+            0.32
+          ],
+          "metalness": 0,
+          "period": 2.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 43,
+            "triangles": 516
+          }
+        },
+        {
+          "name": "paving",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "period": 2.6,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 23,
+            "triangles": 2296
+          }
+        },
+        {
+          "name": "red",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "period": 1.65,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 72,
+            "triangles": 1192
+          }
+        },
+        {
+          "name": "garden",
+          "tint": "bab29f",
+          "normal": [
+            0.2,
+            0.2
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 4,
+            "triangles": 48
+          }
+        },
+        {
+          "name": "green_inlay",
+          "tint": "bab29f",
+          "normal": [
+            0.12,
+            0.12
+          ],
+          "metalness": 0,
+          "period": 1.9,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 6,
+            "triangles": 1024
+          }
+        },
+        {
+          "name": "fresco",
+          "tint": "bab29f",
+          "normal": [
+            0.14,
+            0.14
+          ],
+          "metalness": 0,
+          "period": 1.7,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 2114
+          }
+        },
+        {
+          "name": "court",
+          "tint": "bab29f",
+          "normal": [
+            0.39,
+            0.39
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 106,
+            "triangles": 2956
+          }
+        },
+        {
+          "name": "lime",
+          "tint": "bab29f",
+          "normal": [
+            0.26,
+            0.26
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 322,
+            "triangles": 26312
+          }
+        },
+        {
+          "name": "pool",
+          "tint": "bab29f",
+          "normal": [
+            0.38,
+            0.38
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1,
+            "triangles": 380
+          }
+        },
+        {
+          "name": "path",
+          "tint": "bab29f",
+          "normal": [
+            0.46,
+            0.46
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 22,
+            "triangles": 576
+          }
+        },
+        {
+          "name": "jali",
+          "tint": "bab29f",
+          "normal": [
+            0.28,
+            0.28
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 1543,
+            "triangles": 28912
+          }
+        },
+        {
+          "name": "quay",
+          "tint": "bab29f",
+          "normal": [
+            0.51,
+            0.51
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 3,
+            "triangles": 160
+          }
+        },
+        {
+          "name": "toe",
+          "tint": "bab29f",
+          "normal": [
+            0.76,
+            0.76
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 3,
+            "triangles": 68
+          }
+        },
+        {
+          "name": "earth",
+          "tint": "bab29f",
+          "normal": [
+            0.72,
+            0.72
+          ],
+          "metalness": 0,
+          "roughness": 0.91,
+          "ao": 0.42,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": {
+            "instances": 14,
+            "triangles": 168
+          }
+        },
+        {
+          "name": "rock",
+          "tint": "bab29f",
+          "normal": [
+            0.62,
+            0.62
+          ],
+          "metalness": 0,
+          "period": 3,
+          "roughness": 0.91,
+          "ao": 0.34,
+          "sources": {
+            "map": null,
+            "normal": null,
+            "arm": null,
+            "ao": null
+          },
+          "placements": null
+        }
+      ],
+      "textures": [],
+      "uvAudit": {
+        "geometries": 329,
+        "repeatScaleMin": 0.009197751095386128,
+        "repeatScaleMax": 9.818181991577148,
+        "allFinite": true
+      },
+      "estimatedSourceTextures": [],
+      "assets": [
+        {
+          "name": "/assets/proof.glb",
+          "bytes": 14463376
+        }
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000,
+        "dpr": 1.0000000298023224
+      }
+    }
+  },
+  "checks": {}
+}

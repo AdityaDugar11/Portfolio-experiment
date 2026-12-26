@@ -1,0 +1,47 @@
+{
+  "structure": {
+    "perPassWarnings": [
+      {
+        "THIN_WALL": 5,
+        "EXTREME_ASPECT": 5,
+        "PART_INTERSECTION": 182
+      }
+    ],
+    "uniqueIntersections": 182,
+    "connected": 131,
+    "total": 131,
+    "absent": []
+  },
+  "garden": {
+    "perPassWarnings": [
+      {
+        "THIN_WALL": 47,
+        "EXTREME_ASPECT": 41,
+        "PART_INTERSECTION": 1509,
+        "GRAZING_GAP": 119
+      },
+      {
+        "THIN_WALL": 44,
+        "EXTREME_ASPECT": 37,
+        "PART_INTERSECTION": 1339,
+        "GRAZING_GAP": 54
+      },
+      {
+        "THIN_WALL": 43,
+        "EXTREME_ASPECT": 37,
+        "PART_INTERSECTION": 939,
+        "GRAZING_GAP": 121
+      },
+      {
+        "THIN_WALL": 44,
+        "EXTREME_ASPECT": 39,
+        "PART_INTERSECTION": 1053,
+        "GRAZING_GAP": 130
+      }
+    ],
+    "uniqueIntersections": 3223,
+    "connected": 2014,
+    "total": 2014,
+    "absent": []
+  }
+}

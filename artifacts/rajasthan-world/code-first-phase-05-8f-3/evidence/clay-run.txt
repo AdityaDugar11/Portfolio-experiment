@@ -1,0 +1,8 @@
+Before | RAM available 6924/15337 MiB | NVIDIA VRAM 2226 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f3-clay.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+clay kyari-before 13 247562
+clay oblique-before 15 247938
+clay kyari-proof 35 406286
+clay oblique-proof 37 406662
+After | RAM available 7078/15337 MiB | NVIDIA VRAM 2288 MiB | scope peak 707.2 MiB
+Peak/min summary | Min RAM 6305 MiB | Peak VRAM 2603 MiB | Scope peak 707.2 MiB

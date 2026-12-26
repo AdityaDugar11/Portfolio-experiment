@@ -1,0 +1,22 @@
+Before | RAM available 6849/15337 MiB | NVIDIA VRAM 2264 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f3-verify.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+verify kyari-calibrated 69 1275942
+verify kyari-combined 69 1275942
+verify access-calibrated 62 1658938
+verify access-combined 62 1658938
+verify corner-macro 71 1667278
+verify corner-medium 71 1667278
+verify corner-micro 71 1667278
+verify corner-neutral 71 1667278
+verify lod-distant 559 2065646
+verify lod-near 119 833678
+verify context-restored 69 1275942
+verify closed 69 1275942
+verify raw-kyari 4045 1275390
+verify mobile 73 1144198 1.1020159999999999
+verify mobile-reset 73 1144198
+verify mobile-maota 264 1126318
+verify mobile-kyari 73 1144198 1.029664
+verify mobile-corner 64 1658754 1.2285599999999999
+After | RAM available 6891/15337 MiB | NVIDIA VRAM 2226 MiB | scope peak 1132.0 MiB
+Peak/min summary | Min RAM 6030 MiB | Peak VRAM 2772 MiB | Scope peak 1132.0 MiB

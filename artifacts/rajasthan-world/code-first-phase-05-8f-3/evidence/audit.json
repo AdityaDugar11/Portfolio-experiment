@@ -1,0 +1,51 @@
+{
+  "final": {
+    "count": 32,
+    "matched": 16,
+    "pairs": [
+      "hero",
+      "panorama",
+      "kyari",
+      "reference",
+      "parterres",
+      "gardenPlan",
+      "oblique",
+      "perimeterClose",
+      "corner",
+      "beds",
+      "access",
+      "mirror",
+      "cutaway",
+      "bedrock",
+      "reflected",
+      "mobile"
+    ]
+  },
+  "clay": {
+    "count": 4,
+    "matched": 2,
+    "pairs": [
+      "kyari",
+      "oblique"
+    ]
+  },
+  "verify": {
+    "count": 18,
+    "matched": 0,
+    "pairs": []
+  },
+  "live": {
+    "count": 6,
+    "matched": 0,
+    "pairs": []
+  },
+  "MAE": {
+    "archived": 0.0,
+    "restored": 0.0,
+    "raw": 0.058263,
+    "still": 0.0,
+    "joint": 0.0,
+    "moving": 3.30184
+  },
+  "orbitMaxStep": 6.520015640683213
+}

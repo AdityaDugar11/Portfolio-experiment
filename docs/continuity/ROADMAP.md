@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.8F.3 · 26 December 2026
+
+Stop for the owner’s [05.8F.3 visual decision](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/PROGRESS.md). No Amber freeze, 05.8G, regional integration, Chapter 04 entry, interiors or entrance animation. Jaigarh remains canonical for Chapter 09. Registry migration is still deferred.
+
 ## 05.8F.2 · 26 December 2026
 
 The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.

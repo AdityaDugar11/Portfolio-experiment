@@ -1,0 +1,36 @@
+Before | RAM available 6987/15337 MiB | NVIDIA VRAM 2234 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f3-final.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+final hero-before 554 2013214 3.0050879999999998
+final panorama-before 570 2015446 2.562144
+final kyari-before 25 959822 1.188368
+final reference-before 29 966302
+final parterres-before 22 956658
+final gardenPlan-before 53 1029466
+final oblique-before 32 963738
+final perimeterClose-before 25 959822
+final corner-before 27 960198
+final beds-before 18 956154 1.606096
+final access-before 22 956658
+final mirror-before 18 956154 0.974816
+final cutaway-before 25 245204
+final bedrock-before 9 598072
+final reflected-before 18 956154
+final mobile-before 29 959190 0.579152
+final hero-proof 583 2165086 2.716624
+final panorama-proof 614 2200454 3.182384
+final kyari-proof 69 1275942 1.646944
+final reference-proof 73 1282422
+final parterres-proof 64 1662058
+final gardenPlan-proof 97 1345586
+final oblique-proof 76 1279858
+final perimeterClose-proof 69 1666902
+final corner-proof 71 1667278
+final beds-proof 56 1643386 1.7698559999999999
+final access-proof 62 1658938
+final mirror-proof 64 1662058 1.880112
+final cutaway-proof 115 303611
+final bedrock-proof 28 653940
+final reflected-proof 64 1662058
+final mobile-proof 73 1144198 0.8480479999999999
+After | RAM available 6844/15337 MiB | NVIDIA VRAM 2264 MiB | scope peak 797.5 MiB
+Peak/min summary | Min RAM 6093 MiB | Peak VRAM 2747 MiB | Scope peak 797.5 MiB

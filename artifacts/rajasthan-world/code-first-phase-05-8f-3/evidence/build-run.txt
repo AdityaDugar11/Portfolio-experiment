@@ -1,0 +1,41 @@
+Before | RAM available 7143/15337 MiB | NVIDIA VRAM 2237 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f3-build.scope: MemoryHigh=640 MiB, MemoryMax=1024 MiB.
+vite v6.4.5 building for production...
+transforming...
+✓ 43 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                2.87 kB │ gzip:   1.21 kB
+dist/assets/wood-normal-CCNuVHIX.webp          7.87 kB
+dist/assets/wood-arm-Bo7TulD7.webp            30.62 kB
+dist/assets/paving-arm-CCDuIyFV.webp          45.89 kB
+dist/assets/rock-arm-BPaaOX6A.webp            60.93 kB
+dist/assets/soil-arm-CtT_TmD1.webp            77.44 kB
+dist/assets/plaster-arm-Dwzv-pFV.webp         92.99 kB
+dist/assets/wood-color-BuYgLWu-.webp         119.33 kB
+dist/assets/plaster-normal-rhbxq6va.webp     131.07 kB
+dist/assets/ashlar-arm-BGezZunk.webp         141.10 kB
+dist/assets/soil-normal-Bv3PWrvD.webp        168.02 kB
+dist/assets/plaster-color-BbxVoJAR.webp      201.56 kB
+dist/assets/wall-arm-BmtE5iPy.webp           227.05 kB
+dist/assets/paving-color-CadPPGpO.webp       254.33 kB
+dist/assets/rock-color-BYiDxCGK.webp         308.87 kB
+dist/assets/paving-normal-nM0NkvV-.webp      340.05 kB
+dist/assets/ashlar-normal-DfEPVkwU.webp      432.64 kB
+dist/assets/rock-normal-DXZp9y6Y.webp        475.97 kB
+dist/assets/soil-color-Fz7RNWI3.webp         522.48 kB
+dist/assets/wall-normal-uUWmghoa.webp        572.76 kB
+dist/assets/ashlar-color-BbLdTM7b.webp       826.72 kB
+dist/assets/wall-color-C0FESsHF.webp       1,023.60 kB
+dist/assets/proof-rJA4g24J.glb            13,821.36 kB
+dist/assets/closed-CJKVbc3k.glb           14,450.55 kB
+dist/assets/proof-Bk5BoDk-.glb            14,463.38 kB
+dist/assets/index-Dkl9-EAF.js                933.07 kB │ gzip: 266.40 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.60s
+After | RAM available 6971/15337 MiB | NVIDIA VRAM 2234 MiB | scope peak 339.1 MiB
+Peak/min summary | Min RAM 6689 MiB | Peak VRAM 2237 MiB | Scope peak 339.1 MiB

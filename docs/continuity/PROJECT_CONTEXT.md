@@ -1,5 +1,9 @@
 # Project context
 
+## 05.8F.3 · 26 December 2026
+
+The standalone [garden study](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/GARDEN_RECONSTRUCTION.md) keeps the mapped island ring, 05.8F.2 fort and lake calibration. Underwater construction, bridge dimensions and planting are estimates. Earlier records below are historical where superseded.
+
 ## 05.8F.2 · 26 December 2026
 
 The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.

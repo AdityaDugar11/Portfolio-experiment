@@ -1,5 +1,9 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.3 · 26 December 2026
+
+Open [the garden](http://127.0.0.1:4100/) with the [guarded launch instructions](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/PROGRESS.md). Review the [orbit](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/evidence/orbit.mp4), [sections](../../artifacts/rajasthan-world/code-first-phase-05-8f-3/evidence/sections.svg) and the private three-row photograph comparison kept outside Git. The [05.8F.2 control](http://127.0.0.1:4100/?model=before&view=kyari) uses the same camera and optics baseline.
+
 ## 05.8F.2 · 26 December 2026
 
 The owner acknowledged substantial improvement in 05.8F.1 and withheld final visual approval. [Amber 05.8F.2](../../artifacts/rajasthan-world/code-first-phase-05-8f-2/PROGRESS.md) is isolated and awaits explicit owner visual review.
