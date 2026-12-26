@@ -42,12 +42,31 @@ function world(shader:Shader,baseMask:boolean){
   shader.fragmentShader=(baseMask?'varying float vPartBase; varying float vExposure;\n':'')+'varying vec3 vMaterialWorld;\n'+noise+shader.fragmentShader;
 }
 const value=(n:number)=>n.toFixed(4);
-export function refineMaterial(mat:T.MeshStandardMaterial,layer:Layer,map:Maps,wall:Maps|undefined,grain:Maps|undefined){
+export function refineMaterial(mat:T.MeshStandardMaterial,layer:Layer,map:Maps,wall:Maps|undefined,grain:Maps|undefined,atlas?:T.DepthTexture){
  const s=treatments[mat.name]; if(!s)return;
  const macro=layer==='combined'||layer==='macro', medium=layer==='combined'||layer==='medium', micro=layer==='combined'||layer==='micro';
- mat.color.set(s.tint);
+ const facade=atlas&&['ochre','cream','dressed','base','fresco'].includes(mat.name);
+ const pigments:Record<string,number>={ochre:0xfbc574,cream:0xffebc6,dressed:0xffddaa,base:0xd6b48b,roof:0xd7cabc,paving:0xe5e2db,fresco:0xffda96};
+ mat.color.set(facade?pigments[mat.name]:s.tint);
  mat.onBeforeCompile=shader=>{
    world(shader,true);
+   if(atlas){
+     shader.uniforms.shelterMap={value:atlas};
+     shader.fragmentShader='uniform sampler2D shelterMap;\n'+shader.fragmentShader;
+     shader.fragmentShader=shader.fragmentShader.replace('#include <aomap_fragment>',`#include <aomap_fragment>
+        vec2 planUV=vec2(vMaterialWorld.x,-vMaterialWorld.z)/376.+.5;
+        float cover=0.;
+        for(int i=0;i<8;i++){
+          float a=float(i)*2.39996;
+          float r=.24+.158*float(i);
+          float height=128.*(1.-texture2D(shelterMap,planUV+vec2(cos(a),sin(a))*(r/376.)).x);
+          cover+=smoothstep(.08,.75*r+.14,height-vMaterialWorld.y);
+        }
+        cover*=.125*step(max(abs(planUV.x-.5),abs(planUV.y-.5)),.496);
+        reflectedLight.indirectDiffuse*=1.-.32*cover;
+        reflectedLight.indirectSpecular*=1.-.38*cover;
+     `);
+   }
    if(grain&&micro){
      shader.uniforms.grainMap={value:grain.normal};
      shader.fragmentShader='uniform sampler2D grainMap;\n'+shader.fragmentShader;
@@ -67,7 +86,32 @@ export function refineMaterial(mat:T.MeshStandardMaterial,layer:Layer,map:Maps,w
      float runoff=smoothstep(.52,.86,streak)*smoothstep(.30,.65,broad);
      float weather=1.+(broad-.5)*${value(s.macro)}+(wearPatch-.5)*${value(s.macro*.55)}
        -runoff*${value(s.runoff*.72)}*vExposure-baseDirt*${value(s.wear)}*vExposure;
+     ${facade?`
+     float stain=filteredNoise(p/vec3(.23,3.65,.23)+vec3(11.3,0.,5.8));
+     float salt=filteredNoise(vec3(p.x*.87+p.z*.49,p.y+p.x*.31,p.z*.87-p.x*.49)/.36+vec3(2.,7.2,3.));
+     float aggregate=filteredNoise(p/.086);
+     float ragged=wearPatch*.27+salt*.33+aggregate*.40;
+     float damp=(1.-smoothstep(.05,2.3,vPartBase))*smoothstep(.33,.69,ragged);
+     float drain=smoothstep(.55,.83,stain)*smoothstep(.30,.74,wearPatch);
+     float spall=smoothstep(.627,.755,ragged+.068*drain+.04*damp);
+     weather*=clamp(1.105+(broad-.5)*.18+(wearPatch-.5)*.11-
+       vExposure*(.16*drain+.17*damp+.23*spall),.63,1.32);
+     diffuseColor.rgb*=mix(vec3(1.),vec3(.88,.89,.90),spall);
+     `:''}
      diffuseColor.rgb *= weather;
+     ${atlas&&mat.name==='fresco'?`
+     // Original foliate stencil restricted to the court-facing lime finish.
+     vec2 cell=vec2(p.x,p.y-54.)*2.15;
+     vec2 tile=fract(cell)-.5;
+     float theta=atan(tile.y,tile.x);
+     float petal=abs(length(tile)-(.19+.082*cos(8.*theta)));
+     float edge=clamp(fwidth(petal),.003,.10);
+     float ink=(1.-smoothstep(.012,.019+edge,petal))*(1.-smoothstep(.04,.17,fwidth(cell.x)));
+     float leaf=1.-smoothstep(.015,.04+edge,abs(abs(tile.x)+abs(tile.y)-.47));
+     vec3 pattern=mix(vec3(1.),vec3(.48,.28,.19),ink);
+     pattern=mix(pattern,vec3(.19,.48,.32),leaf*.76);
+     diffuseColor.rgb*=mix(vec3(1.),pattern,step(p.z,-2.4)*smoothstep(.10,.63,broad));
+     `:''}
      ${floor?'diffuseColor.rgb*=.86+.22*filteredNoise(p/vec3(1.4,9.,4.5));':''}
      ${plaster?'diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(.77,.72,.64),smoothstep(.72,.91,wearPatch)*.32);':''}
    `;
@@ -85,6 +129,9 @@ export function refineMaterial(mat:T.MeshStandardMaterial,layer:Layer,map:Maps,w
       ${macro?weather:''}
       ${medium?mediumCode:''}
       ${micro?'float fine=filteredNoise(vMaterialWorld/'+(wood?'vec3(.025,.29,.025)':'vec3(.055)')+'); diffuseColor.rgb*=1.+(fine-.5)*'+value(s.micro*.27)+';':''}`);
+   if(atlas)shader.fragmentShader=shader.fragmentShader.replace('#include <lights_fragment_end>',`#include <lights_fragment_end>
+     reflectedLight.indirectDiffuse*=1.38;
+   `);
    if(macro||micro) shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>
       roughnessFactor=clamp(roughnessFactor${macro?'+(1.-weather)*.26':''}${micro?'+(fine-.5)*.16':''},.43,1.);`);
    if(micro) shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',
@@ -92,7 +139,7 @@ export function refineMaterial(mat:T.MeshStandardMaterial,layer:Layer,map:Maps,w
         vec3 fineN=texture2D(${grain&&!wood?'grainMap':'normalMap'},vNormalMapUv*${wood?'vec2(3.0,1.7)':'vec2(4.2)'}+vec2(.19,.37)).xyz*2.-1.;
         mapN.xy+=fineN.xy*${value(s.micro)};`));
  };
- mat.customProgramCacheKey=()=>mat.name+'-E1-'+layer;
+ mat.customProgramCacheKey=()=>mat.name+(atlas?'-F1-':'-E1-')+layer;
 }
 export function refineTerrain(mat:T.MeshStandardMaterial,soil:Maps,layer:Layer){
  const macro=layer==='combined'||layer==='macro', medium=layer==='combined'||layer==='medium', micro=layer==='combined'||layer==='micro';

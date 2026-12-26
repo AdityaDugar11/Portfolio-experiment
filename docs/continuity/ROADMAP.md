@@ -1,5 +1,11 @@
 # Roadmap and approval dependencies
 
+## 05.8F.1 · 26 December 2026
+
+Owner review of [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) is the stopping point after visual rejection of 05.8F. Review the [clay pairs](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/clay-comparison.jpg), [all sides](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/orbit.mp4), [marked junction](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/marked-gateway.jpg) and residual structural warnings first. Approval is pending. No freeze, 05.8G, integration, interior narrative, entry animation or other fort work has started. Jaigarh registry changes remain separate.
+
+## Earlier record · superseded where decisions differ
+
 [Phase 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) is the current standalone architectural review. Keep Jaigarh in the canon; active registry migration, Amber integration, Chapter 04 storytelling and the proposed 05.8G environment work remain pending separate owner decisions.
 
 [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) is the current standalone material refinement review; 05.8D was rejected and 05.8E remains unapproved. Keep the Jaigarh canon and defer marker migration, Amber regional integration and further forts pending their separate review decisions.

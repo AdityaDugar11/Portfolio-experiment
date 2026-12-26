@@ -18,11 +18,10 @@ const mode=process.argv[2]??'verify';
 const viewport={viewport:{width:1600,height:1000},deviceScaleFactor:1};
 const result={mode,chrome:browser.version(),frames:{},checks:{}};
 const evidence=new URL('evidence/',import.meta.url);
-const out=new URL(mode+'/',evidence);
+const out=new URL(mode==='motion'?'../private-review/orbit/':mode+'/',evidence);
 await mkdir(out,{recursive:true});
 const options={port:4098};
 const baseParams='?review=1&view=hero';
-const oldViews={hero:47,rear:46,approach:44,masonry:28,mansingh:45,jharokha:35,suraj:49,chand:49,neutral:47,cinematic:47};
 const settle=page=>page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
 async function makePage(mobile=false,params=''){
   const page=await browser.newPage(mobile?{...devices['Pixel 7'],deviceScaleFactor:1,reducedMotion:'reduce'}:viewport);
@@ -35,20 +34,14 @@ async function makePage(mobile=false,params=''){
   assert.equal(await page.locator('body').getAttribute('data-state'),'ready',await page.locator('#status').textContent());
   await page.waitForFunction(()=>window.amberReview.info().first.postDraw!==null);
   const info=await page.evaluate(()=>window.amberReview.info());
-  if(process.env.WAYLAND_DISPLAY)assert.match(info.renderer,/NVIDIA.*5060/i);
+  assert.match(info.renderer,/NVIDIA.*5060/i);
   assert.match(info.webgl,/WebGL 2/);
   return {page,errors};
 }
-async function capture(session,key,gpu=false,oldView=null){
+async function capture(session,key,gpu=false){
   const {page,errors}=session;
   await settle(page);
   const info=await page.evaluate(()=>({ ...window.amberReview.info(), viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio}}));
-  if(oldView){
-    const neutral=oldView==='neutral';
-    info.state={fov:oldViews[oldView],profile:neutral?'neutral':'cinematic',tone:'ACESFilmic',exposure:1.03,
-      fog:{density:.00122,color:neutral?'#d9dfe3':'#d6e3e5'},sun:{intensity:neutral?2.42:3.16,color:neutral?'#fff7ed':'#ffe0b0',position:neutral?[190,194,-140]:[291,150,146],target:[0,34,0]},
-      hemi:{intensity:neutral?1.82:1.84,sky:'#f2f3ff',ground:'#a78c68'},diffuseGains:{base:1.48,roof:1.82,paving:2.15,wood:1.45,otherSelected:1.2},material:'PBR',lod:'185m cutoff'};
-  }
   if(gpu){
     info.gpu=await page.evaluate(()=>window.amberReview.measure());
     assert.ok(info.gpu.samples>=15,JSON.stringify(info.gpu));
@@ -58,7 +51,7 @@ async function capture(session,key,gpu=false,oldView=null){
   result.frames[key]=info;
   if(!info.before&&info.view==='hero'&&info.stage==='photo'&&!info.closed){assert.ok(Object.values(info.markedCrossing).every(hits=>hits.length===0)); assert.ok(Object.values(info.doorProbe).every(sides=>sides.every(hits=>hits.length===0)));}
   if(info.closed&&info.doorProbe){assert.ok(Object.values(info.doorProbe).every(sides=>sides.every(hits=>hits.length>0)));}
-  console.log(mode,key,info.drawCalls,info.triangles,info.gpu?.median??'');
+  console.log(mode,key,info.drawCalls,info.triangles,...(info.gpu?[info.gpu.median]:[]));
 }
 const set=async (session,config)=>{
   await session.page.evaluate(config=>window.amberReview.configure(config),config);
@@ -79,19 +72,18 @@ try{
     for(const before of [true,false]){
       const session=await makePage(false,before?'&model=before':'');
       try{
-        for(const view of ['hero','marked','marked-top','ramp-eye','ramp-drone','suraj-facade','suraj-eye','suraj-court','proof-facade','section','chand','chand-eye','chand-court','chand-junction','chand-section','rear','lake','mansingh','jharokha','chhatri','masonry','aerial']){
+        for(const view of ['hero','maota','terraces','gatehouse','painting','overview','plan','north','south','west','left','right','ganesh','suraj','landing','jaleb','public','private','junction','bend','defence','detail','marked','marked-top','ramp-eye','ramp-drone','suraj-facade','suraj-eye','suraj-court','proof-facade','section','chand','chand-eye','chand-court','chand-junction','chand-section','rear','lake','mansingh','jharokha','chhatri','masonry','aerial']){
           await set(session,{view,profile:'K',surface:'combined',details:'full',channel:'pbr',water:'fresnel'});
-          await capture(session,view+(before?'-before':'-proof'),view==='hero');
+          await capture(session,view+(before?'-before':'-proof'),['maota','hero'].includes(view));
         }
       }finally{await session.page.close()}
     }
-    const terrain=await makePage(false,'&model=before&terrain=light');
-    try{await set(terrain,{view:'hero'});await capture(terrain,'terrain-light-before');}finally{await terrain.page.close()}
     const details=await makePage();
+    result.checks.mapping=await details.page.evaluate(()=>window.amberReview.checkMapping());
     try{
-      for(const view of ['suraj-door','chand-door','suraj-facade','masonry','hero']){
+      for(const view of ['suraj-door','chand-door','suraj-facade','detail','maota','ganesh','hero']){
         await set(details,{view,profile:'K',surface:'combined'});await capture(details,view+'-open');
-        if(['suraj-facade','masonry','hero'].includes(view)){
+        if(['suraj-facade','detail','maota','ganesh','hero'].includes(view)){
           for(const surface of ['base','macro','medium','micro','combined']){
             await set(details,{surface});await capture(details,view+'-layer-'+surface);
           }
@@ -99,13 +91,6 @@ try{
         }
       }
     }finally{await details.page.close()}
-    const clay=await makePage(false,'&stage=clay');
-    try{
-      for(const view of ['marked','suraj-facade','proof-facade','section','chand','chand-section','hero']){
-        await set(clay,{view});
-        await capture(clay,view+'-clay');
-      }
-    }finally{await clay.page.close()}
     const closed=await makePage(false,'&doors=closed');
     try{
       for(const view of ['suraj-door','suraj-eye','suraj-court','chand-door','chand-eye','chand-court']){
@@ -116,31 +101,27 @@ try{
   }else if(mode==='motion'){
     const session=await makePage();
     try{
-      await set(session,{view:'comparison',profile:'K',surface:'combined'});
-      const {page}=session;
-      const start=await page.evaluate(()=>window.amberReview.info().camera);
-      await page.mouse.move(730,480); await page.mouse.down();
-      for(let i=0;i<24;i++){
-        await page.mouse.move(730+i*4,480+Math.round(i*.8));
-        await capture(session,String(i).padStart(3,'0'));
+      const {page,errors}=session;
+      const path=[];
+      for(let i=0;i<192;i++){
+        path.push(await page.evaluate(angle=>window.amberReview.orbit(angle),i*Math.PI/96));
+        await settle(page);
+
+        await page.screenshot({path:new URL(String(i).padStart(3,'0')+'.jpg',out).pathname,type:'jpeg',quality:95});
       }
-      await page.mouse.up();
-      const rotated=await page.evaluate(()=>window.amberReview.info().camera);
-      assert.notDeepEqual(start,rotated);
-      await page.evaluate(()=>document.querySelector('#reset').click());
-      assert.ok((await page.evaluate(()=>window.amberReview.info().camera)).every((v,i)=>Math.abs(v-start[i])<1e-5));
-      result.checks.motion={start,rotated};
+      assert.deepEqual(errors,[]);
+      result.checks.motion={path,fps:24,frames:path.length};
     }finally{await session.page.close()}
   }else{
     const session=await makePage();
     try{
-      for(const view of ['hero','rear','comparison','approach','aerial','masonry','lab-stone','lab-ochre','lab-cream','lab-wood','suraj-eye','chand-eye','public','private','lake','lab']){
+      for(const view of ['hero','maota','gatehouse','terraces','painting','detail','suraj-eye','chand-eye','ganesh','lake']){
         for(const surface of ['calibrated','combined']){
           await set(session,{view,profile:'K',surface,details:'full',channel:'pbr',water:'fresnel'});
-          await capture(session,view+'-'+surface,view==='hero');
+          await capture(session,view+'-'+surface,['maota','hero'].includes(view));
         }
       }
-      for(const view of ['hero','lab','masonry']){
+      for(const view of ['hero','detail']){
         for(const surface of ['macro','medium','micro']){
           await set(session,{view,surface});
           await capture(session,view+'-'+surface);
@@ -176,6 +157,9 @@ try{
       const restored=await page.evaluate(()=>window.amberReview.info().camera);
       assert.ok(restored.every((v,i)=>Math.abs(v-starting[i])<1e-5));
       result.checks.orbit={starting,rotated,restored};
+      await set(session,{details:'current',view:'hero'});await capture(session,'lod-distant');
+      await set(session,{view:'suraj-eye'});await capture(session,'lod-near');
+      await set(session,{details:'full',view:'hero'});
       assert.ok(await page.evaluate(()=>window.amberReview.context()));
       await page.waitForFunction(()=>window.amberReview.info().restored>=1,null,{timeout:9500});
       await capture(session,'context-restored');
@@ -187,7 +171,7 @@ try{
     try{
       for(const view of ['hero','masonry','suraj']){
         await set(raw,{view,profile:'K',surface:'combined',details:'full',water:'fresnel'});
-        await capture(raw,'raw-'+view,view==='hero');
+        await capture(raw,'raw-'+view,['maota','hero'].includes(view));
       }
     }finally{await raw.page.close()}
     const mobile=await makePage(true);
@@ -207,9 +191,11 @@ try{
       assert.ok(resetCamera.every((v,i)=>Math.abs(v-starting[i])<1e-5));
       result.checks.mobileTouch={starting,rotated,resetCamera};
       await capture(mobile,'mobile-reset');
+      await set(mobile,{view:'maota'});await capture(mobile,'mobile-maota');
+      await set(mobile,{view:'ganesh'});await capture(mobile,'mobile-ganesh');
     }finally{await mobile.page.close()}
   }
 }finally{
-  await writeFile(new URL('metrics.json',out),JSON.stringify(result,null,2)+'\n');
+  await writeFile(mode==='motion'?new URL('orbit.json',evidence):new URL('metrics.json',out),JSON.stringify(result,null,2)+'\n');
   await browser.close();
 }

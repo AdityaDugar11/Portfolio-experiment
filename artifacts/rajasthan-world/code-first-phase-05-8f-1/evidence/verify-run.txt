@@ -1,0 +1,42 @@
+Before | RAM available 8044/15337 MiB | NVIDIA VRAM 1554 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f1-verify.scope: MemoryHigh=1250 MiB, MemoryMax=1700 MiB.
+verify hero-calibrated 538 2058975 2.0956479999999997
+verify hero-combined 538 2058975 2.846848
+verify maota-calibrated 260 1144902 1.3799679999999999
+verify maota-combined 260 1144902 1.7955519999999998
+verify gatehouse-calibrated 135 872782
+verify gatehouse-combined 135 872782
+verify terraces-calibrated 164 959184
+verify terraces-combined 164 959184
+verify painting-calibrated 122 1250037
+verify painting-combined 122 1250037
+verify detail-calibrated 112 839824
+verify detail-combined 112 839824
+verify suraj-eye-calibrated 110 839074
+verify suraj-eye-combined 110 839074
+verify chand-eye-calibrated 119 1165989
+verify chand-eye-combined 119 1165989
+verify ganesh-calibrated 133 1276753
+verify ganesh-combined 133 1276753
+verify lake-calibrated 544 2059863
+verify lake-combined 544 2059863
+verify hero-macro 538 2058975
+verify hero-medium 538 2058975
+verify hero-micro 538 2058975
+verify hero-neutral 538 2058975
+verify detail-macro 112 839824
+verify detail-medium 112 839824
+verify detail-micro 112 839824
+verify detail-neutral 112 839824
+verify lod-distant 514 1959535
+verify lod-near 110 839074
+verify context-restored 538 2058975
+verify raw-hero 8671 2040571 16.776576
+verify raw-masonry 396 662822
+verify raw-suraj 1292 762564
+verify mobile 527 2040687 2.132848
+verify mobile-reset 527 2040687
+verify mobile-maota 259 1141502
+verify mobile-ganesh 116 907586
+After | RAM available 8043/15337 MiB | NVIDIA VRAM 1588 MiB | scope peak 1012.0 MiB
+Peak/min summary | Min RAM 7155 MiB | Peak VRAM 2065 MiB | Scope peak 1012.0 MiB

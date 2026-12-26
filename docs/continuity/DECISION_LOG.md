@@ -1,5 +1,13 @@
 # Decision log
 
+## 05.8F.1 · 26 December 2026
+
+The owner rejected 05.8F visually and authorized [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) for corrective reconstruction only. Retain the four-court ascent, mapped offsets and differing outer thresholds. Use the conservation plan, historical plates and credited lake and ridge photographs for form. Use the private image for artistic direction only. The lower road crossing has no verified historical name. Reconstruct its guard and retaining circuit as an estimate. [Evidence and limits](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/REFERENCE_RECONSTRUCTION.md).
+
+Technical checks do not grant visual approval. No Chapter 04 entry selected. Chapter 09 remains Jaigarh in place of Taragarh, with registry migration pending.
+
+## Earlier record · superseded where decisions differ
+
 The owner authorized [Phase 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) to reconstruct the marked approach defect, gateways and architectural surfaces. 05.8E and 05.8E.1 remain visually unapproved. Technical verification does not alter visual review status.
 
 The owner authorized [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) following the 05.8D visual rejection and 05.8E calibration review. The material foundation requires explicit visual approval before architecture work, entrance selection or integration.

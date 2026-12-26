@@ -1,0 +1,8 @@
+Fetching http://127.0.0.1:4098/...
+2026-12-25T18:54:55.138445Z ERROR obscura::console: THREE.WebGLRenderer: Error creating WebGL context.
+2026-12-25T18:54:55.139782Z ERROR obscura::console: Error: Error creating WebGL context.
+    at new WebGLRenderer (http://127.0.0.1:4098/@fs/home/adityadugar/Documents/Projects/Portfolio-experiment/node_modules/.vite/deps/chunk-U5H7DR74.js?v=a3f3c440:36334:19)
+    at previewReady (http://127.0.0.1:4098/preview.ts?t=1798224793182:192:18)
+    at http://127.0.0.1:4098/preview.ts?t=1798224793182:836:1
+Page loaded: http://127.0.0.1:4098/ - "Amber • 05.8F.1"
+{"title":"Amber • 05.8F.1","state":"error","webgl2":false}

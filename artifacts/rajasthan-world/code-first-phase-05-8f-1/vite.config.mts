@@ -7,6 +7,6 @@ const repo = fileURLToPath(new URL('../../../', import.meta.url));
 export default defineConfig({
   root,
   base: './',
-  server: { host: '127.0.0.1', port: 4098, strictPort: true, fs: { allow: [repo] } },
+  server: { host: '127.0.0.1', port: 4098, strictPort: true, fs: { allow: [repo], deny: ['**/private-review/**','**/.git/**','**/.env*','**/*.{crt,pem}'] } },
   build: { outDir: 'dist', assetsInlineLimit: 0 },
 });

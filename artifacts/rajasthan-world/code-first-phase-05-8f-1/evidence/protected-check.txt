@@ -1,0 +1,2 @@
+All listed SHA-256 values matched.
+2986 evidence/protected.sha256

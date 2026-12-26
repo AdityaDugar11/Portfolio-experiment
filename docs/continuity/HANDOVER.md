@@ -1,5 +1,13 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.1 · 26 December 2026
+
+The owner rejected 05.8F. Review [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) using `python3 /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-1/run-guarded.py preview` and [the local viewer](http://127.0.0.1:4098/). The server was stopped after testing. The local-only comparison is in the phase directory under `private-review/comparison.jpg`. Keep this sheet private.
+
+Read [verification](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/VERIFICATION.md) and [structural limits](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/STRUCTURAL_VALIDATION.md). The matched hero costs 538 draws and 2.279 ms median GPU time on the test laptop. The rear ranges remain schematic. Local main changed independently from 2272cc2 to cfb475e during the work. Remote main was still 2272cc2 at inspection. Preserve the outstanding changes. Await visual approval before advancing.
+
+## Earlier record · superseded where decisions differ
+
 Review [Amber 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) via the guarded standalone preview on port 4097, including the marked gate, two independent door poses and the matched hero comparison. Owner visual approval is required before the proposed environment phase.
 
 Review [Amber 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) via the guarded preview on port 4095 and matched 05.8E comparisons. The material foundation is unapproved. Await owner approval before Phase 05.8F.

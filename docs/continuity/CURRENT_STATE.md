@@ -1,5 +1,13 @@
 # Current state
 
+## 05.8F.1 · 26 December 2026
+
+The owner visually rejected 05.8F. [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) is an isolated corrective build awaiting visual approval. The lake ranges, gate connections, interior gateway and defensive return changed. Scoped TypeScript, isolated build, repeat exports, 43 matched finished pairs, 18 clay pairs, hardware WebGL 2, emulated touch and recovery checks passed. All 2,986 protected hashes matched. See [verification](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/VERIFICATION.md). Repetition, bare return walls, boxy roofs and 60 unresolved selection lint warnings remain. No freeze, regional integration or 05.8G.
+
+[Git inspection](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/evidence/repository.txt) began clean at 2272cc2, also the verified remote main. Local main advanced independently through d2be3dd to cfb475e during work. The final working tree includes further uncommitted changes.
+
+## Earlier record · superseded where decisions differ
+
 [Phase 05.8F](../../artifacts/rajasthan-world/code-first-phase-05-8f/PROGRESS.md) delivers an isolated native Sculta architectural review in response to the owner’s marked entrance and visual feedback. The result improves entrance articulation and material placement but remains below the artistic visual target. Owner approval is pending.
 
 The owner requested further texture and surface realism after 05.8E. [Phase 05.8E.1](../../artifacts/rajasthan-world/code-first-phase-05-8e-1/PROGRESS.md) refines the standalone material system at multiple distances with existing geometry protected. Visual approval is pending; 05.8D remains rejected.

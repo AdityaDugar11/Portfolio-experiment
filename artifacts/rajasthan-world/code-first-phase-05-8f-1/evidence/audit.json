@@ -1,0 +1,395 @@
+{
+  "final": {
+    "pairs": [
+      "hero",
+      "maota",
+      "terraces",
+      "gatehouse",
+      "painting",
+      "overview",
+      "plan",
+      "north",
+      "south",
+      "west",
+      "left",
+      "right",
+      "ganesh",
+      "suraj",
+      "landing",
+      "jaleb",
+      "public",
+      "private",
+      "junction",
+      "bend",
+      "defence",
+      "detail",
+      "marked",
+      "marked-top",
+      "ramp-eye",
+      "ramp-drone",
+      "suraj-facade",
+      "suraj-eye",
+      "suraj-court",
+      "proof-facade",
+      "section",
+      "chand",
+      "chand-eye",
+      "chand-court",
+      "chand-junction",
+      "chand-section",
+      "rear",
+      "lake",
+      "mansingh",
+      "jharokha",
+      "chhatri",
+      "masonry",
+      "aerial"
+    ],
+    "count": 43,
+    "frames": 129
+  },
+  "clay": {
+    "pairs": [
+      "hero",
+      "maota",
+      "rear",
+      "west",
+      "aerial",
+      "plan",
+      "marked",
+      "ganesh",
+      "suraj-facade",
+      "chand",
+      "mansingh",
+      "jaleb",
+      "private",
+      "overview",
+      "jharokha",
+      "chhatri",
+      "junction",
+      "defence"
+    ],
+    "count": 18,
+    "frames": 36
+  },
+  "MAE_RGB_8bit": {
+    "historical": 0.0,
+    "restored": 0.0,
+    "batched": 0.000364,
+    "maota": {
+      "macro": 0.8823,
+      "medium": 0.27007,
+      "micro": 0.008859,
+      "combined": 0.836207
+    },
+    "detail": {
+      "macro": 4.951835,
+      "medium": 0.760928,
+      "micro": 0.65163,
+      "combined": 4.74301
+    },
+    "ganesh": {
+      "macro": 4.367455,
+      "medium": 0.676844,
+      "micro": 0.31871,
+      "combined": 4.028345
+    },
+    "hero": {
+      "macro": 0.693885,
+      "medium": 0.207116,
+      "micro": 0.006985,
+      "combined": 0.649337
+    },
+    "suraj-facade": {
+      "macro": 5.404393,
+      "medium": 0.91573,
+      "micro": 0.354279,
+      "combined": 5.095491
+    }
+  },
+  "native": {
+    "doorParts": 116,
+    "minimumClearance": 0.1959,
+    "minBoard": 0.2546,
+    "seats": 9,
+    "model": "OK [2610.04ms] parts=1233 insts=3202",
+    "closed": "OK [3005.02ms] parts=1233 insts=3202"
+  },
+  "UV": {
+    "ochre": {
+      "samples": 92874,
+      "maxError": 0.008414832049325804,
+      "reversed": 0
+    },
+    "base": {
+      "samples": 2496,
+      "maxError": 0.0010081278655564851,
+      "reversed": 0
+    },
+    "dressed": {
+      "samples": 69292,
+      "maxError": 0.004149377593360981,
+      "reversed": 0
+    },
+    "cream": {
+      "samples": 126228,
+      "maxError": 0.009616491284605289,
+      "reversed": 0
+    },
+    "roof": {
+      "samples": 516,
+      "maxError": 3.066548739583119e-05,
+      "reversed": 0
+    },
+    "paving": {
+      "samples": 428,
+      "maxError": 2.8444427428109265e-05,
+      "reversed": 0
+    },
+    "red": {
+      "samples": 532,
+      "maxError": 0.0015765170456678579,
+      "reversed": 0
+    },
+    "green_inlay": {
+      "samples": 1024,
+      "maxError": 0.00027991434793306347,
+      "reversed": 0
+    },
+    "fresco": {
+      "samples": 2114,
+      "maxError": 0.0002072658788927484,
+      "reversed": 0
+    },
+    "wood": {
+      "samples": 752,
+      "maxError": 0.002384256545740815,
+      "reversed": 0
+    }
+  },
+  "F": {
+    "placementCount": 1762,
+    "meshTriangles": 70556,
+    "placedTriangles": 201364,
+    "packed": 176,
+    "instancedBatches": 34,
+    "drawCalls": 339,
+    "triangles": 1349883,
+    "residentTextures": 18,
+    "bufferBytes": 18789344,
+    "first": {
+      "submitted": 2432.600000000559,
+      "postDraw": 2436.2000000001863
+    },
+    "gpu": {
+      "samples": 18,
+      "median": 1.576672,
+      "p95": 2.41728,
+      "values": [
+        1.54576,
+        1.442048,
+        1.593984,
+        1.55936,
+        2.41728,
+        1.69984,
+        1.872832,
+        1.45616,
+        1.33984,
+        1.440416,
+        1.367392,
+        1.65744,
+        1.5384,
+        1.676288,
+        1.496704,
+        2.353248,
+        1.977312,
+        1.862272
+      ]
+    },
+    "viewport": {
+      "width": 1600,
+      "height": 1000,
+      "dpr": 1.0000000298023224
+    }
+  },
+  "F1": {
+    "placementCount": 4435,
+    "meshTriangles": 139238,
+    "placedTriangles": 553858,
+    "packed": 269,
+    "instancedBatches": 120,
+    "drawCalls": 538,
+    "triangles": 2058975,
+    "residentTextures": 21,
+    "bufferBytes": 36050192,
+    "first": {
+      "submitted": 2285.5999999996275,
+      "postDraw": 2290.2999999998137
+    },
+    "gpu": {
+      "samples": 18,
+      "median": 2.279408,
+      "p95": 2.785824,
+      "values": [
+        2.319296,
+        2.628608,
+        2.23952,
+        2.502112,
+        1.894592,
+        1.91888,
+        2.467904,
+        2.557376,
+        2.532896,
+        2.785824,
+        2.19632,
+        2.10544,
+        1.918592,
+        2.5384,
+        1.92224,
+        2.584384,
+        2.205664,
+        2.154912
+      ]
+    },
+    "viewport": {
+      "width": 1600,
+      "height": 1000,
+      "dpr": 1.0000000298023224
+    }
+  },
+  "raw": {
+    "placementCount": 4435,
+    "meshTriangles": 139238,
+    "placedTriangles": 553858,
+    "packed": 4435,
+    "instancedBatches": 0,
+    "drawCalls": 8671,
+    "triangles": 2040571,
+    "residentTextures": 21,
+    "bufferBytes": 66462960,
+    "first": {
+      "submitted": 2145.100000000559,
+      "postDraw": 2162.7000000001863
+    },
+    "gpu": {
+      "samples": 18,
+      "median": 16.776576,
+      "p95": 20.454048,
+      "values": [
+        16.765472,
+        16.430528,
+        19.1688,
+        18.361056,
+        16.376032,
+        15.058016,
+        16.78768,
+        17.195232,
+        17.292032,
+        16.425312,
+        16.419168,
+        20.454048,
+        16.25616,
+        16.565984,
+        16.876352,
+        19.695584,
+        20.197152,
+        16.396256
+      ]
+    },
+    "viewport": {
+      "width": 1600,
+      "height": 1000,
+      "dpr": 1.0000000298023224
+    }
+  },
+  "maota": {
+    "placementCount": 4435,
+    "meshTriangles": 139238,
+    "placedTriangles": 553858,
+    "packed": 269,
+    "instancedBatches": 120,
+    "drawCalls": 260,
+    "triangles": 1144902,
+    "residentTextures": 21,
+    "bufferBytes": 36050192,
+    "first": {
+      "submitted": 2285.5999999996275,
+      "postDraw": 2290.2999999998137
+    },
+    "gpu": {
+      "samples": 18,
+      "median": 1.7545600000000001,
+      "p95": 1.974496,
+      "values": [
+        1.974496,
+        1.704,
+        1.783776,
+        1.800224,
+        1.84128,
+        1.41056,
+        1.881472,
+        1.256896,
+        1.252896,
+        1.956928,
+        1.896032,
+        1.412992,
+        1.549312,
+        1.713088,
+        1.554624,
+        1.725344,
+        1.830304,
+        1.807392
+      ]
+    },
+    "viewport": {
+      "width": 1600,
+      "height": 1000,
+      "dpr": 1.0000000298023224
+    }
+  },
+  "mobile": {
+    "placementCount": 4435,
+    "meshTriangles": 139238,
+    "placedTriangles": 553858,
+    "packed": 269,
+    "instancedBatches": 120,
+    "drawCalls": 527,
+    "triangles": 2040687,
+    "residentTextures": 21,
+    "bufferBytes": 36050192,
+    "first": {
+      "submitted": 2134.5,
+      "postDraw": 2139.9000000003725
+    },
+    "gpu": {
+      "samples": 18,
+      "median": 2.132848,
+      "p95": 4.629376,
+      "values": [
+        2.453632,
+        1.195456,
+        2.11936,
+        2.129184,
+        1.875584,
+        2.136512,
+        1.428,
+        2.000576,
+        2.322944,
+        2.346688,
+        2.265344,
+        2.075168,
+        1.83536,
+        2.17136,
+        4.629376,
+        2.096704,
+        2.353504,
+        2.344
+      ]
+    },
+    "viewport": {
+      "width": 412,
+      "height": 839,
+      "dpr": 1.0000000298023224
+    }
+  }
+}

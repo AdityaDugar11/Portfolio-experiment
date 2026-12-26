@@ -1,3 +1,4 @@
+import { shelter, shoreline, waterLight, visibleLake } from './daylight';
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -26,9 +27,12 @@ const setups: Record<string,Preset> = {
   lab:{title:'Surface specimens and neutral cards',eye:[10.8,.8,5.2],target:[0,0,2.9],fov:48},
   'suraj-eye':{title:'Suraj Pol pedestrian diagnostic',eye:[49,98,46.65],target:[34,98,50.3],fov:52},
   'chand-eye':{title:'Chand Pol pedestrian diagnostic',eye:[-52,122,46.07],target:[-40,122,48.7],fov:52},
+  terraces:{title:'Palace • lake galleries',eye:[143,32,102],target:[24,-24,62],fov:43},
+  gatehouse:{title:'Eastern gatehouse and ascent',eye:[106,80,73],target:[35,97,48],fov:45},
+  painting:{title:'Ganesh courtyard • portal detail',eye:[-5,14,58.75],target:[-2,3,59.3],fov:52},
   maota:{title:'Maota • palace elevation',eye:[254,55,125],target:[8,19,55],fov:48},
   plan:{title:'North-up court plan',eye:[0,12,420],target:[0,12.01,50],fov:49},
-  junction:{title:'Lower gate and retaining arm',eye:[69,67,52],target:[52,80,42],fov:46},
+  bend:{title:'Lower gate and retaining arm',eye:[69,67,52],target:[52,80,42],fov:46},
   defence:{title:'Western curtain return',eye:[-82,115,62],target:[-47,104,46],fov:47},
   west:{title:'Western elevation',eye:[-252,10,118],target:[0,10,54],fov:48},
   south:{title:'South range',eye:[9,-267,108],target:[0,-92,68],fov:46},
@@ -222,7 +226,8 @@ export const previewReady=async()=>{
   const hemi=new T.HemisphereLight(0xf2f3ff,0xa78c68,2.05);
   const sun=new T.DirectionalLight(0xffdfae,2.85);
   sun.castShadow=true;
-  sun.shadow.mapSize.set(2048,2048);
+  const mobile=innerWidth<760;
+  sun.shadow.mapSize.setScalar(mobile?1024:2048);
   Object.assign(sun.shadow.camera,{left:-242,right:242,top:237,bottom:-237,near:12,far:850});
   sun.shadow.normalBias=.26;
   sun.shadow.bias=-.00009;
@@ -261,8 +266,9 @@ export const previewReady=async()=>{
   const localFaces:T.Mesh[]=[];
   const nearDetails=new Set<T.Mesh>();
   const repeated=new Map<string,{geometry:T.BufferGeometry;material:T.MeshStandardMaterial;transforms:T.Matrix4[];scale:T.Vector3;partName:string}>();
-  const isSmallDetail=(name:string)=>/(_jali_|_frieze_ornament_|_screen_)/.test(name);
-  const canInstance=(name:string)=>/(_merlon|_frieze_ornament_|_shaft_|_archivolt_|_corbel_|_ledge_)/.test(name);
+  const isSmallDetail=(name:string)=>/(_jali_|_frieze_ornament_|_screen_)/.test(name)||(!before&&/_baluster_/.test(name));
+  const canInstance=(name:string)=>before?/(_merlon|_frieze_ornament_)/.test(name):
+    /(_merlon|_frieze_ornament_|_archivolt_|_jali_|_baluster_)/.test(name);
   const glb=source.parser.json;
   source.scene.updateMatrixWorld(true);
   const markedBounds=Object.fromEntries(source.scene.children.length?['bhairav_pol','bhairav_pol_cap','bhairav_pol_rim','bhairav_west_foundation_return','suraj_pol','suraj_route'].flatMap(name=>{
@@ -302,7 +308,7 @@ export const previewReady=async()=>{
     if(!raw&&canInstance(obj.name)){
       const center=obj.getWorldPosition(new T.Vector3());
       const scale=new T.Vector3().setFromMatrixScale(obj.matrixWorld);
-      const key=region+'/'+Math.floor(center.x/46)+'/'+Math.floor(center.z/48)+'/'+name+'/'+geometry.uuid+'/'+(obj.name.includes('_frieze_ornament_')?'frieze':'merlon')+'/'+scale.toArray().map(v=>v.toPrecision(7)).join('/');
+      const key=region+'/'+Math.floor((center.x+(before?0:28))/(before?46:72))+'/'+Math.floor((center.z+(before?0:21))/(before?48:60))+'/'+name+'/'+geometry.uuid+'/'+(obj.name.includes('_frieze_ornament_')?'frieze':'merlon')+'/'+scale.toArray().map(v=>v.toPrecision(7)).join('/');
       if(!repeated.has(key)) repeated.set(key,{geometry,material:mat,transforms:[],scale,partName:obj.name});
       repeated.get(key)!.transforms.push(obj.matrixWorld.clone());
       return;
@@ -330,7 +336,7 @@ export const previewReady=async()=>{
     }
     const center=g.boundingSphere!.center;
     const suffix=isSmallDetail(obj.name)?'/near':'';
-    const key=doorFamily?region+'/'+doorFamily+'/'+name:region+'/'+Math.floor(center.x/46)+'/'+Math.floor(center.z/48)+'/'+name+suffix;
+    const key=doorFamily?region+'/'+doorFamily+'/'+name:region+'/'+Math.floor((center.x+(before?0:28))/(before?46:72))+'/'+Math.floor((center.z+(before?0:21))/(before?48:60))+'/'+name+suffix;
     if(!materialSets.has(key))materialSets.set(key,{material:mat,parts:[]});
     materialSets.get(key)!.parts.push(g);
   });
@@ -400,7 +406,12 @@ export const previewReady=async()=>{
   }
   lab.rotation.y=Math.PI/2;lab.visible=false;scene.add(lab);
   const waterMat=(env.water as T.Mesh).material as T.ShaderMaterial;
+  const lakeInView=visibleLake(env.water);
   const originalWaterShader=waterMat.fragmentShader;
+  const atlas=photo&&!before?shelter(renderer,architecture,mobile):undefined;
+  atlas?.refresh();
+  const shore=photo&&!before?shoreline():undefined;
+  if(shore)waterMat.uniforms.shoreBand={value:shore};
   // Keep originals only long enough to test the unbatched portal meshes.
   const rayClear=(name:string,from:Vec,to:Vec)=>{
     const named=source.scene.getObjectByName(name);
@@ -498,6 +509,7 @@ export const previewReady=async()=>{
       renderer.shadowMap.needsUpdate=true;
     }
     fitShadow();
+    if(!before)env.water.visible=lakeInView(camera);
     renderer.render(scene,camera);
     if(first.submitted===null){
       first.submitted=performance.now()-start;
@@ -564,7 +576,7 @@ export const previewReady=async()=>{
       } else {
         mat.onBeforeCompile=()=>{}; mat.customProgramCacheKey=()=>name+'-plain';
       }
-      if(refined&&tex&&treatments[name])refineMaterial(mat,layer,tex,maps.get('wall'),maps.get('plaster'));
+      if(refined&&tex&&treatments[name])refineMaterial(mat,layer,tex,maps.get('wall'),maps.get('plaster'),atlas?.texture);
       mat.needsUpdate=true;
     }
     for(const [g,{original,material,calibratedOriginal}] of uvSource){
@@ -596,7 +608,14 @@ export const previewReady=async()=>{
     const factor=config.water==='fresnel'?
       'mix(0.16,0.72,pow(1.0-abs(normalize(cameraPosition-vec3(vWater.x,0.04,-vWater.y)).y),3.0))':
       blend.toFixed(2);
-    const code=originalWaterShader.replace('mix(color,base.rgb,0.23)','mix(color,base.rgb,'+factor+')');
+    let code=originalWaterShader.replace('mix(color,base.rgb,0.23)','mix(color,base.rgb,'+factor+')');
+    if(shore&&config.water==='fresnel'){
+      const start=originalWaterShader.indexOf('vec4 ripple');
+      const end=originalWaterShader.indexOf('gl_FragColor',start);
+      if(start<0||end<0)throw Error('Reflector shader changed');
+      code='uniform sampler2D shoreBand;\n'+originalWaterShader.slice(0,start)+waterLight+
+        'gl_FragColor=vec4(lakeRGB,1.);'+originalWaterShader.slice(originalWaterShader.indexOf(';',end)+1);
+    }
     if(waterMat.fragmentShader!==code){waterMat.fragmentShader=code;waterMat.needsUpdate=true;}
     invalidate();
   }
@@ -616,12 +635,20 @@ export const previewReady=async()=>{
     camera.position.copy(xyz(setup.eye));
     controls.target.copy(xyz(setup.target));
     const portrait=innerWidth/innerHeight<0.85;
-    if(portrait && ['maota','hero','comparison','aerial','left','right','lake','rear','ridge'].includes(key)){
+    if(portrait && key==='maota'){
+      // Fit the long ridge down the portrait screen with the eastern gate in the foreground.
+      camera.position.copy(xyz([124,376,268]));
+      controls.target.copy(xyz([2,46,49]));
+    }else if(portrait && ['hero','comparison','aerial','left','right','lake','rear','ridge'].includes(key)){
       const cameraOffset=camera.position.clone().sub(controls.target);
       const back=T.MathUtils.clamp(0.99*innerHeight/innerWidth,1,2.28);
       camera.position.copy(controls.target).addScaledVector(cameraOffset,back);
     }
-    camera.fov=setup.fov+(portrait?7:0);
+    if(portrait && ['suraj-facade','chand','gatehouse'].includes(key)){
+      const offset=camera.position.clone().sub(controls.target);
+      camera.position.copy(controls.target).addScaledVector(offset,Math.min(2.15,1.03*innerHeight/innerWidth));
+    }
+    camera.fov=portrait&&key==='ganesh'?91:setup.fov+(portrait?(key==='maota'?12:7):0);
     camera.updateProjectionMatrix();
     controls.update();
     const cut=setup.section===undefined?[]:[new T.Plane(new T.Vector3(0,0,-1),-setup.section)];
@@ -634,7 +661,7 @@ export const previewReady=async()=>{
     invalidate();
   }
   function resize(){
-    renderer.setPixelRatio(Math.min(devicePixelRatio,1.35));
+    renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?1:1.35));
     renderer.setSize(innerWidth,innerHeight);
     camera.aspect=innerWidth/innerHeight;
     camera.updateProjectionMatrix();
@@ -648,6 +675,7 @@ export const previewReady=async()=>{
   function contextRestored(){
     lost=false;
     restored++;
+    atlas?.refresh();
     state.state='ready';
     renderer.shadowMap.needsUpdate=true;
     invalidate();
@@ -675,7 +703,9 @@ export const previewReady=async()=>{
   const vendor=gl.getExtension('WEBGL_debug_renderer_info');
   const review={
     info:()=>({
-      stage,raw,before,closed,markedBounds,markedCrossing,doorProbe,darkTerrain,view:selection.value,three:T.REVISION,webgl:gl.getParameter(gl.VERSION),
+      stage,raw,before,closed,lakeVisible:env.water.visible,shelterSize:atlas?.texture.image.width,shorelineEnabled:!!shore,
+      bufferBytes:localFaces.reduce((bytes,m)=>bytes+Object.values(m.geometry.attributes).reduce((sum,a)=>sum+a.array.byteLength,0)+(m instanceof T.InstancedMesh?m.instanceMatrix.array.byteLength:0),0),
+      markedBounds,markedCrossing,doorProbe,darkTerrain,view:selection.value,three:T.REVISION,webgl:gl.getParameter(gl.VERSION),
       renderer:vendor?gl.getParameter(vendor.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),
       nodes:glb.nodes.length,meshDefinitions:glb.meshes.length,placementCount:objects.length,
       placedTriangles:objects.reduce((sum,o)=>sum+o.triangles,0),
@@ -690,14 +720,14 @@ export const previewReady=async()=>{
         hemi:{intensity:hemi.intensity,sky:hemi.color.getHexString(),ground:hemi.groundColor.getHexString()},
       },
       materialAudit:Array.from(materialByName,([name,mat])=>({name,tint:mat.color.getHexString(),normal:mat.normalScale.toArray(),
-        roughness:mat.roughness,ao:mat.aoMapIntensity,sources:{map:mat.map?.source.data?.src??null,
+        metalness:mat.metalness,period:calibration[name]?.scale,roughness:mat.roughness,ao:mat.aoMapIntensity,sources:{map:mat.map?.source.data?.src??null,
           normal:mat.normalMap?.source.data?.src??null,arm:mat.roughnessMap?.source.data?.src??null,
           ao:mat.aoMap?.source.data?.src??null},placements:measuredTextureMappings[name]??null})),
       textures:Array.from(maps,([name,group])=>({name,channels:Object.entries(group).map(([kind,t])=>({
         kind,width:t.image.width,height:t.image.height,colorSpace:t.colorSpace,flipY:t.flipY,channel:t.channel,
         minFilter:t.minFilter,magFilter:t.magFilter,mipmaps:t.generateMipmaps,anisotropy:t.anisotropy,
       }))})),
-      uvAudit:{geometries:uvSource.size,repeatScaleMin:Math.min(...repeatScales.flat()),repeatScaleMax:Math.max(...repeatScales.flat()),allFinite:Array.from(uvSource.keys()).every(g=>Array.from(g.getAttribute('uv').array).every(Number.isFinite))},
+      uvAudit:{geometries:uvSource.size,repeatScaleMin:Math.min(...repeatScales.flat()),repeatScaleMax:Math.max(...repeatScales.flat()),allFinite:Array.from(uvSource.keys()).every(g=>(g.getAttribute('uv').array as Float32Array).every(Number.isFinite))},
 
       estimatedSourceTextures:Array.from(maps,([name,value])=>{
         const dimensions=Object.values(value).map(t=>({width:t.image.width,height:t.image.height}));
@@ -706,6 +736,41 @@ export const previewReady=async()=>{
       assets:performance.getEntriesByType('resource').filter(e=>/\.(glb|webp)$/.test(e.name))
         .map(e=>({name:new URL(e.name).pathname,bytes:(e as PerformanceResourceTiming).encodedBodySize})),
     }),
+    // Reconstruct projected metres from imported world-space triangles after UV correction.
+    checkMapping:()=>{
+      const audit:Record<string,{samples:number;maxError:number;reversed:number}>={};
+      for(const mesh of localFaces){
+        const name=(mesh.material as T.Material).name, spec=calibration[name];
+        if(!spec)continue;
+        const stats=audit[name]??{samples:0,maxError:0,reversed:0};
+        const g=mesh.geometry, uv=g.getAttribute('uv'), pos=g.getAttribute('position');
+        const scale=new T.Vector3(1,1,1);
+        if(mesh instanceof T.InstancedMesh){
+          const m=new T.Matrix4();mesh.getMatrixAt(0,m);scale.setFromMatrixScale(m);
+        }
+        const a=new T.Vector3(),b=new T.Vector3(),c=new T.Vector3(),n=new T.Vector3();
+        for(let i=0;i<pos.count;i+=3){
+          a.fromBufferAttribute(pos,i).multiply(scale);
+          b.fromBufferAttribute(pos,i+1).multiply(scale).sub(a);
+          c.fromBufferAttribute(pos,i+2).multiply(scale).sub(a);
+          n.crossVectors(b,c);
+          const area=Math.max(Math.abs(n.x),Math.abs(n.y),Math.abs(n.z));
+          if(area<.0002)continue;
+          const jac=((uv.getX(i+1)-uv.getX(i))*(uv.getY(i+2)-uv.getY(i))-
+                     (uv.getY(i+1)-uv.getY(i))*(uv.getX(i+2)-uv.getX(i)))*spec.scale*(spec.vertical??spec.scale);
+          if(jac<=0)stats.reversed++;
+          stats.maxError=Math.max(stats.maxError,Math.abs(jac/area-1));
+          stats.samples++;
+        }
+        audit[name]=stats;
+      }
+      return audit;
+    },
+    orbit:(angle:number)=>{
+      controls.target.copy(xyz([0,12,52]));
+      camera.position.copy(xyz([299*Math.cos(angle),12+299*Math.sin(angle),151+23*Math.sin(angle*2)]));
+      camera.fov=42;camera.updateProjectionMatrix();controls.update();invalidate();return camera.position.toArray();
+    },
     configure,
     measure:async()=>{
       if(!ext)return { reason:'GPU timer query unavailable' };
@@ -762,6 +827,7 @@ export const previewReady=async()=>{
     });
     for(const map of maps.values())for(const texture of Object.values(map))assets.add(texture);
     assets.add(sun.shadow);
+    atlas?.dispose();shore?.dispose();
     for(const asset of assets) asset.dispose();
     if('getRenderTarget' in env.water && typeof env.water.getRenderTarget==='function'){
       (env.water.getRenderTarget() as T.WebGLRenderTarget).dispose();

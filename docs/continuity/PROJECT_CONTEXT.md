@@ -1,5 +1,11 @@
 # Project context
 
+## 05.8F.1 · 26 December 2026
+
+The owner rejected Amber 05.8F visually. [Amber 05.8F.1](../../artifacts/rajasthan-world/code-first-phase-05-8f-1/PROGRESS.md) remains an isolated, unapproved architectural study. Mapped courts and archival evidence govern the layout. The artistic target stays private. The lower gate identity, most dimensions and finish patterns remain interpretive. Chapter 09 is Jaigarh Fort, replacing Taragarh. No active registry change, production integration, freeze or 05.8G authorization follows from this review.
+
+## Earlier record · superseded where decisions differ
+
 The Living Signal is Aditya Dugar's cinematic ten-chapter portfolio. Page 01 introduces the story with the approved sunset lakeside composition, portrait and scroll choreography. Page 02 uses a realistic raised Rajasthan map and reference-led fort environments. Regional geography and chapter anchors are retained while travel time is compressed. Landmark size on the map is a presentation decision, with physical architectural units used in the local environment.
 
 The repository is [Portfolio-experiment](https://github.com/AdityaDugar11/Portfolio-experiment). The local checkout is `~/Documents/Projects/Portfolio-experiment` on Fedora. The production stack uses Vite, React, TypeScript, Three.js, GSAP and Lenis. The isolated world review uses the existing Three.js implementation and guarded Vite and Chrome workflows.
