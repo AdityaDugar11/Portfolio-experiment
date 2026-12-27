@@ -15,7 +15,7 @@ export function probe(){
      const a=ix[j],b=ix[j%3===2?j-2:j+1],dy=Math.abs(p.getY(a)-p.getY(b))*o.scale.x
      if(dy>maxEdge){maxEdge=dy;edge=[a,b].map(k=>v.fromBufferAttribute(p,k).multiplyScalar(o.scale.x).add(o.position).toArray())}
    }
-   return {i,count:p.count,outside:outside.length,examples:outside.slice(0,4),maxEdge,edge,highest:Math.max(...heights)}
+   return {i,origin:o.position.toArray(),scale:o.scale.toArray(),count:p.count,outside:outside.length,examples:outside.slice(0,4),maxEdge,edge,highest:Math.max(...heights)}
  })
  const roof=map.scene.children.filter(o=>o.geometry?.attributes.siteBlend)
  const normal=roof[0].geometry.attributes.normal

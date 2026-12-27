@@ -1,5 +1,11 @@
 # Current state
 
+## 05.8F.9 · 27 December 2026
+
+The [F.9 review package](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md) supersedes F.8 for inspection. Neither phase is approved or frozen. Original clean main and origin/main were at d8105b0. The owner’s interim checkpoint 8872483 includes part of F.9. Finishing edits are local. Only the isolated preview on 4109 is current.
+
+Cold overview including HTML is 4.809 MB. Twelve directed switches kept one canvas. Junagarh and Mehrangarh met the three measured deadlines. Warm Kumbhalgarh, Amber, frame gaps, the first low reflection and memory pressure remain open. The map-to-local change is still visible. Review interpreted junctions, vegetation and rivers. The separate Page 01 portrait 404 persists. Earlier entries are historical.
+
 ## 05.8F.8 · 27 December 2026
 
 F.8 is an isolated owner-review candidate, incomplete and unfrozen. The owner rejected F.7. Local main and fetched origin/main matched at `33f19464d993066cb7cba03befa0ff084432b162`, including F.7 and its records. The clean starting point supersedes the historical 7d5c430 baseline. F.8 and these five records remain uncommitted. No push or deployment.

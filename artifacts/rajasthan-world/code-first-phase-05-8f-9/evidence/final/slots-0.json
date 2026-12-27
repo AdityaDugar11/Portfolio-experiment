@@ -1,0 +1,112 @@
+{
+ "M1_DulmeraRedSandstone / junagarh-realism-red-masonry": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 32752
+ },
+ "M2_FineCutPalaceSandstone / junagarh-rich-palace-stone": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 55118
+ },
+ "M3_GoldenBuffSandstone / junagarh-realism-buff-masonry": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 17528
+ },
+ "M4_AgedLimePlaster / junagarh-realism-ivory-accents": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 6476
+ },
+ "M3B_RecessedStoneShadow / junagarh-realism-recesses": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 3576
+ },
+ "M6_AgedTimberDoor / junagarh-realism-timber-doors": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 48
+ },
+ "M7_WeatheredWroughtIron / junagarh-realism-iron-studs": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 178
+ },
+ "M5_HistoricCourtyardPaving / junagarh-realism-paving": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 124
+ },
+ "M1_DulmeraRedSandstone / junagarh-realism-flank-bastions": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 1964
+ },
+ "M1_DulmeraRedSandstone / junagarh-realism-rounded-merlons": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 110
+ },
+ "M2_FineCutPalaceSandstone / junagarh-realism-jharokhas-octagonal-red": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 380
+ },
+ "M2_FineCutPalaceSandstone / junagarh-realism-jharokhas-wide-red": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 468
+ },
+ "M3_GoldenBuffSandstone / junagarh-realism-jharokhas-octagonal-buff": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 380
+ },
+ "M3_GoldenBuffSandstone / junagarh-realism-jharokhas-wide-buff": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 468
+ },
+ "M4_AgedLimePlaster / junagarh-realism-jharokhas-octagonal-ivory": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 380
+ },
+ "M4_AgedLimePlaster / junagarh-realism-jharokhas-wide-ivory": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 468
+ },
+ "M2_FineCutPalaceSandstone / junagarh-realism-chhatris-octagonal-red": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 720
+ },
+ "M2_FineCutPalaceSandstone / junagarh-realism-chhatris-square-red": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 504
+ },
+ "M4_AgedLimePlaster / junagarh-realism-chhatris-octagonal-ivory": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 720
+ },
+ "M3_GoldenBuffSandstone / junagarh-realism-chhatris-octagonal-buff": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 720
+ },
+ "M4_AgedLimePlaster / junagarh-realism-chhatris-square-ivory": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 504
+ },
+ "M1_DulmeraRedSandstone / junagarh-r1-remote-bastions": {
+  "rgb": "ffffff",
+  "tex": 768,
+  "count": 1964
+ }
+}

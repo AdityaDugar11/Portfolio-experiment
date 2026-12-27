@@ -2,7 +2,7 @@ from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np,json,subprocess
 base=Path(__file__).resolve().parent
-e=base/'evidence'
+e=base/'evidence'/'final'
 def load(name):return json.loads((e/(name+'.json')).read_text())
 def output(name,data):(e/(name+'.json')).write_text(json.dumps(data,indent=2))
 checks={}
@@ -55,5 +55,38 @@ assert all(t<=u for t,u in zip(stamps,stamps[1:]))
 duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(e/'navigation.mp4')]))
 checks['video']={'framesFromChrome':len(stamps),'captureSeconds':stamps[-1]-stamps[0],'encodedSeconds':duration}
 assert abs(duration-stamps[-1]+stamps[0])<.3
+# Runtime geographic registration, including the native datum restoration.
+anchors=json.loads((base.parent/'code-first-phase-05-1/foundation/data/anchors.json').read_text())['chapters']
+checks['registration']=[]
+for j,row in enumerate(p['stats']):
+ scale=[1,.108,.067,.082][j]
+ assert row['scale']==[scale]*3
+ actual=np.array(row['origin'])+np.array([0,[-1.4,3,103,36][j]*scale,0])
+ error=float(np.linalg.norm(actual-anchors[j]['foundation_xyz_km']))
+ assert error<1e-9
+ checks['registration'].append({'chapter':j+1,'residualKm':error,'scale':scale})
+east=load('east-contact')
+assert east['minimum']>0 and not east['below'] and east['maxDeviation']<.0001
+checks['structure']={}
+for tier,rows in load('structural').items():
+ assert len(rows)==23 and all(row['samples'] and row['min']>0 and not (row['holes'] or row['invalid'] or row['unmatched']) for row in rows.values())
+ checks['structure'][tier]=dict(samples=sum(r['samples'] for r in rows.values()),
+   deck=min(r['min'] for name,r in rows.items() if name.endswith('Deck')),
+   embed=min(r['min'] for name,r in rows.items() if not name.endswith('Deck')))
+runs=load('footprints')['runs']
+def station(i,x,z):
+ row=min(runs[i]['line'],key=lambda r:np.hypot(r[0]-x,r[1]-z))
+ assert np.hypot(row[0]-x,row[1]-z)<1e-6
+ return row
+h=station(5,119,233)[4]
+assert abs(h-station(8,119,233)[4])<.001
+v=station(7,489,354)
+assert abs(v[2]*np.sin(-.5)+v[3]*np.cos(-.5))<.002
+checks['gateCentres']={'Hanuman':76+.68*6.2-h,'Vijay':75+.68*7.5-v[4],'upper':.68*5.3-.08}
+assert min(checks['gateCentres'].values())>3
+for i in range(4):
+ pair=[v for v in load('zoom-chapters') if v['i']==i]
+ assert [(r['sign'],r['tier']) for r in pair]==[(-1,0),(1,2)]
+assert all(t['stage']=='map' and t['count']==1 and t['canvas'] for t in load('interrupt'))
 output('validation',checks)
 print(checks)

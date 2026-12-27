@@ -15,7 +15,7 @@ self.onmessage=async({data:id})=>{
   const start=performance.now(), own=x=>x, transfer=new Set()
   const m=new Proxy({}, {get:(target,k)=>target[k]??={slot:k}})
   const list=[],metrics={}
-  const response=await fetch('/lod/'+id+'-4.bin?rev=9c')
+  const response=await fetch('/lod/'+id+'-4.bin?rev=9d')
   if(!response.ok)throw Error('Missing local grid '+id)
   const samples=new Float32Array(await response.arrayBuffer())
   self.__grid=samples

@@ -3,7 +3,7 @@ from pathlib import Path
 import time,os,sys,json
 job=sys.argv[1]
 scope=Path(f'/sys/fs/cgroup/user.slice/user-{os.getuid()}.slice/user@{os.getuid()}.service/app.slice/living-signal-rajasthan-058f9-{job}.scope')
-log=Path(__file__).resolve().parent/'evidence'/f'{job}-pressure.jsonl'
+log=Path(__file__).resolve().parent/'evidence'/'final'/f'{job}-pressure.jsonl'
 def read(name):
     return {k:int(n) for k,n in (row.split() for row in (scope/name).read_text().splitlines())}
 start=time.monotonic()

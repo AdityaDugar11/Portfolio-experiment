@@ -1,0 +1,607 @@
+[
+ {
+  "i": 2,
+  "before": [
+   -16.61439533333333,
+   29.299794,
+   181.74816599999997
+  ],
+  "after": [
+   -23.984344539173748,
+   26.660390621900085,
+   171.98264202070573
+  ],
+  "marks": {
+   "i": 2,
+   "input": 12064.20000000298,
+   "response": 14.399999998509884,
+   "request": 14.399999998509884,
+   "frameTimes": [
+    18,
+    32.79999999701977,
+    171.10000000149012,
+    49.30000000447035,
+    0.19999999552965164,
+    4.5,
+    16.700000002980232,
+    16.600000001490116,
+    16.69999999552965,
+    16.600000001490116,
+    16.899999998509884,
+    16.600000001490116,
+    16.5,
+    16.899999998509884,
+    16.399999998509884,
+    16.80000000447035,
+    16.69999999552965,
+    16.900000005960464,
+    16.5,
+    16.69999999552965,
+    16.600000001490116,
+    16.799999997019768,
+    16.700000002980232,
+    16.399999998509884,
+    16.600000001490116,
+    17,
+    16.5,
+    16.600000001490116,
+    16.899999998509884,
+    16.5,
+    16.899999998509884,
+    16.600000001490116,
+    16.700000002980232,
+    16.799999997019768,
+    16.399999998509884,
+    16.600000001490116,
+    16.5,
+    17,
+    16.799999997019768,
+    16.5,
+    16.5,
+    16.600000001490116,
+    16.600000001490116,
+    17,
+    16.399999998509884,
+    16.700000002980232,
+    16.600000001490116,
+    16.69999999552965,
+    16.700000002980232,
+    16.600000001490116,
+    16.69999999552965,
+    16.600000001490116,
+    16.700000002980232,
+    16.69999999552965,
+    16.600000001490116,
+    16.700000002980232,
+    16.599999994039536,
+    16.700000002980232,
+    16.700000002980232,
+    16.799999997019768,
+    16.5,
+    16.799999997019768,
+    16.600000001490116,
+    16.600000001490116,
+    16.700000002980232,
+    16.69999999552965,
+    16.600000001490116,
+    16.600000001490116,
+    16.799999997019768,
+    16.700000002980232,
+    16.69999999552965,
+    44.30000000447035,
+    12.199999995529652,
+    11.400000005960464,
+    15.399999998509884,
+    16.600000001490116,
+    16.799999997019768,
+    46.79999999701977,
+    0.20000000298023224
+   ],
+   "images": [
+    {
+     "name": "ashlar-arm-BGezZunk.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-arm-CCDuIyFV.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-color-CadPPGpO.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-normal-nM0NkvV-.webp",
+     "cache": true
+    },
+    {
+     "name": "plaster-arm-Dwzv-pFV.webp",
+     "cache": true
+    },
+    {
+     "name": "plaster-normal-rhbxq6va.webp",
+     "cache": true
+    },
+    {
+     "name": "rock-arm-BPaaOX6A.webp",
+     "cache": true
+    },
+    {
+     "name": "soil-arm-CtT_TmD1.webp",
+     "ready": 9.5,
+     "decode": 5.5
+    },
+    {
+     "name": "wood-arm-Bo7TulD7.webp",
+     "ready": 14.399999998509884,
+     "decode": 3.7999999970197678
+    },
+    {
+     "name": "wood-normal-CCNuVHIX.webp",
+     "ready": 15.200000002980232,
+     "decode": 3.7000000029802322
+    },
+    {
+     "name": "wood-color-BuYgLWu-.webp",
+     "ready": 36.79999999701977,
+     "decode": 25.599999994039536
+    },
+    {
+     "name": "soil-normal-Bv3PWrvD.webp",
+     "ready": 37.399999998509884,
+     "decode": 28.69999999552965
+    },
+    {
+     "name": "wall-arm-BmtE5iPy.webp",
+     "ready": 47.899999998509884,
+     "decode": 37.600000001490116
+    },
+    {
+     "name": "plaster-color-BbxVoJAR.webp",
+     "ready": 50.79999999701977,
+     "decode": 46.599999994039536
+    },
+    {
+     "name": "ashlar-normal-DfEPVkwU.webp",
+     "ready": 54.5,
+     "decode": 48.5
+    },
+    {
+     "name": "rock-normal-DXZp9y6Y.webp",
+     "ready": 227.29999999701977,
+     "decode": 220.09999999403954
+    },
+    {
+     "name": "rock-color-BYiDxCGK.webp",
+     "ready": 231.60000000149012,
+     "decode": 226.39999999850988
+    },
+    {
+     "name": "wall-color-C0FESsHF.webp",
+     "ready": 247.20000000298023,
+     "decode": 234.20000000298023
+    },
+    {
+     "name": "ashlar-color-BbLdTM7b.webp",
+     "ready": 263.1000000014901,
+     "decode": 253.10000000149012
+    },
+    {
+     "name": "soil-color-Fz7RNWI3.webp",
+     "ready": 267.29999999701977,
+     "decode": 257
+    },
+    {
+     "name": "wall-normal-uUWmghoa.webp",
+     "ready": 271.1000000014901,
+     "decode": 259.1000000014901
+    }
+   ],
+   "sharedBytes": 16777216,
+   "paintBound": 32.399999998509884,
+   "minimumClearance": 6.326823803358852,
+   "waterClearance": 580.5831999999999,
+   "motion": 65.29999999701977,
+   "approachParse": 24.30000000447035,
+   "approachReady": 231.19999999552965,
+   "approachVisible": 236.10000000149012,
+   "interactive": 236.29999999701977,
+   "gridBytes": 1670720,
+   "gridWait": 19.899999998509884,
+   "footings": {
+    "Ram Pol west": {
+     "length": 727.0045487979243,
+     "samples": 270,
+     "lowestFootingMargin": 2.799999999999997
+    },
+    "Ram Pol to Vijay Pol": {
+     "length": 434.1660790782458,
+     "samples": 160,
+     "lowestFootingMargin": 2.799999999999997
+    },
+    "Kartar Garh": {
+     "length": 571.498339813135,
+     "samples": 220,
+     "lowestFootingMargin": 2.799999999999997
+    },
+    "Terrace return": {
+     "length": 226.91678573174298,
+     "samples": 87,
+     "lowestFootingMargin": 2.799999999999997
+    },
+    "Extended F1": {
+     "length": 7127.758737247723,
+     "samples": 638,
+     "lowestFootingMargin": 2.799999999999997
+    }
+   },
+   "junctions": [
+    {
+     "name": "Rear gate stair and landing",
+     "start": [
+      154.04369196817117,
+      183.48916562515464,
+      85.11711023497769
+     ],
+     "end": [
+      142.91306429910586,
+      173.8315713236405,
+      94.97000122070312
+     ],
+     "contact": [
+      "Cinematic entrance",
+      "Interpretive stepped"
+     ],
+     "samples": 26,
+     "footingMin": 0.480000000000004,
+     "minimumClearance": 0.49240949929816225,
+     "heights": [
+      [
+       103.85499954223633,
+       104.60639953613281,
+       104.95999908447266,
+       104.95999908447266
+      ],
+      [
+       94.97000122070312,
+       94.68000030517578
+      ]
+     ]
+    },
+    {
+     "name": "West curtain to gate bastion",
+     "start": [
+      139.8,
+      187.7,
+      93.63493366472245
+     ],
+     "end": [
+      141.3086690858936,
+      201.57532586407396,
+      91.7000002861023
+     ],
+     "contact": [
+      "Detailed defensive",
+      "Cinematic entrance"
+     ],
+     "samples": 13,
+     "footingMin": 0.480000000000004,
+     "minimumClearance": 2.112258447546722,
+     "heights": [
+      [
+       93.63493366472245
+      ],
+      [
+       91.7000002861023,
+       91.94999980926514,
+       92.09000015258789
+      ]
+     ]
+    },
+    {
+     "name": "East terrace wall return",
+     "start": [
+      210.1,
+      173.9,
+      84.15
+     ],
+     "end": [
+      193.5,
+      200,
+      66.47986489482139
+     ],
+     "contact": [
+      "Detailed defensive",
+      "Detailed defensive"
+     ],
+     "samples": 28,
+     "footingMin": 0.4799999999999969,
+     "minimumClearance": 1.5334175753593229,
+     "heights": [
+      [
+       88.42402665555299
+      ],
+      [
+       66.47986489482139
+      ]
+     ]
+    }
+   ],
+   "workerMs": 1346.3000000044703,
+   "workerRequests": [
+    {
+     "name": "http://127.0.0.1:4109/lod/2-4.bin?rev=9d",
+     "entryType": "resource",
+     "startTime": 13.700000002980232,
+     "duration": 11.699999995529652,
+     "navigationId": 0,
+     "initiatorType": "fetch",
+     "deliveryType": "cache",
+     "nextHopProtocol": "",
+     "renderBlockingStatus": "non-blocking",
+     "contentType": "",
+     "contentEncoding": "br",
+     "workerStart": 0,
+     "workerRouterEvaluationStart": 0,
+     "workerCacheLookupStart": 0,
+     "workerMatchedRouterSource": "",
+     "workerFinalRouterSource": "",
+     "workerMatchedSourceType": "",
+     "workerFinalSourceType": "",
+     "redirectStart": 0,
+     "redirectEnd": 0,
+     "fetchStart": 13.700000002980232,
+     "domainLookupStart": 13.700000002980232,
+     "domainLookupEnd": 13.700000002980232,
+     "connectStart": 13.700000002980232,
+     "secureConnectionStart": 0,
+     "connectEnd": 13.700000002980232,
+     "requestStart": 13.899999998509884,
+     "responseStart": 13.899999998509884,
+     "firstInterimResponseStart": 13.899999998509884,
+     "finalResponseHeadersStart": 0,
+     "responseEnd": 25.399999998509884,
+     "transferSize": 0,
+     "encodedBodySize": 1523693,
+     "decodedBodySize": 1670720,
+     "responseStatus": 200,
+     "serverTiming": []
+    }
+   ],
+   "geometryStart": 13454,
+   "wallStart": 13454.20000000298,
+   "geometry": 2,
+   "localBuild": 1160.6000000014901,
+   "decodeWait": 0,
+   "upload": 57.8999999910593,
+   "compileSubmit": 10.600000001490116,
+   "compile": 20.799999997019768,
+   "loaded": 1495.2999999970198,
+   "attachDraw": 41.70000000298023,
+   "detailVisible": 1537.1999999955297,
+   "done": 1538.6000000014901
+  }
+ },
+ {
+  "i": 3,
+  "before": [
+   223.94430866666667,
+   29.557356000000006,
+   -77.05667133333334
+  ],
+  "after": [
+   207.94491167416587,
+   23.2867453405282,
+   -68.33207406882053
+  ],
+  "marks": {
+   "i": 3,
+   "input": 15692.39999999851,
+   "response": 12.800000004470348,
+   "request": 12.800000004470348,
+   "frameTimes": [
+    25.399999998509884,
+    46.899999998509884,
+    12.600000001490116,
+    11.799999997019768,
+    10.5,
+    16.700000002980232,
+    16.700000002980232,
+    16.69999999552965,
+    16.5,
+    16.700000002980232,
+    16.69999999552965,
+    22,
+    183.5,
+    0.10000000149011612,
+    11.100000001490116,
+    16.799999997019768,
+    16.400000005960464,
+    16.899999998509884,
+    16.600000001490116,
+    16.69999999552965,
+    30.30000000447035,
+    20.799999997019768,
+    73.79999999701977,
+    369.30000000447035,
+    68.89999999850988,
+    271.29999999701977,
+    305.1000000014901,
+    20.600000001490116,
+    11.5,
+    23.200000002980232,
+    15.899999998509884,
+    51.899999998509884,
+    3.899999998509884,
+    17,
+    66.10000000149012,
+    0.8999999985098839
+   ],
+   "images": [
+    {
+     "name": "ashlar-arm-BGezZunk.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-arm-CCDuIyFV.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-color-CadPPGpO.webp",
+     "cache": true
+    },
+    {
+     "name": "paving-normal-nM0NkvV-.webp",
+     "cache": true
+    },
+    {
+     "name": "plaster-arm-Dwzv-pFV.webp",
+     "cache": true
+    },
+    {
+     "name": "plaster-normal-rhbxq6va.webp",
+     "cache": true
+    },
+    {
+     "name": "rock-arm-BPaaOX6A.webp",
+     "cache": true
+    },
+    {
+     "name": "soil-arm-CtT_TmD1.webp",
+     "ready": 11.100000001490116,
+     "decode": 6.5
+    },
+    {
+     "name": "wood-normal-CCNuVHIX.webp",
+     "ready": 15.299999997019768,
+     "decode": 3
+    },
+    {
+     "name": "wood-arm-Bo7TulD7.webp",
+     "ready": 16.799999997019768,
+     "decode": 4.600000001490116
+    },
+    {
+     "name": "plaster-color-BbxVoJAR.webp",
+     "ready": 25.399999998509884,
+     "decode": 19.899999998509884
+    },
+    {
+     "name": "soil-normal-Bv3PWrvD.webp",
+     "ready": 62,
+     "decode": 52.5
+    },
+    {
+     "name": "wood-color-BuYgLWu-.webp",
+     "ready": 65.89999999850988,
+     "decode": 53.70000000298023
+    },
+    {
+     "name": "wall-arm-BmtE5iPy.webp",
+     "ready": 69.19999999552965,
+     "decode": 57.29999999701977
+    },
+    {
+     "name": "rock-color-BYiDxCGK.webp",
+     "ready": 72.29999999701977,
+     "decode": 65.69999999552965
+    },
+    {
+     "name": "ashlar-normal-DfEPVkwU.webp",
+     "ready": 79,
+     "decode": 71.70000000298023
+    },
+    {
+     "name": "wall-normal-uUWmghoa.webp",
+     "ready": 81.89999999850988,
+     "decode": 68.39999999850988
+    },
+    {
+     "name": "rock-normal-DXZp9y6Y.webp",
+     "ready": 84.89999999850988,
+     "decode": 76.5
+    },
+    {
+     "name": "ashlar-color-BbLdTM7b.webp",
+     "ready": 96.60000000149012,
+     "decode": 86.70000000298023
+    },
+    {
+     "name": "soil-color-Fz7RNWI3.webp",
+     "ready": 99.89999999850988,
+     "decode": 87.79999999701977
+    },
+    {
+     "name": "wall-color-C0FESsHF.webp",
+     "ready": 537.3999999985099,
+     "decode": 123.10000000149012
+    }
+   ],
+   "sharedBytes": 16777216,
+   "paintBound": 38.20000000298023,
+   "minimumClearance": 12.367822119844423,
+   "approachParse": 22.899999998509884,
+   "approachReady": 73.70000000298023,
+   "motion": 85.20000000298023,
+   "waterClearance": 154.49713829912437,
+   "approachVisible": 88.5,
+   "interactive": 97.80000000447035,
+   "gridBytes": 971208,
+   "gridWait": 11.399999998509884,
+   "workerMs": 178.30000000447035,
+   "workerRequests": [
+    {
+     "name": "http://127.0.0.1:4109/lod/3-4.bin?rev=9d",
+     "entryType": "resource",
+     "startTime": 30.5,
+     "duration": 6.600000001490116,
+     "navigationId": 0,
+     "initiatorType": "fetch",
+     "deliveryType": "cache",
+     "nextHopProtocol": "",
+     "renderBlockingStatus": "non-blocking",
+     "contentType": "",
+     "contentEncoding": "br",
+     "workerStart": 0,
+     "workerRouterEvaluationStart": 0,
+     "workerCacheLookupStart": 0,
+     "workerMatchedRouterSource": "",
+     "workerFinalRouterSource": "",
+     "workerMatchedSourceType": "",
+     "workerFinalSourceType": "",
+     "redirectStart": 0,
+     "redirectEnd": 0,
+     "fetchStart": 30.5,
+     "domainLookupStart": 30.5,
+     "domainLookupEnd": 30.5,
+     "connectStart": 30.5,
+     "secureConnectionStart": 0,
+     "connectEnd": 30.5,
+     "requestStart": 31,
+     "responseStart": 31,
+     "firstInterimResponseStart": 31,
+     "finalResponseHeadersStart": 0,
+     "responseEnd": 37.100000001490116,
+     "transferSize": 0,
+     "encodedBodySize": 797597,
+     "decodedBodySize": 971208,
+     "responseStatus": 200,
+     "serverTiming": []
+    }
+   ],
+   "parse": 162.80000000447035,
+   "geometryStart": 16409.70000000298,
+   "geometry": 288.5,
+   "localBuild": 1407.2000000029802,
+   "decodeWait": 0,
+   "upload": 51.79999998956919,
+   "compileSubmit": 43.30000000447035,
+   "compile": 53.30000000447035,
+   "loaded": 1791.5,
+   "reflectionInit": 0,
+   "attachDraw": 65.5,
+   "detailVisible": 1869.7000000029802,
+   "done": 1874.2000000029802
+  }
+ }
+]

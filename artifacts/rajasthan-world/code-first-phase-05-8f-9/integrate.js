@@ -5,7 +5,7 @@ import {scales,datum} from './stream'
 // Refine only edges inside the site masks. Shared indices include tile borders.
 export async function integrate(tiles,sites,signal){
   const fields=await Promise.all(sites.map(async(_,i)=>{
-    const r=await fetch('/lod/'+i+'-0.bin?rev=9c',{signal})
+    const r=await fetch('/lod/'+i+'-0.bin?rev=9d',{signal})
     if(!r.ok)throw Error('Missing native heightfield')
     return new Int16Array(await r.arrayBuffer())
   }))

@@ -166,7 +166,7 @@ export function installLake(a){
     uniform.value=1-T.MathUtils.smoothstep(camera.position.y,47,110)
     if(uniform.value===0||disposed)return
     if(time-last<65){
-      if(!timer)timer=setTimeout(()=>{timer=0;if(!disposed&&window.atlas?.detail===a&&atlas.level===0&&!atlas.paused)atlas.draw()},68-(time-last))
+      if(!timer)timer=setTimeout(()=>{timer=0;if(!disposed&&window.atlas?.detail===a&&atlas.level===0&&!atlas.paused)a.draw()},68-(time-last))
       return
     }
     last=time

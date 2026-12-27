@@ -1,12 +1,12 @@
 from pathlib import Path
 import json, gzip, statistics, math
 from urllib.parse import urlparse,unquote
-e=Path(__file__).parent/'evidence'
+e=Path(__file__).parent/'evidence'/'final'
 def read(k):return json.loads((e/(k+'.json')).read_text())
 cold=read('benchmark')['cold']
 def paths(key):
  return {unquote(urlparse(r['name']).path.lstrip('/')) for r in cold[key]['resources'] if r['name'].startswith('http')}
-def size(p):return (e.parent/('' if p.startswith('lod/') else 'dist')/p).stat().st_size
+def size(p):return (e.parent.parent/('' if p.startswith('lod/') else 'dist')/p).stat().st_size
 allfiles=paths('returned')|{'index.html'}
 allfiles.update(unquote(urlparse(r['name']).path.lstrip('/')) for visit in cold['returned']['history'] for r in visit.get('workerRequests',[]) if r['name'].split('?')[0].endswith('-4.bin'))
 assert any("ground.worker-" in p for p in allfiles)

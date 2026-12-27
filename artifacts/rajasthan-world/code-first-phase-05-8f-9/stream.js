@@ -4,7 +4,7 @@ export const views = manifest.filter((x) => x.lod === 2).map((x) => x.view)
 export const scales = [1, .108, .067, .082]
 export const datum=[-1.4,3,103,36]
 export async function mesh(id, lod, signal) {
-  const response = await fetch('/lod/' + id + '-' + lod + '.pack?rev=9c', { signal, priority: 'high' })
+  const response = await fetch('/lod/' + id + '-' + lod + '.pack?rev=9d', { signal, priority: 'high' })
   if (!response.ok) throw Error('Missing derivative ' + id)
   const bytes=new Uint8Array(await response.arrayBuffer()),size=bytes.length/4
   const words=new Uint32Array(size)

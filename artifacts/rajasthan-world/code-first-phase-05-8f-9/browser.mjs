@@ -15,7 +15,7 @@ page.on('framenavigated',f=>console.log('Navigation',f.url()))
 page.on('crash',()=>console.log('page crashed'))
 page.on('pageerror', (e) => console.log('error', e.message))
 const baseline = process.argv[2].startsWith('base')
-const out = new URL(baseline ? 'evidence/baseline/' : process.argv[2]==='trial' ? 'evidence/trial/' : 'evidence/', import.meta.url)
+const out = new URL(baseline ? 'evidence/baseline/' : process.argv[2]==='trial' ? 'evidence/trial/' : 'evidence/final/', import.meta.url)
 await mkdir(out, { recursive: true })
 const job = process.argv[2].replace(/^base/, '').replace(/^trial$/, 'stress'),
   save = (name, x) => writeFile(new URL(name + '.json', out), JSON.stringify(x, null, 1))
@@ -36,15 +36,15 @@ try {
           for(let j=0;j<a.length;j+=16384)text+=String.fromCharCode(...a.subarray(j,j+16384))
           return btoa(text)
         })
-        await writeFile(new URL('../lod/'+i+'-4.bin',out),Buffer.from(grid,'base64'))
+        await writeFile(new URL('../../lod/'+i+'-4.bin',out),Buffer.from(grid,'base64'))
       }
       for (const lod of [2, 1]) {
         const { grove,field,data, ...meta } = await page.evaluate((l) => extract(l), lod)
         console.log(i, lod, meta)
-        if(grove.length)await writeFile(new URL('../lod/2-3.bin',out),Buffer.from(new Float32Array(grove).buffer))
-        if(field)await writeFile(new URL('../lod/'+i+'-0.bin',out),Buffer.from(field,'base64'))
+        if(grove.length)await writeFile(new URL('../../lod/2-3.bin',out),Buffer.from(new Float32Array(grove).buffer))
+        if(field)await writeFile(new URL('../../lod/'+i+'-0.bin',out),Buffer.from(field,'base64'))
         if(i===1)await save('rails',await page.evaluate(()=>globalThis.__rails))
-        await writeFile(new URL('../lod/' + i + '-' + lod + '.bin', out), Buffer.from(data, 'base64'), {
+        await writeFile(new URL('../../lod/' + i + '-' + lod + '.bin', out), Buffer.from(data, 'base64'), {
           flag: 'w',
         })
         manifest.push({ i, lod, view, ...meta })

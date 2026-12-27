@@ -5,7 +5,7 @@ export async function test({ job, page, browser, out, save }) {
     await page.screenshot({ path: new URL((job==='before'?'before-':'')+name + '.png', out).pathname })
   }
   const ready = async () => {
-    await page.goto(origin+'/')
+    await page.goto(origin+(job==='structure'?'/?structure':'/'))
     await page.waitForFunction(() => !!window.atlas, null, { timeout: 8000 })
   }
   const select = async (i) => {
@@ -30,6 +30,15 @@ export async function test({ job, page, browser, out, save }) {
     await page.emulateMedia({ reducedMotion: 'reduce' })
   }
   await ready()
+  if(job==='transfer'){
+    const data=await snapshot()
+    data.bytes=data.resources.reduce((n,r)=>n+r.transferSize,0)
+    data.document=await page.evaluate(()=>performance.getEntriesByType('navigation')[0].transferSize)
+    await save('transfer',data)
+    console.log('Cold overview',data.bytes,'plus document',data.document)
+    await capture('transfer')
+    return
+  }
   if(job==='smoke'){
     const checks=[]
     for(let i=0;i<4;i++){

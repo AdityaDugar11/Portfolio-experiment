@@ -2,6 +2,7 @@ import json,statistics,math,pathlib
 folder=pathlib.Path(__file__).parent/'evidence'
 import sys
 if '--baseline' in sys.argv:folder/='baseline'
+else:folder/='final'
 def read(name):return json.loads((folder/(name+'.json')).read_text())
 def stats(a):
  a=sorted(a)

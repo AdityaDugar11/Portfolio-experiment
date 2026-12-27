@@ -23,6 +23,11 @@ export function apron(a, model, surface) {
   for(const [k,d] of layers.entries()){
     const t=T.MathUtils.smoothstep(d,0,290)
     const weather=T.MathUtils.smoothstep(d,0,14)
+    // The radial intervals grow towards the horizon. Low-pass displacement
+    // and pigments before interpolation so sparse rings cannot form rays.
+    const medium=T.MathUtils.smoothstep(d,12,128)
+    const far=T.MathUtils.smoothstep(d,128,680)
+    const lerp=T.MathUtils.lerp
     for(const [j,i] of rim.entries()){
       const x=p.getX(i)+(p.getX(i)-centerX)*d/430
       const z=p.getZ(i)+(p.getZ(i)-centerZ)*d/430
@@ -32,14 +37,16 @@ export function apron(a, model, surface) {
       const width=Math.min(46,Math.ceil(d*.28))
       let height=0
       for(let q=-width;q<=width;q++)height+=p.getY(rim[(j+size+q)%size])
-      const roll=(noise(x+z*.22,z,54)-.5)*19+(noise(x,z,20)-.5)*5
+      const roll=lerp((noise(x+z*.22,z,54)-.5)*11+(noise(x,z,20)-.5)*3,
+        (noise(x+z*.22,z,185)-.5)*17,medium)*(1-far)
       const y=T.MathUtils.lerp(height/(width*2+1),Number.isFinite(h)?h:0,t)+roll*weather
       pos.push(x,y,z)
       uv.push(x/8,-z/8)
-      const cover=T.MathUtils.smoothstep(noise(x*.83-z*.18,-z,22),.27,.73)
-      const stone=noise(x+z*.4,z,38)
-      earth.copy(dry).lerp(strata,stone*.52).lerp(low,cover*.76)
-        .multiplyScalar(.70+noise(x-z*.2,-z,11)*.43)
+      const broad=noise(x*.83-z*.18,-z,152)
+      const cover=T.MathUtils.smoothstep(lerp(noise(x*.83-z*.18,-z,22),broad,medium),.21,.84)
+      const stone=lerp(noise(x+z*.4,z,38),.5,medium)
+      earth.copy(dry).lerp(strata,stone*.52).lerp(low,lerp(cover*.76,.38,far))
+        .multiplyScalar(lerp(.70+noise(x-z*.2,-z,11)*.43,.91,medium))
       tint.fromBufferAttribute(attrs.color,i).lerp(earth,weather).toArray(colors,colors.length)
       blend.push(attrs.rockBlend.getX(i)*(1-weather)+.18*weather)
       if(k){
@@ -58,6 +65,10 @@ export function apron(a, model, surface) {
     g.setIndex(index);g.computeVertexNormals()
   }
   for(let j=0;j<size;j++)g.attributes.normal.copyAt(j,attrs.normal,rim[j])
+  for(let i=size;i<normal.count;i++){
+    const f=T.MathUtils.smoothstep(layers[Math.floor(i/size)],40,780)
+    normal.setXYZ(i,normal.getX(i)*(1-f),T.MathUtils.lerp(normal.getY(i),1,f),normal.getZ(i)*(1-f))
+  }
   const mesh=new T.Mesh(g,a.ground.material)
   mesh.name='Maota watershed to regional relief'
   mesh.receiveShadow=true

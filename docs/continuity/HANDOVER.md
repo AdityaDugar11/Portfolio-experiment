@@ -1,5 +1,11 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.9 · 27 December 2026
+
+Use the [guarded integrated preview](http://127.0.0.1:4109/) and [F.9 report, controls and comparisons](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). The older 4108 instructions below are historical. From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-8f-9/run-guarded.py status`. Replace status with preview or stop as needed. Preserve evidence before reruns.
+
+Review the eastern bend, Kumbhalgarh perimeter and gate connections across three representations, the Banas endpoint, low Maota reflection and first map handoff. The longer stress stalls improved in this sample. Several deadlines and prolonged memory stability remain unresolved. Stop for owner review with local changes on main at 8872483. No freeze, production integration, additional fort or portrait repair.
+
 ## 05.8F.8 · 27 December 2026
 
 The guarded review listener was verified at [127.0.0.1:4108](http://127.0.0.1:4108/). From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-8f-8/run-guarded.py status`. Use `preview` to launch or `stop` to stop it. Leave historical previews alone. See the [continuous recording](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/evidence/navigation.mp4), matched sheets and original captures before rerunning jobs that write fixed filenames.

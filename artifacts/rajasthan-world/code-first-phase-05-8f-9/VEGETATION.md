@@ -1,0 +1,13 @@
+# Dryland and hillside vegetation
+
+[Matched regional samples](evidence/final/ecology.jpg) · [Placement counts](evidence/final/probe.json) · [Implementation](vegetation.js)
+
+The [Rajasthan Forest Department](https://forest.rajasthan.gov.in/content/raj/forest/hi/footernav/forest-resource/natural-forests.html) describes western thorn forest, dry deciduous hills with dhok and mixed southeastern forest. [ICAR–CAZRI on khejri](https://cazri.res.in/English/publications/KrishiKosh/24-%28KHEJRI%20IN%20THE%20INDIA%20DESERT%29.pdf#page=26) supports scattered desert tree cover. These sources guide form and relative density. They do not establish an inventory at each site.
+
+The former umbrella crowns and green faceted stones are replaced with four procedural forms. Khejri has a spreading split crown, thorn scrub a lower fork, dhok a taller clustered silhouette and broadleaf a fuller crown. A shared 128² alpha-tested spray uses mipmaps and 2× anisotropy. The same tips anchor both levels. Each far tree uses 28 triangles and each near tree 52. Seed coordinates come from the existing RJV1 distribution and the Kumbhalgarh grove. Variation is deterministic. Geometry and material are reused across instanced spatial cells, with frustum culling, distance levels, 13% hysteresis and distant understory removal.
+
+The map places 2,665 trees in 39 cells, comprising 419 khejri, 656 thorn, 1,410 dhok and 180 broadleaf forms. Site, water and slope masks excluded 316, 28 and 1 candidates. Kumbhalgarh adds 3,135 smaller plants across 15 cells, with 20 water and 137 slope exclusions. Each accepted plant samples the delivered height. The native hill keeps its detailed leaf sprays with a more restrained tint and channel clearance. Amber excludes regional crowns from the garden basin. The riverbank distance informs the broadleaf weighting.
+
+Dryland and southeastern masks are broad spatial heuristics. No local species survey, calibrated soil model, exact canopy density, altitude-specific inventory, separate ker or rohida models, seasonal growth or grass simulation is claimed. Crossed cards can look flat at extreme close range. Native and overview densities still differ. Clearance uses footprint masks and samples, so stray foliage intersections remain possible. The diagnostic ecology cameras move independently of the map label layer. Their labels remain at overview positions.
+
+No additional asset licence is needed for the original procedural geometry and texture. All reference publications above were used for reading only. No external imagery, scans, downloaded trees, generation credits, plugins or subscriptions were used.

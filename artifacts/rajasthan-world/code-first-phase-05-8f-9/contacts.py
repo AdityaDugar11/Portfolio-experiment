@@ -4,7 +4,7 @@ import json, math, re
 import numpy as np
 from pathlib import Path
 base=Path(__file__).parent
-e=base/'evidence'
+e=base/'evidence'/'final'
 def read(k):return json.loads((e/(k+'.json')).read_text())
 def grid(i):
  n,x0,z0,w={2:(385,-600,-600,1260),1:(257,-370,-370,740)}[i]

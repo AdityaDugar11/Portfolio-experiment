@@ -1,0 +1,6 @@
+Before | RAM available 8944/15337 MiB | NVIDIA VRAM 2446 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f9-transfer.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4109/
+Cold overview 4807981 plus document 952
+After | RAM available 8992/15337 MiB | NVIDIA VRAM 2481 MiB | scope peak 635.5 MiB
+Peak/min summary | Min RAM 8332 MiB | Peak VRAM 2733 MiB | Scope peak 635.5 MiB

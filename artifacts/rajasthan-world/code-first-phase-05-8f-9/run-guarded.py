@@ -13,11 +13,12 @@ GUARD["ENV"].update(WAYLAND_DISPLAY=os.environ.get("WAYLAND_DISPLAY") or "waylan
                     __NV_PRIME_RENDER_OFFLOAD="1",__GLX_VENDOR_LIBRARY_NAME="nvidia")
 VITE=[str(HERE/"serve.mjs")]
 PROFILES={
+    "compress":(512,768,60,[sys.executable,str(HERE/"pack.py"),"--map-only"]),
     "production":(640,1024,90,[BASE["VITE"],"build","--outDir",str(HERE/"dist/page01")]),
     "preview":(384,512,None,["node",*VITE]),
     "build":(640,1024,90,[BASE["VITE"],"build","--config",str(HERE/"vite.config.mts")]),
     "typecheck":(768,1024,60,[str(BASE["ROOT"]/"node_modules/.bin/tsc"),"--project",str(HERE/"tsconfig.json")]),
-    **{job:(1500,2000,240,["node",str(HERE/"browser.mjs"),job]) for job in ("east","ecology","baseecology","structure","trial","smoke","basebench","basestress","basesurvey","survey","extra","baseextra","before","network","probe","bake","bench","record","verify","mobile","stress","interrupt")},
+    **{job:(1500,2000,240,["node",str(HERE/"browser.mjs"),job]) for job in ("transfer","east","ecology","baseecology","structure","trial","smoke","basebench","basestress","basesurvey","survey","extra","baseextra","before","network","probe","bake","bench","record","verify","mobile","stress","interrupt")},
 }
 URL = "http://127.0.0.1:4109/"
 UNIT = PREFIX + "-preview.scope"

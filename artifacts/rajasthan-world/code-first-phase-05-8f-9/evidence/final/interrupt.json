@@ -1,0 +1,83 @@
+[
+ {
+  "memory": {
+   "geometries": 29,
+   "textures": 13
+  },
+  "stage": "map",
+  "canvas": true,
+  "count": 1,
+  "history": [
+   {
+    "i": 1,
+    "cancel": 350.29999999701977
+   },
+   {
+    "i": 2,
+    "cancel": 426.3999999985099
+   },
+   {
+    "i": 0,
+    "cancel": 407.5
+   },
+   {
+    "i": -1,
+    "done": 1054.2999999970198
+   }
+  ]
+ },
+ {
+  "memory": {
+   "geometries": 29,
+   "textures": 13
+  },
+  "stage": "map",
+  "canvas": true,
+  "count": 1,
+  "history": [
+   {
+    "i": 1,
+    "cancel": 350.19999999552965
+   },
+   {
+    "i": 2,
+    "cancel": 426.69999999552965
+   },
+   {
+    "i": 0,
+    "cancel": 397.5
+   },
+   {
+    "i": -1,
+    "done": 1053.2000000029802
+   }
+  ]
+ },
+ {
+  "memory": {
+   "geometries": 29,
+   "textures": 13
+  },
+  "stage": "map",
+  "canvas": true,
+  "count": 1,
+  "history": [
+   {
+    "i": 1,
+    "cancel": 350.1000000014901
+   },
+   {
+    "i": 2,
+    "cancel": 496.90000000596046
+   },
+   {
+    "i": 0,
+    "cancel": 282.90000000596046
+   },
+   {
+    "i": -1,
+    "done": 1051.1000000014901
+   }
+  ]
+ }
+]

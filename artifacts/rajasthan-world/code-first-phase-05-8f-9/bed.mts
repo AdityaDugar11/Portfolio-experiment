@@ -54,7 +54,16 @@ export function beds(src:string,id:string) {
       const foot=(p:Point)=>pointAbove(p,bottom);`)
   }
   if(id.endsWith('/code-first-phase-05-6b/fortifications.ts')){
-    patch('type Sample=', 'let builtSurface=height; type Sample=')
+    // Turn into the Vijay arch along its normal. The centre and rotation of the
+    // gate are unchanged. The two short returns overlap its outer stone piers.
+    patch('points:[[174,183],...eastWall]', 'points:[[174,183],...eastWall,[483.8,351.16]]')
+    patch('points:perimeter,', 'points:[[494.2,356.84],...perimeter],')
+    patch('of [approach,templeWalk].entries()', 'of [approach,[...templeWalk.slice(0,-1),[464,322],[480,335],[492,341],[493.8,345.22],[489,354],[487.56,356.63]]].entries()')
+    patch('type Sample=', 'let builtSurface=height; const roadLevels=new Map<string,number>(); type Sample=')
+    patch('const b=new Batch(),roads=', 'roadLevels.clear();const b=new Batch(),roads=')
+    patch('const y=height(p.point[0],p.point[1]);', "const y=(roadLevels.get(p.point.join(','))??height(p.point[0],p.point[1])+.3)-.08;")
+    patch('p.z>233 && p.z<300).map(p=>({...p,y:Math.max(p.y,documentedHeight(p.x,p.z)+.32)}))', "p.z>233 && p.z<300).map(p=>({...p,y:roadLevels.get(p.x+','+p.z)??p.y}))")
+    patch('strip(lowerRoad,', 'lower.at(-1)!.y=access[0][2];strip(lowerRoad,')
     patch('  const main=new Batch()', '  builtSurface=surface; const main=new Batch()')
     patch('for(let i=0;i<12;i++){\n    const a=i*Math.PI/6;',`
     for(let r=radius;r>0;r-=1)for(let i=0;i<Math.ceil(2*Math.PI*r);i++){
@@ -67,7 +76,8 @@ export function beds(src:string,id:string) {
     // Grade the entire swept footprint against the exact triangulation.
     // Share the lower of the two adjacent cut levels at each joint.
     if(surface==='rubble'){
-      const width=half+batter, cross=Math.ceil(width*2/.86)
+      const width=half+batter, cross=Math.ceil(width*2/.68)
+      const lift=line.map(()=>0)
       for(let i=1;i<line.length;i++){
         const a=line[i-1],b=line[i]
         const n=Math.max(2,Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/.9))
@@ -80,11 +90,22 @@ export function beds(src:string,id:string) {
             const z=(a.z+d*a.nz)*(1-t)+(b.z+d*b.nz)*t
             const h=builtSurface(x,z)
             foot=Math.min(foot,h-2.8)
-            if(Math.abs(d)<=half+.05)clear=Math.max(clear,h+.12-(a.y*(1-t)+b.y*t))
+            // Evaluate the actual diagonal of the paving quad, also at bends.
+            const q=k/cross, u=half*(1-t-2*Math.max(0,q-t)),v=half*(t-2*Math.min(t,q))
+            const crown=builtSurface((1-t)*a.x+t*b.x+u*a.nx+v*b.nx,(1-t)*a.z+t*b.z+u*a.nz+v*b.nz)
+            clear=Math.max(clear,crown+(batter===.05?.28:.12)-(a.y*(1-t)+b.y*t))
           }
         }
         a.base=Math.min(a.base,foot);b.base=Math.min(b.base,foot)
-        if(clear>0 && batter>=.7){a.y+=clear;b.y+=clear}
+        lift[i-1]=Math.max(lift[i-1],clear)
+        lift[i]=Math.max(lift[i],clear)
+      }
+      // Taper cuts over neighbouring sections without stair-stepping the deck.
+      for(let i=1;i<line.length;i++)lift[i]=Math.max(lift[i],lift[i-1]-.23*(line[i].distance-line[i-1].distance))
+      for(let i=line.length-2;i>=0;i--)lift[i]=Math.max(lift[i],lift[i+1]-.23*(line[i+1].distance-line[i].distance))
+      for(let i=0;i<line.length;i++){
+        line[i].y+=lift[i]
+        if(batter===.05)roadLevels.set(line[i].x+','+line[i].z,line[i].y)
       }
       globalThis.__witness?.runs.push({half,batter,line:line.map(({x,z,nx,nz,y,base})=>[x,z,nx,nz,y,base])})
     }`)

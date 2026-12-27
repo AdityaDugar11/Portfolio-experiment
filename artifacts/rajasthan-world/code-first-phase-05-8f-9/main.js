@@ -40,7 +40,7 @@ async function start() {
   const [map, models, plants] = await Promise.all([
     regional(canvas, signal, mobile ? 'mobile' : 'desktop'),
     Promise.all(sites.map((_, i) => mesh(i, 2, signal))),
-    fetch('/lod/2-3.bin?rev=9c',{signal}).then(r=>r.arrayBuffer()),
+    fetch('/lod/2-3.bin?rev=9d',{signal}).then(r=>r.arrayBuffer()),
   ])
   const { renderer: r, camera: c, scene } = map
   const blend=handoff(r)
@@ -144,6 +144,7 @@ async function start() {
     o.position.y -= datum[i] * scales[i]
     if(i===2){
       const p=o.geometry.attributes.position
+      if(location.search==='?structure')o.userData.undraped=p.array.slice()
       o.userData.drape.forEach((v,j)=>{
         if(!v)return
         const z=p.getZ(j),x=p.getX(j)
@@ -151,7 +152,7 @@ async function start() {
         if(!Number.isFinite(h))return
         const delta=(v-128)/5, d=Math.hypot(x-50,z-50)
         const extra=delta<-.9?4+8*T.MathUtils.smoothstep(d,445,710):0
-        const y=(h-o.position.y)/scales[i]+delta-extra
+        const y=(h-o.position.y)/scales[i]+delta-extra+(delta>0&&delta<1?.08:0)
         p.setY(j,T.MathUtils.lerp(p.getY(j),y,T.MathUtils.smoothstep(d,168,257)))
       })
       o.geometry.computeVertexNormals()

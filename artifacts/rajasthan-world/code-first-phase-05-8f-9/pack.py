@@ -1,6 +1,9 @@
 from pathlib import Path
 import numpy as np
+import sys
+map_only="--map-only" in sys.argv
 for p in sorted((Path(__file__).parent/'lod').glob('*-[12].bin')):
+ if map_only:continue
  a=np.fromfile(p,dtype='<u4')
  n=int(a[0])
  b=a.copy()
@@ -20,6 +23,8 @@ for p in sorted((Path(__file__).parent/'lod').glob('*-[12].bin')):
 import subprocess
 for p in sorted((Path(__file__).parent/'lod').glob('*')):
  if not (p.suffix=='.pack' or p.name.endswith(('-0.bin','-3.bin','-4.bin'))):continue
+ overview=p.name.endswith(('-0.bin','-2.pack','-3.bin'))
+ if map_only and not overview:continue
  target=str(p)+'.br'
- subprocess.run(['brotli','-q','6','-f','-o',target,str(p)],check=True,timeout=8)
- assert subprocess.check_output(['brotli','-dc',target],timeout=8)==p.read_bytes()
+ subprocess.run(['brotli','-q','10' if overview else '6','-f','-o',target,str(p)],check=True,timeout=20)
+ assert subprocess.check_output(['brotli','-dc',target],timeout=20)==p.read_bytes()
