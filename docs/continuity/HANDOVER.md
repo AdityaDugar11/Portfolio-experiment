@@ -1,5 +1,11 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.7 · 27 December 2026
+
+Use python3 artifacts/rajasthan-world/code-first-phase-05-8f-7/run-guarded.py status from the root. Replace status with preview or stop for the guarded loopback service on 4107. Start with the paired cameras and continuous recording. Review unresolved timing, terrain, junction and Page 01 issues. Preserve the evidence before reruns.
+
+Clean starting main and fetched origin/main were both `7d5c4309b5981423d841a8973aead32c5c40d3e4`. F.7 remains uncommitted and unapproved. [Review and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-7/PROGRESS.md). Older entries below are historical.
+
 ## 05.8F.6 · 26 December 2026
 
 Use the guarded F.6 preview on port 4106. Review the continuous recording, matched lighting, loading data and unresolved defensive joins before any further work. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).

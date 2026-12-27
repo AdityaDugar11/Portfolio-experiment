@@ -1,5 +1,11 @@
 # Current state
 
+## 05.8F.7 · 27 December 2026
+
+F.7 is incomplete and awaiting owner visual and technical review. The cold route fell to 27.05 MB, with a 4.74 MB map. All four detail deadlines and the worst-gap target remain unmet. The pre-existing missing Page 01 portrait blocks full regression sign-off.
+
+Clean starting main and fetched origin/main were both `7d5c4309b5981423d841a8973aead32c5c40d3e4`. F.7 remains uncommitted and unapproved. [Review and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-7/PROGRESS.md). Older entries below are historical.
+
 ## 05.8F.6 · 26 December 2026
 
 Isolated four-fort runtime proof is incomplete. Cold map transfer and Junagarh exceed targets. Long frame gaps remain. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).

@@ -1,5 +1,11 @@
 # Roadmap and approval dependencies
 
+## 05.8F.7 · 27 December 2026
+
+This unified corrective milestone supersedes the earlier proposed F.7 through F.10 split. The only authorized next step is owner visual and technical review of F.7. No freeze, 05.8G, Chittorgarh, additional forts, chapter interiors, deployment or production integration.
+
+Clean starting main and fetched origin/main were both `7d5c4309b5981423d841a8973aead32c5c40d3e4`. F.7 remains uncommitted and unapproved. [Review and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-7/PROGRESS.md). Older entries below are historical.
+
 ## 05.8F.6 · 26 December 2026
 
 Stop at incomplete F.6 review. Proposed F.7 Junagarh, F.8 Mehrangarh, F.9 Kumbhalgarh, F.10 combined review and 05.8G integration remain unstarted. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).

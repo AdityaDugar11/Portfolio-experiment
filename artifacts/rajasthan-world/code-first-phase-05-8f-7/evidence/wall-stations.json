@@ -1,0 +1,373 @@
+{
+ "rails": [
+  {
+   "run": "northReturn",
+   "segment": 0,
+   "start": [
+    82,
+    -125,
+    84
+   ],
+   "end": [
+    96,
+    -128,
+    78.6
+   ],
+   "nominalRailSeparation": 2.700000000000003
+  },
+  {
+   "run": "northReturn",
+   "segment": 1,
+   "start": [
+    96,
+    -128,
+    78.6
+   ],
+   "end": [
+    113,
+    -119,
+    79.8
+   ],
+   "nominalRailSeparation": 0.6000000000000014
+  },
+  {
+   "run": "northReturn",
+   "segment": 2,
+   "start": [
+    113,
+    -119,
+    79.8
+   ],
+   "end": [
+    132,
+    -105,
+    83.0
+   ],
+   "nominalRailSeparation": 1.6000000000000014
+  },
+  {
+   "run": "northReturn",
+   "segment": 3,
+   "start": [
+    132,
+    -105,
+    83.0
+   ],
+   "end": [
+    139,
+    -86,
+    82.7
+   ],
+   "nominalRailSeparation": 0.14999999999999858
+  },
+  {
+   "run": "northReturn",
+   "segment": 4,
+   "start": [
+    139,
+    -86,
+    82.7
+   ],
+   "end": [
+    134,
+    -70,
+    82.4
+   ],
+   "nominalRailSeparation": 0.14999999999999858
+  },
+  {
+   "run": "southReturn",
+   "segment": 0,
+   "start": [
+    134,
+    -26,
+    82.4
+   ],
+   "end": [
+    140,
+    -11,
+    82.7
+   ],
+   "nominalRailSeparation": 0.14999999999999858
+  },
+  {
+   "run": "southReturn",
+   "segment": 1,
+   "start": [
+    140,
+    -11,
+    82.7
+   ],
+   "end": [
+    135,
+    10,
+    83.3
+   ],
+   "nominalRailSeparation": 0.29999999999999716
+  },
+  {
+   "run": "southReturn",
+   "segment": 2,
+   "start": [
+    135,
+    10,
+    83.3
+   ],
+   "end": [
+    122,
+    27,
+    84.5
+   ],
+   "nominalRailSeparation": 0.6000000000000014
+  },
+  {
+   "run": "southReturn",
+   "segment": 3,
+   "start": [
+    122,
+    27,
+    84.5
+   ],
+   "end": [
+    105,
+    35,
+    86.5
+   ],
+   "nominalRailSeparation": 1.0
+  },
+  {
+   "run": "southReturn",
+   "segment": 4,
+   "start": [
+    105,
+    35,
+    86.5
+   ],
+   "end": [
+    91,
+    46,
+    89.6
+   ],
+   "nominalRailSeparation": 1.5499999999999972
+  },
+  {
+   "run": "southReturn",
+   "segment": 5,
+   "start": [
+    91,
+    46,
+    89.6
+   ],
+   "end": [
+    67,
+    51,
+    94.2
+   ],
+   "nominalRailSeparation": 2.3000000000000043
+  },
+  {
+   "run": "westShelf",
+   "segment": 0,
+   "start": [
+    73,
+    -132,
+    100
+   ],
+   "end": [
+    87,
+    -117,
+    97
+   ],
+   "nominalRailSeparation": 1.5
+  },
+  {
+   "run": "westShelf",
+   "segment": 1,
+   "start": [
+    87,
+    -117,
+    97
+   ],
+   "end": [
+    97,
+    -102,
+    95.6
+   ],
+   "nominalRailSeparation": 0.7000000000000028
+  },
+  {
+   "run": "westShelf",
+   "segment": 2,
+   "start": [
+    97,
+    -102,
+    95.6
+   ],
+   "end": [
+    108,
+    -93,
+    91.7
+   ],
+   "nominalRailSeparation": 1.9499999999999957
+  },
+  {
+   "run": "westShelf",
+   "segment": 3,
+   "start": [
+    108,
+    -93,
+    91.7
+   ],
+   "end": [
+    112,
+    -74,
+    91.4
+   ],
+   "nominalRailSeparation": 0.14999999999999858
+  },
+  {
+   "run": "eastShelf",
+   "segment": 0,
+   "start": [
+    108,
+    -28,
+    93.4
+   ],
+   "end": [
+    108,
+    -11,
+    93.7
+   ],
+   "nominalRailSeparation": 0.14999999999999858
+  },
+  {
+   "run": "eastShelf",
+   "segment": 1,
+   "start": [
+    108,
+    -11,
+    93.7
+   ],
+   "end": [
+    99,
+    4,
+    97.0
+   ],
+   "nominalRailSeparation": 1.6499999999999986
+  },
+  {
+   "run": "eastShelf",
+   "segment": 2,
+   "start": [
+    99,
+    4,
+    97.0
+   ],
+   "end": [
+    85,
+    13,
+    99.3
+   ],
+   "nominalRailSeparation": 1.1499999999999986
+  },
+  {
+   "run": "eastShelf",
+   "segment": 3,
+   "start": [
+    85,
+    13,
+    99.3
+   ],
+   "end": [
+    67,
+    33,
+    104
+   ],
+   "nominalRailSeparation": 2.3500000000000014
+  },
+  {
+   "run": "lowerBattery",
+   "segment": 0,
+   "start": [
+    75,
+    -121,
+    72
+   ],
+   "end": [
+    100,
+    -121,
+    69
+   ],
+   "nominalRailSeparation": 1.5
+  },
+  {
+   "run": "lowerBattery",
+   "segment": 1,
+   "start": [
+    100,
+    -121,
+    69
+   ],
+   "end": [
+    112,
+    -107,
+    67
+   ],
+   "nominalRailSeparation": 1.0
+  },
+  {
+   "run": "lowerBattery",
+   "segment": 2,
+   "start": [
+    112,
+    -107,
+    67
+   ],
+   "end": [
+    112,
+    -80,
+    64
+   ],
+   "nominalRailSeparation": 1.5
+  },
+  {
+   "run": "lowerBattery",
+   "segment": 3,
+   "start": [
+    112,
+    -80,
+    64
+   ],
+   "end": [
+    87,
+    -77,
+    66
+   ],
+   "nominalRailSeparation": 1.0
+  }
+ ],
+ "kartarToWestCenterline": [
+  [
+   1.9144123430675457,
+   [
+    125,
+    184
+   ],
+   [
+    110,
+    171
+   ]
+  ],
+  [
+   3.0573909604397134,
+   [
+    67,
+    157
+   ],
+   [
+    46,
+    152
+   ]
+  ]
+ ]
+}

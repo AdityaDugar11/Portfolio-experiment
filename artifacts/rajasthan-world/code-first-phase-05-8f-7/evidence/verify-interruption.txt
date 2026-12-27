@@ -1,0 +1,20 @@
+Before | RAM available 6004/15337 MiB | NVIDIA VRAM 1990 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f7-verify.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+[ 'detail', 2570.2999999998137, { geometries: 54, textures: 37 } ]
+[ 'detail', 3602.600000000093, { geometries: 62, textures: 22 } ]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Execution context was destroyed, most likely because of a navigation.
+    at select (/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-7/test.mjs:11:16)
+    at Module.test (/home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-7/test.mjs:42:13)
+    at async file:///home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-7/browser.mjs:21:5 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v26.7.0
+After | RAM available 6358/15337 MiB | NVIDIA VRAM 1964 MiB | scope peak 1049.0 MiB
+Peak/min summary | Min RAM 5316 MiB | Peak VRAM 2518 MiB | Scope peak 1049.0 MiB
+Guard stopped: living-signal-rajasthan-058f7-verify.scope exited with code 1

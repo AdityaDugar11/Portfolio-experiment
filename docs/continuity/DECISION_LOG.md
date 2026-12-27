@@ -1,5 +1,11 @@
 # Decision log
 
+## 05.8F.7 · 27 December 2026
+
+Retain one canvas and renderer. Use a shared refined roof, site palettes, selective worker preparation and derived geometry. Review the interpreted Junagarh footprint heights, Mehrangarh landings, Kumbhalgarh road and distal F1 map adjustment. Retain the approved native Amber garden and lake.
+
+Clean starting main and fetched origin/main were both `7d5c4309b5981423d841a8973aead32c5c40d3e4`. F.7 remains uncommitted and unapproved. [Review and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-7/PROGRESS.md). Older entries below are historical.
+
 ## 05.8F.6 · 26 December 2026
 
 Owner rejected F.5 as the runtime foundation. F.4 Amber remains approved. The persistent F.6 renderer and Kumbhalgarh lighting trial are review candidates only. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).

@@ -1,0 +1,3787 @@
+{
+ "mode": "cached",
+ "rows": [
+  {
+   "dt": 4.69999999999709,
+   "cpu": 0.19999999972060323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.953856
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.959648
+  },
+  {
+   "dt": 4.299999999995634,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.175584
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.934432
+  },
+  {
+   "dt": 3.599999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.016384
+  },
+  {
+   "dt": 4.799999999995634,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.08768
+  },
+  {
+   "dt": 4,
+   "cpu": 0.19999999972060323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.155808
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.297472
+  },
+  {
+   "dt": 4,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.831328
+  },
+  {
+   "dt": 4.69999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.261344
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.520384
+  },
+  {
+   "dt": 3.7999999999956344,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.967232
+  },
+  {
+   "dt": 4,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.093888
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.182528
+  },
+  {
+   "dt": 4,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.131136
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.606944
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.0616
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.20000000018626451,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.20000000018626451,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.830048
+  },
+  {
+   "dt": 4,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.970336
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.74576
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.308672
+  },
+  {
+   "dt": 5,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.444032
+  },
+  {
+   "dt": 3.3000000000029104,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.410816
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.517056
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.301664
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.261344
+  },
+  {
+   "dt": 4.700000000004366,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.746432
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.210016
+  },
+  {
+   "dt": 3.900000000001455,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 3.841376
+  },
+  {
+   "dt": 4.799999999995634,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.129376
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.952832
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.165376
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.177472
+  },
+  {
+   "dt": 3.599999999998545,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.163296
+  },
+  {
+   "dt": 4.80000000000291,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.226048
+  },
+  {
+   "dt": 3.2999999999956344,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.908832
+  },
+  {
+   "dt": 4.30000000000291,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.205248
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.853696
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.182944
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.235424
+  },
+  {
+   "dt": 4.799999999995634,
+   "cpu": 0.7999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6999999997206032,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.73248
+  },
+  {
+   "dt": 4,
+   "cpu": 0.7000000001862645,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.7000000001862645,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.321088
+  },
+  {
+   "dt": 3.7000000000043656,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.598048
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.716128
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.486944
+  },
+  {
+   "dt": 4.899999999994179,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.462176
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0.09999999962747097,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.458496
+  },
+  {
+   "dt": 3.400000000001455,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.385696
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.621952
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.925664
+  },
+  {
+   "dt": 5.700000000004366,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.35888
+  },
+  {
+   "dt": 2.599999999998545,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.352896
+  },
+  {
+   "dt": 4.69999999999709,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.312224
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.09456
+  },
+  {
+   "dt": 4.600000000005821,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.831392
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.370624
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.146592
+  },
+  {
+   "dt": 4,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.24768
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.294816
+  },
+  {
+   "dt": 4.400000000001455,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.16992
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0.10000000009313226,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.282912
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.19999999972060323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.233856
+  },
+  {
+   "dt": 5.5,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.212
+  },
+  {
+   "dt": 3.6999999999970896,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.287872
+  },
+  {
+   "dt": 2.8000000000029104,
+   "cpu": 0.19999999972060323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.38448
+  },
+  {
+   "dt": 4.299999999995634,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.343456
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.734528
+  },
+  {
+   "dt": 5.399999999994179,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.84
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.251552
+  },
+  {
+   "dt": 3.2999999999956344,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.356384
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.100512
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.670592
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.727616
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.20000000018626451,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.301472
+  },
+  {
+   "dt": 3.7000000000043656,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.34624
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.599999999627471,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.599999999627471,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.287168
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.00784
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.945088
+  },
+  {
+   "dt": 4.900000000001455,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.479296
+  },
+  {
+   "dt": 3.5,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.638944
+  },
+  {
+   "dt": 4.799999999995634,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.186848
+  },
+  {
+   "dt": 3.7000000000043656,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.375264
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.192288
+  },
+  {
+   "dt": 4,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.15424
+  },
+  {
+   "dt": 6,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.275168
+  },
+  {
+   "dt": 2.6999999999970896,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.096608
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.291424
+  },
+  {
+   "dt": 4,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.143424
+  },
+  {
+   "dt": 4.899999999994179,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.129696
+  },
+  {
+   "dt": 3.3000000000029104,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.06336
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.123776
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.19999999972060323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.19999999972060323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.99968
+  },
+  {
+   "dt": 4.600000000005821,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.16672
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.125824
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.034528
+  },
+  {
+   "dt": 3.400000000001455,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.07088
+  },
+  {
+   "dt": 5.30000000000291,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.10496
+  },
+  {
+   "dt": 3,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.320704
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.185408
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.007936
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.009344
+  },
+  {
+   "dt": 5.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.116768
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.059904
+  },
+  {
+   "dt": 3.400000000001455,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.137536
+  },
+  {
+   "dt": 4.30000000000291,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.260832
+  },
+  {
+   "dt": 4,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.074272
+  },
+  {
+   "dt": 5.19999999999709,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.038592
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.176544
+  },
+  {
+   "dt": 4,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.323904
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.404384
+  },
+  {
+   "dt": 3.400000000001455,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.50144
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.31216
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.168128
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.03504
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.089792
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.398528
+  },
+  {
+   "dt": 5.299999999995634,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.962848
+  },
+  {
+   "dt": 3.1000000000058208,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.343488
+  },
+  {
+   "dt": 4.599999999998545,
+   "cpu": 0.10000000009313226,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.10000000009313226,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.5936
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.729088
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.000896
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 5.75984
+  },
+  {
+   "dt": 4.099999999998545,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.813792
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.69744
+  },
+  {
+   "dt": 3.8000000000029104,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0.10000000009313226,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.731808
+  },
+  {
+   "dt": 4.299999999995634,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.728768
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.20000000018626451,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.644544
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.938592
+  },
+  {
+   "dt": 3.7000000000043656,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.44576
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.718464
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.118688
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.660736
+  },
+  {
+   "dt": 4,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.094016
+  },
+  {
+   "dt": 4.200000000004366,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.587744
+  },
+  {
+   "dt": 3.7999999999956344,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.66272
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.642432
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.185792
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.082304
+  },
+  {
+   "dt": 3.8000000000029104,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.121824
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.510016
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.95872
+  },
+  {
+   "dt": 4.80000000000291,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.931968
+  },
+  {
+   "dt": 3.6000000000058208,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 3.180992
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.292384
+  },
+  {
+   "dt": 4.099999999991269,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.02448
+  },
+  {
+   "dt": 3.8000000000029104,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.196544
+  },
+  {
+   "dt": 4.600000000005821,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.98144
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.244704
+  },
+  {
+   "dt": 3.8000000000029104,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.6376
+  },
+  {
+   "dt": 4.399999999994179,
+   "cpu": 0.599999999627471,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0.10000000009313226,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.599999999627471,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.355584
+  },
+  {
+   "dt": 4.30000000000291,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 2.449504
+  },
+  {
+   "dt": 3.8000000000029104,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.78704
+  },
+  {
+   "dt": 4.099999999991269,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.52496
+  },
+  {
+   "dt": 4.600000000005821,
+   "cpu": 0.40000000037252903,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.40000000037252903,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.639968
+  },
+  {
+   "dt": 4.099999999991269,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.2592
+  },
+  {
+   "dt": 3.900000000008731,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.725728
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.778944
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.270592
+  },
+  {
+   "dt": 4.5,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.296928
+  },
+  {
+   "dt": 4.399999999994179,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.065536
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.181504
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.063808
+  },
+  {
+   "dt": 3.3000000000029104,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0.10000000009313226,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.205312
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.3000000002793968,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.3000000002793968,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.207392
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.232288
+  },
+  {
+   "dt": 5.099999999991269,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.291168
+  },
+  {
+   "dt": 4,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.136704
+  },
+  {
+   "dt": 3.400000000008731,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.120672
+  },
+  {
+   "dt": 5.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.166592
+  },
+  {
+   "dt": 4.100000000005821,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.26784
+  },
+  {
+   "dt": 3.6999999999970896,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.275488
+  },
+  {
+   "dt": 3.6999999999970896,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.172608
+  },
+  {
+   "dt": 5.100000000005821,
+   "cpu": 0.6000000000931323,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.6000000000931323,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.362816
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.900000000372529,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.900000000372529,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.357088
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.831136
+  },
+  {
+   "dt": 3.3000000000029104,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.332608
+  },
+  {
+   "dt": 4.80000000000291,
+   "cpu": 0.5,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.5,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.695104
+  },
+  {
+   "dt": 3.5,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.389152
+  },
+  {
+   "dt": 4.099999999991269,
+   "cpu": 0.2999999998137355,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.2999999998137355,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 1.23264
+  },
+  {
+   "dt": 4.19999999999709,
+   "cpu": 0.39999999990686774,
+   "calls": 89,
+   "triangles": 1571786,
+   "passes": [
+    {
+     "label": "shadow",
+     "ms": 0,
+     "calls": 0,
+     "triangles": 0
+    },
+    {
+     "label": "total",
+     "ms": 0.39999999990686774,
+     "calls": 89,
+     "triangles": 1571786
+    }
+   ],
+   "gpu": 0.828832
+  }
+ ],
+ "disjoint": false,
+ "reflections": 0
+}

@@ -1,0 +1,888 @@
+{
+  "cold": {
+    "-1": {
+      "bytes": 12343964,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 25,
+        "textures": 11
+      },
+      "inventory": {
+        "instances": 6413,
+        "batches": 18,
+        "textureBytes": 0,
+        "geometryBytes": 37822108,
+        "meshes": 40
+      },
+      "travel": null,
+      "cached": {
+        "dt": [
+          4.2,
+          4.3,
+          4.5,
+          4.5
+        ],
+        "gpu": [
+          2.882,
+          3.594,
+          4.446,
+          5.88
+        ],
+        "cpu": [
+          0.3,
+          0.5,
+          0.8,
+          0.8
+        ],
+        "calls": [
+          37.0,
+          37,
+          37,
+          37
+        ],
+        "triangles": [
+          1115429.0,
+          1115429,
+          1115429,
+          1115429
+        ],
+        "shadow": null,
+        "reflection": null
+      },
+      "shadow": {
+        "dt": [
+          4.2,
+          4.3,
+          9,
+          12.5
+        ],
+        "gpu": [
+          3.744,
+          5.199,
+          5.757,
+          6.351
+        ],
+        "cpu": [
+          0.4,
+          0.6,
+          0.7,
+          0.7
+        ],
+        "calls": [
+          70.0,
+          70,
+          70,
+          70
+        ],
+        "triangles": [
+          2147643.0,
+          2147643,
+          2147643,
+          2147643
+        ],
+        "shadow": [
+          0.2,
+          0.3,
+          0.3,
+          0.4
+        ],
+        "reflection": null
+      }
+    },
+    "0": {
+      "bytes": 3991377,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 54,
+        "textures": 37
+      },
+      "inventory": {
+        "instances": 2644,
+        "batches": 21,
+        "textureBytes": 53826912,
+        "geometryBytes": 7218824,
+        "meshes": 31
+      },
+      "travel": [
+        4.2,
+        7.9,
+        16,
+        207
+      ],
+      "i": 0,
+      "input": 4846.6,
+      "response": 0.4,
+      "request": 0.4,
+      "paintBound": 8.2,
+      "motion": 8.7,
+      "sharedBytes": 0,
+      "approachParse": 17.5,
+      "approachReady": 139.5,
+      "minimumClearance": 25.83,
+      "approachVisible": 948.7,
+      "interactive": 1428,
+      "geometryStart": 6276.1,
+      "architecture": 113.2,
+      "geometry": 203.9,
+      "localBuild": 205.6,
+      "decodeWait": 1.2,
+      "upload": 152.3,
+      "compileSubmit": 20.9,
+      "compile": 202.9,
+      "loaded": 1993.8,
+      "attachDraw": 57.5,
+      "detailVisible": 2194.6,
+      "done": 2567.1,
+      "cached": {
+        "dt": [
+          4.2,
+          4.3,
+          4.3,
+          4.4
+        ],
+        "gpu": [
+          1.312,
+          2.777,
+          5.161,
+          6.106
+        ],
+        "cpu": [
+          0.6,
+          0.7,
+          0.8,
+          1.3
+        ],
+        "calls": [
+          31.0,
+          31,
+          31,
+          31
+        ],
+        "triangles": [
+          371091.0,
+          371091,
+          371091,
+          371091
+        ],
+        "shadow": null,
+        "reflection": null
+      },
+      "shadow": {
+        "dt": [
+          4.2,
+          4.3,
+          4.6,
+          4.8
+        ],
+        "gpu": [
+          1.492,
+          2.027,
+          4.672,
+          5.106
+        ],
+        "cpu": [
+          0.6,
+          0.9,
+          1.2,
+          1.2
+        ],
+        "calls": [
+          52.0,
+          52,
+          52,
+          52
+        ],
+        "triangles": [
+          645543.0,
+          645543,
+          645543,
+          645543
+        ],
+        "shadow": [
+          0.2,
+          0.3,
+          0.4,
+          0.4
+        ],
+        "reflection": null
+      }
+    },
+    "1": {
+      "bytes": 5320278,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 62,
+        "textures": 22
+      },
+      "inventory": {
+        "instances": 1280,
+        "batches": 2,
+        "textureBytes": 70254597,
+        "geometryBytes": 27048988,
+        "meshes": 36
+      },
+      "travel": [
+        4.2,
+        4.5,
+        21,
+        100.1
+      ],
+      "i": 1,
+      "input": 9576.8,
+      "response": 0.5,
+      "request": 0.5,
+      "paintBound": 5.4,
+      "minimumClearance": 24.13,
+      "sharedBytes": 0,
+      "approachParse": 36.7,
+      "approachReady": 628.4,
+      "motion": 630.6,
+      "approachVisible": 1573.5,
+      "interactive": 2053.2,
+      "workerMs": 2383.9,
+      "geometryStart": 12026.4,
+      "geometry": 0.3,
+      "localBuild": 872.8,
+      "decodeWait": 0.4,
+      "upload": 252.4,
+      "compileSubmit": 8.9,
+      "compile": 70.1,
+      "loaded": 2776.9,
+      "attachDraw": 90.2,
+      "detailVisible": 3008.4,
+      "done": 3380.3,
+      "cached": {
+        "dt": [
+          4.2,
+          4.3,
+          4.4,
+          4.5
+        ],
+        "gpu": [
+          2.215,
+          3.825,
+          5.337,
+          5.899
+        ],
+        "cpu": [
+          0.4,
+          0.5,
+          0.6,
+          0.6
+        ],
+        "calls": [
+          36.0,
+          36,
+          36,
+          36
+        ],
+        "triangles": [
+          766034.0,
+          766034,
+          766034,
+          766034
+        ],
+        "shadow": null,
+        "reflection": null
+      },
+      "shadow": {
+        "dt": [
+          4.2,
+          4.3,
+          4.4,
+          4.4
+        ],
+        "gpu": [
+          3.051,
+          4.932,
+          6.169,
+          10.254
+        ],
+        "cpu": [
+          0.5,
+          0.6,
+          0.7,
+          0.8
+        ],
+        "calls": [
+          71.0,
+          71,
+          71,
+          71
+        ],
+        "triangles": [
+          1512860.0,
+          1512860,
+          1512860,
+          1512860
+        ],
+        "shadow": [
+          0.2,
+          0.3,
+          0.4,
+          0.4
+        ],
+        "reflection": null
+      }
+    },
+    "2": {
+      "bytes": 7433466,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 120,
+        "textures": 34
+      },
+      "inventory": {
+        "instances": 20390,
+        "batches": 7,
+        "textureBytes": 117790052,
+        "geometryBytes": 39674372,
+        "meshes": 94
+      },
+      "travel": [
+        4.2,
+        6.2,
+        48.1,
+        181.1
+      ],
+      "i": 2,
+      "input": 15141.6,
+      "response": 0.6,
+      "request": 0.6,
+      "paintBound": 6,
+      "minimumClearance": 9.48,
+      "sharedBytes": 50331648,
+      "approachParse": 37.8,
+      "approachReady": 674.4,
+      "motion": 675,
+      "approachVisible": 1573.5,
+      "interactive": 2057.5,
+      "workerMs": 2597,
+      "geometryStart": 17781.3,
+      "wallStart": 17781.6,
+      "geometry": 4.9,
+      "localBuild": 1063.1,
+      "decodeWait": 15,
+      "upload": 833.8,
+      "compileSubmit": 14.9,
+      "compile": 158.4,
+      "loaded": 3661.1,
+      "attachDraw": 91.7,
+      "detailVisible": 3896.8,
+      "done": 4269,
+      "cached": {
+        "dt": [
+          4.2,
+          4.3,
+          4.4,
+          4.4
+        ],
+        "gpu": [
+          2.904,
+          4.399,
+          6.518,
+          6.934
+        ],
+        "cpu": [
+          0.5,
+          0.8,
+          0.9,
+          0.9
+        ],
+        "calls": [
+          90.0,
+          90,
+          90,
+          90
+        ],
+        "triangles": [
+          1571666.0,
+          1571666,
+          1571666,
+          1571666
+        ],
+        "shadow": null,
+        "reflection": null
+      },
+      "shadow": {
+        "dt": [
+          4.2,
+          4.3,
+          8.4,
+          8.4
+        ],
+        "gpu": [
+          3.471,
+          5.765,
+          7.122,
+          7.38
+        ],
+        "cpu": [
+          0.5,
+          0.9,
+          1,
+          1
+        ],
+        "calls": [
+          171.0,
+          171,
+          171,
+          171
+        ],
+        "triangles": [
+          1842322.0,
+          1842322,
+          1842322,
+          1842322
+        ],
+        "shadow": [
+          0.2,
+          0.3,
+          0.3,
+          0.4
+        ],
+        "reflection": null
+      }
+    },
+    "3": {
+      "bytes": 3257107,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 336,
+        "textures": 41
+      },
+      "inventory": {
+        "instances": 33299,
+        "batches": 163,
+        "textureBytes": 89653262,
+        "geometryBytes": 49197796,
+        "meshes": 452
+      },
+      "travel": [
+        4.2,
+        10.5,
+        89.2,
+        707.7
+      ],
+      "i": 3,
+      "input": 21536.3,
+      "response": 0.5,
+      "request": 0.5,
+      "paintBound": 5.7,
+      "minimumClearance": 9.48,
+      "sharedBytes": 50331648,
+      "approachParse": 20,
+      "approachReady": 627.6,
+      "motion": 635.7,
+      "waterClearance": 145.96,
+      "workerMs": 955.8,
+      "approachVisible": 1574.1,
+      "interactive": 2053.1,
+      "parse": 279.2,
+      "geometryStart": 24261.4,
+      "geometry": 241.3,
+      "localBuild": 1336.4,
+      "decodeWait": 1.2,
+      "upload": 536.5,
+      "compileSubmit": 44.4,
+      "compile": 398.1,
+      "loaded": 4336.8,
+      "attachDraw": 689.4,
+      "detailVisible": 5177.3,
+      "done": 5564.5,
+      "cached": {
+        "dt": [
+          4.2,
+          4.3,
+          4.5,
+          4.5
+        ],
+        "gpu": [
+          2.896,
+          3.719,
+          5.53,
+          5.96
+        ],
+        "cpu": [
+          3.0,
+          3.4,
+          4.2,
+          5.8
+        ],
+        "calls": [
+          297.0,
+          297,
+          297,
+          297
+        ],
+        "triangles": [
+          1233232.0,
+          1233232,
+          1233232,
+          1233232
+        ],
+        "shadow": null,
+        "reflection": null
+      },
+      "shadow": {
+        "dt": [
+          4.2,
+          4.3,
+          4.3,
+          4.4
+        ],
+        "gpu": [
+          2.626,
+          3.789,
+          4.425,
+          4.809
+        ],
+        "cpu": [
+          2.2,
+          2.6,
+          4.3,
+          4.4
+        ],
+        "calls": [
+          607.0,
+          607,
+          607,
+          607
+        ],
+        "triangles": [
+          1926802.0,
+          1926802,
+          1926802,
+          1926802
+        ],
+        "shadow": [
+          0.5,
+          0.7,
+          1,
+          1.1
+        ],
+        "reflection": null
+      },
+      "reflection": {
+        "dt": [
+          4.3,
+          12.6,
+          16.3,
+          16.8
+        ],
+        "gpu": [
+          5.086,
+          10.773,
+          13.137,
+          14.456
+        ],
+        "cpu": [
+          5.25,
+          11.9,
+          13.7,
+          14.4
+        ],
+        "calls": [
+          593.0,
+          593,
+          593,
+          593
+        ],
+        "triangles": [
+          2453854.0,
+          2453854,
+          2453854,
+          2453854
+        ],
+        "shadow": null,
+        "reflection": [
+          2.4,
+          6.1,
+          7.5,
+          7.5
+        ]
+      },
+      "dry": {
+        "dt": [
+          4.2,
+          4.3,
+          4.4,
+          4.5
+        ],
+        "gpu": [
+          2.345,
+          3.467,
+          4.7,
+          7.211
+        ],
+        "cpu": [
+          1.8,
+          3.5,
+          3.6,
+          3.7
+        ],
+        "calls": [
+          296.0,
+          296,
+          296,
+          296
+        ],
+        "triangles": [
+          1231814.0,
+          1231814,
+          1231814,
+          1231814
+        ],
+        "shadow": null,
+        "reflection": null
+      }
+    },
+    "returned": {
+      "bytes": 0,
+      "ready": 2554.399999999907,
+      "memory": {
+        "geometries": 25,
+        "textures": 11
+      },
+      "inventory": {
+        "instances": 6413,
+        "batches": 18,
+        "textureBytes": 0,
+        "geometryBytes": 37822108,
+        "meshes": 40
+      },
+      "travel": null,
+      "i": -1,
+      "input": 31377.7,
+      "response": 0.6,
+      "paintBound": 3.6,
+      "minimumClearance": 20.07,
+      "waterClearance": 145.97,
+      "done": 1697.6
+    }
+  },
+  "warm": {
+    "-1": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 25,
+        "textures": 11
+      },
+      "inventory": {
+        "instances": 6413,
+        "batches": 18,
+        "textureBytes": 0,
+        "geometryBytes": 37822108,
+        "meshes": 40
+      },
+      "travel": null
+    },
+    "0": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 54,
+        "textures": 37
+      },
+      "inventory": {
+        "instances": 2644,
+        "batches": 21,
+        "textureBytes": 53826912,
+        "geometryBytes": 7218824,
+        "meshes": 31
+      },
+      "travel": [
+        4.2,
+        8.3,
+        19.1,
+        198
+      ],
+      "i": 0,
+      "input": 1954.7,
+      "response": 0.7,
+      "request": 0.7,
+      "paintBound": 8.6,
+      "motion": 8.8,
+      "approachParse": 16.9,
+      "approachReady": 62,
+      "sharedBytes": 0,
+      "minimumClearance": 25.83,
+      "approachVisible": 948.8,
+      "interactive": 1428.2,
+      "geometryStart": 3383.9,
+      "architecture": 110.3,
+      "geometry": 196.1,
+      "localBuild": 197.1,
+      "decodeWait": 1.6,
+      "upload": 161.9,
+      "compileSubmit": 18.6,
+      "compile": 59.2,
+      "loaded": 1899.6,
+      "attachDraw": 54.9,
+      "detailVisible": 2099.4,
+      "done": 2471.9
+    },
+    "1": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 62,
+        "textures": 22
+      },
+      "inventory": {
+        "instances": 1280,
+        "batches": 2,
+        "textureBytes": 70254597,
+        "geometryBytes": 27048988,
+        "meshes": 36
+      },
+      "travel": [
+        4.2,
+        4.5,
+        20.3,
+        86.3
+      ],
+      "i": 1,
+      "input": 4950.6,
+      "response": 0.4,
+      "request": 0.5,
+      "paintBound": 5.1,
+      "minimumClearance": 24.13,
+      "sharedBytes": 0,
+      "approachParse": 32.8,
+      "approachReady": 627.4,
+      "motion": 630.3,
+      "approachVisible": 1577.6,
+      "interactive": 2057.4,
+      "workerMs": 2757.2,
+      "geometryStart": 7765.2,
+      "geometry": 0.3,
+      "localBuild": 1233.6,
+      "decodeWait": 0.5,
+      "upload": 260.7,
+      "compileSubmit": 14.8,
+      "compile": 35,
+      "loaded": 3115,
+      "attachDraw": 79.3,
+      "detailVisible": 3337.7,
+      "done": 3709.6
+    },
+    "2": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 120,
+        "textures": 34
+      },
+      "inventory": {
+        "instances": 20390,
+        "batches": 7,
+        "textureBytes": 117790052,
+        "geometryBytes": 39674372,
+        "meshes": 94
+      },
+      "travel": [
+        4.2,
+        6.7,
+        48.2,
+        146.7
+      ],
+      "i": 2,
+      "input": 9232.5,
+      "response": 0.4,
+      "request": 0.4,
+      "paintBound": 5.8,
+      "minimumClearance": 9.48,
+      "sharedBytes": 50331648,
+      "approachParse": 40.1,
+      "approachReady": 656.7,
+      "motion": 657.1,
+      "approachVisible": 1567.1,
+      "interactive": 2051.1,
+      "workerMs": 2498.6,
+      "geometryStart": 11784.1,
+      "wallStart": 11784.1,
+      "geometry": 3.4,
+      "localBuild": 979.9,
+      "decodeWait": 9.8,
+      "upload": 796.1,
+      "compileSubmit": 15,
+      "compile": 45.3,
+      "loaded": 3450,
+      "attachDraw": 95.3,
+      "detailVisible": 3690.1,
+      "done": 4062.5
+    },
+    "3": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 336,
+        "textures": 41
+      },
+      "inventory": {
+        "instances": 33299,
+        "batches": 163,
+        "textureBytes": 89653262,
+        "geometryBytes": 49197796,
+        "meshes": 452
+      },
+      "travel": [
+        4.2,
+        10,
+        126.2,
+        436.1
+      ],
+      "i": 3,
+      "input": 13770.7,
+      "response": 0.3,
+      "request": 0.3,
+      "paintBound": 24,
+      "minimumClearance": 9.55,
+      "sharedBytes": 50331648,
+      "approachParse": 13.5,
+      "approachReady": 627.4,
+      "motion": 632.5,
+      "waterClearance": 145.96,
+      "workerMs": 1106.3,
+      "approachVisible": 1572.7,
+      "interactive": 2055.6,
+      "parse": 274,
+      "geometryStart": 16470.2,
+      "geometry": 255.9,
+      "localBuild": 1434.4,
+      "decodeWait": 1.1,
+      "upload": 562.6,
+      "compileSubmit": 42.5,
+      "compile": 72.8,
+      "loaded": 4137.9,
+      "attachDraw": 422.2,
+      "detailVisible": 4708.1,
+      "done": 5087.7
+    },
+    "returned": {
+      "bytes": 0,
+      "ready": 1622,
+      "memory": {
+        "geometries": 25,
+        "textures": 11
+      },
+      "inventory": {
+        "instances": 6413,
+        "batches": 18,
+        "textureBytes": 0,
+        "geometryBytes": 37822108,
+        "meshes": 40
+      },
+      "travel": null,
+      "i": -1,
+      "input": 19396.9,
+      "response": 0.6,
+      "paintBound": 4.8,
+      "minimumClearance": 20.08,
+      "waterClearance": 145.99,
+      "done": 1690.4
+    }
+  }
+}

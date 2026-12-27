@@ -1,0 +1,15 @@
+Before | RAM available 6638/15337 MiB | NVIDIA VRAM 1934 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f7-bench.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+[ 'detail', 2567.0999999996275, { geometries: 54, textures: 37 } ]
+[ 'detail', 3380.3000000002794, { geometries: 62, textures: 22 } ]
+[ 'detail', 4269, { geometries: 120, textures: 34 } ]
+[ 'detail', 5564.5, { geometries: 336, textures: 41 } ]
+[ 'map', 1697.6000000000931, { geometries: 25, textures: 11 } ]
+[ 'detail', 2471.899999999907, { geometries: 54, textures: 37 } ]
+[ 'detail', 3709.600000000093, { geometries: 62, textures: 22 } ]
+[ 'detail', 4062.5, { geometries: 120, textures: 34 } ]
+[ 'detail', 5087.700000000186, { geometries: 336, textures: 41 } ]
+[ 'map', 1690.3999999999069, { geometries: 25, textures: 11 } ]
+console Failed to load resource: the server responded with a status of 404 (Not Found)
+After | RAM available 5996/15337 MiB | NVIDIA VRAM 1990 MiB | scope peak 1359.0 MiB
+Peak/min summary | Min RAM 5055 MiB | Peak VRAM 2739 MiB | Scope peak 1359.0 MiB

@@ -1,5 +1,11 @@
 # Project context
 
+## 05.8F.7 · 27 December 2026
+
+The owner reviewed F.6 and withheld visual approval. F.7 consolidates the previously proposed F.7–F.10 corrections in one isolated four-fort prototype. The accepted source reconstructions including Amber F.4, regional assets, production and historical evidence remain protected.
+
+Clean starting main and fetched origin/main were both `7d5c4309b5981423d841a8973aead32c5c40d3e4`. F.7 remains uncommitted and unapproved. [Review and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-7/PROGRESS.md). Older entries below are historical.
+
 ## 05.8F.6 · 26 December 2026
 
 F.6 replaced preview cutouts with source-derived geometry. Production, historical baselines and registry remain protected. No production integration is approved. [Technical review](../../artifacts/rajasthan-world/code-first-phase-05-8f-6/PROGRESS.md).

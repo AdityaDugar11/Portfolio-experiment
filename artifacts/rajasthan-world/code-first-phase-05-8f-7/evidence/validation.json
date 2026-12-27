@@ -1,0 +1,109 @@
+{
+  "coping": {
+    "sections": 258,
+    "maxError": 1.4210854715202004e-14,
+    "startMax": 2.700000000000003
+  },
+  "0-2": {
+    "vertices": 10468,
+    "triangles": 16198,
+    "nearZeroArea": 0,
+    "colors": 4,
+    "waterTriangles": 0
+  },
+  "0-1": {
+    "vertices": 67925,
+    "triangles": 112718,
+    "nearZeroArea": 6,
+    "colors": 4,
+    "waterTriangles": 0
+  },
+  "1-2": {
+    "vertices": 15738,
+    "triangles": 21582,
+    "nearZeroArea": 4,
+    "colors": 9,
+    "waterTriangles": 0
+  },
+  "1-1": {
+    "vertices": 93340,
+    "triangles": 128028,
+    "nearZeroArea": 4,
+    "colors": 9,
+    "waterTriangles": 0
+  },
+  "2-2": {
+    "vertices": 23493,
+    "triangles": 26114,
+    "nearZeroArea": 0,
+    "colors": 10,
+    "waterTriangles": 0
+  },
+  "2-1": {
+    "vertices": 98129,
+    "triangles": 155508,
+    "nearZeroArea": 7,
+    "colors": 10,
+    "waterTriangles": 0
+  },
+  "3-2": {
+    "vertices": 11179,
+    "triangles": 19134,
+    "nearZeroArea": 0,
+    "colors": 6,
+    "waterTriangles": 1414
+  },
+  "3-1": {
+    "vertices": 58738,
+    "triangles": 108410,
+    "nearZeroArea": 0,
+    "colors": 6,
+    "waterTriangles": 1414
+  },
+  "color-0": 24,
+  "color-1": 10,
+  "color-2": 22,
+  "margins": [
+    2.200000000000003,
+    2.200000000000003,
+    2.1999999999999886,
+    2.1999999999999886,
+    2.1999999999999886
+  ],
+  "connections": [
+    0.6839705131195046,
+    0.480000000000004,
+    0.4799999999999969
+  ],
+  "color-3": 22,
+  "terrain": {
+    "original": 143558,
+    "added": 237159,
+    "boundaries": [
+      3302,
+      8827,
+      18984,
+      15462
+    ],
+    "finite": true,
+    "triangles": 756642
+  },
+  "luma": {
+    "ridge-after-1": 112.3,
+    "ridge-after-3": 112.3,
+    "ridge-after-0": 112.3,
+    "reduced-2-1": 119.49,
+    "reduced-2-3": 119.49,
+    "reduced-2-5": 119.49,
+    "reduced-2-7": 119.49,
+    "restored": 119.51
+  },
+  "routes": 12,
+  "minRegionalClearance": 9.480211951274441,
+  "minWaterClearance": 145.95999999999995,
+  "video": {
+    "framesFromChrome": 748,
+    "captureSeconds": 28.55069899559021,
+    "encodedSeconds": 28.833333
+  }
+}

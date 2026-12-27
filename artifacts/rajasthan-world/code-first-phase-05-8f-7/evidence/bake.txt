@@ -1,0 +1,16 @@
+Before | RAM available 6351/15337 MiB | NVIDIA VRAM 1911 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f7-bake.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4107/?bake
+0 2 { count: 10468, architecture: 16198, triangles: 16198, step: 0.36 }
+0 1 { count: 67925, architecture: 112718, triangles: 112718, step: 0.0756 }
+Navigation http://127.0.0.1:4107/?bake
+1 2 { count: 15738, architecture: 21582, triangles: 21582, step: 3 }
+1 1 { count: 93340, architecture: 128028, triangles: 128028, step: 0.63 }
+Navigation http://127.0.0.1:4107/?bake
+2 2 { count: 23493, architecture: 26114, triangles: 26114, step: 4 }
+2 1 { count: 98129, architecture: 155508, triangles: 155508, step: 0.84 }
+Navigation http://127.0.0.1:4107/?bake
+3 2 { count: 11179, architecture: 17720, triangles: 19134, step: 2.5 }
+3 1 { count: 58738, architecture: 106996, triangles: 108410, step: 0.525 }
+After | RAM available 6831/15337 MiB | NVIDIA VRAM 1523 MiB | scope peak 932.4 MiB
+Peak/min summary | Min RAM 5418 MiB | Peak VRAM 1950 MiB | Scope peak 932.4 MiB
