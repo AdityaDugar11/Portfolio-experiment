@@ -1,5 +1,13 @@
 # Decision log
 
+## 05.8F.8 · 27 December 2026
+
+Use one refined roof and site-specific elevation references. Replace the F.7 southeast F1 deformation with a uniform .067 Kumbhalgarh display scale. Amber uses .082 and Mehrangarh .108. All three visual scale choices require owner review. Retain separate lower and upper gateways, interpret short curtain returns and graded approaches, and keep the unfinished battery open. Review [assumptions and measurements](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/ARCHITECTURAL_CONTINUITY.md).
+
+Use opaque swaps, one renderer, one native assembly, a 16 MiB shared decoded image limit, and separate Amber reflection preparation. Native inspection is preview-only. The 50 ms navigation target remains unmet. Preserve existing resource guards.
+
+[F.8 checkpoint and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/PROGRESS.md)
+
 ## 05.8F.7 · 27 December 2026
 
 Retain one canvas and renderer. Use a shared refined roof, site palettes, selective worker preparation and derived geometry. Review the interpreted Junagarh footprint heights, Mehrangarh landings, Kumbhalgarh road and distal F1 map adjustment. Retain the approved native Amber garden and lake.

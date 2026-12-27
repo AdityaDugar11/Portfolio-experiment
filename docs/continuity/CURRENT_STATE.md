@@ -1,5 +1,13 @@
 # Current state
 
+## 05.8F.8 · 27 December 2026
+
+F.8 is an isolated owner-review candidate, incomplete and unfrozen. The owner rejected F.7. Local main and fetched origin/main matched at `33f19464d993066cb7cba03befa0ff084432b162`, including F.7 and its records. The clean starting point supersedes the historical 7d5c430 baseline. F.8 and these five records remain uncommitted. No push or deployment.
+
+The map transferred 4.84 MB cold and the four-fort route 26.05 MB. Chrome WebGL2 completed the 12 directed switches and close inspection on four forts. All 4,312 protected hashes matched. Three normal selection deadlines, worst gaps, stress recovery and the missing Page 01 portrait remain open. Review [results](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/VERIFICATION.md).
+
+[F.8 checkpoint and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/PROGRESS.md)
+
 ## 05.8F.7 · 27 December 2026
 
 F.7 is incomplete and awaiting owner visual and technical review. The cold route fell to 27.05 MB, with a 4.74 MB map. All four detail deadlines and the worst-gap target remain unmet. The pre-existing missing Page 01 portrait blocks full regression sign-off.

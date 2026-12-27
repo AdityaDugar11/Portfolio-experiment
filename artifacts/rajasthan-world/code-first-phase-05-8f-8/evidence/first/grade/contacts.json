@@ -1,0 +1,63 @@
+{
+  "access": {
+    "sampled": 124,
+    "minimum": 0.6741224635101588,
+    "maximum": 1.6581211250680497,
+    "below": 0
+  },
+  "templeLinks": [
+    {
+      "sampled": 18,
+      "minimum": 0.6860875756496938,
+      "maximum": 0.7577358490566013,
+      "below": 0
+    },
+    {
+      "sampled": 29,
+      "minimum": 0.7045995016020044,
+      "maximum": 0.7466571733713039,
+      "below": 0
+    }
+  ],
+  "stairToApronVertical": 0.013999999999995794,
+  "stairToApronOverlap": 0.2289999999999992,
+  "rearThresholdRise": 0.11711205575943495,
+  "wall": [
+    {
+      "mesh": "junagarh-realism-rounded-merlons",
+      "initial": 2.4000000000000035,
+      "zoom": 2.151237032648722,
+      "pan": 0.2564191669827545
+    },
+    {
+      "mesh": "carving",
+      "initial": 2.4000000000000026,
+      "zoom": 2.1512370326486376,
+      "pan": 0.256419166982251
+    },
+    {
+      "mesh": "trim",
+      "initial": 2.4,
+      "zoom": 2.151237032648449,
+      "pan": 0.256419166982579
+    },
+    {
+      "mesh": "public/0/-1/ochre",
+      "initial": 2.4000000000000044,
+      "zoom": 2.1512370326486265,
+      "pan": 0.25641916698245065
+    }
+  ],
+  "bridge": {
+    "sampled": 177,
+    "minimum": 0.039999999999999925,
+    "maximum": 1.5219585098612072,
+    "below": 0
+  },
+  "lowerApproach": {
+    "sampled": 368,
+    "minimum": -0.7517303790276721,
+    "maximum": 1.4184090577063557,
+    "below": 8
+  }
+}

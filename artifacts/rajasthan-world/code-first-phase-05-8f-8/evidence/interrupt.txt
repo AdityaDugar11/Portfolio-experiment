@@ -1,0 +1,9 @@
+Before | RAM available 7245/15337 MiB | NVIDIA VRAM 2183 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f8-interrupt.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4108/
+[ 'detail', 3115.10000000149, { geometries: 122, textures: 34 } ]
+[ 'map', 1539.4000000022352, { geometries: 25, textures: 11 } ]
+Navigation http://127.0.0.1:4108/page01/
+console Failed to load resource: the server responded with a status of 404 (Not Found)
+After | RAM available 7010/15337 MiB | NVIDIA VRAM 2196 MiB | scope peak 1500.7 MiB
+Peak/min summary | Min RAM 5581 MiB | Peak VRAM 2629 MiB | Scope peak 1500.7 MiB

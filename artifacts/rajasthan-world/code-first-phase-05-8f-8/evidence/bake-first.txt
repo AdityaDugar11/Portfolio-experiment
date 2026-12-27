@@ -1,0 +1,28 @@
+Before | RAM available 6071/15337 MiB | NVIDIA VRAM 2338 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f8-bake.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4108/?bake
+0 2 { count: 10468, architecture: 16198, triangles: 16198, step: 0.36 }
+0 1 { count: 67925, architecture: 112711, triangles: 112711, step: 0.0756 }
+Navigation http://127.0.0.1:4108/?bake
+1 2 { count: 15804, architecture: 21662, triangles: 21662, step: 3 }
+1 1 { count: 93434, architecture: 128172, triangles: 128172, step: 0.63 }
+Navigation http://127.0.0.1:4108/?bake
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: nn is not iterable
+    at X0 (http://127.0.0.1:4108/assets/forts-DEa9ic4J.js:464:45422)
+    at xr (http://127.0.0.1:4108/assets/forts-DEa9ic4J.js:464:46410)
+    at Lr (http://127.0.0.1:4108/assets/forts-DEa9ic4J.js:611:3118)
+    at async uh (http://127.0.0.1:4108/assets/index-Db1IN-u8.js:3828:60500)
+    at async location.search.window.bake (http://127.0.0.1:4108/assets/index-Db1IN-u8.js:4280:24247)
+    at async <anonymous>:337:30
+    at /home/adityadugar/Documents/Projects/Portfolio-experiment/artifacts/rajasthan-world/code-first-phase-05-8f-8/browser.mjs:28:31 {
+  log: []
+}
+
+Node.js v26.7.0
+After | RAM available 5985/15337 MiB | NVIDIA VRAM 2362 MiB | scope peak 1032.3 MiB
+Peak/min summary | Min RAM 5375 MiB | Peak VRAM 2481 MiB | Scope peak 1032.3 MiB
+Guard stopped: living-signal-rajasthan-058f8-bake.scope exited with code 1

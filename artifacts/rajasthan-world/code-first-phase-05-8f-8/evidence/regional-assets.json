@@ -1,0 +1,82 @@
+{
+ "Diffuse-BpeRxHfd.jpg": [
+  854615,
+  69323,
+  [
+   448,
+   448
+  ]
+ ],
+ "nor_gl-CDzggc7B.jpg": [
+  910654,
+  86668,
+  [
+   448,
+   448
+  ]
+ ],
+ "Rough-A4QIHJ_C.jpg": [
+  541768,
+  34924,
+  [
+   448,
+   448
+  ]
+ ],
+ "nor_gl-BJZBxurP.jpg": [
+  884706,
+  74052,
+  [
+   448,
+   448
+  ]
+ ],
+ "Rough-DksZx_0Z.jpg": [
+  291218,
+  3348,
+  [
+   448,
+   448
+  ]
+ ],
+ "gravel-Diffuse-iYqaRhd9.jpg": [
+  947222,
+  57663,
+  [
+   448,
+   448
+  ]
+ ],
+ "gravel-nor_gl-C1vz5-gn.jpg": [
+  1185078,
+  74223,
+  [
+   448,
+   448
+  ]
+ ],
+ "Displacement-Mg5-Fdip.jpg": [
+  254097,
+  25972,
+  [
+   448,
+   448
+  ]
+ ],
+ "vegetation-ground-BL6o2ako.webp": [
+  854444,
+  224136,
+  [
+   896,
+   804
+  ]
+ ],
+ "terrain-Cl2UWD0M.bin": {
+  "roundtrip": true,
+  "sha256": "7b5b905feba60d264942a680b2c81e5c6f43bcdc93899f0b4ef91daba97bc1e6"
+ },
+ "aravalli-BrFwLi1G.bin": {
+  "roundtrip": true,
+  "sha256": "306167fa820b2b7dc1913a43bc555224e473aa11898a4f7bfba2583ecf16000a"
+ }
+}

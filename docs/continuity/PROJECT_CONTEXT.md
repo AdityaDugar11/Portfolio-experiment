@@ -1,5 +1,11 @@
 # Project context
 
+## 05.8F.8 · 27 December 2026
+
+The active task addresses terrain, architectural connections, distance representations and native inspection at Junagarh, Mehrangarh, Kumbhalgarh and Amber only. The latest ten screenshots and prior marked locations are indexed in the [defect inventory](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/OWNER_SCREENSHOT_DEFECT_INVENTORY.md). Shared derivative inputs leave approved original assemblies and geographic anchors untouched. Amber's F.4 garden and lake remain authoritative. No new asset source or cost. Distant terrain, color and vegetation still vary at the native swap. No physical mobile verification.
+
+[F.8 checkpoint and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/PROGRESS.md)
+
 ## 05.8F.7 · 27 December 2026
 
 The owner reviewed F.6 and withheld visual approval. F.7 consolidates the previously proposed F.7–F.10 corrections in one isolated four-fort prototype. The accepted source reconstructions including Amber F.4, regional assets, production and historical evidence remain protected.

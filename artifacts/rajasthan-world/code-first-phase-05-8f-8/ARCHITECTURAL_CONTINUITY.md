@@ -1,0 +1,25 @@
+# Gate, terrace and approach continuity
+
+The [build adapters](repairs.mts) apply to isolated worker, native and bake inputs. The original assemblies remain unchanged. Existing survey and reference constraints carry over. All newly routed paths, infill, grading and returns below are **interpretive**. No new historical evidence establishes their exact form.
+
+## Kumbhalgarh
+
+The lower winding road previously belonged to a hidden alternate gate group. Keep that road visible up to Hanuman Pol at (119, 233). The monumental Ram Pol derivative is rotated .72 radians. Following the obsolete continuation would bypass the exposed stair toe. The new [alignment](circulation.ts) turns behind the lower gate and follows the grade around to a rubble-backed landing. The gates stay separate. An invented straight defensive wall between them would obscure that distinction.
+
+The landing is 8.65 × 6.2 m at 66.59 m. Its top differs from the last tread by 14 mm with 229 mm longitudinal overlap. The retained stair and side beds reach below the cut. The first rear riser used to start at 89.533 m against a floor at 85 m. Cutting back the slope brings it to 85.117 m. Compare [earlier](evidence/before-check-2.json) and [current](evidence/verify-check-2.json) junction records. The two short wing returns run from gate-local (±51, −9.5) to existing curtain stations (110, 171) and (192, 149). The eastern line also reaches its drum. These joins require review against the intended defense line.
+
+Beyond the entrance, inspect the [lower turn and rear stairs](evidence/gate-plan.png), [middle platforms](evidence/kartar.png), [shelf and summit](evidence/side-2.png) and [reverse](evidence/reverse-2.png). The four stepped platforms keep corner-based deep foundations and filled cross-stairs. Five sampled runs have at least 2.20 m footing margin. The rear gate, west curtain and east return checks give 0.48 m minimum over 26, 13 and 28 stations respectively. These measurements cover the named sections. They do not certify every new joint, roof, decorative edge or threshold. Door leaves are static. A walk simulation up the whole summit route remains unverified.
+
+The two temple spurs approach the circular pavilion and the far terrace stair. The planting, ledge and outcrop exceptions now respect access. Compare the obstruction at the [first landing attempt](evidence/first/stair-toe.png) and [final view](evidence/stair-toe.png). Sampling the access and branches gave 124, 18 and 29 centerline measurements above the signed field. Smallest margins were 0.674, 0.686 and 0.705 m respectively. The paths include structural thickness. Check their outer edges and the steep turn in [paired views](evidence/kumbhalgarh.jpg). The remote F1 line retains its native horizontal proportions under the [uniform display transform](TERRAIN_INTEGRATION.md).
+
+## Mehrangarh
+
+The inherited south and north returns meet crest stations (39, 48) and (76, −124). The east shelf continues to (47, 32). These lines turn around the entrance instead of closing the gate. The two low flanks now step down to the outer approach. The source identifies an unfinished lower battery. Its open side and the route between shelves remain. The owner's upper-right mark cannot uniquely distinguish the battery and flanks. See [paired cameras](evidence/mehrangarh.jpg).
+
+The sloped coping follows both ends of each wall section. The original flat-box method could miss by 2.70 m. The current 270 checked sections have maximum arithmetic error 1.42 × 10⁻¹⁴ m. This verifies rail elevation only. Walls sample multiple positions across the base. The bridge and lower road continue to low arrival grades at (155, 70) and (−48, −320). The [first grade](evidence/first/grade/contacts.json) buried 8 of 368 lower centerline samples, worst −0.752 m. Extending the cut fixed those samples. Final minimum deck margins are 0.080 m across 177 bridge samples and 0.180 m across 368 lower road samples. Sharp bends, the road ends beyond the modeled site and the exposed abutment remain visible.
+
+## Scope of numerical evidence
+
+[Station checks](contacts.py) interpolate grid heights below design lines, including the approach extensions. [Results](evidence/contacts.json) are independent of the final visual assessment. Sampling a centerline cannot rule out penetration at the edges or prove full bearing between all rendered triangles. [Mesh checks](evidence/validation.json) cover topology and selected supports. Junagarh retains its courts and F.7 ranges. Amber retains its native terrace and path geometry. Neither site received a new historical reconstruction or a complete structural survey.
+
+Two additional plan checks place both return starts 1.28 m inside the rotated wing boxes. Their opposite stations occur on the original west and court lines. The three Mehrangarh return stations lie 1.308, 1.992 and 0.077 m from the closest crest polyline segment. Those offsets are inside the nominal 2.1 m batter dimension. The test is a plan proximity check, without a solid intersection test at each elevation.

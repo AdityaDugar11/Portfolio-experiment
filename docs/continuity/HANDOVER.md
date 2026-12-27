@@ -1,5 +1,13 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.8F.8 · 27 December 2026
+
+The guarded review listener was verified at [127.0.0.1:4108](http://127.0.0.1:4108/). From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-8f-8/run-guarded.py status`. Use `preview` to launch or `stop` to stop it. Leave historical previews alone. See the [continuous recording](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/evidence/navigation.mp4), matched sheets and original captures before rerunning jobs that write fixed filenames.
+
+Cold selections took 1.61, 2.48, 3.40 and 3.31 s. The stress run included a 15.18 s Kumbhalgarh revisit, a delayed interruption and 31.38 s after resizing. Three fresh interruption sequences restored 25 geometries and 11 textures. No intermittent darkness reproduced. Page 01 still returns 404 for /assets/aditya.png. Keep that separate.
+
+[F.8 checkpoint and evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/PROGRESS.md)
+
 ## 05.8F.7 · 27 December 2026
 
 Use python3 artifacts/rajasthan-world/code-first-phase-05-8f-7/run-guarded.py status from the root. Replace status with preview or stop for the guarded loopback service on 4107. Start with the paired cameras and continuous recording. Review unresolved timing, terrain, junction and Page 01 issues. Preserve the evidence before reruns.

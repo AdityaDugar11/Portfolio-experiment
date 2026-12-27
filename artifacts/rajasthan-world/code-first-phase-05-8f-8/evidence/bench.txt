@@ -1,0 +1,24 @@
+Before | RAM available 6406/15337 MiB | NVIDIA VRAM 2303 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f8-bench.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4108/
+[ 'detail', 1609.6000000014901, { geometries: 54, textures: 37 } ]
+[ 'detail', 2481.800000000745, { geometries: 62, textures: 22 } ]
+[ 'detail', 3399.400000002235, { geometries: 122, textures: 34 } ]
+[ 'detail', 3310, { geometries: 342, textures: 41 } ]
+[ 'map', 1545.0999999977648, { geometries: 25, textures: 11 } ]
+Navigation http://127.0.0.1:4108/
+[ 'detail', 1541.699999999255, { geometries: 54, textures: 37 } ]
+[ 'detail', 2802.5, { geometries: 62, textures: 22 } ]
+[ 'detail', 3550.39999999851, { geometries: 122, textures: 34 } ]
+[ 'detail', 3221.10000000149, { geometries: 342, textures: 41 } ]
+[ 'map', 1548.800000000745, { geometries: 25, textures: 11 } ]
+Navigation http://127.0.0.1:4108/
+[ 'detail', 1527.5, { geometries: 54, textures: 37 } ]
+[ 'detail', 2834.699999999255, { geometries: 62, textures: 22 } ]
+[ 'detail', 3236.39999999851, { geometries: 122, textures: 34 } ]
+[ 'detail', 3032.800000000745, { geometries: 342, textures: 41 } ]
+[ 'map', 1550.6000000014901, { geometries: 25, textures: 11 } ]
+Navigation http://127.0.0.1:4108/page01/
+console Failed to load resource: the server responded with a status of 404 (Not Found)
+After | RAM available 6446/15337 MiB | NVIDIA VRAM 2302 MiB | scope peak 1233.3 MiB
+Peak/min summary | Min RAM 5134 MiB | Peak VRAM 3048 MiB | Scope peak 1233.3 MiB
