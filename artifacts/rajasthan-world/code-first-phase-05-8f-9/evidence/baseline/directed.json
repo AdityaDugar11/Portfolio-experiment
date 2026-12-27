@@ -1,0 +1,190 @@
+[
+ {
+  "from": -1,
+  "to": 0,
+  "clearance": 25.831238946877942,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 54,
+   "textures": 37
+  },
+  "programs": 34
+ },
+ {
+  "from": 0,
+  "to": 1,
+  "clearance": 22.374962845057688,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 62,
+   "textures": 22
+  },
+  "programs": 26
+ },
+ {
+  "from": 1,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 122,
+   "textures": 34
+  },
+  "programs": 32
+ },
+ {
+  "from": 2,
+  "to": 0,
+  "clearance": 6.918214925403404,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 54,
+   "textures": 37
+  },
+  "programs": 36
+ },
+ {
+  "from": 0,
+  "to": 3,
+  "clearance": 11.755117494505608,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 342,
+   "textures": 41
+  },
+  "programs": 95
+ },
+ {
+  "from": 3,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "water": 145.96229319204795,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 122,
+   "textures": 34
+  },
+  "programs": 35
+ },
+ {
+  "from": 2,
+  "to": 1,
+  "clearance": 6.9189058395259515,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 62,
+   "textures": 22
+  },
+  "programs": 29
+ },
+ {
+  "from": 1,
+  "to": 3,
+  "clearance": 11.755117494505608,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 342,
+   "textures": 41
+  },
+  "programs": 95
+ },
+ {
+  "from": 3,
+  "to": 0,
+  "clearance": 11.755672084268506,
+  "water": 145.96700741467342,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 54,
+   "textures": 37
+  },
+  "programs": 39
+ },
+ {
+  "from": 0,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 122,
+   "textures": 34
+  },
+  "programs": 35
+ },
+ {
+  "from": 2,
+  "to": 3,
+  "clearance": 6.9189058395259515,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 342,
+   "textures": 41
+  },
+  "programs": 95
+ },
+ {
+  "from": 3,
+  "to": 1,
+  "clearance": 11.755525247777124,
+  "water": 145.96515208979523,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 62,
+   "textures": 22
+  },
+  "programs": 29
+ },
+ {
+  "from": 1,
+  "to": 0,
+  "clearance": 22.37866810001725,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 54,
+   "textures": 37
+  },
+  "programs": 39
+ },
+ {
+  "from": 0,
+  "to": -1,
+  "clearance": 25.83448906113072,
+  "canvas": true,
+  "count": 1,
+  "stage": "map",
+  "memory": {
+   "geometries": 25,
+   "textures": 11
+  },
+  "programs": 22
+ }
+]

@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.8F.9 · 27 December 2026
+
+The owner made integrated-first development and controlled multi-agent execution permanent. Build forts in the shared world. Use historical standalones as regression references. Assign separate ownership to actual specialists, with the lead integrating and verifying one guarded heavy job at a time. See [AGENTS.md](../../AGENTS.md). The F.9 engineering choices and interpretive geography remain subject to review. F.8 was pushed by the owner and remains unapproved.
+
 ## 05.8F.8 · 27 December 2026
 
 Use one refined roof and site-specific elevation references. Replace the F.7 southeast F1 deformation with a uniform .067 Kumbhalgarh display scale. Amber uses .082 and Mehrangarh .108. All three visual scale choices require owner review. Retain separate lower and upper gateways, interpret short curtain returns and graded approaches, and keep the unfinished battery open. Review [assumptions and measurements](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/ARCHITECTURAL_CONTINUITY.md).

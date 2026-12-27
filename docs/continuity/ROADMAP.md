@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.8F.9 · 27 December 2026
+
+Stop at the isolated [F.9 review](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). The next decision is owner review of appearance, interpreted defensive works, hydrology, navigation and measured limits. No approval, freeze, additional fort, interiors, cinematic choreography, production edits, commit, push or deployment. Prior roadmap entries below are historical.
+
 ## 05.8F.8 · 27 December 2026
 
 Stop after the F.8 four-fort review package. No approval, freeze, next fort, interiors, production journey, commit, push or deployment. Await owner review of the reduced miniature sizes, F1 fit, interpreted gate and landing geometry, Junagarh stone and visible tier changes. [Timing and memory evidence](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/PERFORMANCE.md) still precludes performance sign-off. Further engineering and any protected Page 01 work require separate direction.

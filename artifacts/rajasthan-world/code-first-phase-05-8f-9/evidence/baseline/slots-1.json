@@ -1,0 +1,55 @@
+{
+ " / defense": {
+  "rgb": "ffffff",
+  "tex": 2048,
+  "count": 9640
+ },
+ " / pavement": {
+  "rgb": "9d8a73",
+  "tex": 1024,
+  "count": 1752
+ },
+ " / trim": {
+  "rgb": "d8a879",
+  "tex": 1024,
+  "count": 86244
+ },
+ " / pale": {
+  "rgb": "d3b38b",
+  "tex": 1024,
+  "count": 45376
+ },
+ " / palace": {
+  "rgb": "af7c56",
+  "tex": 1024,
+  "count": 23280
+ },
+ " / carving": {
+  "rgb": "ba875b",
+  "tex": 1024,
+  "count": 21260
+ },
+ " / recess": {
+  "rgb": "35291f",
+  "count": 3968
+ },
+ " / tile": {
+  "rgb": "867462",
+  "tex": 1024,
+  "count": 768
+ },
+ " / weathered": {
+  "rgb": "c1a69c",
+  "tex": 2048,
+  "count": 2696
+ },
+ " / timber": {
+  "rgb": "6f5546",
+  "tex": 768,
+  "count": 768
+ },
+ " / iron": {
+  "rgb": "3c312b",
+  "count": 2880
+ }
+}

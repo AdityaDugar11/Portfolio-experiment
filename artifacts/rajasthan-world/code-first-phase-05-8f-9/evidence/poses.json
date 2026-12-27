@@ -1,0 +1,842 @@
+[
+ {
+  "label": "east-front",
+  "i": 1,
+  "eye": [
+   276,
+   155,
+   -92
+  ],
+  "target": [
+   142,
+   75,
+   -188
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   276,
+   155,
+   -92
+  ],
+  "render": {
+   "frame": 688,
+   "calls": 32,
+   "triangles": 751118,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "east-side",
+  "i": 1,
+  "eye": [
+   221,
+   106,
+   -186
+  ],
+  "target": [
+   140,
+   78,
+   -188
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   221,
+   106,
+   -186
+  ],
+  "render": {
+   "frame": 690,
+   "calls": 33,
+   "triangles": 752570,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "east-rear",
+  "i": 1,
+  "eye": [
+   65,
+   103,
+   -242
+  ],
+  "target": [
+   139,
+   79,
+   -184
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   65,
+   103,
+   -242
+  ],
+  "render": {
+   "frame": 692,
+   "calls": 27,
+   "triangles": 581330,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "east-plan",
+  "i": 1,
+  "eye": [
+   150,
+   191,
+   -194
+  ],
+  "target": [
+   145,
+   75,
+   -186
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   150,
+   191,
+   -194
+  ],
+  "render": {
+   "frame": 694,
+   "calls": 19,
+   "triangles": 530658,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "east-low",
+  "i": 1,
+  "eye": [
+   178,
+   79,
+   -210
+  ],
+  "target": [
+   130,
+   84,
+   -190
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   178,
+   79,
+   -210
+  ],
+  "render": {
+   "frame": 696,
+   "calls": 34,
+   "triangles": 752582,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "east-landing",
+  "i": 1,
+  "eye": [
+   196,
+   126,
+   -305
+  ],
+  "target": [
+   139,
+   58,
+   -221
+  ],
+  "mode": "native",
+  "fov": 42,
+  "world": [
+   196,
+   126,
+   -305
+  ],
+  "render": {
+   "frame": 698,
+   "calls": 35,
+   "triangles": 754394,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-temple-map",
+  "i": 2,
+  "eye": [
+   469,
+   93,
+   89
+  ],
+  "target": [
+   309,
+   80,
+   160
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -10.780749999999998,
+   23.25693,
+   155.39786999999998
+  ],
+  "render": {
+   "frame": 824,
+   "calls": 43,
+   "triangles": 1086911,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-temple-mid",
+  "i": 2,
+  "eye": [
+   469,
+   93,
+   89
+  ],
+  "target": [
+   309,
+   80,
+   160
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -10.780749999999998,
+   23.25693,
+   155.39786999999998
+  ],
+  "render": {
+   "frame": 826,
+   "calls": 43,
+   "triangles": 1231933,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-temple-native",
+  "i": 2,
+  "eye": [
+   469,
+   93,
+   89
+  ],
+  "target": [
+   309,
+   80,
+   160
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   469,
+   93,
+   89
+  ],
+  "render": {
+   "frame": 828,
+   "calls": 91,
+   "triangles": 1563280,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-platform-map",
+  "i": 2,
+  "eye": [
+   418,
+   92,
+   351
+  ],
+  "target": [
+   299,
+   76,
+   153
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -14.19775,
+   23.18993,
+   172.95186999999999
+  ],
+  "render": {
+   "frame": 830,
+   "calls": 58,
+   "triangles": 1137149,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-platform-mid",
+  "i": 2,
+  "eye": [
+   418,
+   92,
+   351
+  ],
+  "target": [
+   299,
+   76,
+   153
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -14.19775,
+   23.18993,
+   172.95186999999999
+  ],
+  "render": {
+   "frame": 832,
+   "calls": 58,
+   "triangles": 1282171,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-platform-native",
+  "i": 2,
+  "eye": [
+   418,
+   92,
+   351
+  ],
+  "target": [
+   299,
+   76,
+   153
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   418,
+   92,
+   351
+  ],
+  "render": {
+   "frame": 834,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-reverse-map",
+  "i": 2,
+  "eye": [
+   225,
+   84,
+   -310
+  ],
+  "target": [
+   103,
+   70,
+   -72
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -27.128749999999997,
+   22.65393,
+   128.66486999999998
+  ],
+  "render": {
+   "frame": 836,
+   "calls": 47,
+   "triangles": 1101455,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-reverse-mid",
+  "i": 2,
+  "eye": [
+   225,
+   84,
+   -310
+  ],
+  "target": [
+   103,
+   70,
+   -72
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -27.128749999999997,
+   22.65393,
+   128.66486999999998
+  ],
+  "render": {
+   "frame": 838,
+   "calls": 47,
+   "triangles": 1246477,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-reverse-native",
+  "i": 2,
+  "eye": [
+   225,
+   84,
+   -310
+  ],
+  "target": [
+   103,
+   70,
+   -72
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   225,
+   84,
+   -310
+  ],
+  "render": {
+   "frame": 840,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-outer-map",
+  "i": 2,
+  "eye": [
+   -345,
+   111,
+   27
+  ],
+  "target": [
+   -80,
+   74,
+   76
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -65.31875,
+   24.46293,
+   151.24387
+  ],
+  "render": {
+   "frame": 842,
+   "calls": 59,
+   "triangles": 1170525,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-outer-mid",
+  "i": 2,
+  "eye": [
+   -345,
+   111,
+   27
+  ],
+  "target": [
+   -80,
+   74,
+   76
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -65.31875,
+   24.46293,
+   151.24387
+  ],
+  "render": {
+   "frame": 844,
+   "calls": 59,
+   "triangles": 1315547,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-outer-native",
+  "i": 2,
+  "eye": [
+   -345,
+   111,
+   27
+  ],
+  "target": [
+   -80,
+   74,
+   76
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   -345,
+   111,
+   27
+  ],
+  "render": {
+   "frame": 846,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-wall-map",
+  "i": 2,
+  "eye": [
+   463,
+   84,
+   446
+  ],
+  "target": [
+   238,
+   67,
+   235
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -11.182749999999999,
+   22.65393,
+   179.31687
+  ],
+  "render": {
+   "frame": 848,
+   "calls": 55,
+   "triangles": 1121909,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-wall-mid",
+  "i": 2,
+  "eye": [
+   463,
+   84,
+   446
+  ],
+  "target": [
+   238,
+   67,
+   235
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -11.182749999999999,
+   22.65393,
+   179.31687
+  ],
+  "render": {
+   "frame": 850,
+   "calls": 55,
+   "triangles": 1266931,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-wall-native",
+  "i": 2,
+  "eye": [
+   463,
+   84,
+   446
+  ],
+  "target": [
+   238,
+   67,
+   235
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   463,
+   84,
+   446
+  ],
+  "render": {
+   "frame": 852,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-crossing-map",
+  "i": 2,
+  "eye": [
+   398,
+   116,
+   332
+  ],
+  "target": [
+   269,
+   72,
+   181
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -15.537749999999999,
+   24.79793,
+   171.67887
+  ],
+  "render": {
+   "frame": 854,
+   "calls": 55,
+   "triangles": 1129793,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-crossing-mid",
+  "i": 2,
+  "eye": [
+   398,
+   116,
+   332
+  ],
+  "target": [
+   269,
+   72,
+   181
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -15.537749999999999,
+   24.79793,
+   171.67887
+  ],
+  "render": {
+   "frame": 856,
+   "calls": 55,
+   "triangles": 1274815,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-crossing-native",
+  "i": 2,
+  "eye": [
+   398,
+   116,
+   332
+  ],
+  "target": [
+   269,
+   72,
+   181
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   398,
+   116,
+   332
+  ],
+  "render": {
+   "frame": 858,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-high-map",
+  "i": 2,
+  "eye": [
+   408,
+   410,
+   525
+  ],
+  "target": [
+   132,
+   74,
+   137
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -14.867749999999997,
+   44.49593,
+   184.60987
+  ],
+  "render": {
+   "frame": 860,
+   "calls": 58,
+   "triangles": 1133641,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-high-mid",
+  "i": 2,
+  "eye": [
+   408,
+   410,
+   525
+  ],
+  "target": [
+   132,
+   74,
+   137
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -14.867749999999997,
+   44.49593,
+   184.60987
+  ],
+  "render": {
+   "frame": 862,
+   "calls": 58,
+   "triangles": 1278663,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-high-native",
+  "i": 2,
+  "eye": [
+   408,
+   410,
+   525
+  ],
+  "target": [
+   132,
+   74,
+   137
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   408,
+   410,
+   525
+  ],
+  "render": {
+   "frame": 864,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-valley-map",
+  "i": 2,
+  "eye": [
+   295,
+   236,
+   545
+  ],
+  "target": [
+   172,
+   67,
+   276
+  ],
+  "mode": "map",
+  "fov": 52,
+  "world": [
+   -22.43875,
+   32.83793,
+   185.94986999999998
+  ],
+  "render": {
+   "frame": 866,
+   "calls": 61,
+   "triangles": 1144365,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-valley-mid",
+  "i": 2,
+  "eye": [
+   295,
+   236,
+   545
+  ],
+  "target": [
+   172,
+   67,
+   276
+  ],
+  "mode": "mid",
+  "fov": 52,
+  "world": [
+   -22.43875,
+   32.83793,
+   185.94986999999998
+  ],
+  "render": {
+   "frame": 868,
+   "calls": 61,
+   "triangles": 1289387,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "ridge-valley-native",
+  "i": 2,
+  "eye": [
+   295,
+   236,
+   545
+  ],
+  "target": [
+   172,
+   67,
+   276
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   295,
+   236,
+   545
+  ],
+  "render": {
+   "frame": 870,
+   "calls": 92,
+   "triangles": 1563292,
+   "points": 0,
+   "lines": 0
+  }
+ }
+]

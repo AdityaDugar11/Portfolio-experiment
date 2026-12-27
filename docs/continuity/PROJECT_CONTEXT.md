@@ -1,5 +1,9 @@
 # Project context
 
+## 05.8F.9 · 27 December 2026
+
+The owner’s pushed F.8 is the unapproved baseline for [F.9](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). Scope stays with Junagarh, Mehrangarh, Kumbhalgarh and Amber inside the isolated shared world. The [17 owner observations](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/OWNER_SCREENSHOT_DEFECT_INVENTORY.md) supersede prior review lists. Retain the F.8 display scales, geographic anchors, existing architecture and frozen sources. Production pages, portrait and story remain protected.
+
 ## 05.8F.8 · 27 December 2026
 
 The active task addresses terrain, architectural connections, distance representations and native inspection at Junagarh, Mehrangarh, Kumbhalgarh and Amber only. The latest ten screenshots and prior marked locations are indexed in the [defect inventory](../../artifacts/rajasthan-world/code-first-phase-05-8f-8/OWNER_SCREENSHOT_DEFECT_INVENTORY.md). Shared derivative inputs leave approved original assemblies and geographic anchors untouched. Amber's F.4 garden and lake remain authoritative. No new asset source or cost. Distant terrain, color and vegetation still vary at the native swap. No physical mobile verification.

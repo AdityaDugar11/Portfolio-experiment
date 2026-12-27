@@ -1,0 +1,10 @@
+Before | RAM available 5450/15337 MiB | NVIDIA VRAM 2150 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-058f9-verify.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4109/
+[ 'detail', 1190.3000000044703, { geometries: 58, textures: 39 } ]
+[ 'detail', 1701.3999999985099, { geometries: 67, textures: 24 } ]
+[ 'detail', 3035, { geometries: 127, textures: 36 } ]
+[ 'detail', 4512, { geometries: 342, textures: 42 } ]
+[ 'map', 1583.8000000044703, { geometries: 30, textures: 13 } ]
+After | RAM available 5498/15337 MiB | NVIDIA VRAM 2041 MiB | scope peak 1127.1 MiB
+Peak/min summary | Min RAM 4329 MiB | Peak VRAM 2892 MiB | Scope peak 1127.1 MiB

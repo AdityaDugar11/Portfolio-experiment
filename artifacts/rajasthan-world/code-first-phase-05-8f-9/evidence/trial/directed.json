@@ -1,0 +1,232 @@
+[
+ {
+  "settled": 1192.800000000745,
+  "heap": 113274753,
+  "wall": 1798383029.33,
+  "from": -1,
+  "to": 0,
+  "clearance": 25.831238946877942,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 55,
+   "textures": 37
+  },
+  "programs": 35
+ },
+ {
+  "settled": 1684.199999999255,
+  "heap": 150322482,
+  "wall": 1798383031.023,
+  "from": 0,
+  "to": 1,
+  "clearance": 22.374962845057688,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 63,
+   "textures": 22
+  },
+  "programs": 37
+ },
+ {
+  "settled": 2028.5,
+  "heap": 162168793,
+  "wall": 1798383033.062,
+  "from": 1,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 123,
+   "textures": 34
+  },
+  "programs": 43
+ },
+ {
+  "settled": 1677.800000000745,
+  "heap": 101751838,
+  "wall": 1798383035.048,
+  "from": 2,
+  "to": 0,
+  "clearance": 6.919219314935635,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 55,
+   "textures": 37
+  },
+  "programs": 47
+ },
+ {
+  "settled": 2679.400000002235,
+  "heap": 277571708,
+  "wall": 1798383037.741,
+  "from": 0,
+  "to": 3,
+  "clearance": 11.755117494505608,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 344,
+   "textures": 41
+  },
+  "programs": 106
+ },
+ {
+  "settled": 2211.199999999255,
+  "heap": 315378552,
+  "wall": 1798383039.971,
+  "from": 3,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "water": 145.97805846630015,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 123,
+   "textures": 34
+  },
+  "programs": 46
+ },
+ {
+  "settled": 1677.5999999977648,
+  "heap": 177590143,
+  "wall": 1798383041.951,
+  "from": 2,
+  "to": 1,
+  "clearance": 6.9201296206686465,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 63,
+   "textures": 22
+  },
+  "programs": 41
+ },
+ {
+  "settled": 2354.60000000149,
+  "heap": 290225438,
+  "wall": 1798383044.322,
+  "from": 1,
+  "to": 3,
+  "clearance": 11.755117494505608,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 344,
+   "textures": 41
+  },
+  "programs": 107
+ },
+ {
+  "settled": 1690.5999999977648,
+  "heap": 329530777,
+  "wall": 1798383046.028,
+  "from": 3,
+  "to": 0,
+  "clearance": 11.755303306633051,
+  "water": 145.9623477941993,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 55,
+   "textures": 37
+  },
+  "programs": 51
+ },
+ {
+  "settled": 2286.199999999255,
+  "heap": 154022259,
+  "wall": 1798383048.325,
+  "from": 0,
+  "to": 2,
+  "clearance": 6.91794440081852,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 123,
+   "textures": 34
+  },
+  "programs": 47
+ },
+ {
+  "settled": 2391,
+  "heap": 278392290,
+  "wall": 1798383051.004,
+  "from": 2,
+  "to": 3,
+  "clearance": 6.918096564715896,
+  "water": 145.96,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 344,
+   "textures": 41
+  },
+  "programs": 107
+ },
+ {
+  "settled": 1691.199999999255,
+  "heap": 319215899,
+  "wall": 1798383052.709,
+  "from": 3,
+  "to": 1,
+  "clearance": 11.755504867733721,
+  "water": 145.9648945815887,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 63,
+   "textures": 22
+  },
+  "programs": 42
+ },
+ {
+  "settled": 1675,
+  "heap": 375024490,
+  "wall": 1798383054.39,
+  "from": 1,
+  "to": 0,
+  "clearance": 22.37755754192198,
+  "canvas": true,
+  "count": 1,
+  "stage": "detail",
+  "memory": {
+   "geometries": 55,
+   "textures": 37
+  },
+  "programs": 52
+ },
+ {
+  "settled": 1547.199999999255,
+  "heap": 357233673,
+  "wall": 1798383055.947,
+  "from": 0,
+  "to": -1,
+  "clearance": 25.83889464335688,
+  "canvas": true,
+  "count": 1,
+  "stage": "map",
+  "memory": {
+   "geometries": 26,
+   "textures": 11
+  },
+  "programs": 35
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "label": "flank-viaduct-map",
+  "i": 2,
+  "eye": [
+   615,
+   90,
+   105
+  ],
+  "target": [
+   396,
+   76,
+   226
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   -0.998749999999994,
+   23.05593,
+   156.46987
+  ],
+  "render": {
+   "frame": 82,
+   "calls": 42,
+   "triangles": 1071039,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-viaduct-mid",
+  "i": 2,
+  "eye": [
+   615,
+   90,
+   105
+  ],
+  "target": [
+   396,
+   76,
+   226
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   -0.998749999999994,
+   23.05593,
+   156.46987
+  ],
+  "render": {
+   "frame": 84,
+   "calls": 42,
+   "triangles": 1216061,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-viaduct-native",
+  "i": 2,
+  "eye": [
+   615,
+   90,
+   105
+  ],
+  "target": [
+   396,
+   76,
+   226
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   615,
+   90,
+   105
+  ],
+  "render": {
+   "frame": 86,
+   "calls": 94,
+   "triangles": 1564224,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-vijay-map",
+  "i": 2,
+  "eye": [
+   653,
+   106,
+   403
+  ],
+  "target": [
+   460,
+   69,
+   310
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   1.5472500000000053,
+   24.12793,
+   176.43587
+  ],
+  "render": {
+   "frame": 88,
+   "calls": 52,
+   "triangles": 1106379,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-vijay-mid",
+  "i": 2,
+  "eye": [
+   653,
+   106,
+   403
+  ],
+  "target": [
+   460,
+   69,
+   310
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   1.5472500000000053,
+   24.12793,
+   176.43587
+  ],
+  "render": {
+   "frame": 90,
+   "calls": 52,
+   "triangles": 1251401,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-vijay-native",
+  "i": 2,
+  "eye": [
+   653,
+   106,
+   403
+  ],
+  "target": [
+   460,
+   69,
+   310
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   653,
+   106,
+   403
+  ],
+  "render": {
+   "frame": 92,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-south-map",
+  "i": 2,
+  "eye": [
+   239,
+   122,
+   588
+  ],
+  "target": [
+   402,
+   72,
+   293
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   -26.190749999999998,
+   25.199930000000002,
+   188.83087
+  ],
+  "render": {
+   "frame": 94,
+   "calls": 62,
+   "triangles": 1176491,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-south-mid",
+  "i": 2,
+  "eye": [
+   239,
+   122,
+   588
+  ],
+  "target": [
+   402,
+   72,
+   293
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   -26.190749999999998,
+   25.199930000000002,
+   188.83087
+  ],
+  "render": {
+   "frame": 96,
+   "calls": 62,
+   "triangles": 1321513,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-south-native",
+  "i": 2,
+  "eye": [
+   239,
+   122,
+   588
+  ],
+  "target": [
+   402,
+   72,
+   293
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   239,
+   122,
+   588
+  ],
+  "render": {
+   "frame": 98,
+   "calls": 63,
+   "triangles": 1518108,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-north-map",
+  "i": 2,
+  "eye": [
+   -483,
+   136,
+   -323
+  ],
+  "target": [
+   -174,
+   78,
+   -199
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   -74.56475,
+   26.137929999999997,
+   127.79386999999998
+  ],
+  "render": {
+   "frame": 100,
+   "calls": 56,
+   "triangles": 1055535,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-north-mid",
+  "i": 2,
+  "eye": [
+   -483,
+   136,
+   -323
+  ],
+  "target": [
+   -174,
+   78,
+   -199
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   -74.56475,
+   26.137929999999997,
+   127.79386999999998
+  ],
+  "render": {
+   "frame": 102,
+   "calls": 56,
+   "triangles": 1200557,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-north-native",
+  "i": 2,
+  "eye": [
+   -483,
+   136,
+   -323
+  ],
+  "target": [
+   -174,
+   78,
+   -199
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   -483,
+   136,
+   -323
+  ],
+  "render": {
+   "frame": 104,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-west-map",
+  "i": 2,
+  "eye": [
+   -363,
+   123,
+   123
+  ],
+  "target": [
+   -148,
+   93,
+   -69
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   -66.52475,
+   25.26693,
+   157.67586999999997
+  ],
+  "render": {
+   "frame": 106,
+   "calls": 62,
+   "triangles": 1154037,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-west-mid",
+  "i": 2,
+  "eye": [
+   -363,
+   123,
+   123
+  ],
+  "target": [
+   -148,
+   93,
+   -69
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   -66.52475,
+   25.26693,
+   157.67586999999997
+  ],
+  "render": {
+   "frame": 108,
+   "calls": 62,
+   "triangles": 1299059,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-west-native",
+  "i": 2,
+  "eye": [
+   -363,
+   123,
+   123
+  ],
+  "target": [
+   -148,
+   93,
+   -69
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   -363,
+   123,
+   123
+  ],
+  "render": {
+   "frame": 110,
+   "calls": 59,
+   "triangles": 1544828,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-bank-map",
+  "i": 2,
+  "eye": [
+   480,
+   202,
+   702
+  ],
+  "target": [
+   206,
+   62,
+   300
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   -10.043749999999996,
+   30.55993,
+   196.46886999999998
+  ],
+  "render": {
+   "frame": 112,
+   "calls": 63,
+   "triangles": 1111133,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-bank-mid",
+  "i": 2,
+  "eye": [
+   480,
+   202,
+   702
+  ],
+  "target": [
+   206,
+   62,
+   300
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   -10.043749999999996,
+   30.55993,
+   196.46886999999998
+  ],
+  "render": {
+   "frame": 114,
+   "calls": 63,
+   "triangles": 1256155,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-bank-native",
+  "i": 2,
+  "eye": [
+   480,
+   202,
+   702
+  ],
+  "target": [
+   206,
+   62,
+   300
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   480,
+   202,
+   702
+  ],
+  "render": {
+   "frame": 116,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-reverse-map",
+  "i": 2,
+  "eye": [
+   680,
+   157,
+   274
+  ],
+  "target": [
+   379,
+   78,
+   177
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   3.356250000000003,
+   27.54493,
+   167.79287
+  ],
+  "render": {
+   "frame": 118,
+   "calls": 51,
+   "triangles": 1108163,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-reverse-mid",
+  "i": 2,
+  "eye": [
+   680,
+   157,
+   274
+  ],
+  "target": [
+   379,
+   78,
+   177
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   3.356250000000003,
+   27.54493,
+   167.79287
+  ],
+  "render": {
+   "frame": 120,
+   "calls": 51,
+   "triangles": 1253185,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-reverse-native",
+  "i": 2,
+  "eye": [
+   680,
+   157,
+   274
+  ],
+  "target": [
+   379,
+   78,
+   177
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   680,
+   157,
+   274
+  ],
+  "render": {
+   "frame": 122,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-perimeter-map",
+  "i": 2,
+  "eye": [
+   2160,
+   1320,
+   1100
+  ],
+  "target": [
+   505,
+   74,
+   -438
+  ],
+  "mode": "map",
+  "fov": 53,
+  "world": [
+   102.51625,
+   105.46593000000001,
+   223.13486999999998
+  ],
+  "render": {
+   "frame": 124,
+   "calls": 64,
+   "triangles": 1083221,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-perimeter-mid",
+  "i": 2,
+  "eye": [
+   2160,
+   1320,
+   1100
+  ],
+  "target": [
+   505,
+   74,
+   -438
+  ],
+  "mode": "mid",
+  "fov": 53,
+  "world": [
+   102.51625,
+   105.46593000000001,
+   223.13486999999998
+  ],
+  "render": {
+   "frame": 126,
+   "calls": 64,
+   "triangles": 1228243,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "flank-perimeter-native",
+  "i": 2,
+  "eye": [
+   2160,
+   1320,
+   1100
+  ],
+  "target": [
+   505,
+   74,
+   -438
+  ],
+  "mode": "native",
+  "fov": 53,
+  "world": [
+   2160,
+   1320,
+   1100
+  ],
+  "render": {
+   "frame": 128,
+   "calls": 95,
+   "triangles": 1564236,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "lake-grazing",
+  "i": 3,
+  "eye": [
+   279,
+   3.25,
+   99
+  ],
+  "target": [
+   224,
+   2.8,
+   34
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   279,
+   3.25,
+   99
+  ],
+  "render": {
+   "frame": 306,
+   "calls": 515,
+   "triangles": 2284650,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "lake-south",
+  "i": 3,
+  "eye": [
+   286,
+   4.6,
+   -56
+  ],
+  "target": [
+   225,
+   4.3,
+   9
+  ],
+  "mode": "native",
+  "fov": 54,
+  "world": [
+   286,
+   4.6,
+   -56
+  ],
+  "render": {
+   "frame": 309,
+   "calls": 427,
+   "triangles": 2085022,
+   "points": 0,
+   "lines": 0
+  }
+ },
+ {
+  "label": "lake-plinth",
+  "i": 3,
+  "eye": [
+   264,
+   2.4,
+   112
+  ],
+  "target": [
+   220,
+   3,
+   27
+  ],
+  "mode": "native",
+  "fov": 52,
+  "world": [
+   264,
+   2.4,
+   112
+  ],
+  "render": {
+   "frame": 312,
+   "calls": 457,
+   "triangles": 2150634,
+   "points": 0,
+   "lines": 0
+  }
+ }
+]

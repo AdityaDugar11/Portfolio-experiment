@@ -1,0 +1,49 @@
+{
+ "Kumbhalgarh rubble / rubble": {
+  "rgb": "f4f0e9",
+  "tex": 2048,
+  "count": 224
+ },
+ "Kumbhalgarh paving / paving": {
+  "rgb": "f2ebe0",
+  "tex": 1024,
+  "count": 108
+ },
+ "Kumbhalgarh dressed / dressed": {
+  "rgb": "ffeacf",
+  "tex": 2048,
+  "count": 1280
+ },
+ "Kumbhalgarh trim / trim": {
+  "rgb": "fff2da",
+  "tex": 2048,
+  "count": 1200
+ },
+ "Kumbhalgarh plaster / plaster": {
+  "rgb": "f7ead4",
+  "tex": 1024,
+  "count": 5880
+ },
+ " / interior": {
+  "rgb": "4a3e33",
+  "count": 912
+ },
+ "Kumbhalgarh timber / timber": {
+  "rgb": "dcceb9",
+  "tex": 1024,
+  "count": 264
+ },
+ " / iron": {
+  "rgb": "3e352a",
+  "count": 1656
+ },
+ " / garden": {
+  "rgb": "9ba76a",
+  "tex": 1024,
+  "count": 192
+ },
+ " / water": {
+  "rgb": "4f6444",
+  "count": 24
+ }
+}

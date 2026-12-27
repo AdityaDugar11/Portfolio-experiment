@@ -6,6 +6,12 @@ These instructions apply to every coding agent and every conversation working in
 
 The total development and asset acquisition budget is ₹0. Do not use paid models, textures, packs, Blender add-ons, APIs, services, AI credits, subscriptions, payment-dependent trials or Higgsfield. Gemini Veo is optional only when available without payment. Use original, open-source, public-domain or appropriately licensed free assets permitting public portfolio deployment; verify individual licenses and record provenance and required attribution. Free download alone does not grant reuse rights. This policy applies to all phases.
 
+## Permanent Rajasthan workflow · owner direction of 27 December 2026
+
+Build and review forts inside the shared Rajasthan world from the outset. Use an isolated integrated-world preview for development and verification. Preserve historical standalone work as read-only regression references. Keep modular builders, independently loadable assets, geographic anchors, local terrain refinement, progressive distance-based rendering and one persistent world and renderer. Production integration requires separate authorization.
+
+Use real controlled multi-agent work when supported. The lead assigns non-overlapping files before concurrent edits, owns interfaces, integration, safeguards, verification and reporting, and may use up to four specialists. Parallel work is limited to lightweight investigation and implementation. Serialize builds, renders, hardware browser runs, captures and benchmarks under the existing limits. Record actual contributions and any unavailable capabilities. If delegation is unavailable, run the workstreams sequentially and disclose that limitation.
+
 ## 1. Source of Truth & Governance Hierarchy
 
 When resolving requirements or priorities, strictly follow this hierarchy:
