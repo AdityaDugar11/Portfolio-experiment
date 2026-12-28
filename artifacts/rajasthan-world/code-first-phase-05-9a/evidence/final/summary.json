@@ -1,0 +1,609 @@
+{
+ "order": [
+  [
+   4,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   0,
+   4
+  ],
+  [
+   4,
+   1
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   3,
+   4
+  ]
+ ],
+ "observations": [
+  {
+   "run": "cold",
+   "overview": 4821049,
+   "increment": 5467499,
+   "arrival": 1591.3,
+   "frames": [
+    4.2,
+    5.59,
+    34.73,
+    206.2
+   ],
+   "textureMiB": 95.11459350585938,
+   "geometryMiB": 57.1103515625,
+   "textureCount": 19,
+   "memory": {
+    "geometries": 206,
+    "textures": 32
+   },
+   "preparation": {
+    "stoneDecode": 137.8,
+    "relief": 268.6,
+    "curtain": 164.9,
+    "workerMs": 527.2,
+    "geometry": 186.2,
+    "compile": 71.8,
+    "upload": 62.3,
+    "attachDraw": 202.1
+   },
+   "first": {
+    "ms": 1.8000000000465661,
+    "before": [
+     {
+      "passes": 12,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ],
+    "after": [
+     {
+      "passes": 12,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ]
+   },
+   "disposal": {
+    "before": {
+     "geometries": 206,
+     "textures": 32
+    },
+    "after": {
+     "geometries": 32,
+     "textures": 13
+    }
+   },
+   "back": {
+    "geometries": 31,
+    "textures": 13
+   },
+   "draw": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.3
+    ],
+    "calls": 165.0,
+    "triangles": 614639.0,
+    "reflectionSubmissions": 0
+   },
+   "motion": {
+    "frames": [
+     4.2,
+     4.3,
+     4.31,
+     4.4
+    ],
+    "calls": 176.0,
+    "triangles": 619781.0,
+    "reflectionSubmissions": 5
+   },
+   "water": {
+    "frames": [
+     4.2,
+     4.21,
+     4.34,
+     4.4
+    ],
+    "calls": 175.0,
+    "triangles": 612815.0,
+    "reflectionSubmissions": 4
+   }
+  },
+  {
+   "run": "warm",
+   "overview": 1102,
+   "increment": 0,
+   "arrival": 1695.9,
+   "frames": [
+    4.2,
+    6.63,
+    26.87,
+    251.5
+   ],
+   "textureMiB": 95.11459350585938,
+   "geometryMiB": 57.1103515625,
+   "textureCount": 19,
+   "memory": {
+    "geometries": 205,
+    "textures": 32
+   },
+   "preparation": {
+    "stoneDecode": 152.6,
+    "relief": 335.8,
+    "curtain": 188.7,
+    "workerMs": 628.4,
+    "geometry": 235,
+    "compile": 23.2,
+    "upload": 48.8,
+    "attachDraw": 205.2
+   },
+   "first": {
+    "ms": 2.800000000046566,
+    "before": [
+     {
+      "passes": 11,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ],
+    "after": [
+     {
+      "passes": 12,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ]
+   },
+   "disposal": {
+    "before": {
+     "geometries": 206,
+     "textures": 32
+    },
+    "after": {
+     "geometries": 32,
+     "textures": 13
+    }
+   },
+   "back": {
+    "geometries": 31,
+    "textures": 13
+   },
+   "draw": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.4
+    ],
+    "calls": 165.0,
+    "triangles": 614639.0,
+    "reflectionSubmissions": 1
+   },
+   "motion": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.3
+    ],
+    "calls": 176.0,
+    "triangles": 619781.0,
+    "reflectionSubmissions": 5
+   },
+   "water": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.3
+    ],
+    "calls": 175.0,
+    "triangles": 612815.0,
+    "reflectionSubmissions": 4
+   }
+  },
+  {
+   "run": "repeat",
+   "overview": 1102,
+   "increment": 0,
+   "arrival": 1652.2,
+   "frames": [
+    4.2,
+    4.94,
+    26.08,
+    232.4
+   ],
+   "textureMiB": 95.11459350585938,
+   "geometryMiB": 57.1103515625,
+   "textureCount": 19,
+   "memory": {
+    "geometries": 206,
+    "textures": 32
+   },
+   "preparation": {
+    "stoneDecode": 142.8,
+    "relief": 339.5,
+    "curtain": 195,
+    "workerMs": 638.2,
+    "geometry": 209.4,
+    "compile": 20.7,
+    "upload": 48.9,
+    "attachDraw": 206.7
+   },
+   "first": {
+    "ms": 2,
+    "before": [
+     {
+      "passes": 11,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ],
+    "after": [
+     {
+      "passes": 12,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     },
+     {
+      "passes": 0,
+      "width": 448,
+      "height": 336,
+      "time": 0
+     }
+    ]
+   },
+   "disposal": {
+    "before": {
+     "geometries": 206,
+     "textures": 32
+    },
+    "after": {
+     "geometries": 32,
+     "textures": 13
+    }
+   },
+   "back": {
+    "geometries": 31,
+    "textures": 13
+   },
+   "draw": {
+    "frames": [
+     4.2,
+     4.3,
+     4.4,
+     5.1
+    ],
+    "calls": 165.0,
+    "triangles": 614639.0,
+    "reflectionSubmissions": 0
+   },
+   "motion": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.3
+    ],
+    "calls": 176.0,
+    "triangles": 619781.0,
+    "reflectionSubmissions": 5
+   },
+   "water": {
+    "frames": [
+     4.2,
+     4.3,
+     4.3,
+     4.3
+    ],
+    "calls": 175.0,
+    "triangles": 612815.0,
+    "reflectionSubmissions": 4
+   }
+  }
+ ],
+ "stress": {
+  "-1": {
+   "done": [
+    1549.6,
+    1551.7
+   ],
+   "memory": [
+    {
+     "geometries": 31,
+     "textures": 13
+    },
+    {
+     "geometries": 31,
+     "textures": 13
+    }
+   ],
+   "worstFrame": null
+  },
+  "0": {
+   "done": [
+    1692,
+    1674.1,
+    1676.5,
+    1683.3,
+    1678.3
+   ],
+   "memory": [
+    {
+     "geometries": 60,
+     "textures": 39
+    },
+    {
+     "geometries": 60,
+     "textures": 39
+    },
+    {
+     "geometries": 60,
+     "textures": 39
+    },
+    {
+     "geometries": 60,
+     "textures": 39
+    },
+    {
+     "geometries": 60,
+     "textures": 39
+    }
+   ],
+   "worstFrame": 185.19999999995343
+  },
+  "1": {
+   "done": [
+    1695.8,
+    1683.8,
+    1683.5,
+    1679
+   ],
+   "memory": [
+    {
+     "geometries": 68,
+     "textures": 24
+    },
+    {
+     "geometries": 68,
+     "textures": 24
+    },
+    {
+     "geometries": 68,
+     "textures": 24
+    },
+    {
+     "geometries": 68,
+     "textures": 24
+    }
+   ],
+   "worstFrame": 95.5
+  },
+  "2": {
+   "done": [
+    2067.6,
+    1883.9,
+    2211.7,
+    2019.3
+   ],
+   "memory": [
+    {
+     "geometries": 128,
+     "textures": 36
+    },
+    {
+     "geometries": 128,
+     "textures": 36
+    },
+    {
+     "geometries": 128,
+     "textures": 36
+    },
+    {
+     "geometries": 128,
+     "textures": 36
+    }
+   ],
+   "worstFrame": 171.89999999990687
+  },
+  "3": {
+   "done": [
+    2581.6,
+    2267.4,
+    2490.1,
+    2377.7
+   ],
+   "memory": [
+    {
+     "geometries": 343,
+     "textures": 42
+    },
+    {
+     "geometries": 343,
+     "textures": 42
+    },
+    {
+     "geometries": 343,
+     "textures": 42
+    },
+    {
+     "geometries": 343,
+     "textures": 42
+    }
+   ],
+   "worstFrame": 311.9000000001397
+  },
+  "4": {
+   "done": [
+    1676.8,
+    1738,
+    1735.2,
+    1748.8,
+    1753,
+    1622.7,
+    1739.4
+   ],
+   "memory": [
+    {
+     "geometries": 206,
+     "textures": 32
+    },
+    {
+     "geometries": 205,
+     "textures": 32
+    },
+    {
+     "geometries": 205,
+     "textures": 32
+    },
+    {
+     "geometries": 205,
+     "textures": 32
+    },
+    {
+     "geometries": 206,
+     "textures": 32
+    },
+    {
+     "geometries": 206,
+     "textures": 32
+    },
+    {
+     "geometries": 206,
+     "textures": 32
+    }
+   ],
+   "worstFrame": 314.69999999995343
+  }
+ },
+ "pressure": {
+  "bench": {
+   "events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0,
+    "sock_throttled": 0
+   },
+   "stall_us": 0,
+   "peakSampleMiB": 920.1953125
+  },
+  "stress": {
+   "events": {
+    "low": 0,
+    "high": 361,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0,
+    "sock_throttled": 0
+   },
+   "stall_us": 9685,
+   "peakSampleMiB": 1511.12109375
+  }
+ }
+}

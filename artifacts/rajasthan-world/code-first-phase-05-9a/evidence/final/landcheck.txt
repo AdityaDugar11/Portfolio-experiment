@@ -1,0 +1,82 @@
+Before | RAM available 7616/15337 MiB | NVIDIA VRAM 1679 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059a-landcheck.scope: MemoryHigh=640 MiB, MemoryMax=768 MiB.
+Terrain 203836 tris 1910608 treeBytes 441.57565 ms
+placement {
+  clearances: {
+    road: 5.879806874541902,
+    path: 1.718155918026759,
+    pad: 1.1162987763640801,
+    water: 1.7125782354701613,
+    wall: 5.140542165607067
+  },
+  south: 6120,
+  accepted: 17249,
+  cliff: 108,
+  distantTriangles: 103494,
+  nursery: {
+    accepted: 17249,
+    forms: { dhok: 14355, thorn: 2894 },
+    rejected: { site: 0, water: 0, slope: 0, edge: 0 },
+    bank: 0,
+    nearTriangles: 896948,
+    farTriangles: 482972,
+    cells: 86
+  }
+} time 132.78627399999993
+Chittor · plateau, scarps and carved basins 0 0
+Chittor · projecting weathered beds 0 0
+Kund · retaining courses, ghats and spring hall · stone 0 0
+Kund · retaining courses, ghats and spring hall · trim 0 0
+Kund · retaining courses, ghats and spring hall · pale 0 0
+road {
+  d: 0.28207232464796306,
+  bad: 0,
+  point: [
+    -421.270629027782,
+    -935.2861826827656,
+    -55.909924327377894,
+    -56.19199665202586
+  ],
+  n: 90103
+}
+paths 318752 checks 0.007103471140391948 min
+stairs {
+  d: 0.32999998046200174,
+  bad: 0,
+  point: [
+    -242.52211078068018,
+    24.41702345459159,
+    -2.3325748979923557,
+    -2.6625748784543575
+  ],
+  n: 973
+}
+palace {
+  d: 0.5118627212561809,
+  bad: 0,
+  point: [ -165, 902, -0.013137254901961146, -0.5249999761581421 ],
+  n: 1221
+}
+court [
+  [ 'vijay', -0 ],
+  [ 'kirti', 0 ],
+  [ 'rana', 0 ],
+  [ 'padmini', 0 ],
+  [ 'island', -8.460000038146973 ],
+  [ 'fateh', 0 ],
+  [ 'meera', 0 ],
+  [ 'shyam', 0 ],
+  [ 'kalika', 0 ],
+  [ 'samadhishvara', 0 ]
+]
+outcrop 1282 { roadClearance: 12.9960561551934, pathClearance: 16.172822813198525 }
+gaumukh { passes: 0, width: 448, height: 336, time: 0 } ms 82.741131
+padmini { passes: 0, width: 448, height: 336, time: 0 } ms 68.816372
+gaumukh · bank absorption and filtered mirror 15 tris 0 degenerate 2342 m²
+padmini · bank absorption and filtered mirror 31 tris 0 degenerate 21400.5 m²
+bhim · sheltered water 14 tris 0 degenerate 4217 m²
+ratan · sheltered water 14 tris 0 degenerate 12417.5 m²
+(node:118624) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+After | RAM available 7646/15337 MiB | NVIDIA VRAM 1680 MiB | scope peak 124.4 MiB
+Peak/min summary | Min RAM 7580 MiB | Peak VRAM 1680 MiB | Scope peak 124.4 MiB

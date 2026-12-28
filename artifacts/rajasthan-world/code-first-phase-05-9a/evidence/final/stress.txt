@@ -1,0 +1,32 @@
+Before | RAM available 7639/15337 MiB | NVIDIA VRAM 1700 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059a-stress.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4110/
+ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)
+4 detail 1676.7999999998137 { geometries: 206, textures: 32 }
+0 detail 1692 { geometries: 60, textures: 39 }
+1 detail 1695.8000000000466 { geometries: 68, textures: 24 }
+0 detail 1674.0999999998603 { geometries: 60, textures: 39 }
+2 detail 2067.600000000093 { geometries: 128, textures: 36 }
+1 detail 1683.7999999998137 { geometries: 68, textures: 24 }
+2 detail 1883.8999999999069 { geometries: 128, textures: 36 }
+0 detail 1676.5 { geometries: 60, textures: 39 }
+3 detail 2581.5999999998603 { geometries: 343, textures: 42 }
+1 detail 1683.5 { geometries: 68, textures: 24 }
+3 detail 2267.4000000001397 { geometries: 343, textures: 42 }
+2 detail 2211.6999999999534 { geometries: 128, textures: 36 }
+3 detail 2490.100000000093 { geometries: 343, textures: 42 }
+0 detail 1683.3000000000466 { geometries: 60, textures: 39 }
+4 detail 1738 { geometries: 205, textures: 32 }
+1 detail 1679 { geometries: 68, textures: 24 }
+4 detail 1735.1999999999534 { geometries: 205, textures: 32 }
+2 detail 2019.3000000000466 { geometries: 128, textures: 36 }
+4 detail 1748.8000000000466 { geometries: 205, textures: 32 }
+3 detail 2377.6999999999534 { geometries: 343, textures: 42 }
+4 detail 1753 { geometries: 206, textures: 32 }
+-1 map 1549.6000000000931 { geometries: 31, textures: 13 }
+4 detail 1622.6999999999534 { geometries: 206, textures: 32 }
+0 detail 1678.3000000000466 { geometries: 60, textures: 39 }
+4 detail 1739.4000000001397 { geometries: 206, textures: 32 }
+-1 map 1551.6999999999534 { geometries: 31, textures: 13 }
+After | RAM available 7421/15337 MiB | NVIDIA VRAM 1703 MiB | scope peak 1519.7 MiB
+Peak/min summary | Min RAM 6020 MiB | Peak VRAM 2477 MiB | Scope peak 1519.7 MiB

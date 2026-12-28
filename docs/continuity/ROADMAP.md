@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.9A · 28 December 2026
+
+F.9 is approved and frozen. The next decision is owner visual and engineering review of the [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md). No subsequent construction is authorized. Preserve Chapter 05 exterior scope, the existing story, all four frozen sites and production. No Jaisalmer, interiors, final choreography, deployment, commit or push.
+
 ## 05.8F.9 · 27 December 2026
 
 Stop at the isolated [F.9 review](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). The next decision is owner review of appearance, interpreted defensive works, hydrology, navigation and measured limits. No approval, freeze, additional fort, interiors, cinematic choreography, production edits, commit, push or deployment. Prior roadmap entries below are historical.

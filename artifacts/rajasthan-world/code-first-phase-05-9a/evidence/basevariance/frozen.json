@@ -1,0 +1,2780 @@
+[
+ {
+  "eye": [
+   120.35,
+   75.33,
+   95.7
+  ],
+  "fov": 34,
+  "scene": {
+   "meshes": 31,
+   "geometries": 28,
+   "materials": 13,
+   "casters": 21,
+   "batches": 21,
+   "instances": 2644,
+   "unique": 115515,
+   "placed": 371091,
+   "geometryBytes": 7218824,
+   "textureBytes": 53826912,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-zkRt-gOG.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CL_KxjfZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-DYJC1a2U.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 22,
+   "geometries": 22,
+   "materials": 8,
+   "casters": 19,
+   "batches": 14,
+   "instances": 1171,
+   "unique": 67366,
+   "placed": 154774,
+   "geometryBytes": 6010956,
+   "textureBytes": 47098548,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "target": [
+   0,
+   0.8000000000000007,
+   0
+  ]
+ },
+ {
+  "eye": [
+   64.325,
+   40.635,
+   51.150000000000006
+  ],
+  "fov": 34,
+  "scene": {
+   "meshes": 31,
+   "geometries": 28,
+   "materials": 13,
+   "casters": 21,
+   "batches": 21,
+   "instances": 2644,
+   "unique": 115515,
+   "placed": 371091,
+   "geometryBytes": 7218824,
+   "textureBytes": 53826912,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-zkRt-gOG.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CL_KxjfZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-DYJC1a2U.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 22,
+   "geometries": 22,
+   "materials": 8,
+   "casters": 19,
+   "batches": 14,
+   "instances": 1171,
+   "unique": 67366,
+   "placed": 154774,
+   "geometryBytes": 6010956,
+   "textureBytes": 47098548,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "target": [
+   0,
+   0.8000000000000007,
+   0
+  ]
+ },
+ {
+  "eye": [
+   41.5,
+   26.5,
+   33
+  ],
+  "fov": 34,
+  "scene": {
+   "meshes": 31,
+   "geometries": 28,
+   "materials": 13,
+   "casters": 21,
+   "batches": 21,
+   "instances": 2644,
+   "unique": 115515,
+   "placed": 371091,
+   "geometryBytes": 7218824,
+   "textureBytes": 53826912,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-zkRt-gOG.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CL_KxjfZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-DYJC1a2U.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 22,
+   "geometries": 22,
+   "materials": 8,
+   "casters": 19,
+   "batches": 14,
+   "instances": 1171,
+   "unique": 67366,
+   "placed": 154774,
+   "geometryBytes": 6010956,
+   "textureBytes": 47098548,
+   "textures": [
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-VvTiXz8Q.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DQoqJgUF.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-B-haLbKx.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-nE4ILI5p.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-BmzpF1KD.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-CYyEErHq.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C9TJrq9i.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-zK_00K9t.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-D70YmNfu.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-__n_ayVZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DGNiCUdf.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-HMdQfYsa.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-dZAz89GC.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "Rough-ByUXuABB.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-BcdIrWW7.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-ByLlL6OZ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap",
+      "metalnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-Dwhc9i_O.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-C6aG0Nid.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "arm-DsEWjaBn.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 640,
+     "h": 640,
+     "name": "nor_gl-By1bahPv.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 2184534
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap",
+    "metalnessMap"
+   ]
+  },
+  "target": [
+   0,
+   0.8000000000000007,
+   0
+  ]
+ },
+ {
+  "eye": [
+   813.0000000000002,
+   429.2,
+   -93.5
+  ],
+  "fov": 38,
+  "scene": {
+   "meshes": 36,
+   "geometries": 36,
+   "materials": 13,
+   "casters": 35,
+   "batches": 2,
+   "instances": 1225,
+   "unique": 462112,
+   "placed": 754406,
+   "geometryBytes": 27008212,
+   "textureBytes": 70254597,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-BpeRxHfd.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-CDzggc7B.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-A4QIHJ_C.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 31,
+   "geometries": 31,
+   "materials": 11,
+   "casters": 31,
+   "batches": 0,
+   "instances": 0,
+   "unique": 310886,
+   "placed": 310886,
+   "geometryBytes": 22494776,
+   "textureBytes": 53477379,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "target": [
+   59.00000000000023,
+   86.99999999999999,
+   -50
+  ]
+ },
+ {
+  "eye": [
+   462.0000000000003,
+   269.9,
+   -73.24999999999997
+  ],
+  "fov": 38,
+  "scene": {
+   "meshes": 36,
+   "geometries": 36,
+   "materials": 13,
+   "casters": 35,
+   "batches": 2,
+   "instances": 1225,
+   "unique": 462112,
+   "placed": 754406,
+   "geometryBytes": 27008212,
+   "textureBytes": 70254597,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-BpeRxHfd.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-CDzggc7B.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-A4QIHJ_C.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 31,
+   "geometries": 31,
+   "materials": 11,
+   "casters": 31,
+   "batches": 0,
+   "instances": 0,
+   "unique": 310886,
+   "placed": 310886,
+   "geometryBytes": 22494776,
+   "textureBytes": 53477379,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "target": [
+   59.00000000000023,
+   86.99999999999999,
+   -50
+  ]
+ },
+ {
+  "eye": [
+   319.0000000000002,
+   205,
+   -64.99999999999997
+  ],
+  "fov": 38,
+  "scene": {
+   "meshes": 36,
+   "geometries": 36,
+   "materials": 13,
+   "casters": 35,
+   "batches": 2,
+   "instances": 1225,
+   "unique": 462112,
+   "placed": 754406,
+   "geometryBytes": 27008212,
+   "textureBytes": 70254597,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-BpeRxHfd.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-CDzggc7B.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-A4QIHJ_C.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 31,
+   "geometries": 31,
+   "materials": 11,
+   "casters": 31,
+   "batches": 0,
+   "instances": 0,
+   "unique": 310886,
+   "placed": 310886,
+   "geometryBytes": 22494776,
+   "textureBytes": 53477379,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-color-zLyiFWFX.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-normal-BizWLk56.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 2048,
+     "h": 1024,
+     "name": "sandstone-roughness-Dy1EtMz8.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 11184811
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Diffuse-LlJfB9Pt.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "nor_gl-D72qgdXj.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "Rough-CDvNmIMA.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 768,
+     "h": 768,
+     "name": "Diffuse-CZfR6veQ.jpg",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 3145728
+    }
+   ],
+   "channels": [
+    "map",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "target": [
+   59.00000000000023,
+   86.99999999999999,
+   -50
+  ]
+ }
+]

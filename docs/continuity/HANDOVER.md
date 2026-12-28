@@ -1,5 +1,9 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.9A · 28 December 2026
+
+Use the [guarded five-fort review](http://127.0.0.1:4110/) and [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md). From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-9a/run-guarded.py status`. Replace status with preview or stop as needed. The listener serves only the isolated build. Inspect the landmark selector, reverse zoom, water, terrain and frozen comparisons. F.9 is approved and read-only. Preserve current evidence before repeating fixed-name tests. Stop for owner review.
+
 ## 05.8F.9 · 27 December 2026
 
 Use the [guarded integrated preview](http://127.0.0.1:4109/) and [F.9 report, controls and comparisons](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). The older 4108 instructions below are historical. From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-8f-9/run-guarded.py status`. Replace status with preview or stop as needed. Preserve evidence before reruns.

@@ -1,5 +1,9 @@
 # Current state
 
+## 05.9A · 28 December 2026
+
+The isolated five-fort preview on 4110 adds Chittorgarh with a mapped plateau, western ascent, two towers, palace and temple precincts, and four reservoirs. Local changes remain uncommitted on main at `d21cdccef1752d4a84b43447365ea8901ba4d330`. The [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md) records measured limits and visible deficiencies. Owner review is pending. Historical entries below retain their original status wording.
+
 ## 05.8F.9 · 27 December 2026
 
 The [F.9 review package](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md) supersedes F.8 for inspection. Neither phase is approved or frozen. Original clean main and origin/main were at d8105b0. The owner’s interim checkpoint 8872483 includes part of F.9. Finishing edits are local. Only the isolated preview on 4109 is current.

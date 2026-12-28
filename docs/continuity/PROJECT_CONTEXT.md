@@ -1,5 +1,9 @@
 # Project context
 
+## 05.9A · 28 December 2026
+
+The owner approved the pushed F.9 baseline `d21cdccef1752d4a84b43447365ea8901ba4d330` in full. Junagarh, Mehrangarh, Kumbhalgarh and Amber are permanently frozen. Chapter 05 remains How I Turn Ideas Into Systems. Only the integrated Chittorgarh exterior was authorized. See the [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md) for evidence and sources. Older approval statements below are historical.
+
 ## 05.8F.9 · 27 December 2026
 
 The owner’s pushed F.8 is the unapproved baseline for [F.9](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/PROGRESS.md). Scope stays with Junagarh, Mehrangarh, Kumbhalgarh and Amber inside the isolated shared world. The [17 owner observations](../../artifacts/rajasthan-world/code-first-phase-05-8f-9/OWNER_SCREENSHOT_DEFECT_INVENTORY.md) supersede prior review lists. Retain the F.8 display scales, geographic anchors, existing architecture and frozen sources. Production pages, portrait and story remain protected.

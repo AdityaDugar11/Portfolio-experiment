@@ -1,0 +1,17 @@
+# Phase 05.9A measurements
+
+Fedora, installed Chrome, Wayland, NVIDIA RTX 5060 Laptop GPU via ANGLE WebGL2. One 1280 × 800 loopback tab with a cold context and two subsequent loads using the HTTP cache. The 2.5 s, 10 MB incremental and 96 MiB scene targets are the owner's provisional engineering gates for this review. No increase was needed. [Raw observations](evidence/final/benchmark.json) · [Summary](evidence/final/summary.json) · [Stress](evidence/final/directed.json)
+
+| Selection from map | Settled ms | Interval median / p95 / p99 / worst ms | Worker / assembly / compile / texture upload ms |
+|---|---:|---|---|
+| Cold | 1591.3 | 4.2 / 5.59 / 34.73 / 206.2 | 527 / 186 / 72 / 62 |
+| Warm | 1695.9 | 4.2 / 6.63 / 26.87 / 251.5 | See summary |
+| Repeat | 1652.2 | 4.2 / 4.94 / 26.08 / 232.4 | See summary |
+
+The cold map transferred **4,821,049 bytes** including HTML against 5 MB, compared with 4,808,933 in the historical F.9 report. Selection added **5,467,499 bytes**, or 10,288,548 cumulative. Both cached selections added zero bytes. Resource Timing measures browser transfers. The worker constructs geometry locally. The desktop benchmark preceded a narrow-screen-only framing correction, so the final bundle can differ slightly in compressed bytes.
+
+- Inventory counted 19 scene textures, estimated **95.11 MiB** including mipmaps, and **57.11 MiB** of geometry buffers. The renderer reported 206 geometries and 32 textures at cold arrival. Offscreen render targets, shadow maps, retained overview assets, decoded bitmap storage and driver overhead are outside the 96 MiB estimate. Total GPU allocation is unknown.
+- Cold preparation includes 138 ms to fetch and decode scans, 269 ms of terrain and 165 ms of defensive work in the worker. Some stages overlap. The first attachment including the 155 ms blend took 202 ms. Median cached submission was 165 calls and 614,639 triangles over 120 draws. The 90 rotating samples had median 176 calls and 619,781 triangles. Cold rotating p95 frame interval was 4.3 ms. Frame callback spacing does not measure panel presentation.
+- [Independent setup check](evidence/final/landcheck.txt) measured 82.7 and 68.8 ms CPU mirror setup for Gaumukh and Padmini. Two 448 × 336 targets drop to 288 × 216 on narrow screens. The main view already exercised Gaumukh before the timed water camera, with 12 passes by the cold probe. Its 1.8 ms camera submission does not measure first reflection cost. The first GPU reflection was not timed in isolation.
+- The [20-pair run](evidence/final/stress.txt) also included extra departures and revisits. Seven Chittorgarh arrivals ranged from 1.623 to 1.753 s. Worst Chittorgarh frame gap was **314.7 ms**, above 50 ms. One Amber selection reached 2.582 s. The map returned to 31 geometries and 13 textures. F.9 held 30 and 13. The added map mesh remains resident by design. One selected native scene, transfer buffers, bounded F.9 bitmap cache, and explicit disposal are retained. This short run cannot establish long-term stability.
+- [Pressure samples](evidence/final/stress-pressure.jsonl) recorded 361 high events, 9,685 µs of pressure stalls and no hard-limit or OOM events. The guard recorded 1,519.7 MiB peak scope use, 6,020 MiB minimum available RAM and 2,477 MiB peak system GPU memory. The 1,500 MiB soft threshold was crossed, with the 2,000 MiB cap unchanged. The prior F.9 stress run used a shorter route. Its event count is not a directly comparable rate. No pressure events in the [benchmark scope](evidence/final/bench-pressure.jsonl).

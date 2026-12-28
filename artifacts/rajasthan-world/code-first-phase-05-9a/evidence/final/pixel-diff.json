@@ -1,0 +1,50 @@
+{
+ "Junagarh Regional": {
+  "sceneChanged": 0,
+  "fullChanged": 9658
+ },
+ "Junagarh Approach": {
+  "sceneChanged": 0,
+  "fullChanged": 9658
+ },
+ "Junagarh Detail": {
+  "sceneChanged": 0,
+  "fullChanged": 9658
+ },
+ "Mehrangarh Regional": {
+  "sceneChanged": 1849,
+  "fullChanged": 12335
+ },
+ "Mehrangarh Approach": {
+  "sceneChanged": 0,
+  "fullChanged": 10486
+ },
+ "Mehrangarh Detail": {
+  "sceneChanged": 0,
+  "fullChanged": 10486
+ },
+ "Kumbhalgarh Regional": {
+  "sceneChanged": 0,
+  "fullChanged": 10412
+ },
+ "Kumbhalgarh Approach": {
+  "sceneChanged": 0,
+  "fullChanged": 10412
+ },
+ "Kumbhalgarh Detail": {
+  "sceneChanged": 0,
+  "fullChanged": 10412
+ },
+ "Amber Regional": {
+  "sceneChanged": 0,
+  "fullChanged": 8126
+ },
+ "Amber Approach": {
+  "sceneChanged": 0,
+  "fullChanged": 8126
+ },
+ "Amber Detail": {
+  "sceneChanged": 0,
+  "fullChanged": 8126
+ }
+}

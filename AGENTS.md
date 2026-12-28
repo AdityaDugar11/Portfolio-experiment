@@ -2,6 +2,10 @@
 
 These instructions apply to every coding agent and every conversation working in this repository. Read this file, `README.md`, and all files under `docs/` before making changes.
 
+## Owner decision · 28 December 2026
+
+The owner approved all of Phase 05.8F.9 at `d21cdccef1752d4a84b43447365ea8901ba4d330`. Junagarh, Mehrangarh, Kumbhalgarh and Amber are permanently frozen, including appearance, geography, cameras, behavior, resources and evidence. The sole subsequent authorization is isolated, integrated Chittorgarh exterior work for Chapter 05. [Phase 05.9A](artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md) stops for owner review. Preserve accepted F.9 technical debt. No interiors, journey, further fort or production changes.
+
 ## Permanent zero-cost policy
 
 The total development and asset acquisition budget is ₹0. Do not use paid models, textures, packs, Blender add-ons, APIs, services, AI credits, subscriptions, payment-dependent trials or Higgsfield. Gemini Veo is optional only when available without payment. Use original, open-source, public-domain or appropriately licensed free assets permitting public portfolio deployment; verify individual licenses and record provenance and required attribution. Free download alone does not grant reuse rights. This policy applies to all phases.

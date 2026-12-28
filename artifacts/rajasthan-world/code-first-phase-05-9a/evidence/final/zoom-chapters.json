@@ -1,0 +1,104 @@
+[
+  {
+    "label": "Rajasthan",
+    "frame": 2,
+    "time": 1798440572.349775,
+    "tier": 2
+  },
+  {
+    "label": "Regional",
+    "frame": 115,
+    "time": 1798440576.011204,
+    "tier": 2
+  },
+  {
+    "label": "Approach",
+    "frame": 123,
+    "time": 1798440577.601123,
+    "tier": 1
+  },
+  {
+    "label": "Detail",
+    "frame": 137,
+    "time": 1798440579.540777,
+    "tier": 0
+  },
+  {
+    "label": "Ram Pol approach",
+    "frame": 138,
+    "time": 1798440580.428796,
+    "tier": 0
+  },
+  {
+    "label": "Ram Pol",
+    "frame": 139,
+    "time": 1798440581.742505,
+    "tier": 0
+  },
+  {
+    "label": "Vijay Stambha",
+    "frame": 140,
+    "time": 1798440583.051576,
+    "tier": 0
+  },
+  {
+    "label": "Vijay balconies",
+    "frame": 141,
+    "time": 1798440584.365708,
+    "tier": 0
+  },
+  {
+    "label": "Kirti Stambha",
+    "frame": 142,
+    "time": 1798440585.675418,
+    "tier": 0
+  },
+  {
+    "label": "Kumbha Shyam",
+    "frame": 143,
+    "time": 1798440586.989636,
+    "tier": 0
+  },
+  {
+    "label": "Gaumukh Kund",
+    "frame": 144,
+    "time": 1798440588.299111,
+    "tier": 0
+  },
+  {
+    "label": "At the spring",
+    "frame": 145,
+    "time": 1798440589.613164,
+    "tier": 0
+  },
+  {
+    "label": "Padmini Palace",
+    "frame": 146,
+    "time": 1798440590.93543,
+    "tier": 0
+  },
+  {
+    "label": "Approach",
+    "frame": 163,
+    "time": 1798440594.140465,
+    "tier": 2
+  },
+  {
+    "label": "Regional return",
+    "frame": 169,
+    "time": 1798440595.329411,
+    "tier": 2
+  },
+  {
+    "label": "Junagarh",
+    "frame": 280,
+    "time": 1798440597.932303,
+    "tier": 0
+  },
+  {
+    "label": "Chittorgarh return",
+    "frame": 411,
+    "time": 1798440601.090278,
+    "tier": 0
+  }
+]

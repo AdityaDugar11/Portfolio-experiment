@@ -1,0 +1,9 @@
+Before | RAM available 7331/15337 MiB | NVIDIA VRAM 1717 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059a-mobile.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+Navigation http://127.0.0.1:4110/
+ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)
+4 detail 1544.7000000001863 { geometries: 252, textures: 31 }
+0 detail 624.5 { geometries: 58, textures: 39 }
+4 detail 1311.3000000002794 { geometries: 252, textures: 31 }
+After | RAM available 7170/15337 MiB | NVIDIA VRAM 1727 MiB | scope peak 1084.6 MiB
+Peak/min summary | Min RAM 6289 MiB | Peak VRAM 2085 MiB | Scope peak 1084.6 MiB
