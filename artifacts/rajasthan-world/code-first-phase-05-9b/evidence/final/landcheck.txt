@@ -1,0 +1,86 @@
+Before | RAM available 6705/15337 MiB | NVIDIA VRAM 2391 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059b-landcheck.scope: MemoryHigh=640 MiB, MemoryMax=768 MiB.
+Terrain 231120 tris 2206608 treeBytes 533.051487 ms
+placement {
+  clearances: {
+    road: 5.817062161669117,
+    path: 1.7079649636462708,
+    pad: 1.1168588067481018,
+    water: 1.7284465902636823,
+    wall: 5.386899653785721
+  },
+  south: 5419,
+  accepted: 16330,
+  cliff: 45644,
+  distantTriangles: 97980,
+  nursery: {
+    accepted: 16330,
+    forms: { thorn: 5667, dhok: 10663 },
+    rejected: { site: 0, water: 0, slope: 0, edge: 0 },
+    bank: 0,
+    nearTriangles: 2645460,
+    farTriangles: 457240,
+    cells: 86
+  },
+  nearGeometryTriangles: [ 162, 162 ]
+} time 228.55969600000003
+Chittor · plateau, scarps and carved basins 0 0
+Chittor · folded sandstone escarpment and spring bluff 0 0
+Kund · retaining courses, ghats and spring hall · retaining 0 0
+Kund · retaining courses, ghats and spring hall · trim 0 0
+Kund · retaining courses, ghats and spring hall · paving 0 0
+Kund · retaining courses, ghats and spring hall · stone 0 0
+Kund · retaining courses, ghats and spring hall · pale 0 0
+road {
+  d: 0.28207232464796306,
+  bad: 0,
+  point: [
+    -421.270629027782,
+    -935.2861826827656,
+    -55.909924327377894,
+    -56.19199665202586
+  ],
+  n: 90103
+}
+paths 318752 checks 0.2 min
+stairs {
+  d: 0.2861356991809339,
+  bad: 0,
+  point: [ -245.6647289022021, 18.117305100388606, 0.08, -0.2061356991809339 ],
+  n: 973
+}
+palace {
+  d: 0.5118627212561809,
+  bad: 0,
+  point: [ -165, 902, -0.013137254901961146, -0.5249999761581421 ],
+  n: 1221
+}
+court [
+  [ 'vijay', -0 ],
+  [ 'kirti', 0 ],
+  [ 'rana', 0 ],
+  [ 'padmini', 0 ],
+  [ 'island', -8.460000038146973 ],
+  [ 'fateh', -0 ],
+  [ 'meera', 0 ],
+  [ 'shyam', -0 ],
+  [ 'kalika', -0 ],
+  [ 'samadhishvara', 0 ]
+]
+strata 25564 {
+  roadClearance: 15.19598388671875,
+  pathClearance: 7.9389732921112195,
+  buried: 5336,
+  highest: 8.947361476559308
+}
+distinct plant geometries verified 5
+gaumukh { passes: 0, width: 448, height: 336, time: 0 } ms 113.01983300000006
+padmini { passes: 0, width: 448, height: 336, time: 0 } ms 105.700693
+gaumukh · bank absorption and filtered mirror 15 tris 0 degenerate 2342 m² { shallow: 0.6637652715047171, deep: 3.8932043711344377 }
+padmini · bank absorption and filtered mirror 31 tris 0 degenerate 21400.5 m² { shallow: 1.1240155299504622, deep: 5.460000038146973 }
+bhim · sheltered water 14 tris 0 degenerate 4217 m² { shallow: 0.9666665395100944, deep: 5.460000038146973 }
+ratan · sheltered water 14 tris 0 degenerate 12417.5 m² { shallow: 1.2293396790822317, deep: 5.460000038146973 }
+(node:315732) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+After | RAM available 6491/15337 MiB | NVIDIA VRAM 2382 MiB | scope peak 166.4 MiB
+Peak/min summary | Min RAM 6416 MiB | Peak VRAM 2391 MiB | Scope peak 166.4 MiB

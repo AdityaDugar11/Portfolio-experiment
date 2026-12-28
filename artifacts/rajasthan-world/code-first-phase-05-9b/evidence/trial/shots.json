@@ -1,0 +1,1876 @@
+[
+ {
+  "info": {
+   "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+   "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+   "viewport": [
+    1280,
+    800,
+    1.0000000298023224,
+    1280,
+    698
+   ],
+   "eye": [
+    247.21503568516437,
+    521.1309079176451,
+    710.0177917238065
+   ],
+   "fov": 34,
+   "shadow": 1024,
+   "exposure": 0.98,
+   "tone": 4,
+   "memory": {
+    "geometries": 26,
+    "textures": 13
+   },
+   "programs": 12,
+   "scene": {
+    "meshes": 131,
+    "geometries": 30,
+    "materials": 11,
+    "casters": 73,
+    "batches": 108,
+    "instances": 11600,
+    "unique": 972956,
+    "placed": 1436638,
+    "geometryBytes": 41136819,
+    "textureBytes": 21927260,
+    "textures": [
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource",
+       "normalMap"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 448,
+      "h": 448,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 1070422
+     },
+     {
+      "w": 896,
+      "h": 804,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 3842048
+     },
+     {
+      "w": 896,
+      "h": 804,
+      "name": "",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 3842048
+     },
+     {
+      "w": 2048,
+      "h": 2048,
+      "name": "",
+      "format": 1028,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "resource"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 128,
+      "h": 128,
+      "name": "Dryland leaf sprays",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 87382
+     }
+    ],
+    "channels": [
+     "normalMap",
+     "map"
+    ]
+   }
+  },
+  "history": [],
+  "disposals": [],
+  "heap": 190095578,
+  "transfer": 4823206,
+  "ready": 2168.9000000003725,
+  "stage": "map"
+ },
+ {
+  "info": {
+   "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+   "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+   "viewport": [
+    1280,
+    800,
+    1.0000000298023224,
+    1280,
+    698
+   ],
+   "eye": [
+    -287.00000000000045,
+    46,
+    84
+   ],
+   "fov": 39,
+   "shadow": 2048,
+   "exposure": 1.04,
+   "tone": 4,
+   "memory": {
+    "geometries": 326,
+    "textures": 34
+   },
+   "programs": 32,
+   "scene": {
+    "meshes": 600,
+    "geometries": 347,
+    "materials": 22,
+    "casters": 422,
+    "batches": 258,
+    "instances": 48990,
+    "unique": 912728,
+    "placed": 4113022,
+    "geometryBytes": 74554412,
+    "textureBytes": 99734880,
+    "textures": [
+     {
+      "w": 2048,
+      "h": 2048,
+      "name": "wall-color-C0FESsHF.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 22369622
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "wall-arm-BmtE5iPy.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "wall-normal-uUWmghoa.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "paving-color-CadPPGpO.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 512,
+      "h": 512,
+      "name": "paving-arm-CCDuIyFV.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 1398102
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "paving-normal-nM0NkvV-.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 2048,
+      "h": 2048,
+      "name": "ashlar-color-BbLdTM7b.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 22369622
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "ashlar-arm-BGezZunk.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "ashlar-normal-DfEPVkwU.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "soil-color-Fz7RNWI3.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 512,
+      "h": 512,
+      "name": "soil-normal-Bv3PWrvD.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 1398102
+     },
+     {
+      "w": 128,
+      "h": 128,
+      "name": "Dryland leaf sprays",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 87382
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "rock-color-BYiDxCGK.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 512,
+      "h": 512,
+      "name": "rock-arm-BPaaOX6A.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 1398102
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "rock-normal-DXZp9y6Y.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 128,
+      "h": 128,
+      "name": "",
+      "format": 1028,
+      "type": 1009,
+      "space": "",
+      "mips": false,
+      "slots": [
+       "bankField"
+      ],
+      "bytes": 16384
+     },
+     {
+      "w": 256,
+      "h": 256,
+      "name": "",
+      "format": 1030,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "slopeField"
+      ],
+      "bytes": 174763
+     },
+     {
+      "w": 128,
+      "h": 128,
+      "name": "",
+      "format": 1028,
+      "type": 1009,
+      "space": "",
+      "mips": false,
+      "slots": [
+       "bankField"
+      ],
+      "bytes": 16384
+     },
+     {
+      "w": 256,
+      "h": 256,
+      "name": "",
+      "format": 1030,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "slopeField"
+      ],
+      "bytes": 174763
+     }
+    ],
+    "channels": [
+     "map",
+     "aoMap",
+     "normalMap",
+     "roughnessMap"
+    ]
+   },
+   "architecture": {
+    "meshes": 330,
+    "geometries": 330,
+    "materials": 13,
+    "casters": 330,
+    "batches": 0,
+    "instances": 0,
+    "unique": 621872,
+    "placed": 621872,
+    "geometryBytes": 61564032,
+    "textureBytes": 79691782,
+    "textures": [
+     {
+      "w": 2048,
+      "h": 2048,
+      "name": "wall-color-C0FESsHF.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 22369622
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "wall-arm-BmtE5iPy.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "wall-normal-uUWmghoa.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "paving-color-CadPPGpO.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 512,
+      "h": 512,
+      "name": "paving-arm-CCDuIyFV.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 1398102
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "paving-normal-nM0NkvV-.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 2048,
+      "h": 2048,
+      "name": "ashlar-color-BbLdTM7b.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "srgb",
+      "mips": true,
+      "slots": [
+       "map"
+      ],
+      "bytes": 22369622
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "ashlar-arm-BGezZunk.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "aoMap",
+       "roughnessMap"
+      ],
+      "bytes": 5592406
+     },
+     {
+      "w": 1024,
+      "h": 1024,
+      "name": "ashlar-normal-DfEPVkwU.webp",
+      "format": 1023,
+      "type": 1009,
+      "space": "",
+      "mips": true,
+      "slots": [
+       "normalMap"
+      ],
+      "bytes": 5592406
+     }
+    ],
+    "channels": [
+     "map",
+     "aoMap",
+     "normalMap",
+     "roughnessMap"
+    ]
+   }
+  },
+  "history": [
+   {
+    "i": 4,
+    "input": 2450.2999999998137,
+    "response": 0.40000000037252903,
+    "request": 0.40000000037252903,
+    "frameTimes": [
+     48.799999999813735,
+     3.2000000001862645,
+     6,
+     2.900000000372529,
+     3.099999999627471,
+     4,
+     7.599999999627471,
+     10.800000000745058,
+     4.2999999998137355,
+     4.5,
+     12.899999999441206,
+     12.200000000186265,
+     13.100000000558794,
+     19,
+     6.8999999994412065,
+     1,
+     4.7000000001862645,
+     4.599999999627471,
+     2.900000000372529,
+     4.2999999998137355,
+     4.7000000001862645,
+     3.7000000001862645,
+     4.2999999998137355,
+     4.099999999627471,
+     4.2000000001862645,
+     4.1000000005587935,
+     11.5,
+     0.7999999998137355,
+     4.3999999994412065,
+     4.300000000745058,
+     4.099999999627471,
+     4.2000000001862645,
+     11.799999999813735,
+     0.7999999998137355,
+     4,
+     4.1000000005587935,
+     4.199999999254942,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.199999999254942,
+     4.300000000745058,
+     4,
+     4.2999999998137355,
+     4.099999999627471,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.099999999627471,
+     4.400000000372529,
+     4,
+     4.199999999254942,
+     4.7000000001862645,
+     3.7999999998137355,
+     4.300000000745058,
+     3.7999999998137355,
+     4.3999999994412065,
+     4,
+     4.800000000745058,
+     3.599999999627471,
+     4.400000000372529,
+     4.099999999627471,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.1000000005587935,
+     4.199999999254942,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.2999999998137355,
+     3.8999999994412065,
+     4.400000000372529,
+     4.099999999627471,
+     4.300000000745058,
+     4.199999999254942,
+     4.2000000001862645,
+     3.7999999998137355,
+     4.400000000372529,
+     4.7000000001862645,
+     3.599999999627471,
+     4.5,
+     4,
+     4.1000000005587935,
+     3.8999999994412065,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.2999999998137355,
+     4,
+     4.1000000005587935,
+     4.2999999998137355,
+     4.2000000001862645,
+     4.099999999627471,
+     4.1000000005587935,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.199999999254942,
+     4.300000000745058,
+     4,
+     4.199999999254942,
+     4.300000000745058,
+     6.699999999254942,
+     1.6000000005587935,
+     4,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.099999999627471,
+     4.1000000005587935,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.199999999254942,
+     4.1000000005587935,
+     4.099999999627471,
+     4.2999999998137355,
+     4.2000000001862645,
+     4.1000000005587935,
+     4.199999999254942,
+     4.1000000005587935,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.199999999254942,
+     4.2000000001862645,
+     4.1000000005587935,
+     4.199999999254942,
+     4.300000000745058,
+     4.099999999627471,
+     4.099999999627471,
+     4.400000000372529,
+     3.900000000372529,
+     4.2999999998137355,
+     4.099999999627471,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.099999999627471,
+     4.2000000001862645,
+     4.1000000005587935,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.400000000372529,
+     3.7999999998137355,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2999999998137355,
+     4,
+     4.2999999998137355,
+     3.900000000372529,
+     4.2999999998137355,
+     4.400000000372529,
+     3.7999999998137355,
+     4.2000000001862645,
+     4.099999999627471,
+     4.099999999627471,
+     4.7000000001862645,
+     3.7000000001862645,
+     4.400000000372529,
+     4,
+     4.199999999254942,
+     4.1000000005587935,
+     4.3999999994412065,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.199999999254942,
+     4.2000000001862645,
+     3.7999999998137355,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.3999999994412065,
+     4,
+     4.1000000005587935,
+     4.099999999627471,
+     4.400000000372529,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.099999999627471,
+     4.2000000001862645,
+     4.400000000372529,
+     4,
+     4.099999999627471,
+     4.2000000001862645,
+     4.099999999627471,
+     4.800000000745058,
+     286.8999999994412,
+     12.700000000186265,
+     13.799999999813735,
+     10.700000000186265,
+     8.5,
+     16,
+     0.7000000001862645,
+     4.3999999994412065,
+     4.2000000001862645,
+     4.2000000001862645,
+     4,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.099999999627471,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.199999999254942,
+     4.2000000001862645,
+     4.2000000001862645,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2999999998137355,
+     4,
+     4.300000000745058,
+     4.199999999254942,
+     171.70000000018626,
+     1.7999999998137355,
+     1.5,
+     4,
+     4.1000000005587935,
+     2.3999999994412065,
+     3.2000000001862645,
+     4.1000000005587935,
+     4.2999999998137355,
+     4.099999999627471,
+     4.1000000005587935,
+     4.3999999994412065,
+     4.2000000001862645,
+     4.099999999627471,
+     4,
+     4.5,
+     4.1000000005587935,
+     4.2000000001862645,
+     4.199999999254942,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.300000000745058,
+     4,
+     4.3999999994412065,
+     4.1000000005587935,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2999999998137355,
+     4.2000000001862645,
+     3.900000000372529,
+     4.199999999254942,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.1000000005587935,
+     4.3999999994412065,
+     4,
+     4.400000000372529,
+     4.099999999627471,
+     3.900000000372529,
+     4.5,
+     4.2999999998137355,
+     4,
+     4.2999999998137355,
+     4.2000000001862645,
+     3.7999999998137355,
+     4.400000000372529,
+     4.5,
+     4.099999999627471,
+     4.1000000005587935,
+     3.7999999998137355,
+     4.2999999998137355,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2000000001862645,
+     4.599999999627471,
+     4.1000000005587935,
+     3.8999999994412065,
+     4.1000000005587935,
+     4.2999999998137355,
+     4.099999999627471,
+     4.1000000005587935,
+     4.099999999627471,
+     4.400000000372529,
+     4.099999999627471,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.2999999998137355,
+     3.7999999998137355,
+     4.5,
+     4.1000000005587935,
+     4,
+     4.2999999998137355,
+     4.099999999627471,
+     4.300000000745058,
+     4.199999999254942,
+     4,
+     4.1000000005587935,
+     4.5,
+     4.2000000001862645,
+     4.099999999627471,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.099999999627471,
+     4.2000000001862645,
+     4.099999999627471,
+     4.400000000372529,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.099999999627471,
+     4.300000000745058,
+     4.099999999627471,
+     4.400000000372529,
+     3.8999999994412065,
+     4.2999999998137355,
+     4.400000000372529,
+     3.7999999998137355,
+     4.400000000372529,
+     3.8999999994412065,
+     4.400000000372529,
+     4.2999999998137355,
+     4.1000000005587935,
+     4.099999999627471,
+     4.2000000001862645,
+     3.7999999998137355,
+     4.2999999998137355,
+     4.2999999998137355,
+     4,
+     4.400000000372529,
+     4.2999999998137355,
+     4,
+     4.2000000001862645,
+     4.099999999627471,
+     4.1000000005587935,
+     4.2999999998137355,
+     4.2000000001862645,
+     4.5,
+     3.7000000001862645,
+     4.199999999254942,
+     4.2000000001862645,
+     160.20000000018626
+    ],
+    "approachParse": 46,
+    "approachReady": 47.60000000055879,
+    "paintBound": 49.200000000186265,
+    "motion": 49.40000000037253,
+    "stoneDecode": 187.90000000037253,
+    "materials": {
+     "stone": {
+      "period": 4.1,
+      "normalScale": 1.04,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "retaining": {
+      "period": 4.1,
+      "normalScale": 1.08,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "roof": {
+      "period": 4.1,
+      "normalScale": 0.85,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "rose": {
+      "period": 1.85,
+      "normalScale": 0.85,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "pale": {
+      "period": 1.85,
+      "normalScale": 0.81,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "temple": {
+      "period": 1.85,
+      "normalScale": 0.94,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "trim": {
+      "period": 1.85,
+      "normalScale": 0.75,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "carved": {
+      "period": 1.85,
+      "normalScale": 0.63,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "plaster": {
+      "period": 1.85,
+      "normalScale": 0.17,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "paving": {
+      "period": 2.45,
+      "normalScale": 1.32,
+      "slots": {
+       "map": "paving-color-CadPPGpO.webp",
+       "normalMap": "paving-normal-nM0NkvV-.webp",
+       "roughnessMap": "paving-arm-CCDuIyFV.webp",
+       "aoMap": "paving-arm-CCDuIyFV.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "path": {
+      "period": 2.45,
+      "normalScale": 1.08,
+      "slots": {
+       "map": "paving-color-CadPPGpO.webp",
+       "normalMap": "paving-normal-nM0NkvV-.webp",
+       "roughnessMap": "paving-arm-CCDuIyFV.webp",
+       "aoMap": "paving-arm-CCDuIyFV.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "rock": {
+      "period": 6,
+      "normalScale": 1,
+      "slots": {
+       "map": "rock-color-BYiDxCGK.webp",
+       "normalMap": "rock-normal-DXZp9y6Y.webp",
+       "roughnessMap": "rock-arm-BPaaOX6A.webp",
+       "aoMap": "rock-arm-BPaaOX6A.webp"
+      },
+      "shader": "chittor-b-strata"
+     },
+     "soil": {
+      "period": 3.6,
+      "normalScale": 0.69,
+      "slots": {
+       "map": "soil-color-Fz7RNWI3.webp",
+       "normalMap": "soil-normal-Bv3PWrvD.webp"
+      },
+      "shader": "chittor-b-strata"
+     }
+    },
+    "minimumClearance": 0.8095999999999997,
+    "approachVisible": 571.7000000001863,
+    "interactive": 572.1000000005588,
+    "relief": 373.40000000037253,
+    "curtain": 346.09999999962747,
+    "workerMs": 867.5,
+    "geometry": 268.29999999981374,
+    "localBuild": 1215.3999999994412,
+    "decodeWait": 0,
+    "upload": 61.200000000186265,
+    "compileSubmit": 15.900000000372529,
+    "compile": 137.40000000037253,
+    "loaded": 1464.9000000003725,
+    "attachDraw": 323.40000000037253,
+    "detailVisible": 1791.9000000003725,
+    "done": 2335.2000000001863
+   }
+  ],
+  "disposals": [],
+  "mirrors": [
+   {
+    "passes": 3,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ],
+  "vegetation": {
+   "clearances": {
+    "road": 5.817062161669117,
+    "path": 1.7079649636462708,
+    "pad": 1.1168588067481018,
+    "water": 1.7284465902636823,
+    "wall": 5.386899653785721
+   },
+   "south": 5419,
+   "accepted": 16330,
+   "cliff": 45644,
+   "distantTriangles": 97980,
+   "nursery": {
+    "accepted": 16330,
+    "forms": {
+     "thorn": 5667,
+     "dhok": 10663
+    },
+    "rejected": {
+     "site": 0,
+     "water": 0,
+     "slope": 0,
+     "edge": 0
+    },
+    "bank": 0,
+    "nearTriangles": 2645460,
+    "farTriangles": 457240,
+    "cells": 86
+   },
+   "nearGeometryTriangles": [
+    162,
+    162
+   ]
+  },
+  "heap": 207310936,
+  "transfer": 10298608,
+  "ready": 2168.9000000003725,
+  "stage": "detail"
+ },
+ {
+  "name": "Stone courses",
+  "draw": 2.7999999998137355,
+  "eye": [
+   -303.00000000000045,
+   4,
+   73
+  ],
+  "mirrors": [
+   {
+    "passes": 6,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Vijay carving",
+  "draw": 3,
+  "eye": [
+   -187.00000000000045,
+   22,
+   -58.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 6,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Summit trail",
+  "draw": 1.7999999998137355,
+  "eye": [
+   -179,
+   3,
+   -40.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 6,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Temple court",
+  "draw": 1.5,
+  "eye": [
+   -164.00000000000045,
+   4,
+   -376.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 6,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Dry woodland",
+  "draw": 1.6000000005587935,
+  "eye": [
+   -155.00000000000045,
+   7.000000000000114,
+   -132.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 6,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Scarp strata",
+  "draw": 1.599999999627471,
+  "eye": [
+   -378.00000000000045,
+   -20,
+   81.00000000000182
+  ],
+  "mirrors": [
+   {
+    "passes": 7,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Plateau",
+  "draw": 2.3999999994412065,
+  "eye": [
+   -3525.000000000001,
+   3330.0000000000005,
+   1580
+  ],
+  "mirrors": [
+   {
+    "passes": 7,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Western ascent",
+  "draw": 1.300000000745058,
+  "eye": [
+   -690.0000000000005,
+   210.00000000000023,
+   -633.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 7,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Ram Pol approach",
+  "draw": 2.2999999998137355,
+  "eye": [
+   -384.00000000000045,
+   12,
+   -929.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 7,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Ram Pol",
+  "draw": 1.6000000005587935,
+  "eye": [
+   -383.3393045009998,
+   4.740000000000123,
+   -966.2275730603415
+  ],
+  "mirrors": [
+   {
+    "passes": 7,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Ramparts",
+  "draw": 2.099999999627471,
+  "eye": [
+   -352.00000000000045,
+   13,
+   174.00000000000182
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Vijay Stambha",
+  "draw": 2.1000000005587935,
+  "eye": [
+   -156.00000000000045,
+   11,
+   -8.999999999998181
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Vijay balconies",
+  "draw": 1.599999999627471,
+  "eye": [
+   -191.00000000000045,
+   27,
+   -49.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Vijay west",
+  "draw": 1.5,
+  "eye": [
+   -221.00000000000045,
+   23,
+   -42.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Kirti Stambha",
+  "draw": 2.099999999627471,
+  "eye": [
+   313.99999999999955,
+   7.000000000000114,
+   -507.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Rana Kumbha",
+  "draw": 1.2999999998137355,
+  "eye": [
+   -281.00000000000045,
+   38.000000000000114,
+   -417
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Fateh Prakash",
+  "draw": 1.7999999998137355,
+  "eye": [
+   48.999999999999545,
+   36,
+   -421.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Kumbha Shyam",
+  "draw": 2.7000000001862645,
+  "eye": [
+   -158.00000000000045,
+   12,
+   -351
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Meera",
+  "draw": 1.2000000001862645,
+  "eye": [
+   -171.00000000000045,
+   8.000000000000114,
+   -336.9999999999982
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Kalika Mata",
+  "draw": 1.3999999994412065,
+  "eye": [
+   -234.00000000000045,
+   15,
+   708.0000000000018
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Samadhishvara",
+  "draw": 1.3999999994412065,
+  "eye": [
+   -211.00000000000045,
+   13,
+   15.000000000001819
+  ],
+  "mirrors": [
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Gaumukh Kund",
+  "draw": 3.1000000005587935,
+  "eye": [
+   -274.00000000000045,
+   26,
+   158.00000000000182
+  ],
+  "mirrors": [
+   {
+    "passes": 9,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "At the spring",
+  "draw": 3.199999999254942,
+  "eye": [
+   -248.00000000000045,
+   -10,
+   115.00000000000182
+  ],
+  "mirrors": [
+   {
+    "passes": 10,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Padmini Palace",
+  "draw": 36.40000000037253,
+  "eye": [
+   -135,
+   6.000000000000114,
+   984.0000000000018
+  ],
+  "mirrors": [
+   {
+    "passes": 10,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 1,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Water court",
+  "draw": 2.3999999994412065,
+  "eye": [
+   -44.000000000000455,
+   45,
+   1032
+  ],
+  "mirrors": [
+   {
+    "passes": 10,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 2,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Escarpment",
+  "draw": 2.1000000005587935,
+  "eye": [
+   -459.00000000000045,
+   22,
+   264.0000000000018
+  ],
+  "mirrors": [
+   {
+    "passes": 10,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 2,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ },
+ {
+  "name": "Eastern flank",
+  "draw": 2.2999999998137355,
+  "eye": [
+   665.0000000000005,
+   227,
+   -184.99999999999818
+  ],
+  "mirrors": [
+   {
+    "passes": 10,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 2,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ]
+ }
+]

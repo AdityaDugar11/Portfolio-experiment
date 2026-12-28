@@ -1,0 +1,26 @@
+Before | RAM available 6431/15337 MiB | NVIDIA VRAM 2320 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059b-build.scope: MemoryHigh=640 MiB, MemoryMax=1024 MiB.
+vite v6.4.5 building for production...
+transforming...
+✓ 127 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           1.70 kB │ gzip:   0.80 kB
+dist/assets/prepare.worker-Dy5tNNI0.js  151.29 kB
+dist/assets/ground.worker-BXcewKhJ.js   428.26 kB
+dist/assets/index-R0jg0e7G.css            1.51 kB │ gzip:   0.72 kB
+dist/assets/wood-normal-C6fdmXb-.js       0.95 kB │ gzip:   0.43 kB
+dist/assets/lake-Bfz6nA3M.js              7.16 kB │ gzip:   3.58 kB
+dist/assets/chittor-CVyj0zKp.js          36.15 kB │ gzip:  16.59 kB
+dist/assets/preview-C0EEySU1.js         150.12 kB │ gzip:  46.19 kB
+dist/assets/forts-DHPEEVqI.js           234.86 kB │ gzip:  78.43 kB
+dist/assets/index-Beg1Mpwv.js           924.82 kB │ gzip: 272.43 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 39.03s
+After | RAM available 6772/15337 MiB | NVIDIA VRAM 2253 MiB | scope peak 693.9 MiB
+Peak/min summary | Min RAM 5964 MiB | Peak VRAM 2400 MiB | Scope peak 693.9 MiB
+Verified 14 read-only Chittorgarh scan maps, 5400406 bytes
