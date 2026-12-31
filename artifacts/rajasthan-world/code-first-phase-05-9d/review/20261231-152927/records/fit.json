@@ -1,0 +1,228 @@
+{
+ "job": "fit",
+ "errors": [],
+ "frames": [],
+ "browser": "158.0.8127.88",
+ "map": {
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "viewport": [
+   1920,
+   1080,
+   1.0000000298023224,
+   1920,
+   978
+  ],
+  "eye": [
+   246.82243657331395,
+   521.1309079176451,
+   710.1355714573616
+  ],
+  "fov": 34,
+  "shadow": 1024,
+  "exposure": 0.98,
+  "tone": 4,
+  "memory": {
+   "geometries": 26,
+   "textures": 13
+  },
+  "programs": 12,
+  "scene": {
+   "meshes": 131,
+   "geometries": 30,
+   "materials": 11,
+   "casters": 73,
+   "batches": 108,
+   "instances": 11600,
+   "unique": 973540,
+   "placed": 1437222,
+   "geometryBytes": 41174595,
+   "textureBytes": 21927260,
+   "textures": [
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource",
+      "normalMap"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 896,
+     "h": 804,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 3842048
+    },
+    {
+     "w": 896,
+     "h": 804,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 3842048
+    },
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "",
+     "format": 1028,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 128,
+     "h": 128,
+     "name": "Dryland leaf sprays",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 87382
+    }
+   ],
+   "channels": [
+    "normalMap",
+    "map"
+   ]
+  }
+ },
+ "fit": [
+  {
+   "percent": 101,
+   "area": 4045.1875,
+   "outside": 2
+  },
+  {
+   "percent": 102,
+   "area": 4125.9375,
+   "outside": 0
+  },
+  {
+   "percent": 103,
+   "area": 4206.875,
+   "outside": 4
+  },
+  {
+   "percent": 104,
+   "area": 4289.0625,
+   "outside": 12
+  }
+ ]
+}
