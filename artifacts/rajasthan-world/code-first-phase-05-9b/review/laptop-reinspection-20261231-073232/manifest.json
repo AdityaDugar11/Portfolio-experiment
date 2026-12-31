@@ -1,0 +1,4593 @@
+{
+  "phase": "05.9B laptop",
+  "head": "2368cf43ffa74aac4300d9d2ba3004561a89d280",
+  "viewport": [
+    1920,
+    1080,
+    1.0000000298023224,
+    1920,
+    978
+  ],
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "notes": "Map in world units. Local positions in metres. View contains the starting control and optional requested orbit eye/target. Eye and aim are actual. Draw counters from the last renderer pass before PNG. 02 is transient. See report for timing samples.",
+  "frames": [
+    {
+      "file": "screenshots/01-rajasthan.png",
+      "sha256": "cd40b3eefaca62e8768589cbdb3e5a3ea5def7c2b2fd478fc1c416ad97917b27",
+      "bytes": 1172148,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "01-rajasthan",
+      "view": "Map",
+      "stage": "map",
+      "tier": 2,
+      "level": 2,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        246.82243657331395,
+        521.1309079176451,
+        710.1355714573616
+      ],
+      "aim": [
+        45.79917722234093,
+        -61.8365442001767,
+        40.05804028745145
+      ],
+      "fov": 34,
+      "draw": {
+        "frame": 1,
+        "calls": 62,
+        "triangles": 1043386,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 26,
+        "textures": 13
+      },
+      "status": "Choose a fort \u00b7 Drag to orbit"
+    },
+    {
+      "file": "screenshots/02-chittorgarh-selected.png",
+      "sha256": "bed9c7843023a8d8de2bf8c075ec4a1f426a008bfc30a3a00d47b000eda9f989",
+      "bytes": 1196481,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "02-chittorgarh-selected",
+      "view": "Selection in motion",
+      "stage": "travel",
+      "tier": 2,
+      "level": 2,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        246.82243657331395,
+        521.1309079176451,
+        710.1355714573616
+      ],
+      "aim": [
+        45.79917722234093,
+        -61.8365442001767,
+        40.05804028745145
+      ],
+      "fov": 34,
+      "draw": {
+        "frame": 1,
+        "calls": 62,
+        "triangles": 1043386,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 26,
+        "textures": 13
+      },
+      "pressed": "Chittorgarh",
+      "status": "Approaching Chittorgarh Fort\u2026"
+    },
+    {
+      "file": "screenshots/03-regional.png",
+      "sha256": "001c63f016c41900e39d91ffef566dc1d98d89ed36e8e85480f1d652dda6682e",
+      "bytes": 1705808,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "03-regional",
+      "view": [
+        "Regional"
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -3920.000000000001,
+        1770,
+        1620.0000000000018
+      ],
+      "aim": [
+        -4.547473508864641e-13,
+        -50,
+        545.0000000000018
+      ],
+      "fov": 43,
+      "draw": {
+        "frame": 408,
+        "calls": 284,
+        "triangles": 646528,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/04-plateau.png",
+      "sha256": "5281e265ea9c0506775697c6a852962fa681f3fc2d4c12037617ea5d5cbc0a34",
+      "bytes": 2056058,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "04-plateau",
+      "view": [
+        "Plateau"
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -3525.000000000001,
+        3330.0000000000005,
+        1580
+      ],
+      "aim": [
+        -4.547473508864641e-13,
+        -30,
+        625.0000000000018
+      ],
+      "fov": 43,
+      "draw": {
+        "frame": 409,
+        "calls": 284,
+        "triangles": 646528,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/05-escarpment.png",
+      "sha256": "4c12c91545df1f023733659f9a36fabe2a85069f64c2f5d87618e2af596c7b87",
+      "bytes": 2006214,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "05-escarpment",
+      "view": [
+        "Escarpment"
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -459.00000000000045,
+        22,
+        264.0000000000018
+      ],
+      "aim": [
+        -290.00000000000045,
+        -7,
+        52.00000000000182
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 410,
+        "calls": 187,
+        "triangles": 841731,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/05b-ramparts.png",
+      "sha256": "e127afe24e556f469f5f27e05a662132597c348bf99cd43d6868614ca2fbe18c",
+      "bytes": 2052600,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "05b-ramparts",
+      "view": [
+        "Ramparts"
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -352.00000000000045,
+        13,
+        174.00000000000182
+      ],
+      "aim": [
+        -285,
+        3,
+        76.00000000000182
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 412,
+        "calls": 184,
+        "triangles": 843861,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/06-approach.png",
+      "sha256": "02b0477838055deef543ae9fde7e81706ffa76358ad29ccf0eef59c6037056b6",
+      "bytes": 2847230,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "06-approach",
+      "view": [
+        "Approach"
+      ],
+      "stage": "detail",
+      "tier": 1,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -691.0000000000005,
+        159.0000000000001,
+        -638
+      ],
+      "aim": [
+        -408,
+        -53,
+        -753
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 413,
+        "calls": 139,
+        "triangles": 541624,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 343,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/07-ram-pol-front.png",
+      "sha256": "024841dd03f94630825a0d176fbe20ceea7d3f21e1207f076aaa06e296d596ea",
+      "bytes": 2188671,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "07-ram-pol-front",
+      "view": [
+        "Ram Pol"
+      ],
+      "stage": "detail",
+      "tier": 1,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -383.3393045009998,
+        4.740000000000123,
+        -966.2275730603415
+      ],
+      "aim": [
+        -361.00000000000045,
+        5.940000000000055,
+        -974.9999999999982
+      ],
+      "fov": 42,
+      "draw": {
+        "frame": 414,
+        "calls": 69,
+        "triangles": 521236,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 348,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/08-ram-pol-oblique.png",
+      "sha256": "81a8edfc6c8ce4430485184c44ec652bcd09b8cb3ce2619b75ecb92ee7f2a7b6",
+      "bytes": 2316900,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "08-ram-pol-oblique",
+      "view": [
+        "Ram Pol approach"
+      ],
+      "stage": "detail",
+      "tier": 1,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -384.00000000000045,
+        12,
+        -929.9999999999982
+      ],
+      "aim": [
+        -361.00000000000045,
+        4,
+        -974.9999999999982
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 415,
+        "calls": 85,
+        "triangles": 541214,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/09-gateway-road.png",
+      "sha256": "76028c745dd8f15af9179414ebb5b19fad590ce8df6c1e89ca4c7e27f5256dd4",
+      "bytes": 3087720,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "09-gateway-road",
+      "view": [
+        "Western ascent",
+        [
+          -380,
+          46,
+          -934
+        ],
+        [
+          -356,
+          0,
+          -969
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -380.00000000000045,
+        46,
+        -933.9999999999982
+      ],
+      "aim": [
+        -356.00000000000045,
+        0,
+        -968.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 418,
+        "calls": 62,
+        "triangles": 497882,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/09b-ram-pol-jambs.png",
+      "sha256": "916851635e5d8a7d0d6e5517f82068e4f296d2a3eec1da20b2aeea74ee1e8bc5",
+      "bytes": 2963399,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "09b-ram-pol-jambs",
+      "view": [
+        "Ram Pol",
+        [
+          -373,
+          3.8,
+          -970
+        ],
+        [
+          -360,
+          1.6,
+          -975
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -373,
+        3.7999999999999545,
+        -969.9999999999982
+      ],
+      "aim": [
+        -360.00000000000045,
+        1.6000000000000227,
+        -974.9999999999982
+      ],
+      "fov": 42,
+      "draw": {
+        "frame": 421,
+        "calls": 64,
+        "triangles": 517794,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/10-summit-junctions.png",
+      "sha256": "1b66aff3d82726beaa52e571e10e206865858fa40e1758331adc0528518bd86d",
+      "bytes": 3095965,
+      "sheets": [
+        "sheets/01-regional-entrance.jpg"
+      ],
+      "session": "desktop",
+      "name": "10-summit-junctions",
+      "view": [
+        "Temple court",
+        [
+          -98,
+          133,
+          -332
+        ],
+        [
+          -161,
+          0,
+          -371
+        ]
+      ],
+      "stage": "detail",
+      "tier": 1,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -98.00000000000045,
+        133.0000000000001,
+        -331.9999999999982
+      ],
+      "aim": [
+        -161,
+        0,
+        -370.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 424,
+        "calls": 57,
+        "triangles": 647734,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/11-vijay-front.png",
+      "sha256": "da7ca9bba6d7f8ebf4f65781cdb023d722a2a628ce05fc945a0213307a6aff77",
+      "bytes": 1772001,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "11-vijay-front",
+      "view": [
+        "Vijay Stambha",
+        [
+          -183,
+          11,
+          -3
+        ],
+        [
+          -183,
+          18,
+          -68
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -182.99999999999955,
+        19.228753231162727,
+        -2.6357118489213462
+      ],
+      "aim": [
+        -182.99999999999955,
+        18.000000000000114,
+        -67.99999999999636
+      ],
+      "fov": 40,
+      "draw": {
+        "frame": 427,
+        "calls": 179,
+        "triangles": 996752,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/12-vijay-aerial.png",
+      "sha256": "451fc5427025ee328c316f8fbce10c1fbe5ba1aa818dfee572bf9224ae1c4d70",
+      "bytes": 3254358,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "12-vijay-aerial",
+      "view": [
+        "Vijay west",
+        [
+          -169,
+          65,
+          -42
+        ],
+        [
+          -183,
+          3,
+          -67
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -169,
+        65,
+        -42
+      ],
+      "aim": [
+        -182.99999999999955,
+        3.0000000000001137,
+        -67
+      ],
+      "fov": 51,
+      "draw": {
+        "frame": 430,
+        "calls": 49,
+        "triangles": 835650,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/13-vijay-junctions.png",
+      "sha256": "2ecee7c37303349f4f6655745b47fe1e5582a1ea46693e7637d4953e829cfe90",
+      "bytes": 3238917,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "13-vijay-junctions",
+      "view": [
+        "Summit trail",
+        [
+          -171,
+          65,
+          -5
+        ],
+        [
+          -195,
+          0,
+          -39
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -171.00000000000045,
+        65,
+        -4.999999999998181
+      ],
+      "aim": [
+        -195.00000000000045,
+        1.1368683772161603e-13,
+        -38.99999999999818
+      ],
+      "fov": 55,
+      "draw": {
+        "frame": 434,
+        "calls": 59,
+        "triangles": 849071,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/14-vijay-left.png",
+      "sha256": "74f4ddbe7277f454e489bf348edeb32a4a29d797d038f6cc72bdff4aef46020d",
+      "bytes": 3047787,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "14-vijay-left",
+      "view": [
+        "Vijay west",
+        [
+          -207,
+          8,
+          -51
+        ],
+        [
+          -194,
+          0,
+          -68
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -207.0000000000009,
+        8.000000000000114,
+        -51
+      ],
+      "aim": [
+        -194.0000000000009,
+        0,
+        -67.99999999999818
+      ],
+      "fov": 51,
+      "draw": {
+        "frame": 437,
+        "calls": 124,
+        "triangles": 971194,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/15-vijay-right.png",
+      "sha256": "e567c9a049e074e8ffd343b28f5a589a1184847f34d39c9be56d0e41a2865f47",
+      "bytes": 3095004,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "15-vijay-right",
+      "view": [
+        "Vijay west",
+        [
+          -158,
+          8,
+          -58
+        ],
+        [
+          -172,
+          0,
+          -68
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -158,
+        8,
+        -58
+      ],
+      "aim": [
+        -172,
+        -1.1368683772161603e-13,
+        -67.99999999999818
+      ],
+      "fov": 51,
+      "draw": {
+        "frame": 440,
+        "calls": 102,
+        "triangles": 813688,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/16-vijay-stair.png",
+      "sha256": "1cc39df8bc7bb8bdbc3c7c47836cc656eef43de275343b7f62ba5e58c1b18e13",
+      "bytes": 2843463,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "16-vijay-stair",
+      "view": [
+        "Summit trail",
+        [
+          -181,
+          4,
+          -47
+        ],
+        [
+          -183,
+          1,
+          -58
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -181.00000000000045,
+        3.9999999999998863,
+        -47
+      ],
+      "aim": [
+        -183,
+        0.9999999999998863,
+        -58.00000000000182
+      ],
+      "fov": 55,
+      "draw": {
+        "frame": 443,
+        "calls": 176,
+        "triangles": 984380,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/17-vijay-carving.png",
+      "sha256": "aa165a78d20e59e9c7da3b1c23dfeb1251ec2b724a963c7dd649fca3f02cb7a1",
+      "bytes": 2824012,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "17-vijay-carving",
+      "view": [
+        "Vijay carving"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -187.00000000000045,
+        22,
+        -58.99999999999818
+      ],
+      "aim": [
+        -183,
+        22,
+        -67.99999999999818
+      ],
+      "fov": 34,
+      "draw": {
+        "frame": 444,
+        "calls": 123,
+        "triangles": 981408,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/18-kirti-front.png",
+      "sha256": "f597ed59f4fd55802492b358e8d71015488ad19a10e008487bcbe7be6122f71a",
+      "bytes": 1512754,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "18-kirti-front",
+      "view": [
+        "Kirti Stambha"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        313.99999999999955,
+        7.000000000000114,
+        -507.9999999999982
+      ],
+      "aim": [
+        296.99999999999955,
+        11,
+        -543
+      ],
+      "fov": 43,
+      "draw": {
+        "frame": 445,
+        "calls": 112,
+        "triangles": 637822,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/19-kirti-aerial.png",
+      "sha256": "7664b6ded7ae90bfb4667615be68ddcc2e1bd685570d88334554cdd832883e79",
+      "bytes": 3088489,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "19-kirti-aerial",
+      "view": [
+        "Kirti Stambha",
+        [
+          320,
+          63,
+          -530
+        ],
+        [
+          303,
+          1,
+          -542
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        320,
+        63,
+        -529.9999999999982
+      ],
+      "aim": [
+        303,
+        1,
+        -541.9999999999982
+      ],
+      "fov": 43,
+      "draw": {
+        "frame": 448,
+        "calls": 37,
+        "triangles": 596966,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/20-kirti-shrine.png",
+      "sha256": "21d164715616c0f4f5f632af313bf75fcacd049cc1fa00f2abb4713df59009cc",
+      "bytes": 2424338,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "20-kirti-shrine",
+      "view": [
+        "Temple court",
+        [
+          330,
+          11,
+          -527
+        ],
+        [
+          307,
+          3,
+          -543
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        330,
+        11.000000000000114,
+        -526.9999999999982
+      ],
+      "aim": [
+        306.99999999999955,
+        3.0000000000001137,
+        -542.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 451,
+        "calls": 147,
+        "triangles": 737492,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/21-kirti-path.png",
+      "sha256": "d9c79197376259afd3212859d30d0612963779fee6320233902bbe84ca5978cf",
+      "bytes": 3164775,
+      "sheets": [
+        "sheets/02-towers-courtyards.jpg"
+      ],
+      "session": "desktop",
+      "name": "21-kirti-path",
+      "view": [
+        "Temple court",
+        [
+          295,
+          26,
+          -508
+        ],
+        [
+          297,
+          0,
+          -532
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        295,
+        26,
+        -507.9999999999982
+      ],
+      "aim": [
+        296.99999999999955,
+        0,
+        -532
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 454,
+        "calls": 45,
+        "triangles": 590582,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/22-meera-front.png",
+      "sha256": "313705ca6285dff2a27c4937f4852234d783f66865a2e9dc503ba99cba9a72dd",
+      "bytes": 2136069,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "22-meera-front",
+      "view": [
+        "Meera"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -171.00000000000045,
+        8.000000000000114,
+        -336.9999999999982
+      ],
+      "aim": [
+        -202.00000000000045,
+        5,
+        -351.9999999999982
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 455,
+        "calls": 81,
+        "triangles": 652186,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/23-meera-aerial.png",
+      "sha256": "218a4cf208d7ebc1bf936ff2a2da49817eb68ce405865dbb5a7e004740e86a08",
+      "bytes": 3188790,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "23-meera-aerial",
+      "view": [
+        "Temple court",
+        [
+          -180,
+          42,
+          -347
+        ],
+        [
+          -198,
+          1,
+          -352
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -180.00000000000045,
+        42,
+        -347
+      ],
+      "aim": [
+        -198.0000000000009,
+        0.9999999999998863,
+        -352
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 458,
+        "calls": 45,
+        "triangles": 616916,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/24-kumbha-shyam.png",
+      "sha256": "587025728bb414c13e14dc690203c0197375f34db62da0d69b68e986ad10f3ee",
+      "bytes": 2057518,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "24-kumbha-shyam",
+      "view": [
+        "Kumbha Shyam"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -158.00000000000045,
+        12,
+        -351
+      ],
+      "aim": [
+        -189.00000000000045,
+        8.000000000000114,
+        -385
+      ],
+      "fov": 41,
+      "draw": {
+        "frame": 459,
+        "calls": 124,
+        "triangles": 687150,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/24b-shyam-aerial.png",
+      "sha256": "a8e88e0791aa72f92204f180d7d0d3b23c9e280dec7f8f4b211c51d45784cf3c",
+      "bytes": 3114310,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "24b-shyam-aerial",
+      "view": [
+        "Temple court",
+        [
+          -170,
+          57,
+          -380
+        ],
+        [
+          -183,
+          2,
+          -385
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -170,
+        57,
+        -379.9999999999982
+      ],
+      "aim": [
+        -183,
+        2,
+        -385
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 462,
+        "calls": 46,
+        "triangles": 615724,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/25-temple-court.png",
+      "sha256": "6748d738cfa4e27d201301d51de1b10ff7b8196f6701c8197a05f48e5d1667b8",
+      "bytes": 3122674,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "25-temple-court",
+      "view": [
+        "Temple court",
+        [
+          -119,
+          54,
+          -367
+        ],
+        [
+          -180,
+          0,
+          -369
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -119.00000000000045,
+        54,
+        -367
+      ],
+      "aim": [
+        -180.00000000000045,
+        0,
+        -369
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 465,
+        "calls": 68,
+        "triangles": 669866,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/26-kalika-front.png",
+      "sha256": "f4054a649e807a471518944b94255979e2d7be3250b3a6c2302faa62307d18c1",
+      "bytes": 2073787,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "26-kalika-front",
+      "view": [
+        "Kalika Mata"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -234.00000000000045,
+        15,
+        708.0000000000018
+      ],
+      "aim": [
+        -272.00000000000045,
+        6.000000000000114,
+        676.0000000000018
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 466,
+        "calls": 59,
+        "triangles": 549968,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/27-kalika-aerial.png",
+      "sha256": "4d9d206b977d6069e3728af971219303f056f13690fd711657fb48891cd86eb4",
+      "bytes": 3112108,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "27-kalika-aerial",
+      "view": [
+        "Temple court",
+        [
+          -244,
+          52,
+          683
+        ],
+        [
+          -266,
+          1,
+          676
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -244.0000000000009,
+        52,
+        683.0000000000018
+      ],
+      "aim": [
+        -266.0000000000009,
+        0.9999999999998863,
+        676.0000000000018
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 469,
+        "calls": 34,
+        "triangles": 514086,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/28-samadhishvara-front.png",
+      "sha256": "9e202800dd432f320e1f25a47a3ccb48d539a910a5edfd0d0383c55ad654bdf5",
+      "bytes": 2049537,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "28-samadhishvara-front",
+      "view": [
+        "Samadhishvara"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -211.00000000000045,
+        13,
+        15.000000000001819
+      ],
+      "aim": [
+        -249.00000000000045,
+        7.000000000000114,
+        -8.999999999998181
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 470,
+        "calls": 59,
+        "triangles": 769990,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 9,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/29-samadhishvara-aerial.png",
+      "sha256": "e2f34354a771f79fa0134c69411e8e72f1e4d84ac7778291a1005941b8934472",
+      "bytes": 3040761,
+      "sheets": [
+        "sheets/03-temples.jpg"
+      ],
+      "session": "desktop",
+      "name": "29-samadhishvara-aerial",
+      "view": [
+        "Temple court",
+        [
+          -229,
+          55,
+          -2
+        ],
+        [
+          -243,
+          1,
+          -9
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -229.0000000000009,
+        55,
+        -1.999999999998181
+      ],
+      "aim": [
+        -243.0000000000009,
+        1,
+        -8.999999999998181
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 474,
+        "calls": 50,
+        "triangles": 838071,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/30-rana-kumbha.png",
+      "sha256": "4f08b0a84dd9318ba80d5c32487765c1000647d42c856ed97bc5e7a3d7f1a62e",
+      "bytes": 2332403,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "30-rana-kumbha",
+      "view": [
+        "Rana Kumbha"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -281.00000000000045,
+        38.000000000000114,
+        -417
+      ],
+      "aim": [
+        -334.00000000000045,
+        6.000000000000114,
+        -509.9999999999982
+      ],
+      "fov": 44,
+      "draw": {
+        "frame": 475,
+        "calls": 113,
+        "triangles": 674452,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/31-rana-circulation.png",
+      "sha256": "9d13e10a3b3669f915fabc57c0530d1f083d83d2c026df8d5345dda66ada3bf4",
+      "bytes": 3060155,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "31-rana-circulation",
+      "view": [
+        "Rana Kumbha",
+        [
+          -325,
+          129,
+          -465
+        ],
+        [
+          -335,
+          0,
+          -505
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -325.00000000000045,
+        128.99999999999977,
+        -464.9999999999982
+      ],
+      "aim": [
+        -335.0000000000009,
+        -1.1368683772161603e-13,
+        -505
+      ],
+      "fov": 44,
+      "draw": {
+        "frame": 478,
+        "calls": 38,
+        "triangles": 592904,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/32-fateh-prakash.png",
+      "sha256": "4af011f8bd4fb83a65b4640da74c2db1d424a68009ae81470cc98c79c6f079f6",
+      "bytes": 2208924,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "32-fateh-prakash",
+      "view": [
+        "Fateh Prakash"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        48.999999999999545,
+        36,
+        -421.9999999999982
+      ],
+      "aim": [
+        -9.000000000000455,
+        6.000000000000114,
+        -523.9999999999982
+      ],
+      "fov": 48,
+      "draw": {
+        "frame": 479,
+        "calls": 129,
+        "triangles": 672946,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/32b-fateh-plan.png",
+      "sha256": "4bece9e5f4f5c27fbfcf0891bf3647c0bd4129324d781f7885b2ad87bcffebc0",
+      "bytes": 2950076,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "32b-fateh-plan",
+      "view": [
+        "Fateh Prakash",
+        [
+          -6,
+          128,
+          -483
+        ],
+        [
+          -9,
+          1,
+          -517
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -6,
+        128.0000000000001,
+        -482.9999999999982
+      ],
+      "aim": [
+        -9.000000000000455,
+        0.9999999999998863,
+        -516.9999999999982
+      ],
+      "fov": 48,
+      "draw": {
+        "frame": 482,
+        "calls": 34,
+        "triangles": 445926,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/33-padmini-front.png",
+      "sha256": "e0e0fa476aa5c43297e246ff24d9161be700f24434d1939c6f03710af236bf2f",
+      "bytes": 1448504,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "33-padmini-front",
+      "view": [
+        "Padmini Palace"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -135,
+        6.000000000000114,
+        984.0000000000018
+      ],
+      "aim": [
+        -117,
+        1.2000000000000455,
+        944
+      ],
+      "fov": 39,
+      "draw": {
+        "frame": 484,
+        "calls": 213,
+        "triangles": 907220,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 359,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/34-padmini-aerial.png",
+      "sha256": "3c363203d23fbe662eb0c631bbb3d3dc79e2ca983609d3179e6458fca18d0544",
+      "bytes": 1871178,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "34-padmini-aerial",
+      "view": [
+        "Water court",
+        [
+          -110,
+          88,
+          978
+        ],
+        [
+          -121,
+          0,
+          940
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -110.00000000000045,
+        88,
+        978.0000000000018
+      ],
+      "aim": [
+        -121,
+        0,
+        940.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 488,
+        "calls": 36,
+        "triangles": 517353,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 360,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 2,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/35-padmini-parapet.png",
+      "sha256": "6be103eaa6083c2b3116e88c248c5229221b4de2e01e66fec5336b954452feeb",
+      "bytes": 2394597,
+      "sheets": [
+        "sheets/04-palaces.jpg"
+      ],
+      "session": "desktop",
+      "name": "35-padmini-parapet",
+      "view": [
+        "Water court",
+        [
+          -103,
+          13,
+          960
+        ],
+        [
+          -117,
+          5,
+          945
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -103.00000000000045,
+        12.999999999999886,
+        960.0000000000018
+      ],
+      "aim": [
+        -117,
+        4.999999999999886,
+        945.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 491,
+        "calls": 180,
+        "triangles": 690828,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 360,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 2,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/36-water-court.png",
+      "sha256": "92e5551861c463385bfb10c366d41353f2d9129723fd8a1954f47bb45ef32a5d",
+      "bytes": 1889299,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "36-water-court",
+      "view": [
+        "Water court"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -44.000000000000455,
+        45,
+        1032
+      ],
+      "aim": [
+        -136.00000000000045,
+        0,
+        922.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 492,
+        "calls": 214,
+        "triangles": 660328,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 360,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 2,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/37-shoreline.png",
+      "sha256": "09a85b0e562a5d98ca1ad195d49164bce3703bf51994b6075746a9a332ab0bda",
+      "bytes": 1273082,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "37-shoreline",
+      "view": [
+        "Water court",
+        [
+          -128,
+          9,
+          991
+        ],
+        [
+          -167,
+          -2,
+          1013
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -128.00000000000045,
+        9,
+        991
+      ],
+      "aim": [
+        -167.00000000000045,
+        -2,
+        1013.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 568,
+        "calls": 30,
+        "triangles": 515827,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 6,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/38-retaining-transition.png",
+      "sha256": "2fd0bb8b62ea90ec03eabc0517aa93e5d1333374bf2146aa5ada8440f04d621d",
+      "bytes": 1945736,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "38-retaining-transition",
+      "view": [
+        "Water court",
+        [
+          -151,
+          9,
+          935
+        ],
+        [
+          -180,
+          -1,
+          920
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -151.00000000000045,
+        9,
+        935
+      ],
+      "aim": [
+        -180.00000000000045,
+        -1,
+        920.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 572,
+        "calls": 52,
+        "triangles": 538359,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/39-mainland-landing.png",
+      "sha256": "c455fc3c8d8ae22b5730bc4bde120bab71debc38f4029bf13245e6eaec31fdbe",
+      "bytes": 2114597,
+      "sheets": [
+        "sheets/04-palaces.jpg",
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "39-mainland-landing",
+      "view": [
+        "Water court",
+        [
+          -153,
+          8,
+          933
+        ],
+        [
+          -156,
+          0,
+          903
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -153,
+        8,
+        933
+      ],
+      "aim": [
+        -156.00000000000045,
+        -1.1368683772161603e-13,
+        903
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 575,
+        "calls": 247,
+        "triangles": 762234,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/39b-bathing-steps.png",
+      "sha256": "4bef4deb7055142b127733742ab7f029be1cc34f902213bd377728175dc0d623",
+      "bytes": 2379939,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "39b-bathing-steps",
+      "view": [
+        "Water court",
+        [
+          -141,
+          3,
+          916
+        ],
+        [
+          -157,
+          -1,
+          905
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -141,
+        3.0000000000001137,
+        916.0000000000018
+      ],
+      "aim": [
+        -157,
+        -0.9999999999998863,
+        905.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 578,
+        "calls": 78,
+        "triangles": 575231,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 10,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/40-gaumukh.png",
+      "sha256": "bf9fe4870fb405bba40f0d86fdb17e1980581482246e6ffe98cb10e0a0c82dba",
+      "bytes": 2429107,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "40-gaumukh",
+      "view": [
+        "Gaumukh Kund"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -274.00000000000045,
+        26,
+        158.00000000000182
+      ],
+      "aim": [
+        -235.00000000000045,
+        -2.9999999999998863,
+        54.00000000000182
+      ],
+      "fov": 48,
+      "draw": {
+        "frame": 580,
+        "calls": 183,
+        "triangles": 834173,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 11,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/40b-spring.png",
+      "sha256": "66bc7c4475184f3b8ab89fd56c209fe381bb87ae6366ad051fa894999482ac14",
+      "bytes": 2227621,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "40b-spring",
+      "view": [
+        "At the spring"
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -248.00000000000045,
+        -10,
+        115.00000000000182
+      ],
+      "aim": [
+        -240.00000000000045,
+        -6,
+        48
+      ],
+      "fov": 54,
+      "draw": {
+        "frame": 582,
+        "calls": 181,
+        "triangles": 824319,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/40c-kund-end.png",
+      "sha256": "16c16b25fae7d5ec1c53722454e72e3c23072a50b917b13591ce4770cef1358b",
+      "bytes": 2633197,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "40c-kund-end",
+      "view": [
+        "At the spring",
+        [
+          -255,
+          3,
+          129
+        ],
+        [
+          -235,
+          -7,
+          108
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -255,
+        3,
+        129
+      ],
+      "aim": [
+        -235,
+        -7,
+        108.00000000000182
+      ],
+      "fov": 54,
+      "draw": {
+        "frame": 585,
+        "calls": 145,
+        "triangles": 807369,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/41a-bhimlat.png",
+      "sha256": "6348b4c1bc96d3e804f5d246b95f779a7fda58bdd473f3299792c5561a4117eb",
+      "bytes": 2932141,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "41a-bhimlat",
+      "view": [
+        "Water court",
+        [
+          268,
+          133,
+          683
+        ],
+        [
+          174,
+          -3,
+          660
+        ]
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        268,
+        133.0000000000001,
+        683.0000000000018
+      ],
+      "aim": [
+        173.99999999999955,
+        -2.9999999999998863,
+        660.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 588,
+        "calls": 39,
+        "triangles": 538946,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/41b-ratan-singh.png",
+      "sha256": "786110fc8d79f18fe46c3ede554ac8298428df697628437720def318e6d9eb1e",
+      "bytes": 2912206,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "41b-ratan-singh",
+      "view": [
+        "Water court",
+        [
+          -65,
+          185,
+          -1332
+        ],
+        [
+          -175,
+          -3,
+          -1378
+        ]
+      ],
+      "stage": "detail",
+      "tier": 1,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -65.00000000000045,
+        185,
+        -1331.9999999999982
+      ],
+      "aim": [
+        -175,
+        -2.9999999999998863,
+        -1378
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 591,
+        "calls": 30,
+        "triangles": 457450,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/41c-padmini-basin.png",
+      "sha256": "518fe9584318d6d07bf88f74833a3a61183789604ebf591fa81def21793ece0b",
+      "bytes": 2529688,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "41c-padmini-basin",
+      "view": [
+        "Water court",
+        [
+          289,
+          301,
+          1090
+        ],
+        [
+          -120,
+          -3,
+          1072
+        ]
+      ],
+      "stage": "detail",
+      "tier": 2,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        288.99999999999955,
+        301.0000000000002,
+        1090.0000000000018
+      ],
+      "aim": [
+        -120,
+        -2.9999999999998863,
+        1072.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 594,
+        "calls": 67,
+        "triangles": 438571,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/42-kalika-path.png",
+      "sha256": "87edef1bf6f523014db8982ccf1d5c33a516bb8c7257647bd41839c910e47ba3",
+      "bytes": 3036153,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "42-kalika-path",
+      "view": [
+        "Temple court",
+        [
+          -224,
+          46,
+          701
+        ],
+        [
+          -231,
+          0,
+          676
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -224.00000000000045,
+        45.999999999999886,
+        701
+      ],
+      "aim": [
+        -231.0000000000009,
+        -1.1368683772161603e-13,
+        676
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 597,
+        "calls": 40,
+        "triangles": 541450,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/43-meera-threshold.png",
+      "sha256": "e20c3ab7049d92c0ea390750671cf5e790edd2a8d2f2922822cac791a994f8c2",
+      "bytes": 2969736,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "43-meera-threshold",
+      "view": [
+        "Temple court",
+        [
+          -173,
+          5,
+          -347
+        ],
+        [
+          -188,
+          0,
+          -352
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -173.00000000000045,
+        5,
+        -346.9999999999982
+      ],
+      "aim": [
+        -188,
+        0,
+        -351.99999999999636
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 600,
+        "calls": 81,
+        "triangles": 652186,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/44-shyam-threshold.png",
+      "sha256": "5636c0ba89118eee36d0c1719730d43129df7c4b9bc81615f22fcffb4fe6cbb1",
+      "bytes": 3094652,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "44-shyam-threshold",
+      "view": [
+        "Temple court",
+        [
+          -153,
+          6,
+          -380
+        ],
+        [
+          -166,
+          0,
+          -385
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -153.00000000000045,
+        6.000000000000114,
+        -379.9999999999982
+      ],
+      "aim": [
+        -166.00000000000045,
+        0,
+        -385
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 603,
+        "calls": 90,
+        "triangles": 661130,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/45-samadhishvara-threshold.png",
+      "sha256": "0d70b79bb23ead42635bd5e04976c3e719d57ddb60037b13fab124db2e6fca9f",
+      "bytes": 3051095,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "45-samadhishvara-threshold",
+      "view": [
+        "Temple court",
+        [
+          -216,
+          6,
+          -3
+        ],
+        [
+          -231,
+          0,
+          -9
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -216.00000000000045,
+        6.000000000000114,
+        -3
+      ],
+      "aim": [
+        -231.00000000000045,
+        0,
+        -9
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 606,
+        "calls": 63,
+        "triangles": 768700,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/46-kalika-threshold.png",
+      "sha256": "79f309b8e7bc600ca00cb2706649e63c091d5b609a0a02dfc5efff70ac3e7d92",
+      "bytes": 2986005,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "46-kalika-threshold",
+      "view": [
+        "Temple court",
+        [
+          -241,
+          5,
+          681
+        ],
+        [
+          -254,
+          0,
+          676
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -241,
+        5,
+        681.0000000000018
+      ],
+      "aim": [
+        -254,
+        0,
+        676.0000000000018
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 609,
+        "calls": 36,
+        "triangles": 516870,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/47-rana-threshold.png",
+      "sha256": "043a908a3af0ab68d746b391569a6b0ba51166070a9a3123f2f4fc3869e081e8",
+      "bytes": 2713957,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "47-rana-threshold",
+      "view": [
+        "Temple court",
+        [
+          -324,
+          8,
+          -451
+        ],
+        [
+          -333,
+          0,
+          -473
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -324.00000000000045,
+        8.000000000000114,
+        -450.9999999999982
+      ],
+      "aim": [
+        -333.00000000000045,
+        0,
+        -473
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 612,
+        "calls": 115,
+        "triangles": 675442,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/48-fateh-route.png",
+      "sha256": "ea337dd5ba695beb1eb5894943949c23fba8f02332361ea312ba8ce6abb6c373",
+      "bytes": 2938674,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "48-fateh-route",
+      "view": [
+        "Temple court",
+        [
+          -11,
+          29,
+          -467
+        ],
+        [
+          -9,
+          0,
+          -491
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -11.000000000000455,
+        29.000000000000114,
+        -466.9999999999982
+      ],
+      "aim": [
+        -9.000000000000455,
+        0,
+        -491
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 615,
+        "calls": 47,
+        "triangles": 642172,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 7,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/49-mainland-route.png",
+      "sha256": "2b5461444bf3cc770d99d16ebaea91bc499636c574326763f79e1b10192db9ed",
+      "bytes": 3142674,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "49-mainland-route",
+      "view": [
+        "Temple court",
+        [
+          -207,
+          19,
+          899
+        ],
+        [
+          -187,
+          0,
+          881
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -207.00000000000045,
+        19,
+        899.0000000000018
+      ],
+      "aim": [
+        -187.00000000000045,
+        -1.1368683772161603e-13,
+        881.0000000000018
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 619,
+        "calls": 72,
+        "triangles": 595991,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 12,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/50-kund-stair-head.png",
+      "sha256": "b40c555a122716bc2acaaca3a71f690423c3847e28d1be60f518deffa45106a0",
+      "bytes": 3062714,
+      "sheets": [
+        "sheets/05-water-landscape.jpg"
+      ],
+      "session": "desktop",
+      "name": "50-kund-stair-head",
+      "view": [
+        "Temple court",
+        [
+          -220,
+          55,
+          44
+        ],
+        [
+          -238,
+          0,
+          20
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -220.00000000000045,
+        54.999999999999886,
+        44.00000000000182
+      ],
+      "aim": [
+        -238.00000000000045,
+        -1.1368683772161603e-13,
+        20.00000000000182
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 623,
+        "calls": 55,
+        "triangles": 834577,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 13,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/51-summit-road-end.png",
+      "sha256": "d7db597599c9f4b0126dad83a8abddbfce595ca0659870aa8d462620f3046beb",
+      "bytes": 3216066,
+      "sheets": [
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "51-summit-road-end",
+      "view": [
+        "Temple court",
+        [
+          -306,
+          31,
+          -937
+        ],
+        [
+          -325,
+          0,
+          -958
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -306.00000000000045,
+        31,
+        -936.9999999999982
+      ],
+      "aim": [
+        -325.00000000000045,
+        -1.1368683772161603e-13,
+        -958
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 626,
+        "calls": 59,
+        "triangles": 496290,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 13,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/52-temple-fork.png",
+      "sha256": "62b8dd5c399c827f5a27a2ac442224f000d1f7c761ec9485513e1cbe085dd44e",
+      "bytes": 3133284,
+      "sheets": [
+        "sheets/03-temples.jpg",
+        "sheets/06-paths-thresholds.jpg"
+      ],
+      "session": "desktop",
+      "name": "52-temple-fork",
+      "view": [
+        "Temple court",
+        [
+          -131,
+          26,
+          -348
+        ],
+        [
+          -142,
+          0,
+          -369
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -131,
+        26,
+        -347.99999999999636
+      ],
+      "aim": [
+        -142.00000000000045,
+        0,
+        -368.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 629,
+        "calls": 59,
+        "triangles": 657174,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 361,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 13,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 8,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/53-vijay-rear.png",
+      "sha256": "8bfae3bc6aebb3b9055b60a3d4d3a522ed3a02fd147dbedd57009c6f8052f1ba",
+      "bytes": 3008356,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "53-vijay-rear",
+      "view": [
+        "Temple court",
+        [
+          -183,
+          9,
+          -99
+        ],
+        [
+          -183,
+          1,
+          -80
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -183.00000000000045,
+        9,
+        -98.99999999999818
+      ],
+      "aim": [
+        -183.00000000000045,
+        1,
+        -79.99999999999818
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 305,
+        "calls": 161,
+        "triangles": 908507,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 3,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/54-vijay-east-crossing.png",
+      "sha256": "ad578f42d8eed2fce877d589b3d6e7751e98b645f3accd8e79e985a93fbba37d",
+      "bytes": 3131870,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "54-vijay-east-crossing",
+      "view": [
+        "Temple court",
+        [
+          -160,
+          15,
+          -81
+        ],
+        [
+          -171,
+          0,
+          -76
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -160,
+        15.000000000000114,
+        -80.99999999999818
+      ],
+      "aim": [
+        -171,
+        1.1368683772161603e-13,
+        -75.99999999999818
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 309,
+        "calls": 51,
+        "triangles": 763493,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 342,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/55-ram-pol-inside.png",
+      "sha256": "d3e3d72368774f6716096fbd18675a5e2b990e6fe7f104d17b907d813454a12c",
+      "bytes": 2685206,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "55-ram-pol-inside",
+      "view": [
+        "Temple court",
+        [
+          -346,
+          6,
+          -979
+        ],
+        [
+          -361,
+          2,
+          -975
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -346.00000000000045,
+        6.000000000000114,
+        -978.9999999999982
+      ],
+      "aim": [
+        -361.00000000000045,
+        2,
+        -974.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 312,
+        "calls": 56,
+        "triangles": 502754,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 344,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/56-road-fork.png",
+      "sha256": "53a5be5b4d6eb1fc1475bc9cdb3f5e85b436a6bcd383ff2fa5a54e4f46953a15",
+      "bytes": 3131345,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "56-road-fork",
+      "view": [
+        "Temple court",
+        [
+          -329,
+          14,
+          -983
+        ],
+        [
+          -340,
+          0,
+          -972
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -329.00000000000045,
+        13.999999999999886,
+        -983
+      ],
+      "aim": [
+        -340.0000000000009,
+        -1.1368683772161603e-13,
+        -972
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 315,
+        "calls": 83,
+        "triangles": 592158,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 345,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/57-rana-entrance.png",
+      "sha256": "dcaff8353966a25cf49b00501f8a5666a0f944fce20be7dbc6ff81afde5f9d62",
+      "bytes": 3238740,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "57-rana-entrance",
+      "view": [
+        "Temple court",
+        [
+          -334,
+          6,
+          -457
+        ],
+        [
+          -332,
+          0,
+          -473
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -334.00000000000045,
+        6.000000000000227,
+        -456.9999999999982
+      ],
+      "aim": [
+        -332.00000000000045,
+        1.1368683772161603e-13,
+        -472.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 318,
+        "calls": 125,
+        "triangles": 702834,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 345,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/58-kirti-east.png",
+      "sha256": "d9299122f3cc97d70b42330bba79f846182c97208c63654843e563c3350d5171",
+      "bytes": 2662972,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "58-kirti-east",
+      "view": [
+        "Temple court",
+        [
+          333,
+          6,
+          -543
+        ],
+        [
+          316,
+          1,
+          -543
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        332.99999999999955,
+        6.000000000000114,
+        -542.9999999999982
+      ],
+      "aim": [
+        315.99999999999955,
+        1,
+        -542.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 321,
+        "calls": 174,
+        "triangles": 852820,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 345,
+        "textures": 34
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 0,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/59-landing-lip.png",
+      "sha256": "9c4075f15c87efc95d80d89cb0c20d8c33fd8f4a2f61d4b8dddd3631b71dd5bd",
+      "bytes": 2628519,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "59-landing-lip",
+      "view": [
+        "Water court",
+        [
+          -143,
+          2,
+          906
+        ],
+        [
+          -155,
+          0,
+          901
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -143.00000000000045,
+        2.0000000000001137,
+        906.0000000000018
+      ],
+      "aim": [
+        -155.00000000000045,
+        1.1368683772161603e-13,
+        901
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 325,
+        "calls": 50,
+        "triangles": 537429,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 352,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/60-padmini-east-bank.png",
+      "sha256": "1acf3e5b465683c12378cae8a90d7938315e4fad60ffe90042173632a369585c",
+      "bytes": 1653916,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "60-padmini-east-bank",
+      "view": [
+        "Water court",
+        [
+          -89,
+          6,
+          937
+        ],
+        [
+          -69,
+          -1,
+          921
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -89.00000000000045,
+        6,
+        937
+      ],
+      "aim": [
+        -69,
+        -1,
+        921
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 328,
+        "calls": 83,
+        "triangles": 582649,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 353,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/61-bhimlat-shore.png",
+      "sha256": "6c77468fee7cb580bc07f0e94c77fe611804ee8877a1d200156fa01267004240",
+      "bytes": 1458007,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "61-bhimlat-shore",
+      "view": [
+        "Water court",
+        [
+          174,
+          4,
+          652
+        ],
+        [
+          185,
+          -4,
+          684
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        173.99999999999955,
+        3.9999999999998863,
+        652.0000000000018
+      ],
+      "aim": [
+        184.99999999999955,
+        -4,
+        684.0000000000018
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 331,
+        "calls": 85,
+        "triangles": 573441,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 355,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/62-ratan-shore.png",
+      "sha256": "826a6dc14b1ac94300e8c7686c85373d46a53a985520be3835cb267b048d289f",
+      "bytes": 1112526,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "62-ratan-shore",
+      "view": [
+        "Water court",
+        [
+          -171,
+          6,
+          -1382
+        ],
+        [
+          -125,
+          -3,
+          -1365
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -171.00000000000045,
+        6,
+        -1381.9999999999982
+      ],
+      "aim": [
+        -125.00000000000045,
+        -3,
+        -1364.9999999999982
+      ],
+      "fov": 46,
+      "draw": {
+        "frame": 334,
+        "calls": 54,
+        "triangles": 536326,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 357,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/63-court-return.png",
+      "sha256": "e483de9e3d310a33398fcb4509fdf40fb4e5d91f2d128870ac0a3c84ca72e4b6",
+      "bytes": 2988581,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "63-court-return",
+      "view": [
+        "Temple court",
+        [
+          -222,
+          5,
+          -338
+        ],
+        [
+          -210,
+          0,
+          -345
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -222.00000000000045,
+        4.999999999999886,
+        -338
+      ],
+      "aim": [
+        -210,
+        -1.1368683772161603e-13,
+        -344.9999999999982
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 337,
+        "calls": 90,
+        "triangles": 722842,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 357,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    },
+    {
+      "file": "screenshots/64-ram-pol-base.png",
+      "sha256": "06759c851a0e366667ed4463bc8848f23fbe65b3aeb24dfbc9a6f70ae376fa4c",
+      "bytes": 2868751,
+      "sheets": [
+        "sheets/07-wall-and-bank-details.jpg"
+      ],
+      "session": "detail",
+      "name": "64-ram-pol-base",
+      "view": [
+        "Temple court",
+        [
+          -367,
+          2.45,
+          -970
+        ],
+        [
+          -362,
+          1.25,
+          -971.6
+        ]
+      ],
+      "stage": "detail",
+      "tier": 0,
+      "level": 0,
+      "same": true,
+      "canvases": 1,
+      "eye": [
+        -367.00000000000045,
+        2.4500000000000455,
+        -969.9999999999982
+      ],
+      "aim": [
+        -362.00000000000045,
+        1.25,
+        -971.6000000000004
+      ],
+      "fov": 52,
+      "draw": {
+        "frame": 340,
+        "calls": 68,
+        "triangles": 524882,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 357,
+        "textures": 35
+      },
+      "mirrors": [
+        {
+          "passes": 4,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        },
+        {
+          "passes": 1,
+          "width": 448,
+          "height": 336,
+          "time": 0
+        }
+      ],
+      "pressed": "Chittorgarh",
+      "status": "Orbit \u00b7 Right-drag to pan \u00b7 Double-click masonry \u00b7 Esc to reset"
+    }
+  ]
+}

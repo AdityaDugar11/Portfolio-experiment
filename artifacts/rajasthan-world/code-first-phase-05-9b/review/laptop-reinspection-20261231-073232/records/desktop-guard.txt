@@ -1,0 +1,91 @@
+Before | RAM available 8962/15337 MiB | NVIDIA VRAM 1474 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059b-shots.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+The Living Signal • 05.9B 158.0.8127.88 ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2) WebGL 2.0 (OpenGL ES 3.0 Chromium) [ 1920, 1080, 1.0000000298023224, 1920, 978 ]
+01-rajasthan 246.8,521.1,710.1 62 1043386 39.72
+02-chittorgarh-selected 246.8,521.1,710.1 62 1043386 40.28
+03-regional -3920.0,1770.0,1620.0 284 646528 40.12
+04-plateau -3525.0,3330.0,1580.0 284 646528 39.94
+05-escarpment -459.0,22.0,264.0 187 841731 40.38
+05b-ramparts -352.0,13.0,174.0 184 843861 40.44
+06-approach -691.0,159.0,-638.0 139 541624 39.88
+07-ram-pol-front -383.3,4.7,-966.2 69 521236 39.88
+08-ram-pol-oblique -384.0,12.0,-930.0 85 541214 39.81
+09-gateway-road -380.0,46.0,-934.0 62 497882 39.75
+09b-ram-pol-jambs -373.0,3.8,-970.0 64 517794 40.34
+10-summit-junctions -98.0,133.0,-332.0 57 647734 39.88
+CLAMP 11-vijay-front [ -182.99999999999955, 19.228753231162727, -2.6357118489213462 ]
+11-vijay-front -183.0,19.2,-2.6 179 996752 39.81
+12-vijay-aerial -169.0,65.0,-42.0 49 835650 39.84
+13-vijay-junctions -171.0,65.0,-5.0 59 849071 39.81
+14-vijay-left -207.0,8.0,-51.0 124 971194 42.5
+15-vijay-right -158.0,8.0,-58.0 102 813688 40.84
+16-vijay-stair -181.0,4.0,-47.0 176 984380 40.22
+17-vijay-carving -187.0,22.0,-59.0 123 981408 40.03
+18-kirti-front 314.0,7.0,-508.0 112 637822 40.03
+19-kirti-aerial 320.0,63.0,-530.0 37 596966 40.41
+20-kirti-shrine 330.0,11.0,-527.0 147 737492 40.41
+21-kirti-path 295.0,26.0,-508.0 45 590582 40.09
+22-meera-front -171.0,8.0,-337.0 81 652186 40
+23-meera-aerial -180.0,42.0,-347.0 45 616916 40.03
+24-kumbha-shyam -158.0,12.0,-351.0 124 687150 39.97
+24b-shyam-aerial -170.0,57.0,-380.0 46 615724 40.78
+25-temple-court -119.0,54.0,-367.0 68 669866 40.09
+26-kalika-front -234.0,15.0,708.0 59 549968 40.09
+27-kalika-aerial -244.0,52.0,683.0 34 514086 40
+28-samadhishvara-front -211.0,13.0,15.0 59 769990 40
+29-samadhishvara-aerial -229.0,55.0,-2.0 50 838071 40.47
+30-rana-kumbha -281.0,38.0,-417.0 113 674452 40.47
+31-rana-circulation -325.0,129.0,-465.0 38 592904 40.09
+32-fateh-prakash 49.0,36.0,-422.0 129 672946 40
+32b-fateh-plan -6.0,128.0,-483.0 34 445926 40.22
+33-padmini-front -135.0,6.0,984.0 213 907220 40.03
+34-padmini-aerial -110.0,88.0,978.0 36 517353 40.47
+35-padmini-parapet -103.0,13.0,960.0 180 690828 40.19
+36-water-court -44.0,45.0,1032.0 214 660328 40.09
+37-shoreline -128.0,9.0,991.0 30 515827 40.38
+38-retaining-transition -151.0,9.0,935.0 52 538359 40.22
+39-mainland-landing -153.0,8.0,933.0 247 762234 41.12
+39b-bathing-steps -141.0,3.0,916.0 78 575231 40.31
+40-gaumukh -274.0,26.0,158.0 183 834173 40.25
+40b-spring -248.0,-10.0,115.0 181 824319 40.19
+40c-kund-end -255.0,3.0,129.0 145 807369 40.25
+41a-bhimlat 268.0,133.0,683.0 39 538946 40.38
+41b-ratan-singh -65.0,185.0,-1332.0 30 457450 40.84
+41c-padmini-basin 289.0,301.0,1090.0 67 438571 40.28
+42-kalika-path -224.0,46.0,701.0 40 541450 40.19
+43-meera-threshold -173.0,5.0,-347.0 81 652186 40.19
+44-shyam-threshold -153.0,6.0,-380.0 90 661130 40.66
+45-samadhishvara-threshold -216.0,6.0,-3.0 63 768700 40.84
+46-kalika-threshold -241.0,5.0,681.0 36 516870 40.25
+47-rana-threshold -324.0,8.0,-451.0 115 675442 40.19
+48-fateh-route -11.0,29.0,-467.0 47 642172 40.19
+49-mainland-route -207.0,19.0,899.0 72 595991 40.69
+50-kund-stair-head -220.0,55.0,44.0 55 834577 40.84
+51-summit-road-end -306.0,31.0,-937.0 59 496290 40.22
+52-temple-fork -131.0,26.0,-348.0 59 657174 40.22
+Return {
+  stage: 'map',
+  tier: 0,
+  level: 2,
+  same: true,
+  canvases: 1,
+  eye: [ 246.82243657331406, 521.1309079176451, 710.1355714573616 ],
+  aim: [ 45.79917722234093, -61.836544200176704, 40.05804028745146 ],
+  fov: 34,
+  draw: { frame: 1052, calls: 62, triangles: 1043386, points: 0, lines: 0 },
+  memory: { geometries: 31, textures: 13 },
+  mirrors: undefined,
+  pressed: 'Map',
+  status: 'Choose a fort · Drag to orbit'
+} [
+  [ 110, 0 ],
+  [ 110, 0 ],
+  [ 880, 1 ],
+  [ 1100, 2 ],
+  [ -1100, 1 ],
+  [ -880, 0 ],
+  [ -110, 0 ],
+  [ -110, 0 ]
+] errors []
+After | RAM available 8795/15337 MiB | NVIDIA VRAM 1497 MiB | scope peak 1153.1 MiB
+Peak/min summary | Min RAM 7880 MiB | Peak VRAM 2108 MiB | Scope peak 1153.1 MiB

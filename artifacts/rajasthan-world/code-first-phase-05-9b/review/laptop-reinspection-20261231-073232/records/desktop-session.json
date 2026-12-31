@@ -1,0 +1,9659 @@
+{
+ "errors": [],
+ "requests": [
+  [
+   200,
+   "http://127.0.0.1:4111/"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/index-R0jg0e7G.css"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/index-Beg1Mpwv.js"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/terrain-Cl2UWD0M.bin"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/nor_gl-CDzggc7B.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/0-2.pack?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/1-2.pack?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/2-2.pack?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/3-2.pack?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/2-3.bin?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/aravalli-BrFwLi1G.bin"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/nor_gl-BJZBxurP.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/Rough-DksZx_0Z.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/gravel-Diffuse-iYqaRhd9.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/gravel-nor_gl-C1vz5-gn.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/Diffuse-BpeRxHfd.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/Rough-A4QIHJ_C.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/Displacement-Mg5-Fdip.jpg"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/regional/vegetation-ground-BL6o2ako.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/water-roads-mask-BoxiFrkv.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/0-0.bin?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/1-0.bin?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/2-0.bin?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/lod/3-0.bin?rev=9d"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/water-jj_ZsibY.bin"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/vegetation-C78iK9sP.bin"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/lake-Bfz6nA3M.js"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/chittor-CVyj0zKp.js"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/ashlar-arm-BGezZunk.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/ashlar-color-BbLdTM7b.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/ashlar-normal-DfEPVkwU.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/paving-arm-CCDuIyFV.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/paving-color-CadPPGpO.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/paving-normal-nM0NkvV-.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/rock-color-BYiDxCGK.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/rock-arm-BPaaOX6A.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/rock-normal-DXZp9y6Y.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/soil-color-Fz7RNWI3.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/soil-normal-Bv3PWrvD.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/wall-arm-BmtE5iPy.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/wall-color-C0FESsHF.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/wall-normal-uUWmghoa.webp"
+  ],
+  [
+   200,
+   "http://127.0.0.1:4111/assets/prepare.worker-Dy5tNNI0.js"
+  ]
+ ],
+ "warnings": [],
+ "version": "158.0.8127.88",
+ "frames": [
+  {
+   "name": "01-rajasthan",
+   "view": "Map",
+   "stage": "map",
+   "tier": 2,
+   "level": 2,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    246.82243657331395,
+    521.1309079176451,
+    710.1355714573616
+   ],
+   "aim": [
+    45.79917722234093,
+    -61.8365442001767,
+    40.05804028745145
+   ],
+   "fov": 34,
+   "draw": {
+    "frame": 1,
+    "calls": 62,
+    "triangles": 1043386,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 26,
+    "textures": 13
+   },
+   "status": "Choose a fort · Drag to orbit"
+  },
+  {
+   "name": "02-chittorgarh-selected",
+   "view": "Selection in motion",
+   "stage": "travel",
+   "tier": 2,
+   "level": 2,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    246.82243657331395,
+    521.1309079176451,
+    710.1355714573616
+   ],
+   "aim": [
+    45.79917722234093,
+    -61.8365442001767,
+    40.05804028745145
+   ],
+   "fov": 34,
+   "draw": {
+    "frame": 1,
+    "calls": 62,
+    "triangles": 1043386,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 26,
+    "textures": 13
+   },
+   "pressed": "Chittorgarh",
+   "status": "Approaching Chittorgarh Fort…"
+  },
+  {
+   "name": "03-regional",
+   "view": [
+    "Regional"
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -3920.000000000001,
+    1770,
+    1620.0000000000018
+   ],
+   "aim": [
+    -4.547473508864641e-13,
+    -50,
+    545.0000000000018
+   ],
+   "fov": 43,
+   "draw": {
+    "frame": 408,
+    "calls": 284,
+    "triangles": 646528,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 342,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "04-plateau",
+   "view": [
+    "Plateau"
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -3525.000000000001,
+    3330.0000000000005,
+    1580
+   ],
+   "aim": [
+    -4.547473508864641e-13,
+    -30,
+    625.0000000000018
+   ],
+   "fov": 43,
+   "draw": {
+    "frame": 409,
+    "calls": 284,
+    "triangles": 646528,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 342,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "05-escarpment",
+   "view": [
+    "Escarpment"
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -459.00000000000045,
+    22,
+    264.0000000000018
+   ],
+   "aim": [
+    -290.00000000000045,
+    -7,
+    52.00000000000182
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 410,
+    "calls": 187,
+    "triangles": 841731,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 342,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "05b-ramparts",
+   "view": [
+    "Ramparts"
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -352.00000000000045,
+    13,
+    174.00000000000182
+   ],
+   "aim": [
+    -285,
+    3,
+    76.00000000000182
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 412,
+    "calls": 184,
+    "triangles": 843861,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 342,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "06-approach",
+   "view": [
+    "Approach"
+   ],
+   "stage": "detail",
+   "tier": 1,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -691.0000000000005,
+    159.0000000000001,
+    -638
+   ],
+   "aim": [
+    -408,
+    -53,
+    -753
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 413,
+    "calls": 139,
+    "triangles": 541624,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 343,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "07-ram-pol-front",
+   "view": [
+    "Ram Pol"
+   ],
+   "stage": "detail",
+   "tier": 1,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -383.3393045009998,
+    4.740000000000123,
+    -966.2275730603415
+   ],
+   "aim": [
+    -361.00000000000045,
+    5.940000000000055,
+    -974.9999999999982
+   ],
+   "fov": 42,
+   "draw": {
+    "frame": 414,
+    "calls": 69,
+    "triangles": 521236,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 348,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "08-ram-pol-oblique",
+   "view": [
+    "Ram Pol approach"
+   ],
+   "stage": "detail",
+   "tier": 1,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -384.00000000000045,
+    12,
+    -929.9999999999982
+   ],
+   "aim": [
+    -361.00000000000045,
+    4,
+    -974.9999999999982
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 415,
+    "calls": 85,
+    "triangles": 541214,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "09-gateway-road",
+   "view": [
+    "Western ascent",
+    [
+     -380,
+     46,
+     -934
+    ],
+    [
+     -356,
+     0,
+     -969
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -380.00000000000045,
+    46,
+    -933.9999999999982
+   ],
+   "aim": [
+    -356.00000000000045,
+    0,
+    -968.9999999999982
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 418,
+    "calls": 62,
+    "triangles": 497882,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "09b-ram-pol-jambs",
+   "view": [
+    "Ram Pol",
+    [
+     -373,
+     3.8,
+     -970
+    ],
+    [
+     -360,
+     1.6,
+     -975
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -373,
+    3.7999999999999545,
+    -969.9999999999982
+   ],
+   "aim": [
+    -360.00000000000045,
+    1.6000000000000227,
+    -974.9999999999982
+   ],
+   "fov": 42,
+   "draw": {
+    "frame": 421,
+    "calls": 64,
+    "triangles": 517794,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "10-summit-junctions",
+   "view": [
+    "Temple court",
+    [
+     -98,
+     133,
+     -332
+    ],
+    [
+     -161,
+     0,
+     -371
+    ]
+   ],
+   "stage": "detail",
+   "tier": 1,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -98.00000000000045,
+    133.0000000000001,
+    -331.9999999999982
+   ],
+   "aim": [
+    -161,
+    0,
+    -370.9999999999982
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 424,
+    "calls": 57,
+    "triangles": 647734,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "11-vijay-front",
+   "view": [
+    "Vijay Stambha",
+    [
+     -183,
+     11,
+     -3
+    ],
+    [
+     -183,
+     18,
+     -68
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -182.99999999999955,
+    19.228753231162727,
+    -2.6357118489213462
+   ],
+   "aim": [
+    -182.99999999999955,
+    18.000000000000114,
+    -67.99999999999636
+   ],
+   "fov": 40,
+   "draw": {
+    "frame": 427,
+    "calls": 179,
+    "triangles": 996752,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "12-vijay-aerial",
+   "view": [
+    "Vijay west",
+    [
+     -169,
+     65,
+     -42
+    ],
+    [
+     -183,
+     3,
+     -67
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -169,
+    65,
+    -42
+   ],
+   "aim": [
+    -182.99999999999955,
+    3.0000000000001137,
+    -67
+   ],
+   "fov": 51,
+   "draw": {
+    "frame": 430,
+    "calls": 49,
+    "triangles": 835650,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "13-vijay-junctions",
+   "view": [
+    "Summit trail",
+    [
+     -171,
+     65,
+     -5
+    ],
+    [
+     -195,
+     0,
+     -39
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -171.00000000000045,
+    65,
+    -4.999999999998181
+   ],
+   "aim": [
+    -195.00000000000045,
+    1.1368683772161603e-13,
+    -38.99999999999818
+   ],
+   "fov": 55,
+   "draw": {
+    "frame": 434,
+    "calls": 59,
+    "triangles": 849071,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "14-vijay-left",
+   "view": [
+    "Vijay west",
+    [
+     -207,
+     8,
+     -51
+    ],
+    [
+     -194,
+     0,
+     -68
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -207.0000000000009,
+    8.000000000000114,
+    -51
+   ],
+   "aim": [
+    -194.0000000000009,
+    0,
+    -67.99999999999818
+   ],
+   "fov": 51,
+   "draw": {
+    "frame": 437,
+    "calls": 124,
+    "triangles": 971194,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "15-vijay-right",
+   "view": [
+    "Vijay west",
+    [
+     -158,
+     8,
+     -58
+    ],
+    [
+     -172,
+     0,
+     -68
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -158,
+    8,
+    -58
+   ],
+   "aim": [
+    -172,
+    -1.1368683772161603e-13,
+    -67.99999999999818
+   ],
+   "fov": 51,
+   "draw": {
+    "frame": 440,
+    "calls": 102,
+    "triangles": 813688,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "16-vijay-stair",
+   "view": [
+    "Summit trail",
+    [
+     -181,
+     4,
+     -47
+    ],
+    [
+     -183,
+     1,
+     -58
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -181.00000000000045,
+    3.9999999999998863,
+    -47
+   ],
+   "aim": [
+    -183,
+    0.9999999999998863,
+    -58.00000000000182
+   ],
+   "fov": 55,
+   "draw": {
+    "frame": 443,
+    "calls": 176,
+    "triangles": 984380,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "17-vijay-carving",
+   "view": [
+    "Vijay carving"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -187.00000000000045,
+    22,
+    -58.99999999999818
+   ],
+   "aim": [
+    -183,
+    22,
+    -67.99999999999818
+   ],
+   "fov": 34,
+   "draw": {
+    "frame": 444,
+    "calls": 123,
+    "triangles": 981408,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "18-kirti-front",
+   "view": [
+    "Kirti Stambha"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    313.99999999999955,
+    7.000000000000114,
+    -507.9999999999982
+   ],
+   "aim": [
+    296.99999999999955,
+    11,
+    -543
+   ],
+   "fov": 43,
+   "draw": {
+    "frame": 445,
+    "calls": 112,
+    "triangles": 637822,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "19-kirti-aerial",
+   "view": [
+    "Kirti Stambha",
+    [
+     320,
+     63,
+     -530
+    ],
+    [
+     303,
+     1,
+     -542
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    320,
+    63,
+    -529.9999999999982
+   ],
+   "aim": [
+    303,
+    1,
+    -541.9999999999982
+   ],
+   "fov": 43,
+   "draw": {
+    "frame": 448,
+    "calls": 37,
+    "triangles": 596966,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "20-kirti-shrine",
+   "view": [
+    "Temple court",
+    [
+     330,
+     11,
+     -527
+    ],
+    [
+     307,
+     3,
+     -543
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    330,
+    11.000000000000114,
+    -526.9999999999982
+   ],
+   "aim": [
+    306.99999999999955,
+    3.0000000000001137,
+    -542.9999999999982
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 451,
+    "calls": 147,
+    "triangles": 737492,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "21-kirti-path",
+   "view": [
+    "Temple court",
+    [
+     295,
+     26,
+     -508
+    ],
+    [
+     297,
+     0,
+     -532
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    295,
+    26,
+    -507.9999999999982
+   ],
+   "aim": [
+    296.99999999999955,
+    0,
+    -532
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 454,
+    "calls": 45,
+    "triangles": 590582,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "22-meera-front",
+   "view": [
+    "Meera"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -171.00000000000045,
+    8.000000000000114,
+    -336.9999999999982
+   ],
+   "aim": [
+    -202.00000000000045,
+    5,
+    -351.9999999999982
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 455,
+    "calls": 81,
+    "triangles": 652186,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "23-meera-aerial",
+   "view": [
+    "Temple court",
+    [
+     -180,
+     42,
+     -347
+    ],
+    [
+     -198,
+     1,
+     -352
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -180.00000000000045,
+    42,
+    -347
+   ],
+   "aim": [
+    -198.0000000000009,
+    0.9999999999998863,
+    -352
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 458,
+    "calls": 45,
+    "triangles": 616916,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "24-kumbha-shyam",
+   "view": [
+    "Kumbha Shyam"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -158.00000000000045,
+    12,
+    -351
+   ],
+   "aim": [
+    -189.00000000000045,
+    8.000000000000114,
+    -385
+   ],
+   "fov": 41,
+   "draw": {
+    "frame": 459,
+    "calls": 124,
+    "triangles": 687150,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "24b-shyam-aerial",
+   "view": [
+    "Temple court",
+    [
+     -170,
+     57,
+     -380
+    ],
+    [
+     -183,
+     2,
+     -385
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -170,
+    57,
+    -379.9999999999982
+   ],
+   "aim": [
+    -183,
+    2,
+    -385
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 462,
+    "calls": 46,
+    "triangles": 615724,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "25-temple-court",
+   "view": [
+    "Temple court",
+    [
+     -119,
+     54,
+     -367
+    ],
+    [
+     -180,
+     0,
+     -369
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -119.00000000000045,
+    54,
+    -367
+   ],
+   "aim": [
+    -180.00000000000045,
+    0,
+    -369
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 465,
+    "calls": 68,
+    "triangles": 669866,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "26-kalika-front",
+   "view": [
+    "Kalika Mata"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -234.00000000000045,
+    15,
+    708.0000000000018
+   ],
+   "aim": [
+    -272.00000000000045,
+    6.000000000000114,
+    676.0000000000018
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 466,
+    "calls": 59,
+    "triangles": 549968,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "27-kalika-aerial",
+   "view": [
+    "Temple court",
+    [
+     -244,
+     52,
+     683
+    ],
+    [
+     -266,
+     1,
+     676
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -244.0000000000009,
+    52,
+    683.0000000000018
+   ],
+   "aim": [
+    -266.0000000000009,
+    0.9999999999998863,
+    676.0000000000018
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 469,
+    "calls": 34,
+    "triangles": 514086,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "28-samadhishvara-front",
+   "view": [
+    "Samadhishvara"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -211.00000000000045,
+    13,
+    15.000000000001819
+   ],
+   "aim": [
+    -249.00000000000045,
+    7.000000000000114,
+    -8.999999999998181
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 470,
+    "calls": 59,
+    "triangles": 769990,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 9,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "29-samadhishvara-aerial",
+   "view": [
+    "Temple court",
+    [
+     -229,
+     55,
+     -2
+    ],
+    [
+     -243,
+     1,
+     -9
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -229.0000000000009,
+    55,
+    -1.999999999998181
+   ],
+   "aim": [
+    -243.0000000000009,
+    1,
+    -8.999999999998181
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 474,
+    "calls": 50,
+    "triangles": 838071,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "30-rana-kumbha",
+   "view": [
+    "Rana Kumbha"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -281.00000000000045,
+    38.000000000000114,
+    -417
+   ],
+   "aim": [
+    -334.00000000000045,
+    6.000000000000114,
+    -509.9999999999982
+   ],
+   "fov": 44,
+   "draw": {
+    "frame": 475,
+    "calls": 113,
+    "triangles": 674452,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "31-rana-circulation",
+   "view": [
+    "Rana Kumbha",
+    [
+     -325,
+     129,
+     -465
+    ],
+    [
+     -335,
+     0,
+     -505
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -325.00000000000045,
+    128.99999999999977,
+    -464.9999999999982
+   ],
+   "aim": [
+    -335.0000000000009,
+    -1.1368683772161603e-13,
+    -505
+   ],
+   "fov": 44,
+   "draw": {
+    "frame": 478,
+    "calls": 38,
+    "triangles": 592904,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "32-fateh-prakash",
+   "view": [
+    "Fateh Prakash"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    48.999999999999545,
+    36,
+    -421.9999999999982
+   ],
+   "aim": [
+    -9.000000000000455,
+    6.000000000000114,
+    -523.9999999999982
+   ],
+   "fov": 48,
+   "draw": {
+    "frame": 479,
+    "calls": 129,
+    "triangles": 672946,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "32b-fateh-plan",
+   "view": [
+    "Fateh Prakash",
+    [
+     -6,
+     128,
+     -483
+    ],
+    [
+     -9,
+     1,
+     -517
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -6,
+    128.0000000000001,
+    -482.9999999999982
+   ],
+   "aim": [
+    -9.000000000000455,
+    0.9999999999998863,
+    -516.9999999999982
+   ],
+   "fov": 48,
+   "draw": {
+    "frame": 482,
+    "calls": 34,
+    "triangles": 445926,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 353,
+    "textures": 34
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 0,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "33-padmini-front",
+   "view": [
+    "Padmini Palace"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -135,
+    6.000000000000114,
+    984.0000000000018
+   ],
+   "aim": [
+    -117,
+    1.2000000000000455,
+    944
+   ],
+   "fov": 39,
+   "draw": {
+    "frame": 484,
+    "calls": 213,
+    "triangles": 907220,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 359,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 1,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "34-padmini-aerial",
+   "view": [
+    "Water court",
+    [
+     -110,
+     88,
+     978
+    ],
+    [
+     -121,
+     0,
+     940
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -110.00000000000045,
+    88,
+    978.0000000000018
+   ],
+   "aim": [
+    -121,
+    0,
+    940.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 488,
+    "calls": 36,
+    "triangles": 517353,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 360,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 2,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "35-padmini-parapet",
+   "view": [
+    "Water court",
+    [
+     -103,
+     13,
+     960
+    ],
+    [
+     -117,
+     5,
+     945
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -103.00000000000045,
+    12.999999999999886,
+    960.0000000000018
+   ],
+   "aim": [
+    -117,
+    4.999999999999886,
+    945.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 491,
+    "calls": 180,
+    "triangles": 690828,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 360,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 2,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "36-water-court",
+   "view": [
+    "Water court"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -44.000000000000455,
+    45,
+    1032
+   ],
+   "aim": [
+    -136.00000000000045,
+    0,
+    922.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 492,
+    "calls": 214,
+    "triangles": 660328,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 360,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 2,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "37-shoreline",
+   "view": [
+    "Water court",
+    [
+     -128,
+     9,
+     991
+    ],
+    [
+     -167,
+     -2,
+     1013
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -128.00000000000045,
+    9,
+    991
+   ],
+   "aim": [
+    -167.00000000000045,
+    -2,
+    1013.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 568,
+    "calls": 30,
+    "triangles": 515827,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 6,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "38-retaining-transition",
+   "view": [
+    "Water court",
+    [
+     -151,
+     9,
+     935
+    ],
+    [
+     -180,
+     -1,
+     920
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -151.00000000000045,
+    9,
+    935
+   ],
+   "aim": [
+    -180.00000000000045,
+    -1,
+    920.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 572,
+    "calls": 52,
+    "triangles": 538359,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "39-mainland-landing",
+   "view": [
+    "Water court",
+    [
+     -153,
+     8,
+     933
+    ],
+    [
+     -156,
+     0,
+     903
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -153,
+    8,
+    933
+   ],
+   "aim": [
+    -156.00000000000045,
+    -1.1368683772161603e-13,
+    903
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 575,
+    "calls": 247,
+    "triangles": 762234,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "39b-bathing-steps",
+   "view": [
+    "Water court",
+    [
+     -141,
+     3,
+     916
+    ],
+    [
+     -157,
+     -1,
+     905
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -141,
+    3.0000000000001137,
+    916.0000000000018
+   ],
+   "aim": [
+    -157,
+    -0.9999999999998863,
+    905.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 578,
+    "calls": 78,
+    "triangles": 575231,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 10,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "40-gaumukh",
+   "view": [
+    "Gaumukh Kund"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -274.00000000000045,
+    26,
+    158.00000000000182
+   ],
+   "aim": [
+    -235.00000000000045,
+    -2.9999999999998863,
+    54.00000000000182
+   ],
+   "fov": 48,
+   "draw": {
+    "frame": 580,
+    "calls": 183,
+    "triangles": 834173,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 11,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "40b-spring",
+   "view": [
+    "At the spring"
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -248.00000000000045,
+    -10,
+    115.00000000000182
+   ],
+   "aim": [
+    -240.00000000000045,
+    -6,
+    48
+   ],
+   "fov": 54,
+   "draw": {
+    "frame": 582,
+    "calls": 181,
+    "triangles": 824319,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "40c-kund-end",
+   "view": [
+    "At the spring",
+    [
+     -255,
+     3,
+     129
+    ],
+    [
+     -235,
+     -7,
+     108
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -255,
+    3,
+    129
+   ],
+   "aim": [
+    -235,
+    -7,
+    108.00000000000182
+   ],
+   "fov": 54,
+   "draw": {
+    "frame": 585,
+    "calls": 145,
+    "triangles": 807369,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "41a-bhimlat",
+   "view": [
+    "Water court",
+    [
+     268,
+     133,
+     683
+    ],
+    [
+     174,
+     -3,
+     660
+    ]
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    268,
+    133.0000000000001,
+    683.0000000000018
+   ],
+   "aim": [
+    173.99999999999955,
+    -2.9999999999998863,
+    660.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 588,
+    "calls": 39,
+    "triangles": 538946,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "41b-ratan-singh",
+   "view": [
+    "Water court",
+    [
+     -65,
+     185,
+     -1332
+    ],
+    [
+     -175,
+     -3,
+     -1378
+    ]
+   ],
+   "stage": "detail",
+   "tier": 1,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -65.00000000000045,
+    185,
+    -1331.9999999999982
+   ],
+   "aim": [
+    -175,
+    -2.9999999999998863,
+    -1378
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 591,
+    "calls": 30,
+    "triangles": 457450,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "41c-padmini-basin",
+   "view": [
+    "Water court",
+    [
+     289,
+     301,
+     1090
+    ],
+    [
+     -120,
+     -3,
+     1072
+    ]
+   ],
+   "stage": "detail",
+   "tier": 2,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    288.99999999999955,
+    301.0000000000002,
+    1090.0000000000018
+   ],
+   "aim": [
+    -120,
+    -2.9999999999998863,
+    1072.0000000000018
+   ],
+   "fov": 46,
+   "draw": {
+    "frame": 594,
+    "calls": 67,
+    "triangles": 438571,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "42-kalika-path",
+   "view": [
+    "Temple court",
+    [
+     -224,
+     46,
+     701
+    ],
+    [
+     -231,
+     0,
+     676
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -224.00000000000045,
+    45.999999999999886,
+    701
+   ],
+   "aim": [
+    -231.0000000000009,
+    -1.1368683772161603e-13,
+    676
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 597,
+    "calls": 40,
+    "triangles": 541450,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "43-meera-threshold",
+   "view": [
+    "Temple court",
+    [
+     -173,
+     5,
+     -347
+    ],
+    [
+     -188,
+     0,
+     -352
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -173.00000000000045,
+    5,
+    -346.9999999999982
+   ],
+   "aim": [
+    -188,
+    0,
+    -351.99999999999636
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 600,
+    "calls": 81,
+    "triangles": 652186,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "44-shyam-threshold",
+   "view": [
+    "Temple court",
+    [
+     -153,
+     6,
+     -380
+    ],
+    [
+     -166,
+     0,
+     -385
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -153.00000000000045,
+    6.000000000000114,
+    -379.9999999999982
+   ],
+   "aim": [
+    -166.00000000000045,
+    0,
+    -385
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 603,
+    "calls": 90,
+    "triangles": 661130,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "45-samadhishvara-threshold",
+   "view": [
+    "Temple court",
+    [
+     -216,
+     6,
+     -3
+    ],
+    [
+     -231,
+     0,
+     -9
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -216.00000000000045,
+    6.000000000000114,
+    -3
+   ],
+   "aim": [
+    -231.00000000000045,
+    0,
+    -9
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 606,
+    "calls": 63,
+    "triangles": 768700,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "46-kalika-threshold",
+   "view": [
+    "Temple court",
+    [
+     -241,
+     5,
+     681
+    ],
+    [
+     -254,
+     0,
+     676
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -241,
+    5,
+    681.0000000000018
+   ],
+   "aim": [
+    -254,
+    0,
+    676.0000000000018
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 609,
+    "calls": 36,
+    "triangles": 516870,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "47-rana-threshold",
+   "view": [
+    "Temple court",
+    [
+     -324,
+     8,
+     -451
+    ],
+    [
+     -333,
+     0,
+     -473
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -324.00000000000045,
+    8.000000000000114,
+    -450.9999999999982
+   ],
+   "aim": [
+    -333.00000000000045,
+    0,
+    -473
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 612,
+    "calls": 115,
+    "triangles": 675442,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "48-fateh-route",
+   "view": [
+    "Temple court",
+    [
+     -11,
+     29,
+     -467
+    ],
+    [
+     -9,
+     0,
+     -491
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -11.000000000000455,
+    29.000000000000114,
+    -466.9999999999982
+   ],
+   "aim": [
+    -9.000000000000455,
+    0,
+    -491
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 615,
+    "calls": 47,
+    "triangles": 642172,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 7,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "49-mainland-route",
+   "view": [
+    "Temple court",
+    [
+     -207,
+     19,
+     899
+    ],
+    [
+     -187,
+     0,
+     881
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -207.00000000000045,
+    19,
+    899.0000000000018
+   ],
+   "aim": [
+    -187.00000000000045,
+    -1.1368683772161603e-13,
+    881.0000000000018
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 619,
+    "calls": 72,
+    "triangles": 595991,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 12,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "50-kund-stair-head",
+   "view": [
+    "Temple court",
+    [
+     -220,
+     55,
+     44
+    ],
+    [
+     -238,
+     0,
+     20
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -220.00000000000045,
+    54.999999999999886,
+    44.00000000000182
+   ],
+   "aim": [
+    -238.00000000000045,
+    -1.1368683772161603e-13,
+    20.00000000000182
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 623,
+    "calls": 55,
+    "triangles": 834577,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 13,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "51-summit-road-end",
+   "view": [
+    "Temple court",
+    [
+     -306,
+     31,
+     -937
+    ],
+    [
+     -325,
+     0,
+     -958
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -306.00000000000045,
+    31,
+    -936.9999999999982
+   ],
+   "aim": [
+    -325.00000000000045,
+    -1.1368683772161603e-13,
+    -958
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 626,
+    "calls": 59,
+    "triangles": 496290,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 13,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  },
+  {
+   "name": "52-temple-fork",
+   "view": [
+    "Temple court",
+    [
+     -131,
+     26,
+     -348
+    ],
+    [
+     -142,
+     0,
+     -369
+    ]
+   ],
+   "stage": "detail",
+   "tier": 0,
+   "level": 0,
+   "same": true,
+   "canvases": 1,
+   "eye": [
+    -131,
+    26,
+    -347.99999999999636
+   ],
+   "aim": [
+    -142.00000000000045,
+    0,
+    -368.9999999999982
+   ],
+   "fov": 52,
+   "draw": {
+    "frame": 629,
+    "calls": 59,
+    "triangles": 657174,
+    "points": 0,
+    "lines": 0
+   },
+   "memory": {
+    "geometries": 361,
+    "textures": 35
+   },
+   "mirrors": [
+    {
+     "passes": 13,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    },
+    {
+     "passes": 8,
+     "width": 448,
+     "height": 336,
+     "time": 0
+    }
+   ],
+   "pressed": "Chittorgarh",
+   "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+  }
+ ],
+ "measurements": {
+  "detail": {
+   "mode": "cached",
+   "rows": [
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.043808
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.395104
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.300928
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.219136
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.143008
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.065824
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.257248
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.355232
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.323488
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.284064
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.252096
+    },
+    {
+     "dt": 4.299999999999272,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.249408
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.291264
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.102176
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.96848
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.161952
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.090816
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.349856
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.448832
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.41072
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.186176
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.40000000002328306,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.40000000002328306,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.99728
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.15744
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.107968
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.033312
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.406496
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.167616
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.231072
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.9024
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.20704
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.158944
+    },
+    {
+     "dt": 4,
+     "cpu": 0.9000000000232831,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.9000000000232831,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.224064
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.8999999999650754,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.8999999999650754,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.302336
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6999999999534339,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.358112
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.42176
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.365664
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.118656
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.237472
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.077024
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.884128
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.048256
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.20944
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.383328
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.301664
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.25008
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.943776
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.201792
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.134432
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.04448
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.275904
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.273472
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.2776
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 1.886432
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.290752
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.219776
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.32736
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.7000000000116415,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.38576
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.303328
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.310912
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.40000000002328306,
+     "calls": 161,
+     "triangles": 838279,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.40000000002328306,
+       "calls": 161,
+       "triangles": 838279
+      }
+     ],
+     "gpu": 2.029216
+    }
+   ],
+   "disjoint": false,
+   "reflections": 0
+  },
+  "orbit": {
+   "mode": "motion",
+   "rows": [
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.6999999999534339,
+     "calls": 172,
+     "triangles": 848355,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 172,
+       "triangles": 848355
+      }
+     ],
+     "gpu": 1.85136
+    },
+    {
+     "dt": 4.299999999999272,
+     "cpu": 1.400000000023283,
+     "calls": 346,
+     "triangles": 1691011,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.8000000000465661,
+       "calls": 173,
+       "triangles": 842644
+      },
+      {
+       "label": "total",
+       "ms": 1.400000000023283,
+       "calls": 346,
+       "triangles": 1691011
+      }
+     ],
+     "gpu": 2.833696
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.7999999999883585,
+     "calls": 175,
+     "triangles": 848403,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7999999999883585,
+       "calls": 175,
+       "triangles": 848403
+      }
+     ],
+     "gpu": 2.36816
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5,
+     "calls": 177,
+     "triangles": 848463,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 177,
+       "triangles": 848463
+      }
+     ],
+     "gpu": 2.291872
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 178,
+     "triangles": 848475,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 178,
+       "triangles": 848475
+      }
+     ],
+     "gpu": 2.255424
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5,
+     "calls": 179,
+     "triangles": 848487,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 179,
+       "triangles": 848487
+      }
+     ],
+     "gpu": 2.262176
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.5999999999767169,
+     "calls": 180,
+     "triangles": 848499,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 180,
+       "triangles": 848499
+      }
+     ],
+     "gpu": 2.079104
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.292448
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.7000000000116415,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 1.799008
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.27616
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.2648
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.7000000000116415,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.269728
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.338944
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.358272
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.24976
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.106272
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.7000000000116415,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.29952
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 1.599999999976717,
+     "calls": 356,
+     "triangles": 1691277,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.9000000000232831,
+       "calls": 175,
+       "triangles": 842768
+      },
+      {
+       "label": "total",
+       "ms": 1.599999999976717,
+       "calls": 356,
+       "triangles": 1691277
+      }
+     ],
+     "gpu": 3.172
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.9000000000232831,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.9000000000232831,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.361248
+    },
+    {
+     "dt": 4,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.414336
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.7000000000116415,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.340768
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.278368
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.180864
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6000000000349246,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.279104
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.540512
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.327296
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.277056
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.189568
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.402976
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.248256
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.367232
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.385088
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.7999999999883585,
+     "calls": 181,
+     "triangles": 848509,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7999999999883585,
+       "calls": 181,
+       "triangles": 848509
+      }
+     ],
+     "gpu": 2.473088
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 1.5,
+     "calls": 356,
+     "triangles": 1691277,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.8000000000465661,
+       "calls": 175,
+       "triangles": 842768
+      },
+      {
+       "label": "total",
+       "ms": 1.5,
+       "calls": 356,
+       "triangles": 1691277
+      }
+     ],
+     "gpu": 3.176352
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.8000000000465661,
+     "calls": 182,
+     "triangles": 850273,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.8000000000465661,
+       "calls": 182,
+       "triangles": 850273
+      }
+     ],
+     "gpu": 2.565984
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.6000000000349246,
+     "calls": 182,
+     "triangles": 850273,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 182,
+       "triangles": 850273
+      }
+     ],
+     "gpu": 2.548768
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5,
+     "calls": 183,
+     "triangles": 851233,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 183,
+       "triangles": 851233
+      }
+     ],
+     "gpu": 2.338144
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 184,
+     "triangles": 851257,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 184,
+       "triangles": 851257
+      }
+     ],
+     "gpu": 2.402304
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.6000000000349246,
+     "calls": 184,
+     "triangles": 851257,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 184,
+       "triangles": 851257
+      }
+     ],
+     "gpu": 2.29424
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.6000000000349246,
+     "calls": 184,
+     "triangles": 851257,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 184,
+       "triangles": 851257
+      }
+     ],
+     "gpu": 2.392544
+    },
+    {
+     "dt": 4.300000000000182,
+     "cpu": 0.5999999999767169,
+     "calls": 184,
+     "triangles": 851257,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 184,
+       "triangles": 851257
+      }
+     ],
+     "gpu": 2.280864
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.7000000000116415,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.599296
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.4992
+    },
+    {
+     "dt": 4.099999999999454,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.450176
+    },
+    {
+     "dt": 4.200000000000728,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.355232
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.31984
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.7000000000116415,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000116415,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.338784
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.6999999999534339,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.240064
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 187,
+     "triangles": 851449,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 187,
+       "triangles": 851449
+      }
+     ],
+     "gpu": 2.395584
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 1.3999999999650754,
+     "calls": 363,
+     "triangles": 1694253,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.7000000000116415,
+       "calls": 176,
+       "triangles": 842804
+      },
+      {
+       "label": "total",
+       "ms": 1.3999999999650754,
+       "calls": 363,
+       "triangles": 1694253
+      }
+     ],
+     "gpu": 3.24448
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6999999999534339,
+     "calls": 186,
+     "triangles": 848959,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 186,
+       "triangles": 848959
+      }
+     ],
+     "gpu": 2.168768
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 850051,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 850051
+      }
+     ],
+     "gpu": 2.44784
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 850051,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 850051
+      }
+     ],
+     "gpu": 2.136288
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 850051,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 850051
+      }
+     ],
+     "gpu": 1.985152
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 187,
+     "triangles": 850051,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 187,
+       "triangles": 850051
+      }
+     ],
+     "gpu": 2.363424
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5,
+     "calls": 189,
+     "triangles": 850975,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 189,
+       "triangles": 850975
+      }
+     ],
+     "gpu": 2.278176
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6999999999534339,
+     "calls": 189,
+     "triangles": 850975,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 189,
+       "triangles": 850975
+      }
+     ],
+     "gpu": 2.255296
+    },
+    {
+     "dt": 4.100000000000364,
+     "cpu": 0.5999999999767169,
+     "calls": 189,
+     "triangles": 850975,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 189,
+       "triangles": 850975
+      }
+     ],
+     "gpu": 2.43376
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.6000000000349246,
+     "calls": 189,
+     "triangles": 850975,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000349246,
+       "calls": 189,
+       "triangles": 850975
+      }
+     ],
+     "gpu": 2.35024
+    },
+    {
+     "dt": 4.199999999999818,
+     "cpu": 0.5999999999767169,
+     "calls": 192,
+     "triangles": 851551,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 192,
+       "triangles": 851551
+      }
+     ],
+     "gpu": 2.43584
+    }
+   ],
+   "disjoint": false,
+   "reflections": 0
+  },
+  "waterMotion": {
+   "mode": "motion",
+   "rows": [
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.6999999999534339,
+     "calls": 209,
+     "triangles": 651748,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 209,
+       "triangles": 651748
+      }
+     ],
+     "gpu": 1.968512
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.6999999999534339,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 2.036128
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 1.93024
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.6999999999534339,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 2.032096
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 1.911776
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.6999999999534339,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 3.026624
+    },
+    {
+     "dt": 4.80000000000291,
+     "cpu": 0.6000000000931323,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000931323,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 2.19328
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 1.49648
+    },
+    {
+     "dt": 3.8000000000029104,
+     "cpu": 1.3999999999068677,
+     "calls": 375,
+     "triangles": 1276323,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.7999999999301508,
+       "calls": 167,
+       "triangles": 625925
+      },
+      {
+       "label": "total",
+       "ms": 1.3999999999068677,
+       "calls": 375,
+       "triangles": 1276323
+      }
+     ],
+     "gpu": 2.712864
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 1,
+     "calls": 208,
+     "triangles": 650398,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 1,
+       "calls": 208,
+       "triangles": 650398
+      }
+     ],
+     "gpu": 2.135168
+    },
+    {
+     "dt": 4,
+     "cpu": 0.5999999999767169,
+     "calls": 207,
+     "triangles": 649006,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 207,
+       "triangles": 649006
+      }
+     ],
+     "gpu": 1.90352
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.7000000000698492,
+     "calls": 207,
+     "triangles": 649006,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 207,
+       "triangles": 649006
+      }
+     ],
+     "gpu": 1.894592
+    },
+    {
+     "dt": 4.30000000000291,
+     "cpu": 0.7000000000698492,
+     "calls": 207,
+     "triangles": 649006,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 207,
+       "triangles": 649006
+      }
+     ],
+     "gpu": 2.01712
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 207,
+     "triangles": 649006,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 207,
+       "triangles": 649006
+      }
+     ],
+     "gpu": 2.258656
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.5,
+     "calls": 207,
+     "triangles": 649006,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 207,
+       "triangles": 649006
+      }
+     ],
+     "gpu": 2.269856
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.7999999999301508,
+     "calls": 205,
+     "triangles": 648666,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7999999999301508,
+       "calls": 205,
+       "triangles": 648666
+      }
+     ],
+     "gpu": 2.11888
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 205,
+     "triangles": 648666,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 205,
+       "triangles": 648666
+      }
+     ],
+     "gpu": 2.11792
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.6000000000931323,
+     "calls": 205,
+     "triangles": 648666,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000931323,
+       "calls": 205,
+       "triangles": 648666
+      }
+     ],
+     "gpu": 2.2232
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.6999999999534339,
+     "calls": 205,
+     "triangles": 648666,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 205,
+       "triangles": 648666
+      }
+     ],
+     "gpu": 1.813824
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.8000000000465661,
+     "calls": 203,
+     "triangles": 647426,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.8000000000465661,
+       "calls": 203,
+       "triangles": 647426
+      }
+     ],
+     "gpu": 2.094528
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.7000000000698492,
+     "calls": 203,
+     "triangles": 647426,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 203,
+       "triangles": 647426
+      }
+     ],
+     "gpu": 1.994496
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.6999999999534339,
+     "calls": 203,
+     "triangles": 647426,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 203,
+       "triangles": 647426
+      }
+     ],
+     "gpu": 1.947488
+    },
+    {
+     "dt": 4.299999999995634,
+     "cpu": 0.5999999999767169,
+     "calls": 203,
+     "triangles": 647426,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 203,
+       "triangles": 647426
+      }
+     ],
+     "gpu": 2.043584
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 0.6999999999534339,
+     "calls": 203,
+     "triangles": 647426,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 203,
+       "triangles": 647426
+      }
+     ],
+     "gpu": 1.786144
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 1.5,
+     "calls": 365,
+     "triangles": 1270193,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.7000000000698492,
+       "calls": 163,
+       "triangles": 624345
+      },
+      {
+       "label": "total",
+       "ms": 1.5,
+       "calls": 365,
+       "triangles": 1270193
+      }
+     ],
+     "gpu": 2.58496
+    },
+    {
+     "dt": 4.299999999995634,
+     "cpu": 0.9000000000232831,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.9000000000232831,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 2.222272
+    },
+    {
+     "dt": 4.30000000000291,
+     "cpu": 0.5999999999767169,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 1.784448
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 1.834592
+    },
+    {
+     "dt": 4.30000000000291,
+     "cpu": 0.6000000000931323,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000931323,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 1.944256
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 2.27408
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 202,
+     "triangles": 645848,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 202,
+       "triangles": 645848
+      }
+     ],
+     "gpu": 2.14848
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.7000000000698492,
+     "calls": 201,
+     "triangles": 644624,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 201,
+       "triangles": 644624
+      }
+     ],
+     "gpu": 2.068704
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 2.167424
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 1.967392
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 0.5999999999767169,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 1.869568
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6000000000931323,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000931323,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 1.875264
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 2.750336
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.5999999999767169,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 2.184
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5,
+     "calls": 200,
+     "triangles": 640726,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 200,
+       "triangles": 640726
+      }
+     ],
+     "gpu": 1.991744
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 199,
+     "triangles": 640642,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 199,
+       "triangles": 640642
+      }
+     ],
+     "gpu": 2.107616
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 1.3000000000465661,
+     "calls": 358,
+     "triangles": 1259475,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.6999999999534339,
+       "calls": 159,
+       "triangles": 618833
+      },
+      {
+       "label": "total",
+       "ms": 1.3000000000465661,
+       "calls": 358,
+       "triangles": 1259475
+      }
+     ],
+     "gpu": 2.442048
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.7999999999301508,
+     "calls": 199,
+     "triangles": 640642,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7999999999301508,
+       "calls": 199,
+       "triangles": 640642
+      }
+     ],
+     "gpu": 2.156288
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 196,
+     "triangles": 640256,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 196,
+       "triangles": 640256
+      }
+     ],
+     "gpu": 1.807584
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 0.5999999999767169,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.881024
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 2.000064
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 5.778976
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 0.7000000000698492,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.4984
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.5999999999767169,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 2.313952
+    },
+    {
+     "dt": 4.30000000000291,
+     "cpu": 0.7000000000698492,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 2.155968
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.840928
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.987264
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.6000000000931323,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6000000000931323,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.931616
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 195,
+     "triangles": 640242,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 195,
+       "triangles": 640242
+      }
+     ],
+     "gpu": 1.985504
+    },
+    {
+     "dt": 4.299999999995634,
+     "cpu": 0.5999999999767169,
+     "calls": 194,
+     "triangles": 639602,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 194,
+       "triangles": 639602
+      }
+     ],
+     "gpu": 2.281952
+    },
+    {
+     "dt": 4.100000000005821,
+     "cpu": 0.5999999999767169,
+     "calls": 192,
+     "triangles": 639462,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 192,
+       "triangles": 639462
+      }
+     ],
+     "gpu": 2.21728
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5999999999767169,
+     "calls": 192,
+     "triangles": 639462,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5999999999767169,
+       "calls": 192,
+       "triangles": 639462
+      }
+     ],
+     "gpu": 1.801856
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 1.3999999999068677,
+     "calls": 346,
+     "triangles": 1259885,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "reflection",
+       "ms": 0.6999999999534339,
+       "calls": 154,
+       "triangles": 620423
+      },
+      {
+       "label": "total",
+       "ms": 1.3999999999068677,
+       "calls": 346,
+       "triangles": 1259885
+      }
+     ],
+     "gpu": 2.688608
+    },
+    {
+     "dt": 4.19999999999709,
+     "cpu": 0.6999999999534339,
+     "calls": 192,
+     "triangles": 639462,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.6999999999534339,
+       "calls": 192,
+       "triangles": 639462
+      }
+     ],
+     "gpu": 2.344256
+    },
+    {
+     "dt": 4.200000000004366,
+     "cpu": 0.7000000000698492,
+     "calls": 192,
+     "triangles": 639462,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.7000000000698492,
+       "calls": 192,
+       "triangles": 639462
+      }
+     ],
+     "gpu": 2.098848
+    },
+    {
+     "dt": 4.099999999998545,
+     "cpu": 0.5,
+     "calls": 192,
+     "triangles": 639462,
+     "passes": [
+      {
+       "label": "shadow",
+       "ms": 0,
+       "calls": 0,
+       "triangles": 0
+      },
+      {
+       "label": "total",
+       "ms": 0.5,
+       "calls": 192,
+       "triangles": 639462
+      }
+     ],
+     "gpu": 2.037952
+    }
+   ],
+   "disjoint": false,
+   "reflections": 0
+  }
+ },
+ "resources": [
+  {
+   "label": "01-rajasthan",
+   "vram": 1843,
+   "temp": 39.72,
+   "chromeAggregateRSSMiB": 1239.07421875,
+   "procs": 8,
+   "automationNodeRSSMiB": 136.7578125,
+   "previewNodeRSSMiB": 70.6640625,
+   "scopeMiB": 642.66796875,
+   "availableMiB": 8323.4609375
+  },
+  {
+   "label": "02-chittorgarh-selected",
+   "vram": 1916,
+   "temp": 40.28,
+   "chromeAggregateRSSMiB": 1384.95703125,
+   "procs": 8,
+   "automationNodeRSSMiB": 143.70703125,
+   "previewNodeRSSMiB": 75.01171875,
+   "scopeMiB": 795.20703125,
+   "availableMiB": 8263.43359375
+  },
+  {
+   "label": "03-regional",
+   "vram": 2064,
+   "temp": 40.12,
+   "chromeAggregateRSSMiB": 1633.67578125,
+   "procs": 8,
+   "automationNodeRSSMiB": 156.984375,
+   "previewNodeRSSMiB": 75.01171875,
+   "scopeMiB": 1034.453125,
+   "availableMiB": 7959.1875
+  },
+  {
+   "label": "04-plateau",
+   "vram": 2049,
+   "temp": 39.94,
+   "chromeAggregateRSSMiB": 1633.9453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 159.71875,
+   "previewNodeRSSMiB": 75.01171875,
+   "scopeMiB": 1039.71484375,
+   "availableMiB": 7955.5390625
+  },
+  {
+   "label": "05-escarpment",
+   "vram": 2051,
+   "temp": 40.38,
+   "chromeAggregateRSSMiB": 1633.97265625,
+   "procs": 8,
+   "automationNodeRSSMiB": 160.0078125,
+   "previewNodeRSSMiB": 75.01171875,
+   "scopeMiB": 1040.46875,
+   "availableMiB": 7964.5703125
+  },
+  {
+   "label": "05b-ramparts",
+   "vram": 2051,
+   "temp": 40.44,
+   "chromeAggregateRSSMiB": 1634.14453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 160.0390625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1043.59375,
+   "availableMiB": 7958.01953125
+  },
+  {
+   "label": "06-approach",
+   "vram": 2052,
+   "temp": 39.88,
+   "chromeAggregateRSSMiB": 1634.6796875,
+   "procs": 8,
+   "automationNodeRSSMiB": 168.1015625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1054.2734375,
+   "availableMiB": 7967.36328125
+  },
+  {
+   "label": "07-ram-pol-front",
+   "vram": 2053,
+   "temp": 39.88,
+   "chromeAggregateRSSMiB": 1636.2578125,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.6015625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1057.01171875,
+   "availableMiB": 7963.328125
+  },
+  {
+   "label": "08-ram-pol-oblique",
+   "vram": 2052,
+   "temp": 39.81,
+   "chromeAggregateRSSMiB": 1637.5625,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.15234375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1060.74609375,
+   "availableMiB": 7973.53515625
+  },
+  {
+   "label": "09-gateway-road",
+   "vram": 2052,
+   "temp": 39.75,
+   "chromeAggregateRSSMiB": 1636.41015625,
+   "procs": 8,
+   "automationNodeRSSMiB": 172.5,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1067.28515625,
+   "availableMiB": 7957.95703125
+  },
+  {
+   "label": "09b-ram-pol-jambs",
+   "vram": 2053,
+   "temp": 40.34,
+   "chromeAggregateRSSMiB": 1636.6640625,
+   "procs": 8,
+   "automationNodeRSSMiB": 163.46875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1060.60546875,
+   "availableMiB": 7989.7265625
+  },
+  {
+   "label": "10-summit-junctions",
+   "vram": 2053,
+   "temp": 39.88,
+   "chromeAggregateRSSMiB": 1636.8359375,
+   "procs": 8,
+   "automationNodeRSSMiB": 167,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1067.71875,
+   "availableMiB": 7988.90234375
+  },
+  {
+   "label": "11-vijay-front",
+   "vram": 2053,
+   "temp": 39.81,
+   "chromeAggregateRSSMiB": 1636.95703125,
+   "procs": 8,
+   "automationNodeRSSMiB": 162.421875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1065.01171875,
+   "availableMiB": 8004.51171875
+  },
+  {
+   "label": "12-vijay-aerial",
+   "vram": 2053,
+   "temp": 39.84,
+   "chromeAggregateRSSMiB": 1637.04296875,
+   "procs": 8,
+   "automationNodeRSSMiB": 175.03125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1080.140625,
+   "availableMiB": 7893.1015625
+  },
+  {
+   "label": "13-vijay-junctions",
+   "vram": 2052,
+   "temp": 39.81,
+   "chromeAggregateRSSMiB": 1637.2109375,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.1875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1082.86328125,
+   "availableMiB": 7908.1015625
+  },
+  {
+   "label": "14-vijay-left",
+   "vram": 2071,
+   "temp": 42.5,
+   "chromeAggregateRSSMiB": 1637.3984375,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.234375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1085.7890625,
+   "availableMiB": 7899.05078125
+  },
+  {
+   "label": "15-vijay-right",
+   "vram": 2082,
+   "temp": 40.84,
+   "chromeAggregateRSSMiB": 1637.46875,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.2421875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1088.7421875,
+   "availableMiB": 7912.34375
+  },
+  {
+   "label": "16-vijay-stair",
+   "vram": 2079,
+   "temp": 40.22,
+   "chromeAggregateRSSMiB": 1637.65625,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.25390625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1092.6875,
+   "availableMiB": 7899.34765625
+  },
+  {
+   "label": "17-vijay-carving",
+   "vram": 2079,
+   "temp": 40.03,
+   "chromeAggregateRSSMiB": 1637.765625,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.2578125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1095.15234375,
+   "availableMiB": 7936.7578125
+  },
+  {
+   "label": "18-kirti-front",
+   "vram": 2078,
+   "temp": 40.03,
+   "chromeAggregateRSSMiB": 1637.89453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.2578125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1096.484375,
+   "availableMiB": 7890.52734375
+  },
+  {
+   "label": "19-kirti-aerial",
+   "vram": 2079,
+   "temp": 40.41,
+   "chromeAggregateRSSMiB": 1637.9921875,
+   "procs": 8,
+   "automationNodeRSSMiB": 180.015625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1105.22265625,
+   "availableMiB": 7887.5234375
+  },
+  {
+   "label": "20-kirti-shrine",
+   "vram": 2078,
+   "temp": 40.41,
+   "chromeAggregateRSSMiB": 1638.1953125,
+   "procs": 8,
+   "automationNodeRSSMiB": 169.33984375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1097.48046875,
+   "availableMiB": 7913.8046875
+  },
+  {
+   "label": "21-kirti-path",
+   "vram": 2071,
+   "temp": 40.09,
+   "chromeAggregateRSSMiB": 1638.33203125,
+   "procs": 8,
+   "automationNodeRSSMiB": 175.375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1105.58984375,
+   "availableMiB": 7905.08203125
+  },
+  {
+   "label": "22-meera-front",
+   "vram": 2069,
+   "temp": 40,
+   "chromeAggregateRSSMiB": 1638.44921875,
+   "procs": 8,
+   "automationNodeRSSMiB": 175.37109375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1108.203125,
+   "availableMiB": 7920.2265625
+  },
+  {
+   "label": "23-meera-aerial",
+   "vram": 2065,
+   "temp": 40.03,
+   "chromeAggregateRSSMiB": 1638.5546875,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.08984375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1109.83984375,
+   "availableMiB": 7911.2265625
+  },
+  {
+   "label": "24-kumbha-shyam",
+   "vram": 2065,
+   "temp": 39.97,
+   "chromeAggregateRSSMiB": 1638.6796875,
+   "procs": 8,
+   "automationNodeRSSMiB": 174.09375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1113.234375,
+   "availableMiB": 7906.92578125
+  },
+  {
+   "label": "24b-shyam-aerial",
+   "vram": 2060,
+   "temp": 40.78,
+   "chromeAggregateRSSMiB": 1638.81640625,
+   "procs": 8,
+   "automationNodeRSSMiB": 171.9921875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1113.546875,
+   "availableMiB": 7923.33984375
+  },
+  {
+   "label": "25-temple-court",
+   "vram": 2060,
+   "temp": 40.09,
+   "chromeAggregateRSSMiB": 1639.08203125,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.10546875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1112.078125,
+   "availableMiB": 7914.8203125
+  },
+  {
+   "label": "26-kalika-front",
+   "vram": 2060,
+   "temp": 40.09,
+   "chromeAggregateRSSMiB": 1639.26953125,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.10546875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1114.4609375,
+   "availableMiB": 7948.9765625
+  },
+  {
+   "label": "27-kalika-aerial",
+   "vram": 2060,
+   "temp": 40,
+   "chromeAggregateRSSMiB": 1639.37890625,
+   "procs": 8,
+   "automationNodeRSSMiB": 166.1171875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1116.06640625,
+   "availableMiB": 7925.953125
+  },
+  {
+   "label": "28-samadhishvara-front",
+   "vram": 2059,
+   "temp": 40,
+   "chromeAggregateRSSMiB": 1639.5,
+   "procs": 8,
+   "automationNodeRSSMiB": 166.1171875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1117.1640625,
+   "availableMiB": 7936.203125
+  },
+  {
+   "label": "29-samadhishvara-aerial",
+   "vram": 2060,
+   "temp": 40.47,
+   "chromeAggregateRSSMiB": 1639.6015625,
+   "procs": 8,
+   "automationNodeRSSMiB": 165.875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1121.29296875,
+   "availableMiB": 7936.82421875
+  },
+  {
+   "label": "30-rana-kumbha",
+   "vram": 2060,
+   "temp": 40.47,
+   "chromeAggregateRSSMiB": 1639.7265625,
+   "procs": 8,
+   "automationNodeRSSMiB": 165.875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1122.53515625,
+   "availableMiB": 7946.5078125
+  },
+  {
+   "label": "31-rana-circulation",
+   "vram": 2090,
+   "temp": 40.09,
+   "chromeAggregateRSSMiB": 1639.92578125,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.2421875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1128.16796875,
+   "availableMiB": 7950.9609375
+  },
+  {
+   "label": "32-fateh-prakash",
+   "vram": 2060,
+   "temp": 40,
+   "chromeAggregateRSSMiB": 1501.2109375,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.25390625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 984.1640625,
+   "availableMiB": 8081.66015625
+  },
+  {
+   "label": "32b-fateh-plan",
+   "vram": 2056,
+   "temp": 40.22,
+   "chromeAggregateRSSMiB": 1464.74609375,
+   "procs": 8,
+   "automationNodeRSSMiB": 163.92578125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 948.6171875,
+   "availableMiB": 8123.52734375
+  },
+  {
+   "label": "33-padmini-front",
+   "vram": 2062,
+   "temp": 40.03,
+   "chromeAggregateRSSMiB": 1469.0078125,
+   "procs": 8,
+   "automationNodeRSSMiB": 163.93359375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 953.734375,
+   "availableMiB": 8124.0546875
+  },
+  {
+   "label": "34-padmini-aerial",
+   "vram": 2063,
+   "temp": 40.47,
+   "chromeAggregateRSSMiB": 1469.87109375,
+   "procs": 8,
+   "automationNodeRSSMiB": 168.69921875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 961.7109375,
+   "availableMiB": 8062.03515625
+  },
+  {
+   "label": "35-padmini-parapet",
+   "vram": 2063,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1470.08984375,
+   "procs": 8,
+   "automationNodeRSSMiB": 168.70703125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 962.84375,
+   "availableMiB": 8085.9296875
+  },
+  {
+   "label": "36-water-court",
+   "vram": 2062,
+   "temp": 40.09,
+   "chromeAggregateRSSMiB": 1470.41796875,
+   "procs": 8,
+   "automationNodeRSSMiB": 168.71875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 966.125,
+   "availableMiB": 8107.08203125
+  },
+  {
+   "label": "37-shoreline",
+   "vram": 2062,
+   "temp": 40.38,
+   "chromeAggregateRSSMiB": 1471.765625,
+   "procs": 8,
+   "automationNodeRSSMiB": 159.59765625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 959.30859375,
+   "availableMiB": 8059.66796875
+  },
+  {
+   "label": "38-retaining-transition",
+   "vram": 2062,
+   "temp": 40.22,
+   "chromeAggregateRSSMiB": 1471.859375,
+   "procs": 8,
+   "automationNodeRSSMiB": 166.27734375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 968.046875,
+   "availableMiB": 8061.6484375
+  },
+  {
+   "label": "39-mainland-landing",
+   "vram": 2063,
+   "temp": 41.12,
+   "chromeAggregateRSSMiB": 1472.0546875,
+   "procs": 8,
+   "automationNodeRSSMiB": 166.27734375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 969.83984375,
+   "availableMiB": 8090.546875
+  },
+  {
+   "label": "39b-bathing-steps",
+   "vram": 2063,
+   "temp": 40.31,
+   "chromeAggregateRSSMiB": 1472.1640625,
+   "procs": 8,
+   "automationNodeRSSMiB": 166.30859375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 973.17578125,
+   "availableMiB": 8078.1640625
+  },
+  {
+   "label": "40-gaumukh",
+   "vram": 2063,
+   "temp": 40.25,
+   "chromeAggregateRSSMiB": 1472.29296875,
+   "procs": 8,
+   "automationNodeRSSMiB": 160.62109375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 969.765625,
+   "availableMiB": 8096.19140625
+  },
+  {
+   "label": "40b-spring",
+   "vram": 2062,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1472.37109375,
+   "procs": 8,
+   "automationNodeRSSMiB": 160.62109375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 972.07421875,
+   "availableMiB": 8082.99609375
+  },
+  {
+   "label": "40c-kund-end",
+   "vram": 2062,
+   "temp": 40.25,
+   "chromeAggregateRSSMiB": 1472.5,
+   "procs": 8,
+   "automationNodeRSSMiB": 168.609375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 982.171875,
+   "availableMiB": 8095.796875
+  },
+  {
+   "label": "41a-bhimlat",
+   "vram": 2063,
+   "temp": 40.38,
+   "chromeAggregateRSSMiB": 1472.62109375,
+   "procs": 8,
+   "automationNodeRSSMiB": 172.34375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 988.62890625,
+   "availableMiB": 8053.78125
+  },
+  {
+   "label": "41b-ratan-singh",
+   "vram": 2063,
+   "temp": 40.84,
+   "chromeAggregateRSSMiB": 1472.4765625,
+   "procs": 8,
+   "automationNodeRSSMiB": 172.34375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 990.84765625,
+   "availableMiB": 8087.109375
+  },
+  {
+   "label": "41c-padmini-basin",
+   "vram": 2063,
+   "temp": 40.28,
+   "chromeAggregateRSSMiB": 1472.61328125,
+   "procs": 8,
+   "automationNodeRSSMiB": 167.71875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 989.125,
+   "availableMiB": 8086.1015625
+  },
+  {
+   "label": "42-kalika-path",
+   "vram": 2062,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1472.75390625,
+   "procs": 8,
+   "automationNodeRSSMiB": 178.21484375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1003.39453125,
+   "availableMiB": 8112.4375
+  },
+  {
+   "label": "43-meera-threshold",
+   "vram": 2062,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1472.64453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 178.23828125,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1006.78125,
+   "availableMiB": 8116.3671875
+  },
+  {
+   "label": "44-shyam-threshold",
+   "vram": 2063,
+   "temp": 40.66,
+   "chromeAggregateRSSMiB": 1470.24609375,
+   "procs": 8,
+   "automationNodeRSSMiB": 193.00390625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1021.3515625,
+   "availableMiB": 8033.33203125
+  },
+  {
+   "label": "45-samadhishvara-threshold",
+   "vram": 2063,
+   "temp": 40.84,
+   "chromeAggregateRSSMiB": 1470.63671875,
+   "procs": 8,
+   "automationNodeRSSMiB": 193.12109375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1024.953125,
+   "availableMiB": 8026.35546875
+  },
+  {
+   "label": "46-kalika-threshold",
+   "vram": 2063,
+   "temp": 40.25,
+   "chromeAggregateRSSMiB": 1471.05078125,
+   "procs": 8,
+   "automationNodeRSSMiB": 178.94140625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1014.08984375,
+   "availableMiB": 8057.48046875
+  },
+  {
+   "label": "47-rana-threshold",
+   "vram": 2062,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1471.17578125,
+   "procs": 8,
+   "automationNodeRSSMiB": 178.94140625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1016.76171875,
+   "availableMiB": 8062.68359375
+  },
+  {
+   "label": "48-fateh-route",
+   "vram": 2062,
+   "temp": 40.19,
+   "chromeAggregateRSSMiB": 1471.296875,
+   "procs": 8,
+   "automationNodeRSSMiB": 190.73046875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1031.48046875,
+   "availableMiB": 8043.62890625
+  },
+  {
+   "label": "49-mainland-route",
+   "vram": 2063,
+   "temp": 40.69,
+   "chromeAggregateRSSMiB": 1471.453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 209.7265625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1053.7890625,
+   "availableMiB": 8070.3125
+  },
+  {
+   "label": "50-kund-stair-head",
+   "vram": 2062,
+   "temp": 40.84,
+   "chromeAggregateRSSMiB": 1471.578125,
+   "procs": 8,
+   "automationNodeRSSMiB": 209.7890625,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1056.4921875,
+   "availableMiB": 8037.97265625
+  },
+  {
+   "label": "51-summit-road-end",
+   "vram": 2063,
+   "temp": 40.22,
+   "chromeAggregateRSSMiB": 1471.84765625,
+   "procs": 8,
+   "automationNodeRSSMiB": 188.98046875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1039.80859375,
+   "availableMiB": 8057.5625
+  },
+  {
+   "label": "52-temple-fork",
+   "vram": 2062,
+   "temp": 40.22,
+   "chromeAggregateRSSMiB": 1471.89453125,
+   "procs": 8,
+   "automationNodeRSSMiB": 202.1875,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 1054.8359375,
+   "availableMiB": 8047.37890625
+  },
+  {
+   "label": "returned",
+   "vram": 2034,
+   "temp": 41.66,
+   "chromeAggregateRSSMiB": 1320.609375,
+   "procs": 8,
+   "automationNodeRSSMiB": 176.15234375,
+   "previewNodeRSSMiB": 75.0390625,
+   "scopeMiB": 876.44921875,
+   "availableMiB": 8177.30859375
+  }
+ ],
+ "title": "The Living Signal • 05.9B",
+ "map": {
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "viewport": [
+   1920,
+   1080,
+   1.0000000298023224,
+   1920,
+   978
+  ],
+  "eye": [
+   246.82243657331395,
+   521.1309079176451,
+   710.1355714573616
+  ],
+  "fov": 34,
+  "shadow": 1024,
+  "exposure": 0.98,
+  "tone": 4,
+  "memory": {
+   "geometries": 26,
+   "textures": 13
+  },
+  "programs": 12,
+  "scene": {
+   "meshes": 131,
+   "geometries": 30,
+   "materials": 11,
+   "casters": 73,
+   "batches": 108,
+   "instances": 11600,
+   "unique": 972956,
+   "placed": 1436638,
+   "geometryBytes": 41136819,
+   "textureBytes": 21927260,
+   "textures": [
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource",
+      "normalMap"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 448,
+     "h": 448,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 1070422
+    },
+    {
+     "w": 896,
+     "h": 804,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 3842048
+    },
+    {
+     "w": 896,
+     "h": 804,
+     "name": "",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 3842048
+    },
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "",
+     "format": 1028,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "resource"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 128,
+     "h": 128,
+     "name": "Dryland leaf sprays",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 87382
+    }
+   ],
+   "channels": [
+    "normalMap",
+    "map"
+   ]
+  }
+ },
+ "features": {
+  "2d_canvas": "enabled",
+  "direct_rendering_display_compositor": "disabled_off_ok",
+  "gpu_compositing": "enabled",
+  "multiple_raster_threads": "enabled_on",
+  "opengl": "enabled_on",
+  "rasterization": "enabled",
+  "skia_graphite": "disabled_off",
+  "trees_in_viz": "disabled_off",
+  "video_decode": "enabled",
+  "video_encode": "disabled_software",
+  "vulkan": "disabled_off",
+  "webgl": "enabled",
+  "webgpu": "enabled",
+  "webgpu_on_vk_via_gl_interop": "enabled",
+  "webnn": "disabled_off"
+ },
+ "site": {
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2)",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "viewport": [
+   1920,
+   1080,
+   1.0000000298023224,
+   1920,
+   978
+  ],
+  "eye": [
+   -287.00000000000045,
+   46,
+   84.00000000000182
+  ],
+  "fov": 39,
+  "shadow": 2048,
+  "exposure": 1.04,
+  "tone": 4,
+  "memory": {
+   "geometries": 342,
+   "textures": 34
+  },
+  "programs": 32,
+  "scene": {
+   "meshes": 600,
+   "geometries": 347,
+   "materials": 22,
+   "casters": 422,
+   "batches": 258,
+   "instances": 48990,
+   "unique": 912728,
+   "placed": 4113022,
+   "geometryBytes": 74554412,
+   "textureBytes": 99734880,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "wall-color-C0FESsHF.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 22369622
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "wall-arm-BmtE5iPy.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "wall-normal-uUWmghoa.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "paving-color-CadPPGpO.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "paving-arm-CCDuIyFV.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "paving-normal-nM0NkvV-.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "ashlar-color-BbLdTM7b.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 22369622
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "ashlar-arm-BGezZunk.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "ashlar-normal-DfEPVkwU.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "soil-color-Fz7RNWI3.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "soil-normal-Bv3PWrvD.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 128,
+     "h": 128,
+     "name": "Dryland leaf sprays",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 87382
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "rock-color-BYiDxCGK.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "rock-arm-BPaaOX6A.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "rock-normal-DXZp9y6Y.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 128,
+     "h": 128,
+     "name": "",
+     "format": 1028,
+     "type": 1009,
+     "space": "",
+     "mips": false,
+     "slots": [
+      "bankField"
+     ],
+     "bytes": 16384
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "name": "",
+     "format": 1030,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "slopeField"
+     ],
+     "bytes": 174763
+    },
+    {
+     "w": 128,
+     "h": 128,
+     "name": "",
+     "format": 1028,
+     "type": 1009,
+     "space": "",
+     "mips": false,
+     "slots": [
+      "bankField"
+     ],
+     "bytes": 16384
+    },
+    {
+     "w": 256,
+     "h": 256,
+     "name": "",
+     "format": 1030,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "slopeField"
+     ],
+     "bytes": 174763
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap"
+   ]
+  },
+  "architecture": {
+   "meshes": 330,
+   "geometries": 330,
+   "materials": 13,
+   "casters": 330,
+   "batches": 0,
+   "instances": 0,
+   "unique": 621872,
+   "placed": 621872,
+   "geometryBytes": 61564032,
+   "textureBytes": 79691782,
+   "textures": [
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "wall-color-C0FESsHF.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 22369622
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "wall-arm-BmtE5iPy.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "wall-normal-uUWmghoa.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "paving-color-CadPPGpO.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 512,
+     "h": 512,
+     "name": "paving-arm-CCDuIyFV.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 1398102
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "paving-normal-nM0NkvV-.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 2048,
+     "h": 2048,
+     "name": "ashlar-color-BbLdTM7b.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "srgb",
+     "mips": true,
+     "slots": [
+      "map"
+     ],
+     "bytes": 22369622
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "ashlar-arm-BGezZunk.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "aoMap",
+      "roughnessMap"
+     ],
+     "bytes": 5592406
+    },
+    {
+     "w": 1024,
+     "h": 1024,
+     "name": "ashlar-normal-DfEPVkwU.webp",
+     "format": 1023,
+     "type": 1009,
+     "space": "",
+     "mips": true,
+     "slots": [
+      "normalMap"
+     ],
+     "bytes": 5592406
+    }
+   ],
+   "channels": [
+    "map",
+    "aoMap",
+    "normalMap",
+    "roughnessMap"
+   ]
+  }
+ },
+ "initial": {
+  "stage": "detail",
+  "tier": 0,
+  "level": 0,
+  "same": true,
+  "canvases": 1,
+  "eye": [
+   -287.00000000000045,
+   46,
+   84.00000000000182
+  ],
+  "aim": [
+   -212.00000000000045,
+   9,
+   -38.99999999999818
+  ],
+  "fov": 39,
+  "draw": {
+   "frame": 264,
+   "calls": 161,
+   "triangles": 838279,
+   "points": 0,
+   "lines": 0
+  },
+  "memory": {
+   "geometries": 342,
+   "textures": 34
+  },
+  "mirrors": [
+   {
+    "passes": 2,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 0,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ],
+  "pressed": "Chittorgarh",
+  "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+ },
+ "zoom": [
+  [
+   110,
+   0
+  ],
+  [
+   110,
+   0
+  ],
+  [
+   880,
+   1
+  ],
+  [
+   1100,
+   2
+  ],
+  [
+   -1100,
+   1
+  ],
+  [
+   -880,
+   0
+  ],
+  [
+   -110,
+   0
+  ],
+  [
+   -110,
+   0
+  ]
+ ],
+ "wall": {
+  "stage": "detail",
+  "tier": 0,
+  "level": 0,
+  "same": true,
+  "canvases": 1,
+  "eye": [
+   -352.00000000000045,
+   13,
+   174.00000000000182
+  ],
+  "aim": [
+   -285,
+   3,
+   76.00000000000182
+  ],
+  "fov": 39,
+  "draw": {
+   "frame": 643,
+   "calls": 186,
+   "triangles": 872675,
+   "points": 0,
+   "lines": 0
+  },
+  "memory": {
+   "geometries": 361,
+   "textures": 35
+  },
+  "mirrors": [
+   {
+    "passes": 17,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ],
+  "pressed": "Chittorgarh",
+  "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+ },
+ "escape": {
+  "stage": "detail",
+  "tier": 0,
+  "level": 0,
+  "same": true,
+  "canvases": 1,
+  "eye": [
+   -287.00000000000045,
+   46,
+   84
+  ],
+  "aim": [
+   -212.00000000000045,
+   9,
+   -38.99999999999818
+  ],
+  "fov": 39,
+  "draw": {
+   "frame": 644,
+   "calls": 162,
+   "triangles": 840769,
+   "points": 0,
+   "lines": 0
+  },
+  "memory": {
+   "geometries": 361,
+   "textures": 35
+  },
+  "mirrors": [
+   {
+    "passes": 17,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   },
+   {
+    "passes": 8,
+    "width": 448,
+    "height": 336,
+    "time": 0
+   }
+  ],
+  "pressed": "Chittorgarh",
+  "status": "Orbit · Right-drag to pan · Double-click masonry · Esc to reset"
+ },
+ "back": {
+  "stage": "map",
+  "tier": 0,
+  "level": 2,
+  "same": true,
+  "canvases": 1,
+  "eye": [
+   246.82243657331406,
+   521.1309079176451,
+   710.1355714573616
+  ],
+  "aim": [
+   45.79917722234093,
+   -61.836544200176704,
+   40.05804028745146
+  ],
+  "fov": 34,
+  "draw": {
+   "frame": 1052,
+   "calls": 62,
+   "triangles": 1043386,
+   "points": 0,
+   "lines": 0
+  },
+  "memory": {
+   "geometries": 31,
+   "textures": 13
+  },
+  "pressed": "Map",
+  "status": "Choose a fort · Drag to orbit"
+ },
+ "navigation": {
+  "history": [
+   {
+    "i": 4,
+    "input": 2332.8000000000466,
+    "response": 0.19999999995343387,
+    "request": 0.19999999995343387,
+    "frameTimes": [
+     40.90000000002328,
+     2.7000000000116415,
+     5,
+     3.5,
+     5.399999999965075,
+     4.600000000034925,
+     3.2999999999883585,
+     8.200000000011642,
+     20.599999999976717,
+     20,
+     30.100000000034925,
+     5,
+     1,
+     134.79999999998836,
+     3.2000000000116415,
+     4.699999999953434,
+     4.2000000000116415,
+     5,
+     4,
+     4.2999999999883585,
+     4.100000000034925,
+     4.7999999999883585,
+     4.099999999976717,
+     4.300000000046566,
+     4.099999999976717,
+     4,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.400000000023283,
+     4.099999999976717,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.099999999976717,
+     4.100000000034925,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.199999999953434,
+     4,
+     4.300000000046566,
+     4.099999999976717,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.099999999976717,
+     4.100000000034925,
+     4.2000000000116415,
+     4.2999999999883585,
+     4,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.2000000000116415,
+     4.099999999976717,
+     4.099999999976717,
+     4.300000000046566,
+     4.099999999976717,
+     3.900000000023283,
+     4.199999999953434,
+     4.300000000046566,
+     4.099999999976717,
+     4.099999999976717,
+     4.2000000000116415,
+     4.5,
+     3.900000000023283,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.099999999976717,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2999999999883585,
+     4,
+     4.2000000000116415,
+     4.100000000034925,
+     4.199999999953434,
+     4.300000000046566,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.199999999953434,
+     4.100000000034925,
+     4.2999999999883585,
+     4.099999999976717,
+     4.100000000034925,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.199999999953434,
+     4.100000000034925,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4,
+     4.099999999976717,
+     4.300000000046566,
+     4.099999999976717,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.100000000034925,
+     4.2999999999883585,
+     4.2999999999883585,
+     3.900000000023283,
+     4.199999999953434,
+     4.2000000000116415,
+     4.100000000034925,
+     4.2999999999883585,
+     4.099999999976717,
+     4.100000000034925,
+     4.199999999953434,
+     4.100000000034925,
+     4.2000000000116415,
+     4.199999999953434,
+     4.2000000000116415,
+     4.100000000034925,
+     4.199999999953434,
+     4.300000000046566,
+     4,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.2000000000116415,
+     4,
+     4.2999999999883585,
+     4.099999999976717,
+     4.2000000000116415,
+     4.100000000034925,
+     4.199999999953434,
+     4,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.2000000000116415,
+     4,
+     4.2000000000116415,
+     6.899999999965075,
+     280.5,
+     17.900000000023283,
+     22.099999999976717,
+     1.6000000000349246,
+     4.099999999976717,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.099999999976717,
+     4.100000000034925,
+     4.2000000000116415,
+     4.199999999953434,
+     52.300000000046566,
+     1.3999999999650754,
+     1.2999999999883585,
+     3.400000000023283,
+     4.099999999976717,
+     5.400000000023283,
+     3.900000000023283,
+     4.2999999999883585,
+     4,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.099999999976717,
+     4.400000000023283,
+     3.900000000023283,
+     4.199999999953434,
+     4.2000000000116415,
+     4,
+     4.2999999999883585,
+     4.300000000046566,
+     4.199999999953434,
+     4.2000000000116415,
+     4.2999999999883585,
+     3.900000000023283,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4.2000000000116415,
+     4,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.2000000000116415,
+     4,
+     4.399999999965075,
+     4,
+     4.300000000046566,
+     4,
+     4.2999999999883585,
+     4.2000000000116415,
+     4,
+     4.2999999999883585,
+     4.2999999999883585,
+     4,
+     4.099999999976717,
+     4.2000000000116415,
+     4.100000000034925,
+     4.199999999953434,
+     4.2000000000116415,
+     4.400000000023283,
+     4.099999999976717,
+     4.100000000034925,
+     4.199999999953434,
+     4.5,
+     4,
+     3.900000000023283,
+     4.2999999999883585,
+     4.400000000023283,
+     4,
+     4,
+     4.2999999999883585,
+     4.099999999976717,
+     4.300000000046566,
+     4.2999999999883585,
+     4,
+     4.399999999965075,
+     4.100000000034925,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4,
+     4.2999999999883585,
+     4.2000000000116415,
+     4.100000000034925,
+     4.099999999976717,
+     4.099999999976717,
+     4.300000000046566,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.099999999976717,
+     4.2000000000116415,
+     4.100000000034925,
+     4.2999999999883585,
+     4.099999999976717,
+     4.100000000034925,
+     4.2999999999883585,
+     4,
+     4,
+     4.5,
+     4.099999999976717,
+     3.900000000023283,
+     4.2000000000116415,
+     4.199999999953434,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2999999999883585,
+     4,
+     4.2000000000116415,
+     4.2999999999883585,
+     4.100000000034925,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2999999999883585,
+     4,
+     4.099999999976717,
+     4.2999999999883585,
+     4.100000000034925,
+     4.2999999999883585,
+     4.099999999976717,
+     4.2000000000116415,
+     4.100000000034925,
+     4.2999999999883585,
+     4,
+     4.2999999999883585,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.099999999976717,
+     4.2000000000116415,
+     4.2000000000116415,
+     55.70000000001164,
+     5.2999999999883585,
+     1.5,
+     4.2000000000116415,
+     4.399999999965075,
+     4.100000000034925,
+     4,
+     4.199999999953434,
+     4.2000000000116415,
+     4.2000000000116415,
+     4.2000000000116415
+    ],
+    "approachParse": 37.800000000046566,
+    "approachReady": 39.399999999965075,
+    "paintBound": 41,
+    "motion": 41.29999999998836,
+    "stoneDecode": 133.5,
+    "materials": {
+     "stone": {
+      "period": 4.1,
+      "normalScale": 1.04,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "retaining": {
+      "period": 4.1,
+      "normalScale": 1.08,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "roof": {
+      "period": 4.1,
+      "normalScale": 0.85,
+      "slots": {
+       "map": "wall-color-C0FESsHF.webp",
+       "normalMap": "wall-normal-uUWmghoa.webp",
+       "roughnessMap": "wall-arm-BmtE5iPy.webp",
+       "aoMap": "wall-arm-BmtE5iPy.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "rose": {
+      "period": 1.85,
+      "normalScale": 0.85,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "pale": {
+      "period": 1.85,
+      "normalScale": 0.81,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "temple": {
+      "period": 1.85,
+      "normalScale": 0.94,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "trim": {
+      "period": 1.85,
+      "normalScale": 0.75,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "carved": {
+      "period": 1.85,
+      "normalScale": 0.63,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "plaster": {
+      "period": 1.85,
+      "normalScale": 0.17,
+      "slots": {
+       "map": "ashlar-color-BbLdTM7b.webp",
+       "normalMap": "ashlar-normal-DfEPVkwU.webp",
+       "roughnessMap": "ashlar-arm-BGezZunk.webp",
+       "aoMap": "ashlar-arm-BGezZunk.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "paving": {
+      "period": 2.45,
+      "normalScale": 1.32,
+      "slots": {
+       "map": "paving-color-CadPPGpO.webp",
+       "normalMap": "paving-normal-nM0NkvV-.webp",
+       "roughnessMap": "paving-arm-CCDuIyFV.webp",
+       "aoMap": "paving-arm-CCDuIyFV.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "path": {
+      "period": 2.45,
+      "normalScale": 1.08,
+      "slots": {
+       "map": "paving-color-CadPPGpO.webp",
+       "normalMap": "paving-normal-nM0NkvV-.webp",
+       "roughnessMap": "paving-arm-CCDuIyFV.webp",
+       "aoMap": "paving-arm-CCDuIyFV.webp"
+      },
+      "shader": "chittor-b-dressed"
+     },
+     "rock": {
+      "period": 6,
+      "normalScale": 1,
+      "slots": {
+       "map": "rock-color-BYiDxCGK.webp",
+       "normalMap": "rock-normal-DXZp9y6Y.webp",
+       "roughnessMap": "rock-arm-BPaaOX6A.webp",
+       "aoMap": "rock-arm-BPaaOX6A.webp"
+      },
+      "shader": "chittor-b-strata"
+     },
+     "soil": {
+      "period": 3.6,
+      "normalScale": 0.69,
+      "slots": {
+       "map": "soil-color-Fz7RNWI3.webp",
+       "normalMap": "soil-normal-Bv3PWrvD.webp"
+      },
+      "shader": "chittor-b-strata"
+     }
+    },
+    "minimumClearance": 0.11218791503906012,
+    "approachVisible": 561.1999999999534,
+    "interactive": 561.5,
+    "relief": 364.5,
+    "curtain": 318.8999999999651,
+    "workerMs": 826.5,
+    "geometry": 258.0999999999767,
+    "localBuild": 1128.5999999999767,
+    "decodeWait": 0,
+    "upload": 46.600000000034925,
+    "compileSubmit": 13,
+    "compile": 63.699999999953434,
+    "loaded": 1280.6999999999534,
+    "attachDraw": 203.20000000001164,
+    "detailVisible": 1487.5,
+    "done": 1956.899999999965
+   },
+   {
+    "i": -1,
+    "input": 51275.09999999998,
+    "response": 2.1000000000931323,
+    "paintBound": 6.200000000069849,
+    "minimumClearance": 0.8130197665808385,
+    "done": 1553.8000000000466
+   }
+  ],
+  "disposals": [
+   {
+    "before": {
+     "geometries": 361,
+     "textures": 35
+    },
+    "after": {
+     "geometries": 32,
+     "textures": 13
+    }
+   }
+  ],
+  "ready": 1735.7000000000116,
+  "resources": [
+   [
+    "http://127.0.0.1:4111/assets/index-Beg1Mpwv.js",
+    272726
+   ],
+   [
+    "http://127.0.0.1:4111/assets/index-R0jg0e7G.css",
+    1021
+   ],
+   [
+    "http://127.0.0.1:4111/regional/terrain-Cl2UWD0M.bin",
+    254263
+   ],
+   [
+    "http://127.0.0.1:4111/regional/nor_gl-CDzggc7B.jpg",
+    86968
+   ],
+   [
+    "http://127.0.0.1:4111/lod/0-2.pack?rev=9d",
+    126638
+   ],
+   [
+    "http://127.0.0.1:4111/lod/1-2.pack?rev=9d",
+    171847
+   ],
+   [
+    "http://127.0.0.1:4111/lod/2-2.pack?rev=9d",
+    382294
+   ],
+   [
+    "http://127.0.0.1:4111/lod/3-2.pack?rev=9d",
+    196409
+   ],
+   [
+    "http://127.0.0.1:4111/lod/2-3.bin?rev=9d",
+    36608
+   ],
+   [
+    "http://127.0.0.1:4111/regional/aravalli-BrFwLi1G.bin",
+    2031444
+   ],
+   [
+    "http://127.0.0.1:4111/regional/nor_gl-BJZBxurP.jpg",
+    74352
+   ],
+   [
+    "http://127.0.0.1:4111/regional/Rough-DksZx_0Z.jpg",
+    3648
+   ],
+   [
+    "http://127.0.0.1:4111/regional/gravel-Diffuse-iYqaRhd9.jpg",
+    57963
+   ],
+   [
+    "http://127.0.0.1:4111/regional/gravel-nor_gl-C1vz5-gn.jpg",
+    74523
+   ],
+   [
+    "http://127.0.0.1:4111/regional/Diffuse-BpeRxHfd.jpg",
+    69623
+   ],
+   [
+    "http://127.0.0.1:4111/regional/Rough-A4QIHJ_C.jpg",
+    35224
+   ],
+   [
+    "http://127.0.0.1:4111/regional/Displacement-Mg5-Fdip.jpg",
+    26272
+   ],
+   [
+    "http://127.0.0.1:4111/regional/vegetation-ground-BL6o2ako.webp",
+    224436
+   ],
+   [
+    "http://127.0.0.1:4111/assets/water-roads-mask-BoxiFrkv.webp",
+    23322
+   ],
+   [
+    "http://127.0.0.1:4111/lod/0-0.bin?rev=9d",
+    2095
+   ],
+   [
+    "http://127.0.0.1:4111/lod/1-0.bin?rev=9d",
+    66952
+   ],
+   [
+    "http://127.0.0.1:4111/lod/3-0.bin?rev=9d",
+    103161
+   ],
+   [
+    "http://127.0.0.1:4111/lod/2-0.bin?rev=9d",
+    214699
+   ],
+   [
+    "http://127.0.0.1:4111/assets/water-jj_ZsibY.bin",
+    202509
+   ],
+   [
+    "http://127.0.0.1:4111/assets/vegetation-C78iK9sP.bin",
+    83108
+   ],
+   [
+    "http://127.0.0.1:4111/assets/chittor-CVyj0zKp.js",
+    16887
+   ],
+   [
+    "http://127.0.0.1:4111/assets/lake-Bfz6nA3M.js",
+    3879
+   ],
+   [
+    "http://127.0.0.1:4111/assets/ashlar-arm-BGezZunk.webp",
+    141396
+   ],
+   [
+    "http://127.0.0.1:4111/assets/paving-arm-CCDuIyFV.webp",
+    46190
+   ],
+   [
+    "http://127.0.0.1:4111/assets/paving-color-CadPPGpO.webp",
+    254628
+   ],
+   [
+    "http://127.0.0.1:4111/assets/ashlar-normal-DfEPVkwU.webp",
+    432944
+   ],
+   [
+    "http://127.0.0.1:4111/assets/ashlar-color-BbLdTM7b.webp",
+    827018
+   ],
+   [
+    "http://127.0.0.1:4111/assets/paving-normal-nM0NkvV-.webp",
+    340346
+   ],
+   [
+    "http://127.0.0.1:4111/assets/rock-arm-BPaaOX6A.webp",
+    61230
+   ],
+   [
+    "http://127.0.0.1:4111/assets/rock-color-BYiDxCGK.webp",
+    309170
+   ],
+   [
+    "http://127.0.0.1:4111/assets/soil-normal-Bv3PWrvD.webp",
+    168318
+   ],
+   [
+    "http://127.0.0.1:4111/assets/wall-arm-BmtE5iPy.webp",
+    227346
+   ],
+   [
+    "http://127.0.0.1:4111/assets/rock-normal-DXZp9y6Y.webp",
+    476272
+   ],
+   [
+    "http://127.0.0.1:4111/assets/soil-color-Fz7RNWI3.webp",
+    522782
+   ],
+   [
+    "http://127.0.0.1:4111/assets/wall-normal-uUWmghoa.webp",
+    573064
+   ],
+   [
+    "http://127.0.0.1:4111/assets/wall-color-C0FESsHF.webp",
+    1023902
+   ],
+   [
+    "http://127.0.0.1:4111/assets/prepare.worker-Dy5tNNI0.js",
+    50030
+   ]
+  ]
+ }
+}

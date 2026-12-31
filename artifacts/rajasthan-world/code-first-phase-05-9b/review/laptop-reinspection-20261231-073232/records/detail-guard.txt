@@ -1,0 +1,41 @@
+Before | RAM available 8949/15337 MiB | NVIDIA VRAM 1461 MiB | scope peak 0.0 MiB
+Verified living-signal-rajasthan-059b-shots.scope: MemoryHigh=1500 MiB, MemoryMax=2000 MiB.
+The Living Signal • 05.9B 158.0.8127.88 ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2, OpenGL ES 3.2) WebGL 2.0 (OpenGL ES 3.0 Chromium) [ 1920, 1080, 1.0000000298023224, 1920, 978 ]
+53-vijay-rear -183.0,9.0,-99.0 161 908507 40.69
+54-vijay-east-crossing -160.0,15.0,-81.0 51 763493 40.56
+55-ram-pol-inside -346.0,6.0,-979.0 56 502754 40.53
+56-road-fork -329.0,14.0,-983.0 83 592158 40.5
+57-rana-entrance -334.0,6.0,-457.0 125 702834 40.97
+58-kirti-east 333.0,6.0,-543.0 174 852820 40.53
+59-landing-lip -143.0,2.0,906.0 50 537429 40.56
+60-padmini-east-bank -89.0,6.0,937.0 83 582649 40.5
+61-bhimlat-shore 174.0,4.0,652.0 85 573441 40.5
+62-ratan-shore -171.0,6.0,-1382.0 54 536326 40.59
+63-court-return -222.0,5.0,-338.0 90 722842 41.09
+64-ram-pol-base -367.0,2.5,-970.0 68 524882 40.62
+Return {
+  stage: 'map',
+  tier: 0,
+  level: 2,
+  same: true,
+  canvases: 1,
+  eye: [ 246.82243657331406, 521.1309079176451, 710.1355714573616 ],
+  aim: [ 45.79917722234093, -61.836544200176704, 40.05804028745146 ],
+  fov: 34,
+  draw: { frame: 764, calls: 62, triangles: 1043386, points: 0, lines: 0 },
+  memory: { geometries: 31, textures: 13 },
+  mirrors: undefined,
+  pressed: 'Map',
+  status: 'Choose a fort · Drag to orbit'
+} [
+  [ 110, 0 ],
+  [ 110, 0 ],
+  [ 880, 1 ],
+  [ 1100, 2 ],
+  [ -1100, 1 ],
+  [ -880, 0 ],
+  [ -110, 0 ],
+  [ -110, 0 ]
+] errors []
+After | RAM available 8831/15337 MiB | NVIDIA VRAM 1505 MiB | scope peak 1057.8 MiB
+Peak/min summary | Min RAM 7781 MiB | Peak VRAM 2140 MiB | Scope peak 1057.8 MiB

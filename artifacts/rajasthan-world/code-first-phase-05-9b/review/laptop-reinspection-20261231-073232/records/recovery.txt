@@ -1,0 +1,116 @@
+2026-12-31T07:32:43+05:30
+## main...origin/main
+?? artifacts/rajasthan-world/code-first-phase-05-9b/review/laptop-reinspection-20261231-073232/records/recovery.txt
+https://github.com/AdityaDugar11/Portfolio-experiment
+2368cf43ffa74aac4300d9d2ba3004561a89d280
+2368cf43ffa74aac4300d9d2ba3004561a89d280
+2368cf43ffa74aac4300d9d2ba3004561a89d280	refs/heads/main
+2368cf4 feat: add code-first phase 05-9b artifacts and evidence files
+085e10f feat: add Rajasthan world interactive artifact and assets
+d21cdcc feat: add documentation, contact modules, and final benchmark evidence for Rajasthan world phase 5
+76
+artifacts/rajasthan-world/code-first-phase-05-9b/DIAGNOSIS.md
+artifacts/rajasthan-world/code-first-phase-05-9b/MATERIALS.md
+artifacts/rajasthan-world/code-first-phase-05-9b/browser.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/checks.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/chittor.js
+artifacts/rajasthan-world/code-first-phase-05-9b/defenses.js
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/build.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/landcheck.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/probe.json
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/production.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/scale-11.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/scale-14.5.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/scale-17.6.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/scales.json
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/scales.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/structural.json
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/structure.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/trial-pressure.jsonl
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/trial.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/final/typecheck.txt
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/material-maps.json
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/approach.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/at-the-spring.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/detail.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/dry-woodland.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/eastern-flank.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/escarpment.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/fateh-prakash.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/gaumukh-kund.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/kalika-mata.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/kirti-stambha.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/kumbha-shyam.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/matched-approach.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/matched-detail.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/matched-regional.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/meera.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/overview.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/padmini-palace.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/plateau.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/ram-pol-approach.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/ram-pol.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/ramparts.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/rana-kumbha.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/regional.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/samadhishvara.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/scarp-strata.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/shots.json
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/stone-courses.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/summit-trail.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/temple-court.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/vijay-balconies.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/vijay-carving.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/vijay-stambha.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/vijay-west.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/water-court.png
+artifacts/rajasthan-world/code-first-phase-05-9b/evidence/trial/western-ascent.png
+artifacts/rajasthan-world/code-first-phase-05-9b/footprint.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/geography.json
+artifacts/rajasthan-world/code-first-phase-05-9b/index.html
+artifacts/rajasthan-world/code-first-phase-05-9b/landscape-test.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/landscape.js
+artifacts/rajasthan-world/code-first-phase-05-9b/layout.js
+artifacts/rajasthan-world/code-first-phase-05-9b/main.js
+artifacts/rajasthan-world/code-first-phase-05-9b/materials.js
+artifacts/rajasthan-world/code-first-phase-05-9b/monuments.js
+artifacts/rajasthan-world/code-first-phase-05-9b/prepare.worker.js
+artifacts/rajasthan-world/code-first-phase-05-9b/pressure.py
+artifacts/rajasthan-world/code-first-phase-05-9b/record.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/regional.js
+artifacts/rajasthan-world/code-first-phase-05-9b/review.sh
+artifacts/rajasthan-world/code-first-phase-05-9b/run-guarded.py
+artifacts/rajasthan-world/code-first-phase-05-9b/serve.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/structural.mjs
+artifacts/rajasthan-world/code-first-phase-05-9b/textures.py
+artifacts/rajasthan-world/code-first-phase-05-9b/tsconfig.json
+artifacts/rajasthan-world/code-first-phase-05-9b/vite.config.mts
+artifacts/rajasthan-world/code-first-phase-05-9a
+artifacts/rajasthan-world/code-first-phase-05-9b
+the-living-signal@1.0.0 /home/adityadugar/Documents/Projects/Portfolio-experiment
+├── @types/node@22.20.5
+├── @types/react-dom@19.3.0
+├── @types/react@19.3.0
+├── @types/three@0.174.0
+├── @vitejs/plugin-react@4.7.0
+├── autoprefixer@10.6.2
+├── gsap@3.15.1
+├── lenis@1.3.27
+├── lucide-react@1.68.0
+├── postcss@8.5.32
+├── react-dom@19.3.1
+├── react@19.3.1
+├── tailwindcss@3.4.19
+├── three@0.174.0
+├── typescript@5.7.3
+└── vite@6.4.5
+
+v26.7.0
+Google Chrome 158.0.8127.88 
+05.9B preview already running at http://127.0.0.1:4111/ (preview guard PID 26272)
+LISTEN 0      511    127.0.0.1:4111 0.0.0.0:* users:(("node-MainThread",pid=26278,fd=21))
+name, memory.used [MiB], memory.total [MiB], temperature.gpu
+NVIDIA GeForce RTX 5060 Laptop GPU, 1461 MiB, 8151 MiB, 40.84
+               total        used        free      shared  buff/cache   available
+Mem:           15337        6301         976         175        8517        9035
+Swap:          16383           0       16383
