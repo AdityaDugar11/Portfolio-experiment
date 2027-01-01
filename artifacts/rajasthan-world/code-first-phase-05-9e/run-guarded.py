@@ -13,18 +13,19 @@ GUARD["ENV"].update(WAYLAND_DISPLAY=os.environ.get("WAYLAND_DISPLAY") or "waylan
                     __NV_PRIME_RENDER_OFFLOAD="1",__GLX_VENDOR_LIBRARY_NAME="nvidia")
 VITE=[str(HERE/"serve.mjs")]
 PROFILES={
-    "verify":(640,768,60,["node","--max-old-space-size=368",str(HERE/"palace-test.mjs")]),
+    "landcheck":(640,768,45,["node","--max-old-space-size=368",str(HERE/"landscape-test.mjs")]),
+    "verify":(640,768,60,["node","--max-old-space-size=368",str(HERE/"verify.mjs")]),
     "preview":(384,512,None,["node",*VITE]),
     "build":(640,1024,90,[BASE["VITE"],"build","--config",str(HERE/"vite.config.mts")]),
     "typecheck":(768,1024,60,[str(BASE["ROOT"]/"node_modules/.bin/tsc"),"--project",str(HERE/"tsconfig.json")]),
-    **{job:(1500,2000,240,["node",str(HERE/"review.mjs"),job]) for job in ("baseline","shots","mobile")},
+    **{job:(1500,2000,240,["node",str(HERE/"review.mjs"),job]) for job in ("baseline","shots","mobile","structure","trial")},
 }
 # Pass an optional fresh local review stamp to group sequential capture jobs.
 review_stamp=os.environ.get("CHITTOR_REVIEW")
 if review_stamp:
     if not re.fullmatch(r"[0-9]{8}-[0-9]{6}",review_stamp):
         raise SystemExit("CHITTOR_REVIEW must be YYYYMMDD-HHMMSS.")
-    for capture in ("baseline","shots","mobile"):
+    for capture in ("baseline","shots","mobile","structure","trial"):
         PROFILES[capture][3].append(review_stamp)
 URL = "http://127.0.0.1:4113/"
 UNIT = PREFIX + "-preview.scope"

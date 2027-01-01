@@ -57,7 +57,38 @@ async function start() {
     serial = Promise.resolve(),
     level = 2,
     paused = false,
-    active = false
+    active = false,
+    measuring = false,
+    windRaf = 0,
+    lastWindMs = 0
+
+  const canWind = () => selected === 4 && level === 0 && detail && !paused && !active && !measuring && !reduced.matches && !document.hidden && detail.windActive?.()
+  function stopWind() {
+    if (windRaf) {
+      cancelAnimationFrame(windRaf)
+      windRaf = 0
+    }
+  }
+  function stepWind(ts) {
+    windRaf = 0
+    if (!canWind()) return
+    const interval = mobile ? 48 : 28
+    if (ts - lastWindMs >= interval) {
+      lastWindMs = ts
+      detail.windTick?.(ts * 0.001, reduced.matches)
+      draw()
+    }
+    if (canWind()) windRaf = requestAnimationFrame(stepWind)
+  }
+  function scheduleWind() {
+    if (canWind()) {
+      detail?.windTick?.(now() * 0.001, reduced.matches)
+      if (!windRaf) windRaf = requestAnimationFrame(stepWind)
+    } else {
+      stopWind()
+      if (detail && reduced.matches) detail.windTick?.(0, true)
+    }
+  }
 
   let inspector, lastPose, visualTier=2
   async function fade(next,s){
@@ -113,6 +144,7 @@ async function start() {
     mark(name==='Ramparts'?3:-1)
     r.shadowMap.needsUpdate=true
     draw()
+    scheduleWind()
   }
   landmarks.onchange=()=>{if(landmarks.value)landmark(landmarks.value)}
   function wall(){
@@ -303,7 +335,11 @@ async function start() {
     if (level === 0 && detail) {
       sync()
       detail.draw()
-    } else regionalDraw()
+      if (!measuring) scheduleWind()
+    } else {
+      stopWind()
+      regionalDraw()
+    }
   }
   function limits() {
     const d =
@@ -377,6 +413,7 @@ async function start() {
     if (disposals.length > 24) disposals.shift()
   }
   function drop() {
+    stopWind()
     inspector=lastPose=null
     disposeDetail(detail)
     detail = null
@@ -676,11 +713,14 @@ async function start() {
     },
     { signal },
   )
+  reduced.addEventListener('change', () => { scheduleWind(); draw() }, { signal })
+  document.addEventListener('visibilitychange', () => { scheduleWind() }, { signal })
   canvas.addEventListener(
     'webglcontextlost',
     (e) => {
       e.preventDefault()
       paused = true
+      stopWind()
       status.textContent = 'Restoring 3D…'
     },
     { signal },
@@ -695,6 +735,7 @@ async function start() {
       r.shadowMap.needsUpdate = true
       detail?.recover?.()
       draw()
+      scheduleWind()
       status.textContent = '3D restored'
     },
     { signal },
@@ -703,6 +744,7 @@ async function start() {
     'pagehide',
     (e) => {
       if (!e.persisted) {
+        stopWind()
         abort?.abort()
         life.abort()
         clearImages()
@@ -743,7 +785,13 @@ async function start() {
       return level
     },
     info: () => info(detail || map),
-    measure: (mode, n) => measure(detail || map, mode, n),
+    measure: async (mode, n) => {
+      measuring = true
+      stopWind()
+      try { return await measure(detail || map, mode, n) }
+      finally { measuring = false; scheduleWind() }
+    },
+    wind: (t, motion = !reduced.matches) => { detail?.setWind?.(t, !motion); draw() },
     get paused() {
       return paused
     },
