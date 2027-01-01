@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.9D · 1 January 2027
+
+The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.
+
 ## 05.9A · 28 December 2026
 
 Owner approved F.9 at `d21cdccef1752d4a84b43447365ea8901ba4d330`, permanently froze the first four forts and authorized 05.9A only. Accepted debt includes Amber cold arrival, occasional warm Kumbhalgarh overrun, frame gaps above 50 ms, stress memory pressure, visible map handoff, unproven long-term stability, physical mobile verification and the Page 01 portrait 404. Do not reopen these. The lead chose 11× display scale after a larger southern skirt left the map, keeping native metre geometry and the canonical point. See the [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md) for reconstruction choices and remaining uncertainty.

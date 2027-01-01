@@ -1,5 +1,9 @@
 # Native Sculta and Suraj Pol handover
 
+## 05.9D · 1 January 2027
+
+The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.
+
 ## 05.9A · 28 December 2026
 
 Use the [guarded five-fort review](http://127.0.0.1:4110/) and [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md). From the repository root run `python3 artifacts/rajasthan-world/code-first-phase-05-9a/run-guarded.py status`. Replace status with preview or stop as needed. The listener serves only the isolated build. Inspect the landmark selector, reverse zoom, water, terrain and frozen comparisons. F.9 is approved and read-only. Preserve current evidence before repeating fixed-name tests. Stop for owner review.

@@ -1,5 +1,9 @@
 # Current state
 
+## 05.9D · 1 January 2027
+
+The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.
+
 ## 05.9A · 28 December 2026
 
 The isolated five-fort preview on 4110 adds Chittorgarh with a mapped plateau, western ascent, two towers, palace and temple precincts, and four reservoirs. Local changes remain uncommitted on main at `d21cdccef1752d4a84b43447365ea8901ba4d330`. The [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md) records measured limits and visible deficiencies. Owner review is pending. Historical entries below retain their original status wording.

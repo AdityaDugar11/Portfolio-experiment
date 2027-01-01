@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.9D · 1 January 2027
+
+The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.
+
 ## 05.9A · 28 December 2026
 
 F.9 is approved and frozen. The next decision is owner visual and engineering review of the [05.9A report](../../artifacts/rajasthan-world/code-first-phase-05-9a/PROGRESS.md). No subsequent construction is authorized. Preserve Chapter 05 exterior scope, the existing story, all four frozen sites and production. No Jaisalmer, interiors, final choreography, deployment, commit or push.

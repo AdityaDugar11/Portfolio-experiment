@@ -1,0 +1,458 @@
+[
+  {
+    "file": "screenshots/03-regional.png",
+    "sha256": "97813e40f32f5adb8cd16fa819ad3ea64d92458cc79de57246027cfbf2a38543"
+  },
+  {
+    "file": "screenshots/04-plateau.png",
+    "sha256": "3a48567fedfcab23139bc4f63787f073c52227387f36cd50b5ad680872cf219a"
+  },
+  {
+    "file": "screenshots/05-escarpment.png",
+    "sha256": "d4ab1cad2f21c5ad4372fc03ba1ddac96a8f1c5ba77f5dc203743d7412b8a942"
+  },
+  {
+    "file": "screenshots/05b-ramparts.png",
+    "sha256": "17f1cf01a12e35792573bf976e5e28b0a7aa7b75909ccdc1c0598106eb61550e"
+  },
+  {
+    "file": "screenshots/06-approach.png",
+    "sha256": "0eea649ac4f80467960c745e489bdabb10925ba5424a40d4717f167ad41c85de"
+  },
+  {
+    "file": "screenshots/07-ram-pol-front.png",
+    "sha256": "e511f7eeb4cb364110672b465fc57091965a1b3973f378292a1816103a138a54"
+  },
+  {
+    "file": "screenshots/08-ram-pol-oblique.png",
+    "sha256": "c3456649484a0ba24a272bf1150297c57f87c2631daf7aa3b3b9a8b89a195484"
+  },
+  {
+    "file": "screenshots/09-gateway-road.png",
+    "sha256": "ad1b2e69d2c7515e1dc4a78a411cd6f48d0aad486f4887c55838406d8bf53577"
+  },
+  {
+    "file": "screenshots/09b-ram-pol-jambs.png",
+    "sha256": "a36a7c88a3c617f052bd032bb70d02d0f8c72e98085700b4448f672dd866f552"
+  },
+  {
+    "file": "screenshots/10-summit-junctions.png",
+    "sha256": "7f3d466efbd9b699563beeb502a1d02a4d6a8f4645162ce58c5eaef222f4244d"
+  },
+  {
+    "file": "screenshots/11-vijay-front.png",
+    "sha256": "8a5beab7769f81b69f3deae4f8a8b5f62ec9cc0b3bf2ba0efa530516d811aca8"
+  },
+  {
+    "file": "screenshots/12-vijay-aerial.png",
+    "sha256": "314b086b3ae8f67339084d125f08ff6490e0b95128578baeb6d2ce4eb8d3276d"
+  },
+  {
+    "file": "screenshots/13-vijay-junctions.png",
+    "sha256": "7ef3adcc6263497200d9cd999684d34409969d85c4816e02f419646b43a2e630"
+  },
+  {
+    "file": "screenshots/14-vijay-left.png",
+    "sha256": "881ecd8c3650fb4fafe423868f5b616dc40fb2d8f0767e61a351e643f113e18f"
+  },
+  {
+    "file": "screenshots/15-vijay-right.png",
+    "sha256": "bde2f33d8173503f0e510f855360c15620eef0a7be8f57931851401eda0eee97"
+  },
+  {
+    "file": "screenshots/16-vijay-stair.png",
+    "sha256": "e01ad633cae9b6aa9a90158001356cbd08e19fa0aaf2af12152e2abe0a78552f"
+  },
+  {
+    "file": "screenshots/17-vijay-carving.png",
+    "sha256": "31ec16a3cebd0a3affed5a4c614a12ac1d5c5016ccb8207b0d6a4b8a311ad867"
+  },
+  {
+    "file": "screenshots/18-kirti-front.png",
+    "sha256": "1aaa86d635861a51790d45812d4ec51fa2fa2af5fff3c4156e133cc5c81701b4"
+  },
+  {
+    "file": "screenshots/19-kirti-aerial.png",
+    "sha256": "52d53e887722d24d6f2a9729ff239802ef4976f050437f68a2cacdc15f5ddece"
+  },
+  {
+    "file": "screenshots/20-kirti-shrine.png",
+    "sha256": "4096d4910d822d1d32bcccba2fe0a4ab575527af154d959af95f18ef69457675"
+  },
+  {
+    "file": "screenshots/21-kirti-path.png",
+    "sha256": "abec3c05f4064cb2231c0d450493aaf65333476e7465f6686d6e8621a7bb885c"
+  },
+  {
+    "file": "screenshots/22-meera-front.png",
+    "sha256": "4e3807774e2b8ff45b3f441be10c5049d2bc027694a325a22003140ff8347503"
+  },
+  {
+    "file": "screenshots/23-meera-aerial.png",
+    "sha256": "b3fb9ae23212b032919c4f52ddd5dda72ef5bd3fa5bbd1746a5f86f227c65db0"
+  },
+  {
+    "file": "screenshots/24-kumbha-shyam.png",
+    "sha256": "14c63cf83ffba012cdf063c3788a7bf3f3bcaef507a43c260ebf3038a17237b5"
+  },
+  {
+    "file": "screenshots/24b-shyam-aerial.png",
+    "sha256": "67676f4439f1e75911cfe81152ec8d5b6d81f9884af549fe8da6d0b785d017dc"
+  },
+  {
+    "file": "screenshots/25-temple-court.png",
+    "sha256": "f6f88acbcbf43b07467faa5ec96486e401cdfdb6cd0eca7440427baf47725e92"
+  },
+  {
+    "file": "screenshots/26-kalika-front.png",
+    "sha256": "1e220f9d0714f598b76443bc6ee5c2597a7aa98041dca6dc26423257fa38bba3"
+  },
+  {
+    "file": "screenshots/27-kalika-aerial.png",
+    "sha256": "c54d3012942283ab1dac17fdc54f5dc7995e1c6d328147430682bbf6e305a615"
+  },
+  {
+    "file": "screenshots/28-samadhishvara-front.png",
+    "sha256": "b313c80bfaae151f9e59ca1d04e579baa8db6405785fbc4bf46f9f3e8f6b6586"
+  },
+  {
+    "file": "screenshots/29-samadhishvara-aerial.png",
+    "sha256": "e2b9bb4212935fe301ef1a118f188ca8145afd3438b17d2a94f4a8deffd55d88"
+  },
+  {
+    "file": "screenshots/30-rana-kumbha.png",
+    "sha256": "81caf9906f4544f508f8c51b6d638cd1bcdab3ec2cd5252201a72cc50c95cc48"
+  },
+  {
+    "file": "screenshots/31-rana-circulation.png",
+    "sha256": "b4f59b3a7412f22b52bd28b8689b63118a2ee36b6d562a3b53dd7b87d9ffe946"
+  },
+  {
+    "file": "screenshots/32-fateh-prakash.png",
+    "sha256": "8525c45294ca9f495313c9303cc5cdc12b86bb2cf2cc37d8bf014f306b5d6466"
+  },
+  {
+    "file": "screenshots/32b-fateh-plan.png",
+    "sha256": "bddcc5847ad7290c9bd9a86231eb2fa2c89a52e1f2de0daba547a73118eeb349"
+  },
+  {
+    "file": "screenshots/33-padmini-front.png",
+    "sha256": "bb8688419e057eaabe32af1c9b1f7d0f3798321721ca03984737de58bb60e09d"
+  },
+  {
+    "file": "screenshots/34-padmini-aerial.png",
+    "sha256": "ecd222caaa3ab6710a1f57444645977e0f10a2198938d876285131dcdf642886"
+  },
+  {
+    "file": "screenshots/35-padmini-parapet.png",
+    "sha256": "6f2ec1c0ad50346ebe8528d27806d158c4db94a067f2534558cb81337e6da4c8"
+  },
+  {
+    "file": "screenshots/36-water-court.png",
+    "sha256": "f835d98d980fb52cb13337f308e8253c44f600e83101d86dcd4ee2a4280f6cc6"
+  },
+  {
+    "file": "screenshots/37-shoreline.png",
+    "sha256": "dfdccbd7b5d5efc0079b6778457f8363897ce618b477c482d7cd7d1807ae5146"
+  },
+  {
+    "file": "screenshots/38-retaining-transition.png",
+    "sha256": "33daf27620253419d0414d4d4ccffa40877cb417f9cf931170b6b06de4d2c7c4"
+  },
+  {
+    "file": "screenshots/39-mainland-landing.png",
+    "sha256": "42c875fd9620ca815b5b33cf31814f9582d1f4389b5db99712f54ee86c47fcf7"
+  },
+  {
+    "file": "screenshots/39b-bathing-steps.png",
+    "sha256": "18da993d99fdb4f86d7c5441a008a2a4bdfc458b524442df9f1d073540d6941f"
+  },
+  {
+    "file": "screenshots/40-gaumukh.png",
+    "sha256": "f1609f589b337457e6f8f3a2e73707aa1672a820b6c2dd82a03fed2fedd3d0ea"
+  },
+  {
+    "file": "screenshots/40b-spring.png",
+    "sha256": "583d785e50300ea34b000954e24b3251ab23180f4a10861a4697b36cd0af81a3"
+  },
+  {
+    "file": "screenshots/40c-kund-end.png",
+    "sha256": "e12b824b80ecf4a258f6150f90a6a0084a94c4e1fe4a8cc7bd3a2d70c3f8f182"
+  },
+  {
+    "file": "screenshots/41a-bhimlat.png",
+    "sha256": "76f530a23b9d999c5c13e0538f1ea58c6d6889c7d77f1fe72155b36111302bdf"
+  },
+  {
+    "file": "screenshots/41b-ratan-singh.png",
+    "sha256": "a74b6a355e7ec8bb3840e23d27457e4a52053fdc2480fe1722b42079bf99becf"
+  },
+  {
+    "file": "screenshots/41c-padmini-basin.png",
+    "sha256": "55d0139f86551c7acb6873df57b38fdb05497cf7b2d3003e61e7c518918a9a4f"
+  },
+  {
+    "file": "screenshots/42-kalika-path.png",
+    "sha256": "86c341709d8ef8754dcd8637a7c66afb0a086faacb3175758a600c1a0bbce8dc"
+  },
+  {
+    "file": "screenshots/43-meera-threshold.png",
+    "sha256": "74c933d7544ea3b32ba600dff41de2eeb9b02bbb98496f9e3408a7b96ee4f7ae"
+  },
+  {
+    "file": "screenshots/44-shyam-threshold.png",
+    "sha256": "f6b9c6097cc04f0bb7d75a7d4480a61e8cc2bebc549f45214797ddafc61493d7"
+  },
+  {
+    "file": "screenshots/45-samadhishvara-threshold.png",
+    "sha256": "57118b6cc37709766fd284db6531149f1054e6cec1562a7b613bd04a63aa3322"
+  },
+  {
+    "file": "screenshots/46-kalika-threshold.png",
+    "sha256": "83068eb46b5b842c468a0a09058d537118f64876b547be98751a948bae9ecfd0"
+  },
+  {
+    "file": "screenshots/47-rana-threshold.png",
+    "sha256": "763df7809e4d578b0accb61b08c11fea2f4d2a04a2d115f523a88d69f9b5781f"
+  },
+  {
+    "file": "screenshots/48-fateh-route.png",
+    "sha256": "d15198961e1359a2bee84aff52fa354ee4d7050ac1e984a2de65ce97a09daac1"
+  },
+  {
+    "file": "screenshots/49-mainland-route.png",
+    "sha256": "253b30d885b6262a55f639f654a50d22de7968c35d7c47ec21d2a619a463fc08"
+  },
+  {
+    "file": "screenshots/50-kund-stair-head.png",
+    "sha256": "137b2f096cc93a4e44763d6b26461fdee42b69a0ff758518900fef9eee422fff"
+  },
+  {
+    "file": "screenshots/51-summit-road-end.png",
+    "sha256": "e1a33d7a10d0532567532707f28b7938f60a6a629d5b1377f18d23397a6240b4"
+  },
+  {
+    "file": "screenshots/52-temple-fork.png",
+    "sha256": "8774d6de5c900257201b4ec77781893774e98a4f9f7f2986571774ce5975352d"
+  },
+  {
+    "file": "screenshots/53-vijay-rear.png",
+    "sha256": "dc06c11705f752302f1334f9be9c40139bd8965e4c7d8380a8b34733d3a18ecb"
+  },
+  {
+    "file": "screenshots/54-vijay-east-crossing.png",
+    "sha256": "5eb20ef777ba060b4a6c2f6300e2fd147b70a114a43419c3d7fa3320b75a1b8a"
+  },
+  {
+    "file": "screenshots/55-ram-pol-inside.png",
+    "sha256": "c2b8856cc23c3e524696cbd8ebd42b356d669eb9c19d8f8bbf897805ffdc37b7"
+  },
+  {
+    "file": "screenshots/56-road-fork.png",
+    "sha256": "b9680b7850babf956da820446f8022b87aa9a320f1f98afe9cee9306eb83ffd2"
+  },
+  {
+    "file": "screenshots/57-rana-entrance.png",
+    "sha256": "00811e418c6e321cee5346d82df67652baf0ad08f9b900c4704e2b42656d3166"
+  },
+  {
+    "file": "screenshots/58-kirti-east.png",
+    "sha256": "e67ae46be8eed58b2738f77f2583c0d5c6e41df328dc02d048c1104ec071aeb7"
+  },
+  {
+    "file": "screenshots/59-landing-lip.png",
+    "sha256": "8f20004314a41403e66faff67336cfd75250c255e2cba676b90d25a8c8ab73cd"
+  },
+  {
+    "file": "screenshots/60-padmini-east-bank.png",
+    "sha256": "63ee0aa5eb5bb5e7ed8a8885bd6cb079735ece3654450bb42071d6c82b4f1550"
+  },
+  {
+    "file": "screenshots/61-bhimlat-shore.png",
+    "sha256": "c47c06b3d01d73661e86464486f4415e99f282a465a5d35c5caa3f17da221dfd"
+  },
+  {
+    "file": "screenshots/62-ratan-shore.png",
+    "sha256": "df8fa4f48c3f10fc5fc6757e66e2066f682577ec89f7184b949646b21f07a70f"
+  },
+  {
+    "file": "screenshots/63-court-return.png",
+    "sha256": "e2403bf37b0a8c6196a79df2af2c8688a8316057e7e5c1225feeedd3ea723012"
+  },
+  {
+    "file": "screenshots/64-ram-pol-base.png",
+    "sha256": "3a87f45fc2d24ba817e4c2713fe017102f8c67e40184390d6804caaa17bbf0ed"
+  },
+  {
+    "file": "screenshots/before-03-regional.png",
+    "sha256": "001c63f016c41900e39d91ffef566dc1d98d89ed36e8e85480f1d652dda6682e"
+  },
+  {
+    "file": "screenshots/before-04-plateau.png",
+    "sha256": "5281e265ea9c0506775697c6a852962fa681f3fc2d4c12037617ea5d5cbc0a34"
+  },
+  {
+    "file": "screenshots/before-05-escarpment.png",
+    "sha256": "4c12c91545df1f023733659f9a36fabe2a85069f64c2f5d87618e2af596c7b87"
+  },
+  {
+    "file": "screenshots/before-06-approach.png",
+    "sha256": "d38cd47830f30ba1f4d89083692191935c34903a6bbebb791b9e6453f27d338b"
+  },
+  {
+    "file": "screenshots/before-detail.png",
+    "sha256": "ad4eb155ea26c3599168cdb93c9dd5f07c4edf1d7942c7b1e1855dc183d05a3f"
+  },
+  {
+    "file": "screenshots/before-map.png",
+    "sha256": "cd40b3eefaca62e8768589cbdb3e5a3ea5def7c2b2fd478fc1c416ad97917b27"
+  },
+  {
+    "file": "screenshots/before-overview.png",
+    "sha256": "502707fb408c2b35073b50de41f11934d3e2d592eb26922e11af39643c8634c9"
+  },
+  {
+    "file": "screenshots/detail.png",
+    "sha256": "d7f223ee83d5ac790e88e8ad76a32d96f6756f00a0ec5365f05752ee46ce9b6f"
+  },
+  {
+    "file": "screenshots/gate-1-Padan-front.png",
+    "sha256": "c057ff5753a944723a4740c9ab0e85c3f2bf6487d27748766fec11a96d211b8f"
+  },
+  {
+    "file": "screenshots/gate-1-Padan-rear.png",
+    "sha256": "90f7fc87af168a97de5c3082850131655829c1155f9db0fb3bafd382bd01e733"
+  },
+  {
+    "file": "screenshots/gate-2-Bhairon-front.png",
+    "sha256": "a3b66147a049466ed88c483f1ccdcc1a12542e2de331c7258b5ca78b227873fe"
+  },
+  {
+    "file": "screenshots/gate-2-Bhairon-rear.png",
+    "sha256": "c9edf2c6e218adbcd2c2460676150582502f45338d6aef10838edc2e7d1219fc"
+  },
+  {
+    "file": "screenshots/gate-3-Hanuman-front.png",
+    "sha256": "69621a4072c94df0fba54b7b330ae31f19b4fc2c95bff4fa3592d89d7326780b"
+  },
+  {
+    "file": "screenshots/gate-3-Hanuman-rear.png",
+    "sha256": "75a355370e42a6ca91ea982d74d5b91718e6fa3b2f04c474558a73bbe2c4cc77"
+  },
+  {
+    "file": "screenshots/gate-4-Ganesh-front.png",
+    "sha256": "f46c05a8fd2892274215b1b4d6becb52e7360e3307f430a9a36caf6869c66509"
+  },
+  {
+    "file": "screenshots/gate-4-Ganesh-rear.png",
+    "sha256": "42f23e9b7f600ab939b8c68354c7e426dc128834882253b4249e0d0ab54ab50b"
+  },
+  {
+    "file": "screenshots/gate-5-Jorla-front.png",
+    "sha256": "6d6bfa3c6fdf0e727a6a45d51bfc15c4fba51b21bb6b3373f27f98bcbf84f954"
+  },
+  {
+    "file": "screenshots/gate-5-Jorla-rear.png",
+    "sha256": "06750f5ed5705949a1596e914f40d0084dc7f9bdfb1bfdc72a8a8117ae57ce32"
+  },
+  {
+    "file": "screenshots/gate-6-Lakshman-front.png",
+    "sha256": "3092061939d6c453bc9c59f041a45e1649175ceefb3d0390aa30cedc00c3196b"
+  },
+  {
+    "file": "screenshots/gate-6-Lakshman-rear.png",
+    "sha256": "effdb86b26a892b222bd923b07de33479e70e5c46b5b8d4a68862be9e1eeecf3"
+  },
+  {
+    "file": "screenshots/gate-7-Ram-front.png",
+    "sha256": "afc121774b2c8af3d2c1ddd63811d7d47e0cdea789022f8bfd872ea30ec9a1fe"
+  },
+  {
+    "file": "screenshots/gate-7-Ram-rear.png",
+    "sha256": "ca16fd400d4dd5b9b28912616748e41ba34ae35dcaf1f91a02f64666946082a4"
+  },
+  {
+    "file": "screenshots/island-rear.png",
+    "sha256": "ee63296a31510113de18ef1621eba83615398782c292a9f51c14b423b0d3893e"
+  },
+  {
+    "file": "screenshots/lower-apron.png",
+    "sha256": "c38fd2990ad0d5be318b2495711dbb89f336cf36ce205e31db672933ac3fce6b"
+  },
+  {
+    "file": "screenshots/mainland-west.png",
+    "sha256": "2c17af15048ac9a5b1e72e44321a47096b395c259240723cd102c6534cafb6f2"
+  },
+  {
+    "file": "screenshots/map.png",
+    "sha256": "26f9a620496fad46a9c9dedf6dfaa327eb39f2e609c96714219266ece638d933"
+  },
+  {
+    "file": "screenshots/mobile-detail.png",
+    "sha256": "d760760ad1e06d6eab62f0462a1e6d5f281c828a3ca11bf83e7372703b59412b"
+  },
+  {
+    "file": "screenshots/mobile-kirti.png",
+    "sha256": "b8e85a17f64c5b21b8fb8a70947d415fd96f4bf5c6f2464af1a669cd1d992ae4"
+  },
+  {
+    "file": "screenshots/mobile-map.png",
+    "sha256": "08dcf72e02c039d777275e91cf110252c6b9d1f0ea26becd28a7481b81026037"
+  },
+  {
+    "file": "screenshots/mobile-water.png",
+    "sha256": "22ea771b24a823b5bc1a66d774df6c5b16b22a7a8a82525b2115a5b21ed394a9"
+  },
+  {
+    "file": "screenshots/overview.png",
+    "sha256": "7869739b06e8e72d62aad83992e4865071a3af87f6c1968bb0ca8f7d6e10eb4d"
+  },
+  {
+    "file": "screenshots/pair-downhill.png",
+    "sha256": "0e8ba4506892ce2d1b61cbbf10e625adc653dbfe1b6fc90c8be632ae0ff13047"
+  },
+  {
+    "file": "screenshots/pair-uphill.png",
+    "sha256": "1ffc8e8abdc6d2090e3a8bb7fe275bdaa0f7154ecf64bb85064ed39e7ee89ab1"
+  },
+  {
+    "file": "screenshots/roof-kalika-mata.png",
+    "sha256": "50b837d5a2c781e3fd12bdaf3838f03c37d967fe21fad9606a149792b25dc750"
+  },
+  {
+    "file": "screenshots/roof-kirti-stambha.png",
+    "sha256": "8c1e6aa39d0c8f084ab1a2c0af3c1a018442b42e57225a1aba4af993471ba3a6"
+  },
+  {
+    "file": "screenshots/roof-kumbha-shyam.png",
+    "sha256": "9ec774d9701dc9f764e87111817c90d0c2d2eb345d3f375123134fa4a2433c2a"
+  },
+  {
+    "file": "screenshots/roof-meera.png",
+    "sha256": "f20006fd5f9c22ff4c6517dfca377e285a1b448f7e741995cdc85d3437ba160a"
+  },
+  {
+    "file": "screenshots/roof-samadhishvara.png",
+    "sha256": "db55e642026823487912278dacd3cc8595c18b4e9e7bca84d5706df82b868c00"
+  },
+  {
+    "file": "screenshots/scale-100.png",
+    "sha256": "4296ea2792de8987e4ab0cda8dbdf38810e149052a4b4fe0ae80ce0d89b968f2"
+  },
+  {
+    "file": "screenshots/scale-115.png",
+    "sha256": "8cfa8fca08d36a7a81a91f90e9f222a81144e264937b656ca52243af33fb8d77"
+  },
+  {
+    "file": "screenshots/scale-125.png",
+    "sha256": "5e55fa1bb79361fb7f11c3e63894be98ef731f9b15c4ee09268e91f965a95ee3"
+  },
+  {
+    "file": "screenshots/scale-135.png",
+    "sha256": "aa98bf3e3427b8ca51fcb71d1eb78f4c8a570dc2197e4840dc316164feb6a9cd"
+  },
+  {
+    "file": "screenshots/shore-long.png",
+    "sha256": "5d7cbac61cca0e2b841fdd7137eb283971e76ed900b345615721a774ec70b089"
+  }
+]
