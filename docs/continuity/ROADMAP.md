@@ -1,5 +1,9 @@
 # Roadmap and approval dependencies
 
+## 05.9F · 2 January 2027
+
+Stop at the isolated [05.9F review](../../artifacts/rajasthan-world/code-first-phase-05-9f/PROGRESS.md) on port 4114. Next decision is owner visual and technical review of Kirti Stambha, its Adinatha and attendant sculptures, the adjacent Digambara Jain temple, and disclosed parametric limitations. No further fort, interiors, production integration, commit, push, or deployment is authorized before explicit owner approval. The four approved forts remain frozen.
+
 ## 05.9D · 1 January 2027
 
 The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.

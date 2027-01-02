@@ -1,5 +1,9 @@
 # Decision log
 
+## 05.9F · 2 January 2027
+
+Refined Chittorgarh Kirti Stambha and adjacent Digambara Jain temple strictly inside the isolated `code-first-phase-05-9f/` folder under the ₹0 policy, keeping zero Hindu saffron *dhwajas* on both Jain structures while preserving saffron *dhwajas* on Hindu temples (e.g., Ram Pol). Lifted `jainDeep` sandstone recess color to `0xa8835e` (keeping deeper `0.60/0.8` doorway/sanctum interiors), rebuilt Adinatha, seated Jina, and attendant tube profiles for cleaner continuity, removed the hair-cap z-fighting ring, and reframed `review.mjs` cameras so the full tower and *kalasha* fit uncropped. Owner review is pending; see the [05.9F report](../../artifacts/rajasthan-world/code-first-phase-05-9f/PROGRESS.md). The four approved forts and production remain frozen.
+
 ## 05.9D · 1 January 2027
 
 The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.

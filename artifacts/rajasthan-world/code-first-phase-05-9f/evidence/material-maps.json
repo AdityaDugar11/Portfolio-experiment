@@ -1,0 +1,268 @@
+{
+  "ashlar-arm-BGezZunk.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 141096,
+    "sha256": "e912f1a6cde4eb57d976cd85bb00f2b5d897aed5280ba78f89c16fecb4de2302",
+    "meanRGB": [
+      233.25,
+      213.89,
+      1.4
+    ],
+    "stdRGB": [
+      10.05,
+      4.46,
+      1.62
+    ],
+    "usage": "linear R occlusion, G roughness"
+  },
+  "ashlar-color-BbLdTM7b.webp": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bytes": 826718,
+    "sha256": "1ac3bd31a525b6a2fec7f13814925f96adfcd67c9bcec1ec0145d2dcb63f8dcd",
+    "meanRGB": [
+      147.96,
+      131.35,
+      111.91
+    ],
+    "stdRGB": [
+      9.28,
+      8.89,
+      8.46
+    ],
+    "usage": "sRGB base colour"
+  },
+  "ashlar-normal-DfEPVkwU.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 432644,
+    "sha256": "d2a57d225d33554973c2eb78f42dd3f48fa66b3a9ad431f300ed3f1c30d07975",
+    "meanRGB": [
+      128.74,
+      127.14,
+      243.52
+    ],
+    "stdRGB": [
+      19.6,
+      34.77,
+      11.44
+    ],
+    "usage": "linear tangent XYZ"
+  },
+  "paving-arm-CCDuIyFV.webp": {
+    "size": [
+      512,
+      512
+    ],
+    "bytes": 45890,
+    "sha256": "8cfa9346b4c326daf5c28132fb75b34b8352257a783e8ede53bec2b1283bffec",
+    "meanRGB": [
+      225.91,
+      229.49,
+      1.3
+    ],
+    "stdRGB": [
+      11.33,
+      2.77,
+      1.77
+    ],
+    "usage": "linear R occlusion, G roughness"
+  },
+  "paving-color-CadPPGpO.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 254328,
+    "sha256": "9e67cf2a9e94bee5aa344883cdc2888aa34ec9d0e489a86f3bec1a3f9d263972",
+    "meanRGB": [
+      100.23,
+      86.83,
+      74.92
+    ],
+    "stdRGB": [
+      10.49,
+      10.25,
+      10.06
+    ],
+    "usage": "sRGB base colour"
+  },
+  "paving-normal-nM0NkvV-.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 340046,
+    "sha256": "c265daff2daf01af6039d783579086f40b8aac9c3371176f2302dded32f0d27a",
+    "meanRGB": [
+      127.55,
+      127.66,
+      250.97
+    ],
+    "stdRGB": [
+      9.23,
+      9.74,
+      5.42
+    ],
+    "usage": "linear tangent XYZ"
+  },
+  "rock-arm-BPaaOX6A.webp": {
+    "size": [
+      512,
+      512
+    ],
+    "bytes": 60930,
+    "sha256": "cd88ff80cb0e06718dac08731f8370deefe02881e15e756e2478a47476dfaf08",
+    "meanRGB": [
+      233.33,
+      208.9,
+      2.07
+    ],
+    "stdRGB": [
+      14.52,
+      9.32,
+      2.51
+    ],
+    "usage": "linear R occlusion, G roughness"
+  },
+  "rock-color-BYiDxCGK.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 308870,
+    "sha256": "1e38748bc3af32d4cb651510cd000107fa7bf8c9f90f169f342f583da08288be",
+    "meanRGB": [
+      130.9,
+      105.09,
+      80.37
+    ],
+    "stdRGB": [
+      17.55,
+      16.02,
+      13.94
+    ],
+    "usage": "sRGB base colour"
+  },
+  "rock-normal-DXZp9y6Y.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 475972,
+    "sha256": "a44f8015969f1c0f44503f5d6e67783bbf6662b0bf3dfc0d0944667cb53fe76c",
+    "meanRGB": [
+      130.0,
+      127.36,
+      243.59
+    ],
+    "stdRGB": [
+      24.24,
+      24.72,
+      11.23
+    ],
+    "usage": "linear tangent XYZ"
+  },
+  "soil-color-Fz7RNWI3.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 522482,
+    "sha256": "bad3c67c5db70c44cb64a0fea0364063f19b8526a55cdc025a7a05ab7edd8048",
+    "meanRGB": [
+      115.31,
+      90.69,
+      61.66
+    ],
+    "stdRGB": [
+      34.4,
+      32.28,
+      28.97
+    ],
+    "usage": "sRGB base colour"
+  },
+  "soil-normal-Bv3PWrvD.webp": {
+    "size": [
+      512,
+      512
+    ],
+    "bytes": 168018,
+    "sha256": "468caf9d307156dab46ac2775c10359c0b13059fb4f4e478aee4a54df6e0fdd7",
+    "meanRGB": [
+      123.28,
+      126.65,
+      220.33
+    ],
+    "stdRGB": [
+      27.21,
+      28.31,
+      18.74
+    ],
+    "usage": "linear tangent XYZ"
+  },
+  "wall-arm-BmtE5iPy.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 227046,
+    "sha256": "dac77d3ce82156b9abdc6c6b477e63721db79c077b62a35d8f67ba9cfb1009ad",
+    "meanRGB": [
+      200.51,
+      206.63,
+      1.83
+    ],
+    "stdRGB": [
+      30.72,
+      9.63,
+      2.52
+    ],
+    "usage": "linear R occlusion, G roughness"
+  },
+  "wall-color-C0FESsHF.webp": {
+    "size": [
+      2048,
+      2048
+    ],
+    "bytes": 1023602,
+    "sha256": "522d35ad132c1f7743f9d261dd73ac63c52f7559225d38d0c3e7b948ad2c1705",
+    "meanRGB": [
+      68.46,
+      59.39,
+      48.89
+    ],
+    "stdRGB": [
+      21.01,
+      17.18,
+      14.46
+    ],
+    "usage": "sRGB base colour"
+  },
+  "wall-normal-uUWmghoa.webp": {
+    "size": [
+      1024,
+      1024
+    ],
+    "bytes": 572764,
+    "sha256": "877ceb22a4c36819e37f5a5f91c88006cd6470eb4e5a3420c00b8e9782de61a4",
+    "meanRGB": [
+      126.81,
+      126.46,
+      231.28
+    ],
+    "stdRGB": [
+      25.89,
+      37.76,
+      18.29
+    ],
+    "usage": "linear tangent XYZ"
+  }
+}

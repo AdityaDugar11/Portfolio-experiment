@@ -1,5 +1,9 @@
 # Current state
 
+## 05.9F · 2 January 2027
+
+The isolated Chittorgarh Kirti Stambha and adjacent Digambara Jain temple exterior refinement is ready for owner inspection on port 4114. Review the [05.9F report](../../artifacts/rajasthan-world/code-first-phase-05-9f/PROGRESS.md) and hardware WebGL2 capture [`20270102-110200`](../../artifacts/rajasthan-world/code-first-phase-05-9f/review/20270102-110200/screenshots/jain-complex-combined.png) (prior baseline preserved at `20270102-105014`). `typecheck`, `verify`, `build`, `structure`, `shots` (32), and `mobile` (4) passed with zero console/page errors; subtle sculptural shoulder-shelf and attendant-arm limitations are disclosed. Local changes in `artifacts/rajasthan-world/code-first-phase-05-9f/` remain uncommitted on `f4f03ef09ded315ec5e259373df3b3378c60d100`. The four approved forts and production remain frozen.
+
 ## 05.9D · 1 January 2027
 
 The isolated Chittorgarh exterior correction is ready for owner inspection on port 4112. Review the [phase report and measured scale options](../../artifacts/rajasthan-world/code-first-phase-05-9d/PROGRESS.md) and the [marked-view evidence](../../artifacts/rajasthan-world/code-first-phase-05-9d/review/20261231-152927/DEFECTS.md). The next decision is visual acceptance or further corrections and a regional display scale. The four approved forts and production remain frozen.
