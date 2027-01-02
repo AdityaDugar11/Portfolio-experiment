@@ -1,0 +1,9 @@
+{
+ "job": "checkpoint",
+ "errors": [
+  "http://127.0.0.1:4115/regional/Diffuse-BpeRxHfd.jpg: net::ERR_CONNECTION_REFUSED",
+  "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+  "TypeError: Failed to fetch\n    at O5 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:118:1220)\n    at i5 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:118:6679)\n    at g1 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:118:7535)\n    at v1 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:187:486)\n    at async S1 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:514:4377)\n    at async Promise.all (index 0)\n    at async h8 (http://127.0.0.1:4115/assets/index-gY3uMOG0.js:523:670)"
+ ],
+ "frames": []
+}

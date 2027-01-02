@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "target":"ES2022","module":"ESNext","moduleResolution":"Bundler","strict":true,
+    "allowImportingTsExtensions":true,"noEmit":true,"skipLibCheck":true,"types":["vite/client","node"],"resolveJsonModule":true
+  },
+  "include":["*.ts","*.mts","../code-first-phase-05-8f-9/adapter.d.ts","../code-first-phase-05-8f-9/forts.ts","../code-first-phase-05-8f-9/map.ts"]
+}
